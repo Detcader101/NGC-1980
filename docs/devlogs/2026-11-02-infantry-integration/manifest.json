@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "title": "Infantry integration: keep the newer people, carry the handling fixes",
+  "createdAt": "2026-11-02T20:20:27.229Z",
+  "artifacts": [
+    {
+      "file": "data/fidelity-f611be-result.json",
+      "bytes": 304990,
+      "sha256": "1b66c832a4e323ed71377b27158bb9c7808c513f4794f5b504744fa5c336cee1"
+    },
+    {
+      "file": "data/gait-7b3d74-result.json",
+      "bytes": 304955,
+      "sha256": "52ce4e14be13b65fca57d564a2b0f960b3972204dc10cc7324b826bd9d88193d"
+    },
+    {
+      "file": "data/handling-19ff87-result.json",
+      "bytes": 300901,
+      "sha256": "a2df30ee03906960b526470717ae00ef3e34c8c5f7155ff82587970428f925b9"
+    },
+    {
+      "file": "data/lab-a51146-result.json",
+      "bytes": 299887,
+      "sha256": "738d8a5bdd73c6f261e4879ba2ef95a310cc766601e4ede84c32efebae358afc"
+    },
+    {
+      "file": "data/media-721c95-result.json",
+      "bytes": 323490,
+      "sha256": "0822f2ec25bf11a7266389344e95507bc426ada3dfb78fdad8d4fe371c78c748"
+    },
+    {
+      "file": "data/reach-ed4561-result.json",
+      "bytes": 298293,
+      "sha256": "ce88fe1d45b59610dd1b85fc33360887763aa6c1d86516910808ea22ce7cc197"
+    },
+    {
+      "file": "data/transitions-d1d99c-result.json",
+      "bytes": 305672,
+      "sha256": "19148da62a82e4888c199a81d823940902e94cfbaad30715340c5ee352f8194d"
+    },
+    {
+      "file": "data/integration-eb92cc-result.json",
+      "bytes": 315272,
+      "sha256": "ebb7429a72339e0da852dce332a04ec4944a9d0bdeb648504c04c18da54b9c7d"
+    },
+    {
+      "file": "data/marine-8fe26e-result.json",
+      "bytes": 309843,
+      "sha256": "951151abfebf8e579b9587221b99fd7ecf98659dc4f8e2ce7b9157d027b778ba"
+    },
+    {
+      "file": "data/infantry-c83e25-result.json",
+      "bytes": 300501,
+      "sha256": "afb914cf60c7f9bf690204ab24ec314eaaa38d07c54e1d06c2a780a387e0fc5f"
+    },
+    {
+      "file": "data/views-748836-result.json",
+      "bytes": 311049,
+      "sha256": "ade792d0bd813205bb66839b223c039ed144bb8921db6f626826f3fa411c432a"
+    },
+    {
+      "file": "data/hands-45a229-result.json",
+      "bytes": 303555,
+      "sha256": "7603853ec4243f16d7c20d338cb108a9bdf8caf2ade98bbad99f25d2ffb1bb15"
+    },
+    {
+      "file": "data/foot-22e4f6-result.json",
+      "bytes": 309831,
+      "sha256": "d6796b2f1928c6eae2da1a6d1d985de3dec7d0a74c959e4018f658dc033ab6b7"
+    },
+    {
+      "file": "data/xrgameplay-3d4a6b-result.json",
+      "bytes": 310259,
+      "sha256": "c644353215ca460a91b194cdb7cf881a095581e6fcf1901ae65545aa7be77fdd"
+    },
+    {
+      "file": "data/xr-b9cc27-result.json",
+      "bytes": 333141,
+      "sha256": "7eec8c9afdf37f9d464196c0b86c108ecf0aec8135fd72d3b483597dc1651b09"
+    },
+    {
+      "file": "data/smoke-04d588-result.json",
+      "bytes": 298928,
+      "sha256": "4a85a68f7634d871a89850d889e1a2a4ce2989fa8f81105042df3da01315d414"
+    },
+    {
+      "file": "data/people-c90226-result.json",
+      "bytes": 305697,
+      "sha256": "2dabb55505e56a80717153001425a41b194bd2a4abab90b4b530bbe74dffe2c5"
+    },
+    {
+      "file": "data/faces-e20312-result.json",
+      "bytes": 317232,
+      "sha256": "3ed3992fa5512aebae235f40f30704264779e276bf4c23b6a375adb24b8026df"
+    },
+    {
+      "file": "data/classic-b002a6-result.json",
+      "bytes": 306080,
+      "sha256": "e8e889f69cefab0bce72335730835c0faf88ca1e8fe226cb805f836679fe8606"
+    },
+    {
+      "file": "data/classicBaseline-80a505-result.json",
+      "bytes": 12344,
+      "sha256": "e84725939cb2378f886070b8a5f8e41c3534229a6dd18e0feb8c4246b9eaffdf"
+    },
+    {
+      "file": "data/crewDiagnostic-262b1f-result.json",
+      "bytes": 314616,
+      "sha256": "19868c2f260ede5e62d339db1ce9f5bdd4d0c58257fbf8f22c6210e7f41d0718"
+    },
+    {
+      "file": "data/crewBaseline-d22e09-result.json",
+      "bytes": 20489,
+      "sha256": "4a7add3f1150137af09825cfd6de422554c3dbf501c0aa23a1e17a2e5e88020b"
+    },
+    {
+      "file": "data/sourceDrift-204471-result.json",
+      "bytes": 305203,
+      "sha256": "da68471988c1ce5d7c745f4142000745600a91ca78e09ab4671f8ad4e6353112"
+    },
+    {
+      "file": "data/hostCurrent-9e440e-result.json",
+      "bytes": 300620,
+      "sha256": "402ffd147ae39e65882a0de17b072dba3590230c1112f36eaa9d9cc9057ee2c1"
+    },
+    {
+      "file": "data/hostBaseline-1ac39d-result.json",
+      "bytes": 6229,
+      "sha256": "8f646b1ddcc530405a8071920c442c27a55ba7a0efb3c45dc1fe01fd1e555100"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 19691,
+      "sha256": "411caa3a23d8fb78019d6d0201ee9ad3467507747d1c116eb6a66496ba9c78f4"
+    },
+    {
+      "file": "assets/2826b77e96ee-01-self-aid-connected-wrists.png",
+      "bytes": 371947,
+      "sha256": "2826b77e96ee2c8dd18a5fc0dd17692fd9e9be7f1f77abe6d8bd1fa2ba6c5414"
+    },
+    {
+      "file": "assets/87d27020d78c-02-self-aid-returned-to-rifle.png",
+      "bytes": 323719,
+      "sha256": "87d27020d78c0eea3b7aa003717cf279649c34a131fc57bfcd08b94af0766e3d"
+    },
+    {
+      "file": "assets/be567b68d6e2-01-animation-review-desk.png",
+      "bytes": 218175,
+      "sha256": "be567b68d6e217ca2dbe804410f5e15faaed5db00a74b20d4c6b73029132ac20"
+    },
+    {
+      "file": "assets/adb03f4e5ec8-02-tactical-reload.mp4",
+      "bytes": 57059,
+      "sha256": "adb03f4e5ec846b01e69d38e44655f131e0acd713b724137aad097e9c0af5526"
+    },
+    {
+      "file": "assets/26d3b65df6a5-02-tactical-reload-poster.png",
+      "bytes": 67361,
+      "sha256": "26d3b65df6a5906195b19417a54af0c14563c8702fff488bf40a4fa2c897eb61"
+    },
+    {
+      "file": "assets/a182d7e72ed0-02-tactical-reload-contact.png",
+      "bytes": 203105,
+      "sha256": "a182d7e72ed03ba7a3f2e97a14fe0dbf475b23f61881697cde62c3df13b7603f"
+    },
+    {
+      "file": "assets/8df4e7203c2a-01-self-aid-return-to-rifle.mp4",
+      "bytes": 18045,
+      "sha256": "8df4e7203c2ae1385f8ef4c625e1ae6606a8860a1bcc2a6887ca554e45d80826"
+    },
+    {
+      "file": "assets/55fc2ac76952-01-self-aid-return-to-rifle-poster.png",
+      "bytes": 111010,
+      "sha256": "55fc2ac769524dbbd567bd3054ddeb51f4166c5a3d443c1ae13d300373ab93e7"
+    },
+    {
+      "file": "assets/0e5906a94f45-01-self-aid-return-to-rifle-contact.png",
+      "bytes": 275877,
+      "sha256": "0e5906a94f450ff081a3fc3015b7c7f7030476136c8eec4fa3820bf97c45a720"
+    },
+    {
+      "file": "assets/d94c22956a88-02-pistol-empty-reload.mp4",
+      "bytes": 32224,
+      "sha256": "d94c22956a88184c4dd8a08e368d3aacb1b039b974bbc9d35155934eb473f94b"
+    },
+    {
+      "file": "assets/09385511147f-02-pistol-empty-reload-poster.png",
+      "bytes": 2549,
+      "sha256": "09385511147f2acdd6ef5148fddc84867eebdd196c71c1e666a026624c6a49a2"
+    },
+    {
+      "file": "assets/8cc809bc9eb9-02-pistol-empty-reload-contact.png",
+      "bytes": 9161,
+      "sha256": "8cc809bc9eb9103ff9175af0bde0093259affcf1ab7e9918915ef6d385ce677d"
+    },
+    {
+      "file": "assets/df79ee52a788-01-face.png",
+      "bytes": 223346,
+      "sha256": "df79ee52a78808c1cdc99ae7979b16c9a4a2264a0a67433ca9246673f0c521af"
+    },
+    {
+      "file": "assets/52436e657c83-05-tp-kneel.png",
+      "bytes": 150199,
+      "sha256": "52436e657c83b33c9d8d55f2531d3775b7598197bc208c0fa8e0ddfdd2da38ba"
+    },
+    {
+      "file": "assets/6d0f753415b3-06-tp-prone.png",
+      "bytes": 126745,
+      "sha256": "6d0f753415b37281238e1770962be0b3b07688095af068772a3a6038f2ff358c"
+    },
+    {
+      "file": "assets/6986cb58e8d4-09-tp-fit-m60.png",
+      "bytes": 370580,
+      "sha256": "6986cb58e8d42e46e58a3fa1212f02c0de629508536b81b7abed103fb57dc23f"
+    },
+    {
+      "file": "assets/6b6d8cc7f837-09-tp-fit-m60.png",
+      "bytes": 349604,
+      "sha256": "6b6d8cc7f83771934dbb278027974d403c47be30805dbe0e340b66c1fcb20f67"
+    },
+    {
+      "file": "assets/4b2309af74fe-01-third-walk.mp4",
+      "bytes": 62536,
+      "sha256": "4b2309af74fe824913db2fc4c196d687a9dd1e83bae9826dcc4bd76a29284555"
+    },
+    {
+      "file": "assets/c14d73a517eb-01-third-walk-poster.png",
+      "bytes": 71715,
+      "sha256": "c14d73a517eb33204fdc003b07d462182f3b0264493bdda3252048b59976a7d6"
+    },
+    {
+      "file": "assets/aef3b1ecbb77-01-third-walk-contact.png",
+      "bytes": 232905,
+      "sha256": "aef3b1ecbb7716ba440400bedf99c0ed44cf2efbb0e594dc2b19f256b248dfe3"
+    },
+    {
+      "file": "assets/63b07a7e2afc-03-third-strafe.mp4",
+      "bytes": 55965,
+      "sha256": "63b07a7e2afc0b9858647234b96a55c726b612b6a0cc0e9f4e6b265ca0d335ff"
+    },
+    {
+      "file": "assets/e524c4efaf70-03-third-strafe-poster.png",
+      "bytes": 80086,
+      "sha256": "e524c4efaf703638e760fdb63190d9ebfc8a8af748cd1cc57f140eae67464e7e"
+    },
+    {
+      "file": "assets/bfa5b8dc20a8-03-third-strafe-contact.png",
+      "bytes": 254848,
+      "sha256": "bfa5b8dc20a89f33ad592e079a18f9122c19aa61ae5156453b679f05412d862c"
+    },
+    {
+      "file": "assets/09d44c0767b9-05-machine-gun-handling.mp4",
+      "bytes": 130442,
+      "sha256": "09d44c0767b9cb19ba1b89fce6fbe667fabf9f7aa5294815bdbe6b603cf3ad4f"
+    },
+    {
+      "file": "assets/5d7d966b110b-05-machine-gun-handling-poster.png",
+      "bytes": 75914,
+      "sha256": "5d7d966b110b138e08c7fa26639d6f1426f7aa1ec327c18b3010fd375943f262"
+    },
+    {
+      "file": "assets/c0e570c5d891-05-machine-gun-handling-contact.png",
+      "bytes": 205424,
+      "sha256": "c0e570c5d891b4ebe972c3a6ba5e378a7b01d0ffe4380b2f890421f15f4797ea"
+    },
+    {
+      "file": "assets/09a83b6fb713-06-launcher-handling.mp4",
+      "bytes": 25132,
+      "sha256": "09a83b6fb7130d8b56003b97fc776bb4b4f5b0f52678d3dc4cb6622a638f89a5"
+    },
+    {
+      "file": "assets/5f2d0c72e7cf-06-launcher-handling-poster.png",
+      "bytes": 69841,
+      "sha256": "5f2d0c72e7cf4908ca5bb069d69fff31e9419189703280b965c2c2a1febbee12"
+    },
+    {
+      "file": "assets/3f8a7c417de9-06-launcher-handling-contact.png",
+      "bytes": 180195,
+      "sha256": "3f8a7c417de973ceddfeee24db58c2ba8b29843fe34ec6e747722d5b674dc12b"
+    },
+    {
+      "file": "assets/3fb250d52299-07-law-handling.mp4",
+      "bytes": 32649,
+      "sha256": "3fb250d52299fe84fdf2eba00664f3219b4cbdff2fb5c68954e7473b4f4a7909"
+    },
+    {
+      "file": "assets/1661457bf7ea-07-law-handling-poster.png",
+      "bytes": 64637,
+      "sha256": "1661457bf7ea2b36fd7734a4429556f4c9fac91c0b4dd5eca953eb07ef839eab"
+    },
+    {
+      "file": "assets/6b42233c4e4f-07-law-handling-contact.png",
+      "bytes": 193191,
+      "sha256": "6b42233c4e4f25f908a05a69fb789de913063276ee07122ae2cf470d0ec21002"
+    },
+    {
+      "file": "assets/7b2efab93b19-15-deck-live-near.png",
+      "bytes": 393796,
+      "sha256": "7b2efab93b19949ac0c9d3f4c5c6dbabee42292c83a72ed146dc172dccde0843"
+    },
+    {
+      "file": "assets/11912c79a22f-16-deck-live-far.png",
+      "bytes": 926593,
+      "sha256": "11912c79a22ff5a143abe8edb8ac4d36d4409efd7cbe93319e22c7bc04c5461a"
+    },
+    {
+      "file": "assets/e8ad4c93b4ec-14-cabin-production-troops-side.png",
+      "bytes": 309622,
+      "sha256": "e8ad4c93b4ec05ecc43c9f45e2e2ae1f9304ade2fbf164056ad9d02b6973cde7"
+    },
+    {
+      "file": "assets/129254b6c488-02-fp-ads.png",
+      "bytes": 104125,
+      "sha256": "129254b6c4886525afcb81161d21cb30e93a4dba3499eae2f563c917572cd865"
+    },
+    {
+      "file": "assets/2c3767d8194c-05-tp-kneel.png",
+      "bytes": 72637,
+      "sha256": "2c3767d8194c4000703792780c664fdbb82c882b42dac6246a2a7a8d5d46bad4"
+    },
+    {
+      "file": "assets/ac0656cc9a50-01-marine-tracked-weapon.png",
+      "bytes": 461239,
+      "sha256": "ac0656cc9a5024f6c6fceefc93a07cc8329426a64156851adae8898b71081eb7"
+    },
+    {
+      "file": "assets/98dc92f81b66-03-medical.png",
+      "bytes": 309612,
+      "sha256": "98dc92f81b669bfa9d32e539fcfc4f4995d2991ef23df4b9d528214a2f70b242"
+    },
+    {
+      "file": "assets/f044ffebe614-04-inventory.png",
+      "bytes": 280214,
+      "sha256": "f044ffebe6143c30cfb2270cf80e29b8171ea07cd2886dc016af46a784a629b3"
+    },
+    {
+      "file": "assets/cf360b119f93-02-live-third-person.png",
+      "bytes": 558404,
+      "sha256": "cf360b119f938eac00a865218ffe87762efa20173ae1eac6f28a889268c38616"
+    },
+    {
+      "file": "assets/7e25af9e8518-02-live-third-person.png",
+      "bytes": 555598,
+      "sha256": "7e25af9e8518d53ae41810c820fb8fb35f27f917027f1f9c823718b07d16763d"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 93228,
+      "sha256": "51f4a8de317d73c2de1ade1f9b39b8a35f4909d372dcb7e826b46e49e4bd66d4"
+    }
+  ]
+}

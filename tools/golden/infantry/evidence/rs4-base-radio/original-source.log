@@ -1,0 +1,19 @@
+PASS C-130 addressed request waits for readback without spending
+PASS C-130 say again preserves pending request
+PASS C-130 correct uses the board adapter once
+PASS C-130 duplicate confirmation/request cannot consume another reserve
+PASS SR-71 addressed request waits for readback without spending
+PASS SR-71 say again preserves pending request
+PASS SR-71 correct uses the board adapter once
+PASS SR-71 duplicate confirmation/request cannot consume another reserve
+PASS Disregard cancels a sortie before deployment
+PASS Readback timeout cannot deploy
+PASS Reserves changing after readback require a fresh request/cost
+PASS Replacement purchase cost is read back and delegated once
+PASS Funds disappearing after readback refuse before deployment
+PASS Research gate is revalidated at confirmation
+PASS Removed airframe cannot be deployed from an old readback
+PASS Rejected board dispatch is reported as unable
+PASS Unaddressed and over-and-out requests cannot authorize a sortie
+PASS Reset removes previous sortie confirmations
+18/18 base-radio transaction checks passed

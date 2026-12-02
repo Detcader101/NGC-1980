@@ -1,0 +1,34 @@
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 6.36s
+     Running tests/rotary_figures.rs (target/debug/deps/rotary_figures-fc3fb7fc71da7ccd)
+
+running 1 test
+rotary source figure buffers: 194 geometries, 1054 buffers (1054 hash-equal), 6969264 attribute values, 6969264 bit-identical (100.000 %), worst rel err 0.000e0
+rotary source trees and animated matrices: 29477 values, 29403 bit-identical (99.749 %), 24 outside rel 1e-9; worst rel err 4.308e-16 at pose/marine/0/7.objects[7].world[5]
+    pose/marine/0/8.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/0/8.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+    pose/marine/0/9.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/0/9.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+    pose/marine/0/10.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/0/10.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+    pose/marine/1/19.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/1/19.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+    pose/marine/1/20.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/1/20.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+    pose/marine/1/21.objects[38].material keys: got ["metalness", "name", "roughness", "type", "vertexColors"] want ["name", "type", "vertexColors"]
+    pose/marine/1/21.objects[38].material.type: got String("MeshStandardMaterial") want String("MeshBasicMaterial")
+
+thread 'source_rotary_parts_and_lazy_seated_rig' (655636) panicked at crates/ngc-infantry/tests/rotary_figures.rs:4:1161:
+assertion failed: data.report()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_rotary_parts_and_lazy_seated_rig ... FAILED
+
+failures:
+
+failures:
+    source_rotary_parts_and_lazy_seated_rig
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+error: test failed, to rerun pass `-p ngc-infantry --test rotary_figures`

@@ -1,0 +1,14 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.65s
+     Running tests/throwvm.rs (native/target/debug/deps/throwvm-47961ede25523c98)
+
+running 2 tests
+throw display source buffers: 10 geometries, 40 buffers (40 hash-equal), 5104 attribute values, 5104 bit-identical (100.000 %), worst rel err 0.000e0
+throw display Model transforms/materials: 370 values, 370 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_grenade_drill_display_models ... ok
+throw overlay raw state/rig restoration: 70004 values, 70004 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+throw overlay independent drill/spoon/release step: 70008 values, 69070 bit-identical (98.660 %), 0 outside rel 1e-9; worst rel err 1.715e-14 at frag/true/27.arms.R.forearm.quaternion[1]
+test source_grenade_drill_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.95s
+

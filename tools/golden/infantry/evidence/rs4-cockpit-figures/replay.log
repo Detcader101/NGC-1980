@@ -1,0 +1,11 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.12s
+     Running tests/huey_cockpit_figures.rs (native/target/debug/deps/huey_cockpit_figures-312d8ceb9305a3f1)
+
+running 1 test
+cockpit sleeve/glove buffers: 11 geometries, 52 buffers (52 hash-equal), 487871 attribute values, 487871 bit-identical (100.000 %), worst rel err 0.000e0
+FP hand SDF surfaces and wrist: 196232 values, 196215 bit-identical (99.991 %), 0 outside rel 1e-9; worst rel err 1.589e-15 at hand/{"side":"L","gripR":0.029,"thumb":"m203"}.surface.skinAcc[149].handR
+test source_cockpit_sleeves_and_gloved_hands ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+

@@ -1,0 +1,57 @@
+   Compiling ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+   Compiling ngc-world v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-world)
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-air v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-air)
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-ground v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-ground)
+   Compiling ngc-war v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-war)
+   Compiling ngc-radio-operationsbench v0.1.0 (/tmp/ngc-radio-operationsbench-rurxGz)
+warning: unused import: `OperationsHost`
+ --> /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:5:18
+  |
+5 |     operations::{OperationsHost, Order, RadioOperations},
+  |                  ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-radio-operationsbench` (lib test) generated 1 warning (run `cargo fix --lib -p ngc-radio-operationsbench --tests` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 13.72s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/lib.rs (native/target/radio-operationsbench/debug/deps/ngc_radio_operationsbench-b4a2f6e4d28d8c40)
+
+running 2 tests
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+test basestation::release_base_costs ... ok
+PASS duplicate confirmation/request cannot consume another reserve
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+PASS duplicate confirmation/request cannot consume another reserve
+PASS Disregard cancels a sortie before deployment
+PASS Readback timeout cannot deploy
+PASS Reserves changing after readback require a fresh request/cost
+PASS Replacement purchase cost is read back and delegated once
+PASS Funds disappearing after readback refuse before deployment
+PASS Research gate is revalidated at confirmation
+PASS Removed airframe cannot be deployed from an old readback
+PASS Rejected board dispatch is reported as unable
+PASS Unaddressed and over-and-out requests cannot authorize a sortie
+PASS Reset removes previous sortie confirmations
+
+thread 'basestation::original_nineteen_base_radio_transactions' (869849) panicked at /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/basestation.rs:86:5:
+assertion `left == right` failed
+  left: 18
+ right: 19
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test basestation::original_nineteen_base_radio_transactions ... FAILED
+
+failures:
+
+failures:
+    basestation::original_nineteen_base_radio_transactions
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

@@ -1,0 +1,12 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.87s
+     Running tests/fp_model.rs (native/target/debug/deps/fp_model-2cc192c37950b1b4)
+
+running 1 test
+FP fitted sleeves/hand profile geometry: 35 geometries, 230 buffers (230 hash-equal), 3662175 attribute values, 3662175 bit-identical (100.000 %), worst rel err 0.000e0
+FP fitted Model tree/materials/morph weights: 2260 values, 2244 bit-identical (99.292 %), 0 outside rel 1e-9; worst rel err 2.181e-16 at 0/false[2].objects[1].material.lpSkin[2]
+FP fitted Model absolute morph buffers: 2139149 values, 2139149 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_fitted_fp_models_sleeves_profiles_and_morph_targets ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+

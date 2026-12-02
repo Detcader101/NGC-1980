@@ -1,0 +1,15 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.66s
+     Running tests/samples.rs (target/debug/deps/samples-d204638583cc658b)
+
+running 2 tests
+test native_lru_keeps_recent_identity_and_caps_decoded_cache_without_invalidating_playback ... ok
+84 independent whole sample-bank operations
+voice speech keys and log8 values: 268 values, 268 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+voice log8 Float32 source bits: 257 values, 257 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+voice bank complete independently restored state: 1236055 values, 1236055 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+voice bank loader/cache/actual PCM/request calls: 1286040 values, 1286040 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test text_log8_and_whole_bank_operations_match_source ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+

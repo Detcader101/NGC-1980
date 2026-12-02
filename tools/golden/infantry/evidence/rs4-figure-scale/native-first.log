@@ -1,0 +1,4 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.65s
+     Running `native/target/release/examples/figure_scale tools/golden/infantry/evidence/rs4-figure-scale/source.json tools/golden/infantry/evidence/rs4-figure-scale/native.json`
+actual native figure/weapon/pose dimensions: 2177 values, 2151 bit-identical (98.806 %), 0 outside rel 1e-9; worst rel err 4.359e-16 at 89 measured rows[45].bounds.min[2]

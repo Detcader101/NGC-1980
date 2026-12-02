@@ -1,0 +1,36 @@
+# M35A2 (m35model.rs, as drive.rs builds her: ring mount, bows, seats down): model frame = ground frame; nose z
+# -3.17, tail z +3.82.
+unit m35
+length 7.0
+centre 0 1.4 0.3
+state parked -
+state cover cover=1
+state bare bows=0,ring=0
+state steer steer=0.55
+state bump bump=0.12
+state flat flat0=1
+state burnt burnt=1
+
+turn front parked eye 0 1.5L -- front, eye height, 10.5 m
+turn front34 parked eye 45 1.5L -- three-quarter front
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+close cab parked g 2.2 2.4 -3.8 0.4 1.6 -2.0 -- the cab and the ring mount
+close bed parked g 2.2 3.2 4.6 0 1.6 1.8 -- the cargo bed and the bows from behind
+close axles parked g 2.4 0.6 1.2 1.0 0.5 1.6 -- the tandem rear axles (right)
+
+move cover cover eye 45 1.5L -- the canvas cover on
+move bare bare eye 45 1.5L -- no bows, no ring
+move steer steer g -0.6 4.6 -4.2 0 0.4 -2.4 -- front wheels steered, from above
+move bump bump eye 90 1.1L -- every wheel at +0.12 m
+move flat flat eye 45 1.1L -- the front left tyre flat
+move burnt burnt eye 45 1.5L -- burnt
+
+lod at30 parked orbit 45 4 30 -- 30 m, 4 deg above (from the ground the land hides it)
+lod at120 parked orbit 45 7 120 -- 120 m, 7 deg above (from the ground the land hides it)
+
+seat driver parked g -0.45 2.1 -1.6 -0.45 1.9 -12 75 0.05 -- the driver's eye (approximate) ahead

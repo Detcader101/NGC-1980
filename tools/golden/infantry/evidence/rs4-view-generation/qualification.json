@@ -1,0 +1,48 @@
+{
+  "default_workspace": [
+    615,
+    0,
+    2
+  ],
+  "final_command_exit_code": 0,
+  "first_command_exit_code": 143,
+  "first_command_completed_summaries": 322,
+  "owner_core_commit": "011f47f01914e6af94b6f7bea758104cbeb49c79",
+  "adopted_core_commit": "76fa8cdb8ba1e53febf11875ddb52e3f5f32eea5",
+  "api": "Viewmodel::graph_generation(&self)->u64",
+  "implementation": "inline Graph::topology_generation delegate; no scan/hash/cached length",
+  "steady_frames": 2880,
+  "steady_profiles": [
+    "Source",
+    "NativeAligned"
+  ],
+  "steady_slots": 4,
+  "steady_fps": [
+    60,
+    150,
+    360
+  ],
+  "observed_invalidations": [
+    "new and cached weapon attachment/reparent",
+    "real shot brass allocation",
+    "real brass expiry detach",
+    "pooled brass reattachment without new allocation",
+    "actual BodyOverlay construction",
+    "actual ThrowOverlay construction",
+    "external attach/remove"
+  ],
+  "no_op_and_pose_updates_stable": true,
+  "owner_core_operation_clone_tests_pass": true,
+  "frozen_fixtures_unchanged": 89,
+  "scope": "Graph topology only. Host still updates transforms, visibility, materials, morphs/buffers normally. Wholesale Model/Graph replacement or direct render side-table changes require explicit importer reset. No renderer timing measured. Source behavior/fixtures/tolerances/dependencies unchanged.",
+  "logs_sha256": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "clippy.log": "d4c1c5eb8002ddae45102d560bbe8c810e91ca9a6e39ddafd486befd5293269c",
+    "core.log": "47db44dacee3e50a50d7fc25f7d675c2e1d39c2861a0ddba24218d580b4e603c",
+    "default-workspace.log.gz": "5b2e7d29babfb2734995c0ffa5d988a79e913e8907f60d9a62014fec4a3239e1",
+    "first.log": "c1773adbde407761554c2b1784d57bb1b92121193458242dad3c35bc72b9e169",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "windows.log": "3e467f234cc5db33b85d9ea4d401e534d1b96a76609cea7455f236ff1b254c83",
+    "workspace-completed-summaries-exit143.log.gz": "f3e3674c9d4a41fc486c5f2b4ea7c30ae620d091411ea5c4812d6676f4658a69"
+  }
+}

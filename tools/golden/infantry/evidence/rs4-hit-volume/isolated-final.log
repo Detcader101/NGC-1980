@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.58s
+     Running tests/hit_volume.rs (target/debug/deps/hit_volume-74b1419b0700aeff)
+
+running 2 tests
+owned hit volume / source entry and body part: 35532 values, 35532 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test owned_volume_and_body_part_match_source_across_thread ... ok
+owned extraction / actual NaN clock preserved: 810 values, 810 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+owned extraction / frozen Marine and NaN-clock source queries: 26700 values, 26700 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test extracted_volume_matches_all_frozen_body_and_nan_clock_queries ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

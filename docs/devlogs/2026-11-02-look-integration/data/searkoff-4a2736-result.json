@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "name": "looksea-0",
+  "query": "?debug&auto&kb&peace&chase&res=0.6&sea=4&nofog&rk=0",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "b9c0220aa607055febeba264e7b0bb33391751a6322674d68931dad4c9e3194a",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2/tools/snap.mjs",
+    "scenes/looksea.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "97e49d5db58b19bcffa42880913c5b085e978d2b",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "4f03773acd78630d03f543b44e137011df07152a",
+    "gameSha256": "a0828afb82d2182c9369e90d2f63f8416b08962683ced5d4d9095af45a4519b5",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/look-sea-2.md\n M game/js/main.js\n M tools/scenes/looksea.mjs\n?? docs/ngc1980/evidence/look-sea-2/"
+  },
+  "url": "http://127.0.0.1:44575/?debug&auto&kb&peace&chase&res=0.6&sea=4&nofog&rk=0",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "huey30",
+      "file": "01-huey30.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.3,
+      "litFraction": 1,
+      "colors": 318
+    },
+    {
+      "name": "sun200",
+      "file": "02-sun200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.6,
+      "litFraction": 1,
+      "colors": 331
+    },
+    {
+      "name": "ss7",
+      "file": "03-ss7.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 103.8,
+      "litFraction": 1,
+      "colors": 332
+    },
+    {
+      "name": "deck",
+      "file": "04-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 79.7,
+      "litFraction": 0.8704,
+      "colors": 676
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => {\n    const g = __G, r = g.renderer, orig = r.render.bind(r), T = g.THREE, a = new T.Vector3(), b = new T.Vector3();\n    const W = (u, l, out) => { const c = Math.cos(u.yaw), s = Math.sin(u.yaw); return out.set(u.p.x + l[0] * c + l[2] * s, u.p.y + l[1], u.p.z - l[0] * s + l[2] * c); };\n    window.__grab = null; window.__grabReq = false;\n    r.render = (sc, cam) => { const C = window.__cam; if (C && cam === g.zCam) { if (C.u) { W(C.u, C.p, a); W(C.u, C.t, b); } else { a.set(...C.wp); b.set(...C.wt); }\n      cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); } orig(sc, cam);\n      // the frame as drawn to the canvas (the last pass to the default framebuffer: the post's output, or the scene)\n      if (window.__grabReq && r.getRenderTarget() === null) { const gl = r.getContext(), w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, d = new Uint8Array(w * hh * 4);\n        gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, d); window.__grab = { w, h: hh, d }; window.__grabReq = false; } };\n    clearInterval(window.__hold);\n    window.__shotAt = (C) => { window.__cam = C; if (C.u) W(C.u, C.p, a); else a.set(...C.wp); const H = g.H, y = Math.max(a.y + (C.hover ?? 40), g.groundY(a.x, a.z) + 30); H.reset(a.clone().setY(y), C.yaw || 0, false, 1); g.cockpitCam = false;\n      clearInterval(window.__hold); let prev = -1; window.__hold = setInterval(() => { if (g.war.time === prev) return; prev = g.war.time; H.pos.set(a.x, y, a.z); H.vel.set(0, 0, 0); g.HI.setCollective(.47); }, 16); };\n    // open, deep water: the first point on a ring round the home island that is 30 m+ deep with deep water all round\n    window.__open = (() => { const I = g.ISLANDS[0]; for (let r = I.r * 2; r < 3000; r += 60) for (let k = 0; k < 24; k++) { const an = k / 24 * 6.283, x = I.x + Math.cos(an) * r, z = I.z + Math.sin(an) * r;\n      let ok = true; for (let j = 0; j < 8 && ok; j++) ok = g.terrainH(x + Math.cos(j * .785) * 500, z + Math.sin(j * .785) * 500) < -25; if (ok && g.terrainH(x, z) < -30) return [x, z]; } return [I.x - 1500, I.z - 1500]; })();\n    window.__sunDir = () => g.sealife.bedMesh.parent.children.find(o => o.isDirectionalLight).position.clone().normalize();\n    // the sun's screen x (0..1) for the camera as it renders now\n    window.__sunX = () => { const cam = g.zCam, p = __sunDir().multiplyScalar(1e5).add(cam.position).project(cam); return { x: (p.x + 1) / 2, y: (1 - p.y) / 2, z: p.z }; };\n    // glitter: the brightest column band of the lower part of the frame vs the sun's column; far water: the horizontal\n    // pixel-to-pixel luminance difference in a band (aliasing shows as a high value)\n    window.__analyse = (yFrom, yTo, sunX) => { const G = window.__grab; if (!G) return null; const { w, h, d } = G, y0 = Math.floor(h * yFrom), y1 = Math.floor(h * yTo), col = new Float64Array(w); let grad = 0, n = 0;\n      for (let y = y0; y < y1; y++) for (let x = 0; x < w; x++) { const i = (y * w + x) * 4, l = .299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2]; col[x] += l; if (x) { const j = i - 4; grad += Math.abs(l - (.299 * d[j] + .587 * d[j + 1] + .114 * d[j + 2])); n++; } }\n      const win = Math.max(1, Math.round(w * .035)), band = new Float64Array(w); let best = 0, bx = 0; for (let x = 0; x < w; x++) { let s = 0, k = 0; for (let u = x - win; u <= x + win; u++) if (u >= 0 && u < w) { s += col[u]; k++; } band[x] = s / k / (y1 - y0); if (band[x] > best) { best = band[x]; bx = x; } }\n      const sorted = Array.from(band).sort((p, q) => p - q), med = sorted[w >> 1];\n      return { w, h, peakX: +(bx / w).toFixed(3), peak: +best.toFixed(1), median: +med.toFixed(1), ratio: +(best / Math.max(1, med)).toFixed(3), sunX: sunX == null ? null : +sunX.toFixed(3), dx: sunX == null ? null : +Math.abs(bx / w - sunX).toFixed(3), grad: +(grad / Math.max(1, n)).toFixed(2) }; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "window.__open",
+      "label": "open-sea point",
+      "value": [
+        -3000,
+        0
+      ]
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.speed = 5.5; const fx = -Math.sin(c.yaw), fz = -Math.cos(c.yaw); __G.war.orderCarrier(c.p.x + fx * 3000, c.p.z + fz * 3000); return [c.p.x, c.p.z, c.yaw]; })()",
+      "label": "carrier under way",
+      "value": [
+        -1140,
+        2220,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 30, z], wt: [x + ax * 200 + az * 60, 0, z + az * 200 - ax * 60] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 200, z], wt: [x - ax * 700, 0, z - az * 700] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.1,0.48,__sunX().x)",
+      "label": "sun200-glitter",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0.572,
+        "peak": 59.4,
+        "median": 41.4,
+        "ratio": 1.435,
+        "sunX": 0.5,
+        "dx": 0.072,
+        "grad": 4.35
+      }
+    },
+    {
+      "expr": "(__G.war.setSea(7), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__rkSky",
+      "value": false
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 60, z], wt: [x + ax * 300 + az * 100, 0, z + az * 300 - ax * 100] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.war.setSea(4), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { clearInterval(window.__hold); window.__cam = null; const g = __G; g.JP.autopilot = null; g.toHeli(); g.stowCrafts(); const c = g.war.carrier, s = Math.sin(c.yaw), co = Math.cos(c.yaw), x = g.H.pos.x + co * 9, z = g.H.pos.z - s * 9, y = g.groundY(x, z);\n    const yaw = c.yaw + Math.PI / 2; if (!g.foot.spawnAt([{ x, y, z, yaw }], { force: true })) throw Error('could not put the soldier on the deck'); g.crafts.control('foot', 0, 'heli'); g.marine.view = 'first'; g.marine.aim(yaw, -.06); return 1; })()",
+      "label": "deck-setup",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, p = new g.THREE.Vector3().setFromMatrixPosition(g.zCam.matrixWorld), c = g.war.carrier.p; return { craft: g.G.craft, y: +p.y.toFixed(1), toCarrier: +Math.hypot(p.x - c.x, p.z - c.z).toFixed(0) }; })()",
+      "label": "deck-where",
+      "value": {
+        "craft": "foot",
+        "y": 9.4,
+        "toCarrier": 32
+      }
+    },
+    {
+      "expr": "(clearInterval(__hold), window.__cam = null, __G.JP.autopilot = null, 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!__G.terrainUni.rkSeaT && !('RK_SEA' in (__G.sealife.bedMesh.parent.children.find(o => o.isMesh && o.material && o.material.defines && 'RK_WORLD' in o.material.defines) || { material: { defines: {} } }).material.defines)",
+      "label": "sea off: no wave tile, the classic / kit water shader",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(huey30)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(sun200)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "{\"w\":768,\"h\":432,\"peakX\":0.572,\"peak\":59.4,\"median\":41.4,\"ratio\":1.435,\"sunX\":0.5,\"dx\":0.072,\"grad\":4.35}.dx < .12",
+      "label": "sun200: the glitter path points at the sun",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "{\"w\":768,\"h\":432,\"peakX\":0.572,\"peak\":59.4,\"median\":41.4,\"ratio\":1.435,\"sunX\":0.5,\"dx\":0.072,\"grad\":4.35}.ratio > 1.1",
+      "label": "sun200: there is a glitter path (the sun column is brighter than the median water column)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(ss7)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(deck)",
+      "ok": true,
+      "value": 0.8704
+    },
+    {
+      "expr": "(() => { const g = __G, p = new g.THREE.Vector3().setFromMatrixPosition(g.zCam.matrixWorld), c = g.war.carrier.p; return g.G.craft === \"foot\" && Math.hypot(p.x - c.x, p.z - c.z) < 200; })()",
+      "label": "deck: on foot aboard the carrier",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:25:04.485Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "97e49d5db58b19bcffa42880913c5b085e978d2b",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "4f03773acd78630d03f543b44e137011df07152a",
+    "gameSha256": "a0828afb82d2182c9369e90d2f63f8416b08962683ced5d4d9095af45a4519b5",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/look-sea-2.md\n M game/js/main.js\n M tools/scenes/looksea.mjs\n?? docs/ngc1980/evidence/look-sea-2/"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "97e49d5db58b19bcffa42880913c5b085e978d2b",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "4f03773acd78630d03f543b44e137011df07152a",
+    "gameSha256": "a0828afb82d2182c9369e90d2f63f8416b08962683ced5d4d9095af45a4519b5",
+    "dirty": true,
+    "status": "M MODLOG.md\n M docs/ngc1980/LOOK-PLAN.md\n M docs/ngc1980/findings/look-sea-2.md\n M game/js/main.js\n M tools/scenes/looksea.mjs\n?? docs/ngc1980/evidence/look-sea-2/"
+  },
+  "summary": "PASS: 8/8 expects, 0 page errors, 0 console errors",
+  "durationMs": 90128,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2/tools/runs/2026-11-02_12-25-04-looksea-0"
+}

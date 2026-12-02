@@ -1,0 +1,537 @@
+{
+  "armInfeasible": 703,
+  "bestRejected": [
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04603354665133885,
+        0.048440120154482846,
+        -0.06677581670230065
+      ],
+      "eyeRelief": 0.1,
+      "headMeshSignedNearestAtSample": -0.0043812655084323774,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.002766613827306512,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.045630967953518724,
+        0.049211332195203,
+        -0.06718772515698383
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.004728299482775533,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0029485295183113015,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04563096795351873,
+        0.04921133219520302,
+        -0.06718772515698374
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.0047282994827755635,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0029485295183113275,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.045485966233032686,
+        0.04895368568917256,
+        -0.06700250888632074
+      ],
+      "eyeRelief": 0.16,
+      "headMeshSignedNearestAtSample": -0.004884207933277502,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0030465438775724245,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.35,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04548596623303269,
+        0.04895368568917258,
+        -0.06700250888632059
+      ],
+      "eyeRelief": 0.16,
+      "headMeshSignedNearestAtSample": -0.004884207933277558,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0030465438775724675,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04548596623303269,
+        0.04895368568917258,
+        -0.06700250888632059
+      ],
+      "eyeRelief": 0.16,
+      "headMeshSignedNearestAtSample": -0.004884207933277558,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0030465438775724675,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04548596623303269,
+        0.04895368568917258,
+        -0.06700250888632059
+      ],
+      "eyeRelief": 0.16,
+      "headMeshSignedNearestAtSample": -0.004884207933277558,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0030465438775724675,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04201710973948946,
+        0.049838389328449736,
+        -0.0725059003664879
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.005307900222326465,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.003130003784528399,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04201710973948946,
+        0.049838389328449736,
+        -0.0725059003664879
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.005307900222326465,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.003130003784528399,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.35,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.042017109739489356,
+        0.04983838932844975,
+        -0.07250590036648769
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.0053079002223266605,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0031300037845285096,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.35,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.042017109739489356,
+        0.04983838932844975,
+        -0.07250590036648769
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.0053079002223266605,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0031300037845285096,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.042017109739489356,
+        0.04983838932844975,
+        -0.07250590036648769
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.0053079002223266605,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0031300037845285096,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.042017109739489356,
+        0.04983838932844975,
+        -0.07250590036648769
+      ],
+      "eyeRelief": 0.19,
+      "headMeshSignedNearestAtSample": -0.0053079002223266605,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0031300037845285096,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04459609113691176,
+        0.050095237860107375,
+        -0.06764809234722328
+      ],
+      "eyeRelief": 0.22,
+      "headMeshSignedNearestAtSample": -0.005651254036926632,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0034388833995921478,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.04459609113691176,
+        0.050095237860107375,
+        -0.06764809234722328
+      ],
+      "eyeRelief": 0.22,
+      "headMeshSignedNearestAtSample": -0.005651254036926632,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0034388833995921478,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.044596091136911764,
+        0.05009523786010717,
+        -0.06764809234722313
+      ],
+      "eyeRelief": 0.22,
+      "headMeshSignedNearestAtSample": -0.005651254036926651,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0034388833995921573,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.10485128018539797,
+        1.6250297004836263,
+        -0.06383275101149827
+      ],
+      "closestSampleHeadLocal": [
+        0.044596091136911764,
+        0.05009523786010717,
+        -0.06764809234722313
+      ],
+      "eyeRelief": 0.22,
+      "headMeshSignedNearestAtSample": -0.005651254036926651,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.45,
+      "minHeadOnlySdf": -0.0034388833995921573,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.09590528967312058,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04547678248202702,
+        0.04632910787272393,
+        -0.06258048640125308
+      ],
+      "eyeRelief": 0.1,
+      "headMeshSignedNearestAtSample": -0.006113314145439882,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.0039377135283361,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.09590528967312059,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04547678248202691,
+        0.04632910787272393,
+        -0.06258048640125302
+      ],
+      "eyeRelief": 0.1,
+      "headMeshSignedNearestAtSample": -0.006113314145440003,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.003937713528336171,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.35,
+      "candidateEyeWorld": [
+        0.09590528967312058,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04728120392570434,
+        0.046506901972034775,
+        -0.057636474810843275
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.00643228580222969,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.0041755213269502305,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.09590528967312058,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04728120392570434,
+        0.046506901972034775,
+        -0.057636474810843275
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.00643228580222969,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.0041755213269502305,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.65,
+      "candidateEyeWorld": [
+        0.09590528967312058,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04728120392570434,
+        0.046506901972034775,
+        -0.057636474810843275
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.00643228580222969,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.0041755213269502305,
+      "requiresEyeGaze": true,
+      "socket": "rakedTwist60",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.5,
+      "candidateEyeWorld": [
+        0.09590528967312059,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.04728120392570423,
+        0.046506901972034775,
+        -0.05763647481084322
+      ],
+      "eyeRelief": 0.13,
+      "headMeshSignedNearestAtSample": -0.006432285802229807,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.004175521326950301,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    },
+    {
+      "bladeYaw": -0.35,
+      "candidateEyeWorld": [
+        0.09590528967312058,
+        1.6250297004836263,
+        -0.07891778880911023
+      ],
+      "closestSampleHeadLocal": [
+        0.046872821319203894,
+        0.04720000242287403,
+        -0.05802763670800137
+      ],
+      "eyeRelief": 0.16,
+      "headMeshSignedNearestAtSample": -0.006809861043984835,
+      "headPitch": -0.3,
+      "headRoll": -0.45,
+      "headYaw": -0.3,
+      "minHeadOnlySdf": -0.004407057368167781,
+      "requiresEyeGaze": true,
+      "socket": "legacy",
+      "stockSamples": 5257
+    }
+  ],
+  "candidates": [],
+  "checked": 2400,
+  "headInsideSampleFound": 1697,
+  "scope": "Neutral seed1 exploratory search, not production or clearance qualification. Analytic arm ranges plus every8th original6mm stock sample/head-only scalar screening (coarse parameter screening; final check must resample all triangles); actual posed neck/shoulder surfaces still required. A globe-gaze rotation is assumed to centre the real right pupil when the head turns away from aim; current production body has no such native gaze option. New raked/twisted firing socket is diagnostic only, contact anchor unchanged. Rejected candidates are still rejected, sorted by their sampled scalar minimum."
+}

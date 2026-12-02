@@ -1,0 +1,9 @@
+import{T}from'./_support/three.mjs';import{register}from'node:module';import{exportGolden,pure}from'./_support/common.mjs';import{digest}from'../geo/_support/digest.mjs';
+// Inspection only: expose the original private gloveGeo function; no source statement is replaced.
+register('data:text/javascript,'+encodeURIComponent(`export async function load(u,c,n){const r=await n(u,c);if(u.endsWith('/hueycockpit.js'))return{...r,source:(typeof r.source==='string'?r.source:Buffer.from(r.source).toString('utf8'))+';export {gloveGeo as __goldenGloveGeo};'};return r;}`));
+await import('../../../game/js/heli.js');
+const{__goldenGloveGeo}=await import('../../../game/js/hueycockpit.js');const{fpHand,sleeveGeo}=await import('../../../game/js/units/infantry/handkit.js');const{SdfHandRecorder}=await import('../../../game/js/units/infantry/humanfig.js');const{SdfKit}=await import('../../../game/js/units/infantry/sdfmesh.js');
+await exportGolden('infantry/huey-cockpit-figures',()=>{const cases=[];for(const side of['L','R'])for(const[gripR,trigger]of[[.022,true],[.024,false]])cases.push(pure(`glove/${side}/${gripR}/${trigger}`,'gloveGeo',[{side,gripR,trigger}],digest(__goldenGloveGeo({side,gripR,trigger}))));
+ const limb=sleeveGeo(1,1,.82,{seg:16,rows:10,folds:.8}).translate(0,.5,0).rotateX(Math.PI);cases.push(pure('cockpit limb','limbGeo',[],digest(limb)));
+ for(const folds of[0,.5,1])for(const cuff of[false,true]){const o={seg:9,rows:7,folds,seed:3,cuff};cases.push(pure(`sleeve/${folds}/${cuff}`,'sleeveGeo',[.3,.06,.04,o],digest(sleeveGeo(.3,.06,.04,o))));}
+ for(const o of[{side:'R',open:true},{side:'L',trigger:true},{side:'L',gripR:.029,thumb:'m203'},{side:'R',gripR:.041,thumb:'law'}]){const sk=new SdfKit(),rec=new SdfHandRecorder(sk,{k:.0026});const w=fpHand(rec,o).wrist;cases.push(pure(`hand/${JSON.stringify(o)}`,'fpHandSdf',[o,.006],{wrist:w.toArray(),surface:sk.mesh(.006)}));}return cases;});

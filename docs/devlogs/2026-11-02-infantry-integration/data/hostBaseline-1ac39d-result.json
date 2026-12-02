@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-hostview",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "19dcb0886491a01c8b82cbb04240eac04f73e6838d4b7c6959e6499a18d323dc",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-baseline-511c05f/tools/snap.mjs",
+    "/home/jayjay/thrust-zarch/tools/scenes/infantry-hostview.mjs",
+    "--out",
+    "/home/jayjay/thrust-zarch/tools/runs/infantry-merge-hostview-baseline"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:37011/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "live-first-person",
+      "file": "01-live-first-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76.8,
+      "litFraction": 0.9118,
+      "colors": 423
+    },
+    {
+      "name": "live-third-person",
+      "file": "02-live-third-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77.9,
+      "litFraction": 0.9512,
+      "colors": 467
+    },
+    {
+      "name": "live-return-first-person",
+      "file": "03-live-return-first-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 80,
+      "litFraction": 0.9181,
+      "colors": 405
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n    const m=__G.marine, original=m.vm.render;\n    window.__hostView={draws:0,frames:0,observations:[]};\n    m.vm.render=function(...args){__hostView.draws++;return original.apply(this,args);};\n    window.__viewFrames=()=>{__hostView.frames=0;const step=()=>{if(++__hostView.frames<5)requestAnimationFrame(step);};requestAnimationFrame(step);};\n    window.__viewRead=()=>{const c=__G.zCam.position,e=m.S.eye;return {view:m.view,firstPerson:m.firstPerson(),hostFirstPerson:__G.foot.firstPerson(),distance:Math.hypot(c.x-e.x,c.y-e.y,c.z-e.z),draws:__hostView.draws,frames:__hostView.frames,overlayWeight:__G.rkPost?.uniforms.uOver.value};};\n    m.aim(m.S.yaw+2.2,-0.05);__viewFrames();return 1;\n  })()",
+      "value": 1
+    },
+    {
+      "expr": "(__hostView.observations.push(__viewRead()),__viewRead())",
+      "value": {
+        "view": "first",
+        "firstPerson": true,
+        "hostFirstPerson": true,
+        "distance": 0.0013889006815865912,
+        "draws": 5,
+        "frames": 5,
+        "overlayWeight": 1
+      }
+    },
+    {
+      "expr": "(__G.marine.view='third',__viewFrames(),1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hostView.observations.push(__viewRead()),window.__viewDraws=__hostView.draws,__viewFrames(),__viewRead())",
+      "value": {
+        "view": "third",
+        "firstPerson": false,
+        "hostFirstPerson": false,
+        "distance": 2.738602899308946,
+        "draws": 20,
+        "frames": 0,
+        "overlayWeight": 1
+      }
+    },
+    {
+      "expr": "(__hostView.observations.push(__viewRead()),__hostView.observations)",
+      "value": [
+        {
+          "view": "first",
+          "firstPerson": true,
+          "hostFirstPerson": true,
+          "distance": 0.0013889006815865912,
+          "draws": 5,
+          "frames": 5,
+          "overlayWeight": 1
+        },
+        {
+          "view": "third",
+          "firstPerson": false,
+          "hostFirstPerson": false,
+          "distance": 2.738602899308946,
+          "draws": 20,
+          "frames": 5,
+          "overlayWeight": 1
+        },
+        {
+          "view": "third",
+          "firstPerson": false,
+          "hostFirstPerson": false,
+          "distance": 2.738602899308946,
+          "draws": 20,
+          "frames": 5,
+          "overlayWeight": 1
+        }
+      ]
+    },
+    {
+      "expr": "(__viewFrames(),1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!__G.marine.firstPerson() && !__G.foot.firstPerson() && __viewRead().distance>1",
+      "label": "Live third-person camera remains behind the body after rendered frames",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__hostView.draws===__viewDraws",
+      "label": "First-person overlay stops drawing in third person",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.firstPerson() && __viewRead().distance<0.2 && __hostView.draws>__viewDraws",
+      "label": "V restores the eye camera and weapon overlay",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T19:54:11.304Z",
+  "servedSource": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 3/3 expects, 0 page errors, 0 console errors",
+  "durationMs": 194476,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-merge-hostview-baseline"
+}

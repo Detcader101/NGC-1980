@@ -1,0 +1,12 @@
+import {register}from 'node:module';
+import {read as bridgeRead,restoreInto,I}from './invbridge-state.mjs';
+import {plain,assignState,mulberry32}from './common.mjs';
+register('data:text/javascript,'+encodeURIComponent(`export async function load(url,ctx,next){const r=await next(url,ctx);if(!url.endsWith('/groundwar/richmarine.js'))return r;const s=typeof r.source==='string'?r.source:Buffer.from(r.source).toString('utf8');return {...r,source:s.replace('  return RM;','  RM.__goldenInput=()=>inp; return RM;')};}`));
+const {createRichMarine}=await import('../../../../game/js/units/groundwar/richmarine.js');
+const {createMarine}=await import('../../../../game/js/units/groundwar/marine.js');
+export const height=spec=>(x,z)=>(spec?.slopeX||0)*x+(spec?.slopeZ||0)*z;
+export function create(init){const env={height:height(init.env)},u={...init.unit,body:createMarine({role:init.unit.role,env})},rng=mulberry32((u.seed??u.id??1)*7919+13);if(init.body)Object.assign(u.body,init.body);const rm=createRichMarine(u,{rng});if(init.noSelfAid)rm.noSelfAid=true;rm.place(u.x||0,u.z||0,u.yaw||0,env);return{rm,inv:rm.inv,r:rm.R,B:rm.B,rng,last:null};}
+export function read(m){return{...bridgeRead(m),rm:plain(m.rm,['u','R','S','M','inv','B']),medical:plain(m.rm.M),input:plain(m.rm.__goldenInput()),sharing:{rMods:m.r.mods===m.rm.mods,sMods:m.r.soldier.mods===m.rm.mods}};}
+export function restore(s,init){const m=create(init),by=restoreInto(s,m);assignState(m.rm,s.rm);assignState(m.rm.M,s.medical);if(m.rm.M.action?.item?.uid)m.rm.M.action.item=by.get(m.rm.M.action.item.uid);assignState(m.rm.__goldenInput(),s.input);if(s.sharing.rMods)m.r.mods=m.rm.mods;if(s.sharing.sMods)m.r.soldier.mods=m.rm.mods;for(const w of m.r.slots)for(const ww of w.gl?[w,w.gl]:[w])if(ww.act?.ctx?.mods)ww.act.ctx.mods=m.rm.mods;return m;}
+export function step(m,c){const rm=m.rm;switch(c.op){case 'place':rm.place(...c.at,{height:height(c.env)});m.last=null;break;case 'medStep':m.last=plain(rm.medStep(c.dt));break;case 'hit':m.last=rm.hit(c.hit);break;case 'medHit':m.last=rm.M.hit(c.hit,[]);break;case 'patch':Object.assign(rm.M,c.medical||{});Object.assign(rm,c.rm||{});if(c.weapon)Object.assign(rm.R.slots[0],c.weapon);m.last=null;break;case 'state':m.last={state:rm.state(),canWalk:rm.canWalk(),roundsLeft:rm.roundsLeft()};break;default:m.last=plain(rm.step(c.dt,c.ai,{height:height(c.env)},c.steer,c.want));}}
+export const adapter={create,read,restore,step};

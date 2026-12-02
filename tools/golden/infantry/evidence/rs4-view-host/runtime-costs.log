@@ -1,0 +1,6 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.06s
+     Running `target/release/examples/runtime_costs`
+RichMarine::step/healthy/rifleman/stand/flat: samples=4096 min_us=25.850000 mean_us=30.889531 worst_us=129.073000
+MarineAi fixture: 13 squad members, no target/cover fixtures, force one think per call
+MarineAi::update/13-members/forced-think/no-targets: samples=4096 min_us=41.181000 mean_us=43.253538 worst_us=167.264000
+FieldCare::step/9-healthy-members/no-casualty: samples=4096 min_us=0.460000 mean_us=0.536533 worst_us=12.660000

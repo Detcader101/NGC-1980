@@ -1,0 +1,30 @@
+   Compiling version_check v0.9.5
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling libm v0.2.16
+   Compiling zmij v1.0.23
+   Compiling cfg-if v1.0.5
+   Compiling serde_json v1.0.154
+   Compiling generic-array v0.14.7
+   Compiling crc32fast v1.5.5
+   Compiling adler2 v2.0.1
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling simd-adler32 v0.3.10
+   Compiling miniz_oxide v0.9.1
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling flate2 v1.1.11
+   Compiling ngc-golden v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-golden)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.94s
+     Running `native/target/release/examples/presentation_costs`
+PlacementState::step/rifle/walk/no-events: samples=4096 min_us=0.570000 mean_us=0.599285 worst_us=12.481000
+EventQueue/new-shot-enqueue-and-take: samples=4096 min_us=0.140000 mean_us=0.160475 worst_us=11.411000
+action_sample/M16A1/tactical/L: samples=4096 min_us=0.050000 mean_us=0.327470 worst_us=10.330000
+pose_skeleton/M16A1/high/stand/flat-ground: samples=4096 min_us=12.970000 mean_us=13.714521 worst_us=76.672000

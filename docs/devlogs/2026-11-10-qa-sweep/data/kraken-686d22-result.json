@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_tour_a",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "99eb219e5f1fe0d4372b66a3bb5f2f0dfc1e6111e04e59e01d4ebab4daf25665",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_tour_a.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "f80617139c39fc7087bac27f1e5ce3bb536c2de4",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "4461f88cdcc5bf27decf1d2c627904ea298f63b0",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M MODLOG.md\n M docs/ngc1980/findings/qa-sweep.md\n?? docs/devlogs/2026-11-10-qa-sweep/"
+  },
+  "url": "http://127.0.0.1:36871/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "kraken",
+      "file": "01-kraken.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 96.3,
+      "litFraction": 1,
+      "colors": 248
+    },
+    {
+      "name": "kraken-deck",
+      "file": "02-kraken-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.6,
+      "litFraction": 1,
+      "colors": 337
+    },
+    {
+      "name": "kraken-waterline",
+      "file": "03-kraken-waterline.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.8,
+      "litFraction": 1,
+      "colors": 274
+    },
+    {
+      "name": "kraken-island-close",
+      "file": "04-kraken-island-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.7,
+      "litFraction": 0.9991,
+      "colors": 364
+    },
+    {
+      "name": "kraken-deck-close",
+      "file": "05-kraken-deck-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.3,
+      "litFraction": 0.9987,
+      "colors": 358
+    },
+    {
+      "name": "kraken-stern",
+      "file": "06-kraken-stern.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 115.6,
+      "litFraction": 1,
+      "colors": 286
+    },
+    {
+      "name": "kraken-bow-low",
+      "file": "07-kraken-bow-low.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 125.5,
+      "litFraction": 1,
+      "colors": 250
+    },
+    {
+      "name": "kraken-deck-close-old-placement-y0",
+      "file": "08-kraken-deck-close-old-placement-y0.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111,
+      "litFraction": 0.9968,
+      "colors": 338
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    // the Marine on the ship: ship frame (lx, y above the waterline, lz), facing yawRel (0 the bow, PI aft, -PI/2 starboard); tw: the tower frame\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    __Q.look = (yawRel, pitch = 0) => (__G.marine.aim(__G.war.carrier.yaw + yawRel, pitch), 1);\n    __Q.loc = () => { const c = __G.war.carrier, F = __G.foot.W, s = __G.GR.toShip(c, F.x, F.y, F.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.toHeli(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__fog0 = __G.fog.enabled, __G.fog.enabled = false, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const G = __G, x = __G.war.enemyCarrier.p.x + 150, z = __G.war.enemyCarrier.p.z + 150, y = Math.max(G.groundY(x, z), 0) + 80; G.H.reset(new G.THREE.Vector3(x, y, z), 0, false, 1); G.HI.setCollective(0.45);\n    clearInterval(window.__hold); const ty = y; window.__hold = setInterval(() => { const H = G.H; if (!H.pos) return; const err = ty - H.pos.y; G.HI.setCollective(Math.max(0.2, Math.min(0.7, 0.45 + err * 0.02 - H.vel.y * 0.04))); }, 50); return Math.round(y); })()",
+      "value": 80
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [110,50,90], [0,8,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [-40,20,-60], [5,12,10])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [60,4,30], [0,6,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [30,16,-5], [0,14,5])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [8,12,-30], [0,9,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [5,10,110], [0,8,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [0,6,-120], [0,8,0])",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const k = __G.war.enemyCarrier, d = k.parts.deck; if (!d) return null; const p = d.getWorldPosition(new __G.THREE.Vector3()); return { name: d.name, localY: +d.position.y.toFixed(3), overWaterline: +(p.y - k.p.y).toFixed(3) }; })()",
+      "label": "KRAKEN flight deck mesh (parts.deck)",
+      "value": {
+        "name": "flightdeck",
+        "localY": 8.01,
+        "overWaterline": 8.014
+      }
+    },
+    {
+      "expr": "(window.__kd = __G.war.enemyCarrier.parts.deck.position.y, __G.war.enemyCarrier.parts.deck.position.y = 0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.war.enemyCarrier, [8,12,-30], [0,9,0])",
+      "value": 1
+    },
+    {
+      "expr": "(__G.war.enemyCarrier.parts.deck.position.y = window.__kd, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.off()",
+      "value": 1
+    },
+    {
+      "expr": "(clearInterval(window.__hold), __G.fog.enabled = window.__fog0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const r = __G.renderer.info.render; return { calls: r.calls, tris: r.triangles, fps: document.getElementById('dbg') && document.getElementById('dbg').textContent }; })()",
+      "value": {
+        "calls": 1,
+        "tris": 1,
+        "fps": "0 fps  ·  res 60%"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.war.enemyCarrier.mesh.visible",
+      "label": "the KRAKEN is drawn",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const r = (() => { const k = __G.war.enemyCarrier, d = k.parts.deck; if (!d) return null; const p = d.getWorldPosition(new __G.THREE.Vector3()); return { name: d.name, localY: +d.position.y.toFixed(3), overWaterline: +(p.y - k.p.y).toFixed(3) }; })(); return !!r && Math.abs(r.localY - 8.01) < 0.02; })()",
+      "label": "the KRAKEN's painted flight deck is found and lies on her deck (local y 8.01)",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T22:56:39.823Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "f80617139c39fc7087bac27f1e5ce3bb536c2de4",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "4461f88cdcc5bf27decf1d2c627904ea298f63b0",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M MODLOG.md\n M docs/ngc1980/findings/qa-sweep.md\n?? docs/devlogs/2026-11-10-qa-sweep/"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "f80617139c39fc7087bac27f1e5ce3bb536c2de4",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "4461f88cdcc5bf27decf1d2c627904ea298f63b0",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M MODLOG.md\n M docs/ngc1980/findings/qa-sweep.md\n?? docs/devlogs/2026-11-10-qa-sweep/"
+  },
+  "summary": "PASS: 2/2 expects, 0 page errors, 0 console errors",
+  "durationMs": 243818,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-10_22-56-39-qa_tour_a"
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "implementation_commit": "68f9be01857b2cb254dd9ea4d3f9bf6792e75006",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "0086565377162d949469f1c4d0817339a9de010d",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "8015aeb930f5ce4a37efff3f87b378fc2cf6cd3b4721351f40e661724910d3a6",
+    "native/crates/ngc-infantry/src/crewfig.rs": "8fa176e4284e2ca705808ef282aca7f59dcdce3723c4d98f13a9b760019c5e32",
+    "native/crates/ngc-infantry/src/handkit.rs": "4e91685446d4a3fc127d11d430f8b06840dc5318f708c5bdb230825863c98314",
+    "native/crates/ngc-infantry/src/humanfig.rs": "5af08b31bec71c6a19a7c17d122b791612eff9250a814353b4a784ed5354c346",
+    "native/crates/ngc-infantry/tests/huey_cockpit_figures.rs": "61b1bff6bd4370d4425955930d66e5d431640f40e2b999f9efd62a145a2afcb1",
+    "native/golden/infantry/huey-cockpit-figures.reference.json.gz": "353008f9cf8aad584e46c1bbff0004b4f7f1d9082c7e817be674ce1ac554df92",
+    "tools/golden/infantry/_support/figurebench/lib.rs": "1edd41bf15cb945a519280ea2ddd2bc59aaedd9a7bb476dab40c04e05c89a8a3",
+    "tools/golden/infantry/_support/run.mjs": "9ff1de0f78efb410d540de37cb9c89674f147cf430f001daf91518719fa88784",
+    "tools/golden/infantry/golden-manifest.json": "8a78d609e432fea129928ec65d8a75c72e37c05d6bc6523ff30e2051797d56e0",
+    "tools/golden/infantry/huey-cockpit-figures.mjs": "dac16a6ae7084fb116ac703d871d0c7580d553742fb7349aba04531f7555cd7f"
+  },
+  "scope": "HueyCockpit::figure_parts: six source hi-fi sleeves and two source SDF gloves, attached to existing Model objects.",
+  "golden": {
+    "cases": 15,
+    "geometries": 11,
+    "buffers": 52,
+    "hash_equal_buffers": 52,
+    "attribute_values": 487871,
+    "exact_attribute_values": 487871,
+    "sdf_and_wrist_checks": 196232,
+    "exact_sdf_and_wrist_checks": 196215,
+    "worst_relative_error": 1.589e-15,
+    "tolerance": "DEFAULT for surface/wrist; all geometry buffers hash equal"
+  },
+  "model_integration": {
+    "passed": 1,
+    "failed": 0,
+    "ignored": 0,
+    "sleeves": 6,
+    "gloves": 2,
+    "properties": "retains object list/order, parent/position/rotation/scale and shared glove material"
+  },
+  "workspace": {
+    "passed": 488,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included, clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_check": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 39,
+    "cases": 3633,
+    "steps": 15313,
+    "bytes": 25965378,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 39,
+    "audit": "pass",
+    "previous_38": "unchanged"
+  },
+  "source_inspection": "Node appends an export for the original private gloveGeo function; source statements unmodified. heli.js imports first per existing model exporter cycle order.",
+  "production_app_or_models_air_edits": false,
+  "new_dependencies": false,
+  "tolerance_exceptions": [],
+  "remaining": "Other human/crew/rotary paths, carrier deck crew, vehicle drivers, remaining task B, canvas"
+}

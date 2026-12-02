@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 2,
+  "name": "looklight2-all",
+  "query": "?debug&auto&kb&peace&res=0.6&sea=4&nofog&rk=all",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "98671a6fd4b0e2d7e53055ace7092635b1f4530a335c7fa741d9c9c060e71d80",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/look-light-2/tools/snap.mjs",
+    "scenes/looklight2.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-light-2",
+    "commit": "a7df3f7762be0ff1930ef86837d943e26e5820e7",
+    "branch": "ngc/look-light-2",
+    "gameTree": "543ccb15c100e24276408e967aa0dd1020cb1f0a",
+    "gameSha256": "40603a5e940177567ff7aca875537e8818e316154501e7aa81d28af931074bf4",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n?? game/js/renderkit/light2.js\n?? tools/scenes/looklight2.mjs"
+  },
+  "url": "http://127.0.0.1:42695/?debug&auto&kb&peace&res=0.6&sea=4&nofog&rk=all",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "deck",
+      "file": "01-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 51.4,
+      "litFraction": 0.9663,
+      "colors": 381
+    },
+    {
+      "name": "hangar",
+      "file": "02-hangar.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24.1,
+      "litFraction": 0.8624,
+      "colors": 272
+    },
+    {
+      "name": "hangar-third",
+      "file": "03-hangar-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 74.2,
+      "litFraction": 0.9854,
+      "colors": 364
+    },
+    {
+      "name": "bridge",
+      "file": "04-bridge.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 42.1,
+      "litFraction": 0.5309,
+      "colors": 399
+    },
+    {
+      "name": "bridge-aft",
+      "file": "05-bridge-aft.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 61.6,
+      "litFraction": 0.7806,
+      "colors": 414
+    },
+    {
+      "name": "huey-cockpit",
+      "file": "06-huey-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 70.7,
+      "litFraction": 0.7353,
+      "colors": 428
+    },
+    {
+      "name": "huey200-cloud",
+      "file": "07-huey200-cloud.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86.8,
+      "litFraction": 1,
+      "colors": 326
+    },
+    {
+      "name": "huey200-close",
+      "file": "08-huey200-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.5,
+      "litFraction": 0.9976,
+      "colors": 415
+    },
+    {
+      "name": "hornet1200",
+      "file": "09-hornet1200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.5,
+      "litFraction": 0.8968,
+      "colors": 383
+    },
+    {
+      "name": "hornet1200-chase",
+      "file": "10-hornet1200-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 159.2,
+      "litFraction": 1,
+      "colors": 223
+    },
+    {
+      "name": "town-street",
+      "file": "11-town-street.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 80.4,
+      "litFraction": 0.9783,
+      "colors": 397
+    },
+    {
+      "name": "barracks-out",
+      "file": "12-barracks-out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.4,
+      "litFraction": 0.5873,
+      "colors": 372
+    },
+    {
+      "name": "barracks-in",
+      "file": "13-barracks-in.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 18.8,
+      "litFraction": 0.3946,
+      "colors": 240
+    },
+    {
+      "name": "barracks-in-door",
+      "file": "14-barracks-in-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 19.8,
+      "litFraction": 0.4076,
+      "colors": 256
+    },
+    {
+      "name": "foot-hq",
+      "file": "15-foot-hq.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.7,
+      "litFraction": 0.986,
+      "colors": 433
+    },
+    {
+      "name": "foot-huey",
+      "file": "16-foot-huey.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.4,
+      "litFraction": 0.9859,
+      "colors": 396
+    },
+    {
+      "name": "foot-third",
+      "file": "17-foot-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 95.7,
+      "litFraction": 0.981,
+      "colors": 373
+    },
+    {
+      "name": "foot-hq-ss7",
+      "file": "18-foot-hq-ss7.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.6,
+      "litFraction": 0.9854,
+      "colors": 365
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => {\n    const g = __G, r = g.renderer, orig = r.render.bind(r);\n    window.__grab = null; window.__grabReq = false;\n    r.render = (sc, cam) => { const C = window.__cam; if (C && cam === g.zCam) { const p = typeof C === 'function' ? C() : C; cam.position.set(...p.wp); cam.up.set(0, 1, 0); cam.lookAt(...p.wt); cam.updateMatrixWorld();\n        if (g.rkLight) { g.rkLight.follow(cam); g.rkLight.cascades.forEach(c => c.S.needsUpdate = true); } }\n      orig(sc, cam);\n      if (window.__grabReq && r.getRenderTarget() === null) { const gl = r.getContext(), w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, d = new Uint8Array(w * hh * 4);\n        gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, d); window.__grab = { w, h: hh, d }; window.__grabReq = false; } };\n    // mean luminance of a region of the grabbed frame (fractions of width / height; rows from the BOTTOM, gl order)\n    window.__lum = (x0, x1, y0, y1) => { const G = window.__grab; if (!G) return null; const { w, h: hh, d } = G; let s = 0, n = 0;\n      for (let y = Math.floor(hh * y0); y < Math.floor(hh * y1); y++) for (let x = Math.floor(w * x0); x < Math.floor(w * x1); x++) { const i = (y * w + x) * 4; s += .299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2]; n++; } return +(s / Math.max(1, n)).toFixed(2); };\n    window.__F = {\n      place: (tx, y, tz, yawRel) => { const c = g.war.carrier, w = g.GR.toWorld(c, 10.5 + tx, 6 + tz); const ok = g.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }, { force: true }); g.marine.aim(c.yaw + yawRel, 0); return ok; },\n      look: (yawRel, pitch = 0) => (g.marine.aim(g.war.carrier.yaw + yawRel, pitch), 1),\n    };\n    window.__yawTo = (x, z) => { const W = g.foot.W; return Math.atan2(-(x - W.x), -(z - W.z)); };\n    window.__hold = null;\n    window.__holdHuey = (x, y, z, yaw) => { clearInterval(window.__hold); const H = g.H; H.reset(new g.THREE.Vector3(x, y, z), yaw, false, 1); let prev = -1;\n      window.__hold = setInterval(() => { if (g.war.time === prev) return; prev = g.war.time; H.pos.set(x, y, z); H.vel.set(0, 0, 0); g.HI.setCollective(.47); }, 16); };\n    return { textures: r.info.memory.textures, programs: r.info.programs ? r.info.programs.length : null }; })()",
+      "label": "hook",
+      "value": {
+        "textures": 71,
+        "programs": 98
+      }
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__F.place(-8.5, 8, -2.5, -Math.PI / 2)",
+      "value": true
+    },
+    {
+      "expr": "__F.look(-Math.PI / 2 + 0.15, -0.05)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.3, .7, .25, .7)",
+      "label": "deck-lum",
+      "value": 43.19
+    },
+    {
+      "expr": "(() => { const g = __G; return { boxes: g.rkLight2 ? g.rkLight2.stats.boxes : null, hemi: g.rkLight2 ? g.rkLight2.hemi.color.getHexString() : null, gnd: g.rkLight2 ? g.rkLight2.hemi.groundColor.getHexString() : null, sun: +(g.rkLight2 ? g.rkLight2.sun.intensity : 0).toFixed(2) }; })()",
+      "label": "deck-light",
+      "value": {
+        "boxes": 2,
+        "hemi": "88a1cd",
+        "gnd": "38422a",
+        "sun": 2.1
+      }
+    },
+    {
+      "expr": "__F.place(-10.5, 4.25, -16, Math.PI)",
+      "value": true
+    },
+    {
+      "expr": "__F.look(Math.PI + 0.25, -0.05)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, c = g.war.carrier, W = g.foot.W, s = g.GR.toShip(c, W.x, W.y, W.z); return { x: +s.x.toFixed(1), y: +s.y.toFixed(2), z: +s.z.toFixed(1), zone: c.interior.zoneOf(s.x, s.y, s.z), boxes: g.rkLight2 ? g.rkLight2.stats.boxes : null }; })()",
+      "label": "hangar-where",
+      "value": {
+        "x": 0,
+        "y": 4.25,
+        "z": -10,
+        "zone": "hangar",
+        "boxes": 2
+      }
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.3, .7, .25, .7)",
+      "label": "hangar-lum",
+      "value": 23.02
+    },
+    {
+      "expr": "(__G.marine.view = 'third', __F.look(Math.PI - 1.9, -0.1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__F.place(0.2, 17.1, 1.0, 0)",
+      "value": true
+    },
+    {
+      "expr": "__F.look(0.15, -0.08)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.3, .7, .25, .7)",
+      "label": "bridge-lum",
+      "value": 42.27
+    },
+    {
+      "expr": "__F.place(-1.0, 17.1, -1.0, Math.PI * 0.75)",
+      "value": true
+    },
+    {
+      "expr": "__F.look(Math.PI * 0.75, -0.1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, s = (() => { const g = __G, I = g.ISLANDS[0]; return { x: I.x + 40, z: I.z + 30, gy: g.groundY(I.x + 40, I.z + 30) }; })(); g.toHeli(); g.stowCrafts(); __holdHuey(s.x, s.gy + 30, s.z, 0.6); g.cockpitCam = true; window.__hy = setInterval(() => { g.head.yaw = 0; g.head.pitch = -0.22; }, 5); return s; })()",
+      "label": "hueyck-place",
+      "value": {
+        "x": -1460,
+        "z": 1530,
+        "gy": 8.927938365946577
+      }
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(clearInterval(__hy), __G.head.yaw = __G.head.pitch = 0, __G.cockpitCam = false, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const g = __G, I = g.ISLANDS[0], L2 = g.rkLight2, at = (x, z) => L2 ? L2.cloudAt(x, g.groundY(x, z), z) : 1; let best = null;\n      for (let r = 0; r < 900; r += 40) for (let k = 0; k < 24; k++) { const a = k / 24 * 6.283, x = I.x + Math.cos(a) * r, z = I.z + Math.sin(a) * r; if (g.groundY(x, z) < 4) continue;\n        const c = Math.max(at(x, z), at(x + 80, z), at(x - 80, z), at(x, z + 80), at(x, z - 80)); if (!best || c < best.c) best = { x, z, c, r }; }\n      if (!best) best = { x: I.x, z: I.z, c: 1, r: 0 }; best.gy = g.groundY(best.x, best.z); window.__spot = best; return best; })()",
+      "label": "cloud-spot",
+      "value": {
+        "x": -1460,
+        "z": 1500,
+        "c": 1,
+        "r": 40,
+        "gy": 9.111774023093307
+      }
+    },
+    {
+      "expr": "(() => { const g = __G, s = __spot; g.toHeli(); g.stowCrafts(); __holdHuey(s.x, s.gy + 200, s.z, 0); g.cockpitCam = false;\n      window.__cam = () => { const H = g.H.pos; return { wp: [H.x + 26, H.y + 14, H.z + 20], wt: [H.x - 60, H.y - 150, H.z - 36] }; }; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, s = __spot; return { cloudAtHuey: g.rkLight2 ? +g.rkLight2.cloudAt(s.x, s.gy + 200, s.z).toFixed(2) : null, cloudAtGround: g.rkLight2 ? +g.rkLight2.cloudAt(s.x, s.gy, s.z).toFixed(2) : null }; })()",
+      "label": "huey200-cloud-at",
+      "value": {
+        "cloudAtHuey": 1,
+        "cloudAtGround": 1
+      }
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.42, .58, .42, .62)",
+      "label": "huey200-cloud-lum-huey",
+      "value": 96.21
+    },
+    {
+      "expr": "__lum(.1, .9, .05, .3)",
+      "label": "huey200-cloud-lum-ground",
+      "value": 92.74
+    },
+    {
+      "expr": "(window.__cam = () => { const H = __G.H.pos; return { wp: [H.x + 9, H.y + 2.5, H.z + 7], wt: [H.x, H.y, H.z] }; }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(window.__cam = null, clearInterval(__hold), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const g = __G, I = g.ISLANDS[0], x = I.x - 2500, z = I.z - 1500; clearInterval(window.__hold); g.toHeli(); g.stowCrafts(); g.launchJet(); const J = g.JP.J, alt = 1200;\n      const yaw = Math.atan2(-(I.x - x), -(I.z - z)); J.cat = null; J.reset(x, 0, z, yaw, { running: true, airborne: true, alt, speed: 150 }); for (const e of J.eng) e.n = .9;\n      g.JP.autopilot = J => ({ pitch: Math.max(-1, Math.min(1, -J.vel.y * .03 + (alt - J.pos.y) * .004)), roll: -J.attitude().roll * 2, yaw: 0, throttle: [.7, .7], brakeL: 0, brakeR: 0 }); g.cockpitCam = true; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.cockpitCam = false, __G.JP.snapChase(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.JP.autopilot = null, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.G.bench=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.respawnHome(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const g = __G, r = g.renderer, orig = r.render.bind(r); window.__grab = null; window.__grabReq = false;\n      r.render = (sc, cam) => { const C = window.__cam; if (C && cam === g.zCam) { const p = typeof C === 'function' ? C() : C; cam.position.set(...p.wp); cam.up.set(0, 1, 0); cam.lookAt(...p.wt); cam.updateMatrixWorld(); if (g.rkLight) { g.rkLight.follow(cam); g.rkLight.cascades.forEach(c => c.S.needsUpdate = true); } }\n        orig(sc, cam); if (window.__grabReq && r.getRenderTarget() === null) { const gl = r.getContext(), w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, d = new Uint8Array(w * hh * 4); gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, d); window.__grab = { w, h: hh, d }; window.__grabReq = false; } };\n      window.__lum = (x0, x1, y0, y1) => { const G = window.__grab; if (!G) return null; const { w, h: hh, d } = G; let s = 0, n = 0; for (let y = Math.floor(hh * y0); y < Math.floor(hh * y1); y++) for (let x = Math.floor(w * x0); x < Math.floor(w * x1); x++) { const i = (y * w + x) * 4; s += .299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2]; n++; } return +(s / Math.max(1, n)).toFixed(2); };\n      window.__yawTo = (x, z) => { const W = g.foot.W; return Math.atan2(-(x - W.x), -(z - W.z)); }; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft !== 'foot'",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G; let best = null; const cp = g.PAD; for (const e of [...__WORLD.zone].sort((a, b) => Math.hypot(a.x - cp.x, a.z - cp.z) - Math.hypot(b.x - cp.x, b.z - cp.z)).slice(0, 1)) { const b = e.items.filter(i => i.w && i.d); for (const i of b) { const n = b.filter(j => Math.hypot(j.x - i.x, j.z - i.z) < 45).length; if (!best || n > best.n) best = { n, x: i.x, z: i.z, yaw: i.yaw || 0, t: i.t }; } }\n      window.__town = best; const s = best, gy = (x, z) => g.groundY(x, z), qx = -0.51, qz = 0.86;\n      window.__cam = { wp: [s.x + qx * 22, gy(s.x + qx * 22, s.z + qz * 22) + 1.8, s.z + qz * 22], wt: [s.x - qx * 6, gy(s.x, s.z) + 2.5, s.z - qz * 6] }; return best; })()",
+      "label": "town",
+      "value": {
+        "n": 11,
+        "x": -1306.1078449258573,
+        "z": 1591.8644635334385,
+        "yaw": 2.7489086759090258,
+        "t": "house"
+      }
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(window.__cam = null, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const g = __G, P = g.PAD, H = __IN.huts.slice().sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; if (!H) return null;\n      const c = Math.cos(H.yaw), s = Math.sin(H.yaw), at = (u, v) => ({ x: H.x + c * u + s * v, z: H.z - s * u + c * v });\n      const o = at(0, 10.5), i = at(0, 0.5), back = at(0, -6), yaw = Math.atan2(-(back.x - o.x), -(back.z - o.z));\n      window.__hut = { H, o, i, yaw }; return { t: H.t, x: +H.x.toFixed(0), z: +H.z.toFixed(0), y: +H.y.toFixed(1) }; })()",
+      "label": "hut",
+      "value": {
+        "t": "barracks",
+        "x": -594,
+        "z": 1627,
+        "y": 5.6
+      }
+    },
+    {
+      "expr": "(() => { const g = __G, u = __hut; g.foot.spawnAt({ x: u.o.x, y: g.groundY(u.o.x, u.o.z) + 0.3, z: u.o.z, yaw: u.yaw }, { force: true }); g.marine.aim(u.yaw, -0.06); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.3, .7, .25, .7)",
+      "label": "barracks-out-lum",
+      "value": 19.56
+    },
+    {
+      "expr": "(() => { const g = __G, u = __hut; g.foot.spawnAt({ x: u.i.x, y: u.H.y + 0.3, z: u.i.z, yaw: u.yaw }, { force: true }); g.marine.aim(u.yaw, -0.06); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, u = __hut, W = g.foot.W; return { d: +Math.hypot(W.x - u.H.x, W.z - u.H.z).toFixed(1), y: +W.y.toFixed(2), hutY: +u.H.y.toFixed(2), boxes: g.rkLight2 ? g.rkLight2.stats.boxes : null }; })()",
+      "label": "barracks-where",
+      "value": {
+        "d": 0.5,
+        "y": 5.9,
+        "hutY": 5.65,
+        "boxes": 5
+      }
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__lum(.3, .7, .25, .7)",
+      "label": "barracks-in-lum",
+      "value": 14.24
+    },
+    {
+      "expr": "(__G.marine.aim(__hut.yaw + Math.PI, -0.06), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, P = g.PAD, B = g.HOME_B, V = g.THREE.Vector3; g.H.reset(new V(P.x, P.h + 1.2, P.z), 2.4, true, 0); g.Z.pos.copy(g.H.pos); g.Z.landed = true;\n      const dx = B.x - P.x, dz = B.z - P.z, l = Math.hypot(dx, dz), x = P.x + dx / l * 13 + dz / l * 6, z = P.z + dz / l * 13 - dx / l * 6; g.foot.spawnAt([{ x, y: g.groundY(x, z) + 0.2, z, yaw: 0 }], { force: true }); return [Math.round(x), Math.round(z)]; })()",
+      "label": "place",
+      "value": [
+        -1506,
+        1517
+      ]
+    },
+    {
+      "expr": "(__G.marine.aim(__yawTo(__G.HOME_B.x, __G.HOME_B.z), -0.08), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, L = g.rkLight2; return L ? { hemi: L.hemi.color.getHexString(), gnd: L.hemi.groundColor.getHexString(), sun: +L.sun.intensity.toFixed(2), cloudAtCam: +L.stats.cloudAtCam.toFixed(2), grey: +L.stats.grey.toFixed(2), terrS: L.terrain.rkL2S.value.toArray().map(v => +v.toFixed(2)), terrG: L.terrain.rkL2G.value.toArray().map(v => +v.toFixed(2)) } : { hemi: g.sealife.bedMesh.parent.children.find(o => o.isHemisphereLight).color.getHexString() }; })()",
+      "label": "foot-light",
+      "value": {
+        "hemi": "88a1cd",
+        "gnd": "38422a",
+        "sun": 2.1,
+        "cloudAtCam": 1,
+        "grey": 0,
+        "terrS": [
+          1,
+          1,
+          1
+        ],
+        "terrG": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__yawTo(__G.H.pos.x, __G.H.pos.z) + 0.35, -0.12), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'third', __G.marine.aim(__yawTo(__G.HOME_B.x, __G.HOME_B.z) + 1.4, -0.15), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const g = __G, L = g.rkLight2; return L ? { sun: L.sun.intensity, hemi: L.hemi.color.toArray() } : null; })()",
+      "label": "ss7-before",
+      "value": {
+        "sun": 2.1,
+        "hemi": [
+          0.246312492104234,
+          0.3563518230085281,
+          0.6077281524467979
+        ]
+      }
+    },
+    {
+      "expr": "(__G.war.setSea(7), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__rkSky",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__yawTo(__G.HOME_B.x, __G.HOME_B.z), -0.08), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, L = g.rkLight2; return L ? { sun: +L.sun.intensity.toFixed(2), hemi: L.hemi.color.getHexString(), gnd: L.hemi.groundColor.getHexString(), grey: +L.stats.grey.toFixed(2), terrS: L.terrain.rkL2S.value.toArray().map(v => +v.toFixed(2)), sunK: +L.terrain.rkL2.value.x.toFixed(2) } : null; })()",
+      "label": "ss7-after",
+      "value": {
+        "sun": 0.75,
+        "hemi": "b8c2d0",
+        "gnd": "2b3421",
+        "grey": 0.99,
+        "terrS": [
+          1.36,
+          1.21,
+          1.01
+        ],
+        "sunK": 0.63
+      }
+    },
+    {
+      "expr": "({\"satBefore\":0.59,\"hemiAfter\":\"b8c2d0\"})",
+      "label": "ss7-sky",
+      "value": {
+        "satBefore": 0.59,
+        "hemiAfter": "b8c2d0"
+      }
+    },
+    {
+      "expr": "(__G.war.setSea(4), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({\"deck\":43.19,\"hangar\":23.02,\"bridge\":42.27,\"cloudHuey\":96.21,\"cloudGround\":92.74,\"hutOut\":19.56,\"hutIn\":14.24})",
+      "label": "luminance",
+      "value": {
+        "deck": 43.19,
+        "hangar": 23.02,
+        "bridge": 42.27,
+        "cloudHuey": 96.21,
+        "cloudGround": 92.74,
+        "hutOut": 19.56,
+        "hutIn": 14.24
+      }
+    },
+    {
+      "expr": "(() => { const r = __G.renderer; return { textures: r.info.memory.textures, programs: r.info.programs ? r.info.programs.length : null }; })()",
+      "label": "gl-memory",
+      "value": {
+        "textures": 91,
+        "programs": 128
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!!__G.rkLight2 && __G.rkLight2.uniforms.rkCsC[0] > 0 && __G.THREE.ShaderChunk.lights_fragment_begin.includes(\"rkCloudSun\")",
+      "label": "light2 on: the cloud field reaches the built-in materials",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.exists",
+      "label": "out on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(deck)",
+      "ok": true,
+      "value": 0.9663
+    },
+    {
+      "expr": "notblank(hangar)",
+      "ok": true,
+      "value": 0.8624
+    },
+    {
+      "expr": "(() => { const g = __G, c = g.war.carrier, W = g.foot.W, s = g.GR.toShip(c, W.x, W.y, W.z); return c.interior.zoneOf(s.x, s.y, s.z) === 'hangar'; })()",
+      "label": "on the hangar deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(hangar-third)",
+      "ok": true,
+      "value": 0.9854
+    },
+    {
+      "expr": "__G.rkLight2.stats.boxes >= 1",
+      "label": "the hangar is an interior volume this frame",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "23.02 < 43.19 * 0.7",
+      "label": "the hangar deck at midday (23.02) is darker than the flight deck (43.19)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(bridge)",
+      "ok": true,
+      "value": 0.5309
+    },
+    {
+      "expr": "notblank(bridge-aft)",
+      "ok": true,
+      "value": 0.7806
+    },
+    {
+      "expr": "notblank(huey-cockpit)",
+      "ok": true,
+      "value": 0.7353
+    },
+    {
+      "expr": "__G.G.craft === \"heli\" && __G.cockpitCam",
+      "label": "in the Huey cockpit at 30 m",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(huey200-cloud)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(huey200-close)",
+      "ok": true,
+      "value": 0.9976
+    },
+    {
+      "expr": "notblank(hornet1200)",
+      "ok": true,
+      "value": 0.8968
+    },
+    {
+      "expr": "__G.G.craft === \"jet\" && __G.JP.J.pos.y > 900",
+      "label": "in the Hornet above 900 m",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(hornet1200-chase)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft === 'foot'",
+      "label": "on foot at home",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(town-street)",
+      "ok": true,
+      "value": 0.9783
+    },
+    {
+      "expr": "notblank(barracks-out)",
+      "ok": true,
+      "value": 0.5873
+    },
+    {
+      "expr": "notblank(barracks-in)",
+      "ok": true,
+      "value": 0.3946
+    },
+    {
+      "expr": "notblank(barracks-in-door)",
+      "ok": true,
+      "value": 0.4076
+    },
+    {
+      "expr": "14.24 < 19.56 * 0.75",
+      "label": "inside the barracks (14.24) is darker than outside its door (19.56)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(foot-hq)",
+      "ok": true,
+      "value": 0.986
+    },
+    {
+      "expr": "notblank(foot-huey)",
+      "ok": true,
+      "value": 0.9859
+    },
+    {
+      "expr": "notblank(foot-third)",
+      "ok": true,
+      "value": 0.981
+    },
+    {
+      "expr": "notblank(foot-hq-ss7)",
+      "ok": true,
+      "value": 0.9854
+    },
+    {
+      "expr": "0.75 < 2.1 * 0.6",
+      "label": "overcast: the sun is dimmer (0.75 vs 2.1)",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T13:29:13.841Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-light-2",
+    "commit": "a7df3f7762be0ff1930ef86837d943e26e5820e7",
+    "branch": "ngc/look-light-2",
+    "gameTree": "543ccb15c100e24276408e967aa0dd1020cb1f0a",
+    "gameSha256": "40603a5e940177567ff7aca875537e8818e316154501e7aa81d28af931074bf4",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n?? game/js/renderkit/light2.js\n?? tools/scenes/looklight2.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-light-2",
+    "commit": "a7df3f7762be0ff1930ef86837d943e26e5820e7",
+    "branch": "ngc/look-light-2",
+    "gameTree": "543ccb15c100e24276408e967aa0dd1020cb1f0a",
+    "gameSha256": "40603a5e940177567ff7aca875537e8818e316154501e7aa81d28af931074bf4",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n?? docs/ngc1980/findings/look-light-2.md\n?? game/js/renderkit/light2.js\n?? tools/scenes/looklight2.mjs"
+  },
+  "summary": "PASS: 28/28 expects, 0 page errors, 0 console errors",
+  "durationMs": 1273286,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/look-light-2/tools/runs/2026-11-02_13-29-13-looklight2-all"
+}

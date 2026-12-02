@@ -1,0 +1,10 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.19s
+     Running tests/rich_pose.rs (target/debug/deps/rich_pose-c4788479d3df9f11)
+
+running 1 test
+owned rich pose / real source composition / thread transfer: 1668 values, 1668 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test owned_rich_pose_matches_source_and_crosses_thread_snapshot ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

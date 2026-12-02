@@ -1,0 +1,30 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+   Compiling ngc-radio-operationsbench v0.1.0 (/tmp/ngc-radio-operationsbench-Fko0Dp)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.19s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/lib.rs (native/target/radio-operationsbench/debug/deps/ngc_radio_operationsbench-b4a2f6e4d28d8c40)
+
+running 2 tests
+test basestation::release_base_costs ... ok
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+PASS duplicate confirmation/request cannot consume another reserve
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+PASS duplicate confirmation/request cannot consume another reserve
+PASS Disregard cancels a sortie before deployment
+PASS Readback timeout cannot deploy
+PASS Reserves changing after readback require a fresh request/cost
+PASS Replacement purchase cost is read back and delegated once
+PASS Funds disappearing after readback refuse before deployment
+PASS Research gate is revalidated at confirmation
+PASS Removed airframe cannot be deployed from an old readback
+PASS Rejected board dispatch is reported as unable
+PASS Unaddressed and over-and-out requests cannot authorize a sortie
+PASS Reset removes previous sortie confirmations
+18/18 original base-radio transaction predicates passed
+test basestation::original_eighteen_base_radio_transactions ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+

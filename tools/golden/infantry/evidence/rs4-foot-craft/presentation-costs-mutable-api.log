@@ -1,0 +1,9 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.44s
+     Running `native/target/release/examples/presentation_costs`
+PlacementState::step/rifle/walk/no-events: samples=4096 min_us=0.580000 mean_us=0.606656 worst_us=15.000000
+EventQueue/new-shot-enqueue-and-take: samples=4096 min_us=0.130000 mean_us=0.135608 worst_us=0.190000
+action_sample/M16A1/tactical/L: samples=4096 min_us=0.060000 mean_us=0.343835 worst_us=18.780000
+ActionState::step/M16A1/tactical/warm: samples=4096 min_us=3.930000 mean_us=4.600792 worst_us=38.711000
+Viewmodel::update/M16A1/walk/warm/no-events: samples=4096 min_us=4.640000 mean_us=5.264063 worst_us=409.719000
+pose_skeleton/M16A1/high/stand/flat-ground: samples=4096 min_us=13.080000 mean_us=13.986328 worst_us=53.881000

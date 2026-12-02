@@ -1,0 +1,53 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.49s
+     Running tests/invbridge.rs (target/debug/deps/invbridge-aec47dd31d78567b)
+
+running 1 test
+392 isolated inventory bridge steps
+invbridge live identity/reload/gear/resupply: 716601 values, 716571 bit-identical (99.996 %), 0 outside rel 1e-9; worst rel err 5.745e-15 at "grenadier"/97.soldier.swayYaw
+test bridge_live_rounds_sync_resupply_and_isolated_steps ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+     Running tests/rich_costs.rs (target/debug/deps/rich_costs-ca3e102b35e11a90)
+
+running 1 test
+rich cost fixtures independently restored: 8135 values, 8135 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+rich cost fixtures whole step: 8305 values, 8302 bit-identical (99.964 %), 0 outside rel 1e-9; worst rel err 1.140e-16 at wounded/medical-tick.rifleman.mods.med.tremor
+test fixed_live_rich_cost_paths_are_independently_restored_source_steps ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/richmarine.rs (target/debug/deps/richmarine-561d37c57565489b)
+
+running 1 test
+1368 isolated rich Marine steps
+richmarine constructors/isolated restores: 1168824 values, 1168824 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+richmarine AI/rifleman/medical/rig: 1159666 values, 1159596 bit-identical (99.994 %), 0 outside rel 1e-9; worst rel err 3.662e-15 at "mg/{\"slopeZ\":-0.25}"/18.soldier.swayPitch
+test rich_marine_complete_isolated_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+     Running tests/rifleman.rs (target/debug/deps/rifleman-e49f38f37be22ccc)
+
+running 2 tests
+test infantrybench_rifleman_whole_loop_and_load ... ok
+rifleman constructors and restored states: 560574 values, 560574 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+rifleman isolated body/weapons/projectiles: 556789 values, 556719 bit-identical (99.987 %), 0 outside rel 1e-9; worst rel err 1.844e-14 at "range/slot3"/169.soldier.swayPitch
+test rifleman_all_loadouts_and_isolated_hit_steps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+     Running tests/soldier.rs (target/debug/deps/soldier-bc2091c8a6ce33b5)
+
+running 2 tests
+soldier definitions/constructors: 1521 values, 1521 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+soldier isolated movement/physiology/aim/RNG: 272284 values, 272214 bit-identical (99.974 %), 0 outside rel 1e-9; worst rel err 1.551e-15 at body/40/{"water":2,"surface":"water"}/50.soldier.swayYaw
+test soldier_body_and_isolated_steps ... ok
+1320 additional isolated soldier steps
+soldier metabolic arithmetic: 216 values, 216 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+soldier recoil/pose/injuries/host callbacks: 342044 values, 341955 bit-identical (99.974 %), 0 outside rel 1e-9; worst rel err 2.510e-15 at "body/{\"stance\":\"prone\",\"stanceFrom\":\"prone\",\"stanceTo\":\"prone\",\"bipod\":true}/{\"block\":true}"/34.soldier.swayPitch
+test soldier_recoil_pose_injuries_and_host_environment ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+

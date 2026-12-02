@@ -1,0 +1,4 @@
+# the scans' glTF sources (fetch.mjs downloads them) and the simplifier (npm): the repo ships only the packed files
+src/
+node_modules/
+package-lock.json

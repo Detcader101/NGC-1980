@@ -1,0 +1,27 @@
+universal-modder-src/
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+
+# oracle harness (tools/)
+tools/node_modules/
+tools/runs/
+launcher/launcher.log
+launcher/icon-source.png
+launcher/.icon-commit
+launcher/.last-open
+
+# agent worktrees
+.claude/worktrees/
+tools/node_modules
+
+# Speech generated on this PC from installed voices; never redistribute in Git.
+game/audio/voices/*.logpcm.gz
+game/audio/voices/local-index.json
+game/audio/voices/*.wav
+game/audio/voices/*.pcm
+docs/ngc1980/reference/private/
+
+# native Rust build output (ngc/native)
+native/target/

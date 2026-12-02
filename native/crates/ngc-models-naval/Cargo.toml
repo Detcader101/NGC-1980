@@ -1,0 +1,18 @@
+[package]
+name = "ngc-models-naval"
+description = "NGC-1980 native: the ships as data (ngc_geo models). Port of game/js/units/naval/navkit.js, albatross.js (the carrier), cv41plan.js, kraken.js, leviathan.js, containership.js, mounts.js, the landing craft and the carrier's interior geometry."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-geo.workspace = true
+ngc-canvas.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,42 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.02s
+     Running tests/rifle_model.rs (native/target/debug/deps/rifle_model-c2c4173a3a7f102d)
+
+running 1 test
+M16 source model buffers: 22 geometries, 106 buffers (106 hash-equal), 454272 attribute values, 454272 bit-identical (100.000 %), worst rel err 0.000e0
+M16 source tree/materials/anchors/moving parts: 8820 values, 8820 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_rifle_geometry_parts_materials_and_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/weapon_models.rs (native/target/debug/deps/weapon_models-837cedef93fe1e35)
+
+running 1 test
+source weapon model buffers: 50 geometries, 238 buffers (238 hash-equal), 1063488 attribute values, 1063488 bit-identical (100.000 %), worst rel err 0.000e0
+source weapon models hierarchy/parts/anchors/state: 19754 values, 19740 bit-identical (99.929 %), 14 outside rel 1e-9; worst rel err 0.000e0 at 
+    build/M72A2/low keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{"glOpen":1,"quad":0.35,"quadUp":true,"charge":0.4} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{"glOpen":0.3,"quad":-0.1,"quadUp":false,"mag":"none","dustCover":true} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{"quadUp":true,"mag":"in"} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{"law":1,"lawSights":1,"armed":true} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/low/{"law":0.4,"lawSights":0.7,"armed":false} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    build/M72A2/high keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/high/{} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/high/{"glOpen":1,"quad":0.35,"quadUp":true,"charge":0.4} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/high/{"glOpen":0.3,"quad":-0.1,"quadUp":false,"mag":"none","dustCover":true} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+    state/M72A2/high/{"quadUp":true,"mag":"in"} keys: got ["anchors", "key", "materials", "objects", "parts", "sight", "sub"] want ["anchors", "key", "materials", "objects", "parts", "sight"]
+
+thread 'source_weapon_models_parts_and_states' (999095) panicked at crates/ngc-infantry/tests/weapon_models.rs:33:5:
+assertion failed: data.report()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_weapon_models_parts_and_states ... FAILED
+
+failures:
+
+failures:
+    source_weapon_models_parts_and_states
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+error: test failed, to rerun pass `-p ngc-infantry --test weapon_models`

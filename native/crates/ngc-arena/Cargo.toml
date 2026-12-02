@@ -1,0 +1,20 @@
+[package]
+name = "ngc-arena"
+description = "NGC-1980 native: the arena (docs/ngc1980/ARENA.md): a match played from text. A session of the simulation stepped on a fixed tick, the perception filter (what a seat can see, hear and read), the YAML / JSON feed and the action intake, the recorder. Not a port: the JS game has no such thing. Engine-free."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-air.workspace = true
+# (arena1: the helicopter's damage model and its dice; the war's ground with the pads, SimZone)
+ngc-ground.workspace = true
+ngc-war.workspace = true
+ngc-sim.workspace = true
+ngc-modes.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,33 @@
+# What is wrong in each picture of the UH-1H's sheet (edge1, 2026-11-23)
+turn/front: the whole aircraft reads as one dark olive mass in full sun: no panel contrast, no visible markings at 26 m
+turn/front34: as front; the tail boom's "UNITED STATES ARMY" and serial are not readable at this distance
+turn/side: the side reads near-black against the sky; the main rotor at rest looks short (it is fore-aft from here: right)
+turn/top: from above the cabin roof, the engine deck and the boom are one flat olive; no walkways, no access panels
+close/cabin: the troop seats are white glossy tubes with flat saturated red slabs: they read as plastic garden furniture
+close/gun: the cabin side windows carry a large swirling pattern (like wood grain or a fingerprint) across the glass
+close/skids: the skids, cross tubes and the step read well; the pad's blue ring dominates the frame (the view is low)
+close/engine: the exhaust is a plain dark tube; the cowling has no latches or louvres; the red beacon is a flat disc
+close/hub: the rotor head (stabiliser bar, pitch links) is good; the blades' upper surfaces are a pale tan, not the dark grey of the real blades
+close/tailrotor: the tail rotor's red-white-black bands read well; the 90-degree gearbox is a plain box
+move/turning: at 100 % rpm the blades are drawn crisp, as if stopped: no blur disc in a still (the beam is not seen at this sun)
+move/coning: at full collective the coning (0.12 rad) is hard to see at 1.3 lengths: the blades are thin lines
+move/flapping: the flapped blade crosses the cabin roof line: at the flapping limit it would strike the tail boom's top if it came round
+move/droop: the blades at 5 % rpm look the same as at rest: the droop stop's sag is not visible
+move/broken: the rotor and the tail rotor simply vanish: no blade stubs, no torn skin, no debris, no scorching
+move/broken2: where the tail rotor was: a clean fin, nothing broken
+move/gundown: the gunner and the M60 do not visibly change between the two ends of the gun's travel (the aim may be clamped or ignored)
+move/gunup: as gundown; no muzzle flash although firing is set
+move/norockets: the view missed the pods (framing: to retake closer to the pod)
+move/burnt: the char only darkens the paint slightly: she looks parked, not burnt
+lod/near: the near band: cabin, seats and crew; the rotor head complete
+lod/blend: at the 65 m dissolve the near band is still drawn: the pop comes at the edge
+lod/mid: the mid band drops the cabin: the open door becomes a black void, the seats and the gunner vanish
+lod/far: the far band's rotor head is a plain cross; the skids and the doorway as the mid band
+seat/pilot: the panel sits low under a deep glareshield: from the eye most of the gauges are below the frame's lower third; the windscreen posts are thick flat black bands
+seat/panel: the panel and the pedestal read well (faces drawn, gloves on the controls); the gauges' glass has no reflection and the faces are small at 1080p
+seat/left: the overhead console reads well; the cabin behind: the red seat slabs again
+ref/fit-side: (models-audit overlay: purple = model and drawing agree; blue / red = one only) the cabin and the nose agree; the tail rotor and the antenna are the drawing's only
+seat/cabin: (framing: the eye was above the cabin roof's inner skin; to move down)
+seat/doorgun: (framing: the eye was inside the gunner; to move out)
+move/turning2: from above: two crisp pale-tan blades and a faint yellow tip-path ring: the rotor disc (blur) is all but invisible
+move/gundown: (retaken) the gun and the gunner the same at both ends of the aim: confirmed

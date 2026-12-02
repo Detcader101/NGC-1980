@@ -1,0 +1,59 @@
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.08s
+     Running tests/footbench.rs (native/target/debug/deps/footbench-d86a374f15cd91d3)
+
+running 2 tests
+PASS walk quick time: 1.5326666666668203
+PASS run double time: 2.762833333333427
+PASS loaded sprint: 5.561111111111226
+PASS moving turning rising deck: 2.3926519409875543e-13
+PASS ship heading: 0.0
+PASS own mouse look kept: 1.0000000000000002
+PASS deck relative walk: 1.536888888889407
+PASS jump stays on moving deck spot: 0.0165952271503208
+PASS sprint until winded: 13.333333333333297
+PASS off deck into sea: (true, 217.92716666666453)
+PASS prone crawl: 0.504166666666665
+PASS prone eye: 0.3
+PASS stops on release: 0.0
+PASS standing jump: 0.42502500000000004
+PASS 0.4m step: (21.072699999999948, 0.4)
+PASS 3m wall: 29.997683333333384
+PASS stern ladder sea to deck: (true, 8.0)
+PASS cannot jump wall: 29.999833333333374
+PASS 40degree ascent rejected: (39.99855061498654, 0.0)
+PASS moving turning stern ladder: (8.0, 2.5757174171303632e-14, 29.097500000000007)
+PASS 40degree descent: (31.002493131025165, 0.0)
+PASS 3m fall hurts: [Object {"e": String("land"), "surface": String("grass"), "v": Number(7.6845)}, Object {"e": String("fall"), "v": Number(7.6845)}]
+PASS 1.5m drop harmless: [Object {"e": String("land"), "surface": String("grass"), "v": Number(5.3955)}]
+PASS wades shallows: (90.26205782116054, 0.1090621791695215)
+PASS under flying carrier: (259.1642500000235, 0.0)
+test original_footbench_deck_motion_look_walk_jump_sea_ladders_and_flying_carrier ... ok
+PASS deep swimming: (96.02720284128829, -1.3000309422577048)
+PASS swim speed: 0.9075000000000344
+PASS exits beach: (52.11116136631096, 0.0)
+test original_footbench_speeds_stance_jump_wall_slope_falls_and_sea ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/footplatform.rs (native/target/debug/deps/footplatform-899f2c82eeda3d5d)
+
+running 1 test
+44 independently restored platform steps
+platform restoration: 710 values, 710 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+platform transforms/carry/settle: 2506 values, 2482 bit-identical (99.042 %), 0 outside rel 1e-9; worst rel err 7.330e-16 at 26/toShip.y
+platform world arguments: 264 values, 264 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_ship_transforms_and_independently_restored_carry_settle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/footsim.rs (native/target/debug/deps/footsim-ba783355a6eb80e0)
+
+running 1 test
+968 independent walker steps
+walker source raw state/scratch restoration: 44454 values, 44454 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+walker independent movement/world/event steps: 44504 values, 44504 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+walker world arguments: 208137 values, 208137 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_walker_from_every_recorded_state_including_world_queries_and_scratch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+

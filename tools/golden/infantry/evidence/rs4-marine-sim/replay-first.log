@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 6.24s
+     Running tests/marinesim.rs (native/target/debug/deps/marinesim-0d92282924c4946e)
+
+running 1 test
+354 independently restored full MarineSim steps
+MarineSim raw constructors/restoration: 355864 values, 355864 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+MarineSim isolated coupled steps: 352571 values, 352550 bit-identical (99.994 %), 0 outside rel 1e-9; worst rel err 9.591e-16 at grenadier/26.soldier.swayPitch
+MarineSim ordered host calls: 318206 values, 318199 bit-identical (99.998 %), 0 outside rel 1e-9; worst rel err 6.041e-16 at world/23/collide[0].x
+test full_marinesim_from_each_source_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.86s
+

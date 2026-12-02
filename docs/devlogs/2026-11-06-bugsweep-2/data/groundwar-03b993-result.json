@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 2,
+  "name": "groundwar",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "dbb477b7b78afff62114061ade0b32d975c17d1a9661cb68bd39216b8cca6519",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/groundwar.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-build.mjs\n M docs/ngc1980/findings/bugsweep-2.md\n M tools/scenes/bugsweep-mbt.mjs\n?? docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-results.json\n?? docs/ngc1980/evidence/bugsweep-2/runs/"
+  },
+  "url": "http://127.0.0.1:33837/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "osprey-down",
+      "file": "01-osprey-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 99.1,
+      "litFraction": 0.9912,
+      "colors": 405
+    },
+    {
+      "name": "striders-off-the-ramp",
+      "file": "02-striders-off-the-ramp.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 71.6,
+      "litFraction": 0.9886,
+      "colors": 312
+    },
+    {
+      "name": "sandbar-taken-air",
+      "file": "03-sandbar-taken-air.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86.4,
+      "litFraction": 0.9912,
+      "colors": 400
+    },
+    {
+      "name": "strider-down",
+      "file": "04-strider-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 64.9,
+      "litFraction": 0.9907,
+      "colors": 479
+    },
+    {
+      "name": "seaknight-unloading",
+      "file": "05-seaknight-unloading.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 94,
+      "litFraction": 0.987,
+      "colors": 462
+    },
+    {
+      "name": "marines-close",
+      "file": "06-marines-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77,
+      "litFraction": 0.9848,
+      "colors": 422
+    },
+    {
+      "name": "firefight-air",
+      "file": "07-firefight-air.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 74.3,
+      "litFraction": 0.9845,
+      "colors": 414
+    },
+    {
+      "name": "hovertank-ashore",
+      "file": "08-hovertank-ashore.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 50.4,
+      "litFraction": 0.9851,
+      "colors": 288
+    },
+    {
+      "name": "lcac-ramp-down",
+      "file": "09-lcac-ramp-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 45.7,
+      "litFraction": 0.9851,
+      "colors": 294
+    },
+    {
+      "name": "m1a2-ashore",
+      "file": "10-m1a2-ashore.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 53.5,
+      "litFraction": 0.9851,
+      "colors": 346
+    },
+    {
+      "name": "battle-air",
+      "file": "11-battle-air.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 87.7,
+      "litFraction": 0.9843,
+      "colors": 427
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => { const G = __G, T = G.THREE, r = G.renderer, cam = new T.PerspectiveCamera(50, 1, 0.3, 2500), orig = r.render.bind(r);\n  const t = new T.Vector3(), p = new T.Vector3();\n  r.render = (s, c) => {\n    const m = window.__cam; if (c !== G.zCam || !m || (!m.follow && !m.at)) return orig(s, c);\n    if (m.follow) { const u = m.follow; t.set(u.x ?? u.p.x, (u.y ?? u.p.y) + (m.ty ?? 1.2), u.z ?? u.p.z); p.set(t.x + Math.sin(m.yaw) * m.d, t.y + m.h, t.z + Math.cos(m.yaw) * m.d); }\n    else { p.set(...m.at); t.set(...m.look); }\n    { const gy = Math.max(G.terrainH(p.x, p.z), 0); if (p.y < gy + 1.2) p.y = gy + 1.2; }   // never inside a hill\n    cam.position.copy(p); cam.up.set(0, 1, 0); cam.lookAt(t); cam.aspect = c.aspect; cam.updateProjectionMatrix();\n    G.zCam.position.copy(p);   // the war's ear and the LOD follow this camera\n    return orig(s, cam);\n  };\n  // fast-forward the war (no rendering): n seconds at dt\n  window.__ff = (secs, dt = 1 / 30, until) => { const W = G.war; for (let i = 0; i < secs / dt; i++) { W.update(dt, G.PL, !!window.__peace); G.fx.update(dt); if (until && until()) return true; } return false; };\n  window.__gw = () => { const GS = G.war.ground.sim, I = window.__I; const n = (s, k) => GS.units.filter(u => u.alive && u.side === s && (!k || u.kind === k) && (u.kind !== 'marine' || u.able)).length;\n    return { t: Math.round(G.war.time), owner: I.owner, striders: n(2, 'strider'), hover: n(2, 'hovertank'), mbt: n(2, 'mbt'), marines: n(1), kia: GS.stats.kia, wia: GS.stats.wia, kills: GS.stats.kills[1], proxies: G.war.units.filter(u => u.ground).map(u => u.side + ':' + u.hp + (u.landed ? 'L' : '')).join(' '), proj: GS.proj.length }; };\n  return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const I = __G.ISLANDS.find(i => i.name === 'SANDBAR'); window.__I = I; const W = __G.war;\n    W.E.mat = 0; W.transT = 1e9; __G.G.bench = true;   // the commander stays out of it (this scene places the forces); nothing hurts the parked Huey\n    const x = I.pad.x - 22, z = I.pad.z + 14; __G.H.reset(new __G.THREE.Vector3(x, __G.terrainH(x, z) + 1.9, z), 0.6, true, 1); __G.HI.setCollective(0);\n    __G.war.ground.godPlayer = true; return { owner: I.owner, pad: [I.pad.x, I.pad.z] }; })()",
+      "value": {
+        "owner": 0,
+        "pad": [
+          520,
+          900
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const W = __G.war, u = W.rotary.make('transport', 2, 0, 0, 0, { target: __I }); W.units.push(u); window.__u = u; window.__cam = { follow: u, yaw: 2.2, d: 46, h: 12 }; return { lz: u.lz }; })()",
+      "value": {
+        "lz": {
+          "x": 526.8883017825716,
+          "y": 4,
+          "z": 916.6298315852032,
+          "hdg": 0.39269908169872414,
+          "vx": 0,
+          "vz": 0,
+          "score": 0
+        }
+      }
+    },
+    {
+      "expr": "__ff(240, 1 / 30, () => __u.rot.AI.phase === 'ground' || __u.dead)",
+      "value": true
+    },
+    {
+      "expr": "(window.__cam = { follow: __u, yaw: 2.6, d: 30, h: 7 }, __ff(4), __gw())",
+      "value": {
+        "t": 154,
+        "owner": 0,
+        "striders": 0,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 0,
+        "kia": 0,
+        "wia": 0,
+        "kills": 0,
+        "proxies": "",
+        "proj": 0
+      }
+    },
+    {
+      "expr": "__ff(25, 1 / 30, () => __G.war.ground.sim.units.filter(u => u.kind === 'strider').length >= 8)",
+      "value": true
+    },
+    {
+      "expr": "(() => { const s = __G.war.ground.sim.units.find(u => u.kind === 'strider'); window.__s = s; window.__cam = { follow: s, yaw: 3.4, d: 9, h: 2.2 }; __ff(2); return __gw(); })()",
+      "value": {
+        "t": 164,
+        "owner": 0,
+        "striders": 8,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 0,
+        "kia": 0,
+        "wia": 0,
+        "kills": 0,
+        "proxies": "2:8",
+        "proj": 8
+      }
+    },
+    {
+      "expr": "__ff(120, 1 / 30, () => __I.owner === 2)",
+      "value": true
+    },
+    {
+      "expr": "__gw()",
+      "value": {
+        "t": 186,
+        "owner": 2,
+        "striders": 8,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 0,
+        "kia": 0,
+        "wia": 0,
+        "kills": 0,
+        "proxies": "2:8",
+        "proj": 11
+      }
+    },
+    {
+      "expr": "(window.__cam = { at: [__I.pad.x + 70, __I.pad.h + 60, __I.pad.z + 70], look: [__I.pad.x, __I.pad.h, __I.pad.z] }, __ff(1), true)",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.war, GS = W.ground.sim, T = __G.THREE; let shots = 0;\n    const k0 = GS.stats.kills[1];\n    for (let n = 0; n < 1800 && GS.units.filter(u => u.kind === 'strider' && u.alive).length > 2; n++) {   // (down to two: SANDBAR is 60 m across, the Sea Knight's LZ can't be far from them)\n      const s = GS.units.filter(u => u.kind === 'strider' && u.alive).sort((a, b) => Math.hypot(a.x - __I.pad.x, a.z - __I.pad.z) - Math.hypot(b.x - __I.pad.x, b.z - __I.pad.z))[0]; if (!s) break;\n      const gx = s.x + 40, gy = s.y + 35, gz = s.z + 25, d = Math.hypot(s.x - gx, s.y + 1.3 - gy, s.z - gz);\n      if (n % 3 === 0) { const v = new T.Vector3(s.x - gx, s.y + 1.3 - gy + 2.2 * (d / 75) * (d / 75) / 2, s.z - gz).normalize().multiplyScalar(75); v.x += (Math.random() - 0.5) * 2; v.y += (Math.random() - 0.5) * 2; v.z += (Math.random() - 0.5) * 2; W.fireBullet(new T.Vector3(gx, gy, gz), v); shots++; }\n      if (n % 60 === 30) { const v = new T.Vector3(s.x - gx, s.y + 1 - gy + 1.2 * (d / 105) * (d / 105) / 2, s.z - gz).normalize().multiplyScalar(105); W.fireRocket(new T.Vector3(gx, gy, gz), v); shots++; }\n      __ff(1 / 30);\n    }\n    for (const s of __I.structs) if (s.kind === 'aa' && s.side === 2 && !s.dead) W.damage(s, 99, 1);   // and the rockets take out the TALON the machines brought (the advisor: KNOCK IT OUT FIRST)\n    window.__gunKills = GS.stats.kills[1] - k0; return { shots, kills: window.__gunKills, aa: W.aliveAA(__I), ...__gw() }; })()",
+      "value": {
+        "shots": 488,
+        "kills": 6,
+        "aa": 0,
+        "t": 234,
+        "owner": 2,
+        "striders": 2,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 0,
+        "kia": 0,
+        "wia": 0,
+        "proxies": "2:2",
+        "proj": 0
+      }
+    },
+    {
+      "expr": "(() => { const s = __G.war.ground.sim.units.find(u => u.kind === 'strider' && !u.alive) || __G.war.ground.sim.units.find(u => u.kind === 'strider'); window.__cam = { follow: s, yaw: 2.0, d: 8, h: 3 }; return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { __G.G.mat = 200; __G.war.P.mat = 200; const r = __G.war.sendDrone(__I); const c = __G.war.units.find(u => u.kind === 'ch46'); window.__c = c; if (c) { c.hp = c.hpMax = 400; }   /* (the scene is about the fight on the ground: coilgun hits on the Sea Knight on its way in - below half its hp it loses an engine and turns for home - must not end it; ngc/infdepth-fix) */ window.__cam = { follow: c, yaw: 2.4, d: 40, h: 10 }; return r; })()",
+      "value": "SEA KNIGHT LAUNCHED  -  13 MARINES FOR SANDBAR"
+    },
+    {
+      "expr": "__ff(260, 1 / 30, () => __c.rot.AI.phase === 'ground' || __c.dead)",
+      "value": true
+    },
+    {
+      "expr": "(() => { const st = __G.war.ground.sim.stats; window.__s0 = { 1: st.shots[1], 2: st.shots[2], rich: st.richShots }; window.__richMax = 0; return window.__s0; })()",
+      "value": {
+        "1": 0,
+        "2": 705,
+        "rich": 0
+      }
+    },
+    {
+      "expr": "(window.__cam = { follow: __c, yaw: 1.8, d: 26, h: 6 }, __ff(6), { ...__gw(), heli: __G.Z.alive, death: __G.Z.lastDeath, c: __c.dead || __c.dying, hp: __c.hp, lz: __c.lz })",
+      "value": {
+        "t": 360,
+        "owner": 2,
+        "striders": 2,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 0,
+        "kia": 0,
+        "wia": 0,
+        "kills": 6,
+        "proxies": "2:2 1:1",
+        "proj": 6,
+        "heli": true,
+        "hp": 399.71200000000067,
+        "lz": {
+          "x": 507.9895660773533,
+          "y": 4.0029426574707045,
+          "z": 988.9748846207461,
+          "hdg": 5.105088062083414,
+          "vx": 0,
+          "vz": 0,
+          "score": 5.215982578179393
+        }
+      }
+    },
+    {
+      "expr": "__ff(20, 1 / 30, () => __G.war.ground.sim.units.filter(u => u.kind === 'marine').length >= 13)",
+      "value": true
+    },
+    {
+      "expr": "(() => { __ff(20, 1 / 30, () => { window.__richMax = Math.max(window.__richMax, __G.war.ground.sim.units.filter(u => u.richOn).length); }); const m = __G.war.ground.sim.units.find(u => u.kind === 'marine' && u.alive); window.__m = m; window.__cam = { follow: m, yaw: 0.8, d: 6, h: 1.6, ty: 0.8 }; return __gw(); })()",
+      "value": {
+        "t": 385,
+        "owner": 2,
+        "striders": 2,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 11,
+        "kia": 2,
+        "wia": 0,
+        "kills": 6,
+        "proxies": "2:2 1:11",
+        "proj": 3
+      }
+    },
+    {
+      "expr": "(() => { __ff(30); window.__cam = { at: [__I.pad.x - 60, __I.pad.h + 45, __I.pad.z + 55], look: [__I.pad.x, __I.pad.h + 2, __I.pad.z] }; return __gw(); })()",
+      "value": {
+        "t": 416,
+        "owner": 2,
+        "striders": 2,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 9,
+        "kia": 3,
+        "wia": 1,
+        "kills": 6,
+        "proxies": "2:2 1:9",
+        "proj": 1
+      }
+    },
+    {
+      "expr": "(() => { const st = __G.war.ground.sim.stats; return { since: { 1: st.shots[1] - __s0[1], 2: st.shots[2] - __s0[2], rich: st.richShots - __s0.rich }, richMax: __richMax, shots: st.shots, hits: st.hits, warHits: st.warHits, ...__gw() }; })()",
+      "value": {
+        "since": {
+          "1": 211,
+          "2": 200,
+          "rich": 201
+        },
+        "richMax": 12,
+        "shots": {
+          "1": 211,
+          "2": 905
+        },
+        "hits": {
+          "1": 76,
+          "2": 23
+        },
+        "warHits": {
+          "1": 87,
+          "2": 0
+        },
+        "t": 417,
+        "owner": 2,
+        "striders": 2,
+        "hover": 0,
+        "mbt": 0,
+        "marines": 9,
+        "kia": 3,
+        "wia": 1,
+        "kills": 6,
+        "proxies": "2:2 1:9",
+        "proj": 0
+      }
+    },
+    {
+      "expr": "(() => { const GW = __G.war.ground; window.__hv = GW.launchHover(__I); window.__lc = GW.launchMBT(__I, 'm1a2'); return { hover: !!__hv, lcac: !!__lc }; })()",
+      "value": {
+        "hover": true,
+        "lcac": true
+      }
+    },
+    {
+      "expr": "(window.__cam = { follow: __hv, yaw: 2.2, d: 22, h: 6 }, __ff(150, 1 / 30, () => !__hv.transit), __gw())",
+      "value": {
+        "t": 567,
+        "owner": 2,
+        "striders": 2,
+        "hover": 2,
+        "mbt": 0,
+        "marines": 1,
+        "kia": 9,
+        "wia": 3,
+        "kills": 6,
+        "proxies": "2:2 1:1",
+        "proj": 0
+      }
+    },
+    {
+      "expr": "(window.__cam = { follow: { x: __lc.x, y: 2, z: __lc.z }, yaw: 2.4, d: 45, h: 14 }, __ff(300, 1 / 30, () => __lc.phase === 'ramp'), { phase: __lc.phase })",
+      "value": {
+        "phase": "ramp"
+      }
+    },
+    {
+      "expr": "(() => { window.__cam = { follow: { x: __lc.x, y: 2, z: __lc.z }, yaw: __lc.yaw + 2.6, d: 34, h: 9 }; __ff(10, 1 / 30, () => !!__lc.mbt); return { phase: __lc.phase, mbt: !!__lc.mbt }; })()",
+      "value": {
+        "phase": "ramp",
+        "mbt": true
+      }
+    },
+    {
+      "expr": "(() => { __ff(12); const t = __lc.mbt; window.__cam = { follow: t, yaw: 2.8, d: 16, h: 5 }; return { mbt: !!t, speed: t && t.sim.speed, gear: t && t.sim.drive.gear, pos: t && [t.x, t.y, t.z].map(Math.round), ground: t && __G.terrainH(t.x, t.z), lcac: [__lc.x, __lc.z].map(Math.round), lcGround: __G.terrainH(__lc.x, __lc.z) }; })()",
+      "value": {
+        "mbt": true,
+        "speed": -7.355337909178487e-8,
+        "gear": "N",
+        "pos": [
+          553,
+          12,
+          664
+        ],
+        "ground": 11.625781106656005,
+        "lcac": [
+          573,
+          682
+        ],
+        "lcGround": 10.049260979589844
+      }
+    },
+    {
+      "expr": "(() => { __ff(40); window.__cam = { at: [__I.pad.x - 80, __I.pad.h + 70, __I.pad.z - 60], look: [__I.pad.x, __I.pad.h, __I.pad.z] }; return __gw(); })()",
+      "value": {
+        "t": 873,
+        "owner": 2,
+        "striders": 2,
+        "hover": 2,
+        "mbt": 1,
+        "marines": 0,
+        "kia": 9,
+        "wia": 4,
+        "kills": 6,
+        "proxies": "2:3",
+        "proj": 5
+      }
+    },
+    {
+      "expr": "(() => { const GS = __G.war.ground.sim; return { ...__gw(), shots: GS.stats.shots, hits: GS.stats.hits, feed: document.getElementById('feed').textContent.slice(0, 300) }; })()",
+      "value": {
+        "t": 874,
+        "owner": 2,
+        "striders": 2,
+        "hover": 2,
+        "mbt": 1,
+        "marines": 0,
+        "kia": 9,
+        "wia": 4,
+        "kills": 6,
+        "proxies": "2:3",
+        "proj": 2,
+        "shots": {
+          "1": 211,
+          "2": 2051
+        },
+        "hits": {
+          "1": 76,
+          "2": 43
+        },
+        "feed": ""
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__u.kind === 'mv22'",
+      "label": "an MV-22 on the KRAKEN for SANDBAR",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.war.ground.sim.units.filter(u => u.kind === 'strider' && u.alive).length === 8",
+      "label": "eight STRIDERs came off the ramp",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.owner === 2",
+      "label": "the STRIDERs took SANDBAR",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "window.__gunKills >= 2",
+      "label": "the door gun and rockets kill STRIDERs",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!!window.__c",
+      "label": "a Sea Knight launched with Marines for SANDBAR",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.war.ground.sim.units.filter(u => u.kind === 'marine').length + __G.war.ground.sim.stats.evac === 13",
+      "label": "thirteen Marines came off the ramp (ngc/infdepth: counting the wounded the Sea Knight took back out)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const st = __G.war.ground.sim.stats; return st.shots[1] - __s0[1] > 20 && st.shots[2] - __s0[2] > 20 && (__richMax === 0 || st.richShots - __s0.rich > 0); })()",
+      "label": "both sides fire (since the landing; the rich Marines' rounds counted)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!!window.__hv && !!window.__lc",
+      "label": "an RW-7 and an LCAC launched",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__hv.transit && __hv.B && __hv.B.I === __I",
+      "label": "the hover tank came ashore and joined the fight",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "!!__lc.mbt && __lc.mbt.alive",
+      "label": "the seized M1A2 drove off the landing craft",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T20:10:33.531Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-build.mjs\n M docs/ngc1980/findings/bugsweep-2.md\n M tools/scenes/bugsweep-mbt.mjs\n?? docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-results.json\n?? docs/ngc1980/evidence/bugsweep-2/runs/"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-build.mjs\n M docs/ngc1980/findings/bugsweep-2.md\n M tools/scenes/bugsweep-mbt.mjs\n?? docs/ngc1980/evidence/bugsweep-2/devlog-draft/notes-results.json\n?? docs/ngc1980/evidence/bugsweep-2/runs/"
+  },
+  "summary": "FAIL: 9/10 expects, 0 page errors, 0 console errors",
+  "durationMs": 273989,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-10_20-10-33-groundwar"
+}

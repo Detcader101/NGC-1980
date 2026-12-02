@@ -1,0 +1,54 @@
+   Compiling ngc-radio-operationsbench v0.1.0 (/tmp/ngc-radio-operationsbench-FiAvDI)
+warning: unused import: `OperationsHost`
+ --> /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:5:18
+  |
+5 |     operations::{OperationsHost, Order, RadioOperations},
+  |                  ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-radio-operationsbench` (lib test) generated 1 warning (run `cargo fix --lib -p ngc-radio-operationsbench --tests` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.16s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/lib.rs (native/target/radio-operationsbench/debug/deps/ngc_radio_operationsbench-b4a2f6e4d28d8c40)
+
+running 5 tests
+
+thread 'assertions::original_construction_replacements_research_and_logistics' (829477) panicked at /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:32:5:
+AA request starts actual paid construction
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+PASS troop lift refuses friendly islands without an enemy landing
+test assertions::original_construction_replacements_research_and_logistics ... FAILED
+PASS four controllers expose live stations, status and requests
+PASS resource requests all require readback and live validation
+PASS troop lift cannot bypass cave objectives
+PASS friendly island under attack accepts reinforcement
+
+thread 'assertions::original_troops_and_heavy_drop' (829480) panicked at /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:32:5:
+recovered Marine credit uses the existing troop-lift price
+
+thread 'assertions::original_purchase_rollback_and_late_presentation_failure' (829478) panicked at /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:32:5:
+no reserve charges vehicle purchase plus sortie once
+test assertions::original_troops_and_heavy_drop ... FAILED
+test assertions::original_purchase_rollback_and_late_presentation_failure ... FAILED
+PASS controller identity survives roster refresh
+PASS listing/quoting orders cannot spend or launch
+
+thread 'assertions::original_quotes_guards_and_live_patrol' (829479) panicked at /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/assertions.rs:32:5:
+composer separates the order, destination and actual sortie cost
+test assertions::original_quotes_guards_and_live_patrol ... FAILED
+28 independently restored operation steps on actual native fleet and research
+radio operations exact recorded restores: 3873 values, 3873 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+radio operations independent step and live watchers: 6040 values, 6040 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test operations::source_operations_and_real_fleet_research_single_steps ... ok
+
+failures:
+
+failures:
+    assertions::original_construction_replacements_research_and_logistics
+    assertions::original_purchase_rollback_and_late_presentation_failure
+    assertions::original_quotes_guards_and_live_patrol
+    assertions::original_troops_and_heavy_drop
+
+test result: FAILED. 1 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `--lib`

@@ -1,0 +1,23 @@
+{
+ "image": "../../../docs/ngc1980/reference/lvtp7/brl-tr02083-fig8-front.jpg",
+ "out": "trace-front.json",
+ "source": "US Army Ballistic Research Laboratory, ARBRL-TR-02083 (Murray A. Schmoke, Carl Crisco), \"A Combinatorial Geometry Computer Description of the US Marine Corps Landing Vehicle, Tracked, Personnel, LVTP-7\", June 1978, DTIC ADA057756, approved for public release (public domain): fig. 8 front view (page 20)",
+ "threshold": 185,
+ "minArea": 6,
+ "half": 1,
+ "front": {
+  "rows": [
+   20,
+   900
+  ],
+  "cols": [
+   20,
+   1000
+  ],
+  "s": 262,
+  "centrePx": 512.25,
+  "groundPx": 879,
+  "yGround": 0,
+  "note": "s 262.0 px/m: the mean of the hull width against the top view (872 px = 3.318 m -> 262.8) and the height over the gun mount against the side view (828 px = 3.170 m -> 261.2); centre midway between the hull sides at row 400; image left = the vehicle right (+x)"
+ }
+}

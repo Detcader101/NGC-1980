@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "implementation_commit": "0d3b05a66e372f425906a524c53c234e2529acca",
+  "parent_qualified": "f8fc637c9dd9401848c96f35cb5cf9fab1896946",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "scope": "All FIG weapon/item models and moving parts; weapon switching/projection; articulated, fitted and raw SDF FP hands/socket/IK; fresh dt0 fitted arm/weapon subsystem; all six original TP grip assertion groups",
+  "workspace": {
+    "passed": 543,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 62,
+    "cases": 5539,
+    "steps": 15398,
+    "bytes": 130102186,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 62,
+    "previous_59": "unchanged",
+    "audit": "pass"
+  },
+  "owner_core": {
+    "original": "af75ab36e9bc7c3b1248e7be7c7245a9224e8c88",
+    "adoption": "1974480a",
+    "methods": 6,
+    "values": 1520,
+    "exact": 1520,
+    "authored_core_edits": false
+  },
+  "modules": {
+    "weapon_models": {
+      "cases": 116,
+      "geometries": 195,
+      "buffers": 941,
+      "hash_equal": 941,
+      "attribute_values": 4411264,
+      "attribute_exact": 4411264,
+      "state_values": 73416,
+      "state_exact": 73408,
+      "outside": 0,
+      "worst": 1.202e-16
+    },
+    "tp_grips": {
+      "restore_values": 5599,
+      "restore_exact": 5599,
+      "next_values": 87010,
+      "next_exact": 81600,
+      "outside": 0,
+      "worst": 5.729e-11
+    },
+    "articulated_hand": {
+      "cases": 2,
+      "buffers": 10,
+      "hash_equal": 10,
+      "attribute_values": 306000,
+      "attribute_exact": 306000,
+      "model_values": 970,
+      "model_exact": 970
+    },
+    "socket_articulated_pose": {
+      "cases": 44,
+      "values": 290016,
+      "exact": 290016
+    },
+    "fitted_morph": {
+      "cases": 10,
+      "values": 90,
+      "exact": 90
+    },
+    "sdf_fp_hand": {
+      "cases": 12,
+      "typed_values": 1425042,
+      "typed_exact": 1425042,
+      "topology_wrist_values": 570264,
+      "topology_wrist_exact": 570264
+    },
+    "fp_arm": {
+      "cases": 8,
+      "restore_values": 480,
+      "restore_exact": 480,
+      "next_values": 488,
+      "next_exact": 488
+    },
+    "initial_view": {
+      "cases": 5,
+      "values": 660,
+      "exact": 659,
+      "outside": 0,
+      "worst": 1.114e-16
+    },
+    "fp_model": {
+      "cases": 5,
+      "geometries": 35,
+      "buffers": 230,
+      "hash_equal": 230,
+      "attribute_values": 3662175,
+      "attribute_exact": 3662175,
+      "morph_values": 2139149,
+      "morph_exact": 2139149,
+      "state_values": 2260,
+      "state_exact": 2244,
+      "outside": 0,
+      "worst": 2.181e-16
+    }
+  },
+  "original_assertions": {
+    "thirdpersongripbench_groups": 6,
+    "source_groups": 6,
+    "actual_triangle_adjacency_checks": 9,
+    "posture_action_mode_cases": 240,
+    "thresholds": "unchanged"
+  },
+  "open": [
+    "Full stepped viewmodel/presentation/events/caches/brass/flash; body/throw overlays",
+    "Associated remaining original benches/peripheral rules",
+    "Canvas tapes last; phase2 parked"
+  ],
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "e125791b2acfc0f04baa1987d3010ad8aed284116939a161c4b53e13f45577e8",
+    "game/js/units/infantry/handkit.js": "d21dd4ae561c8744632e5aaa03e97dfb0291c3887bcd6a482275e16f767c4eb6",
+    "game/js/units/infantry/handposes.js": "8525172323b2ff636c72d8c5bc00cbd3ebd17b3378e96a1fd329185a41f61550",
+    "game/js/units/infantry/handrig.js": "17a51e6c2c9c72f1be15de2a40715725ed4f0371fbc350972c5fce741273b39c",
+    "game/js/units/infantry/meshkit.js": "8f825c69ad6def40128a52580d1201c12ee72e47aded81a2d0df6fe04b3997cf",
+    "game/js/units/infantry/viewmodel.js": "8075f093a6da2a96f53ddfdb7d8ee30a94f404c972a4719cc30b0165bf1b4461",
+    "game/js/units/infantry/weaponmodels.js": "00a49b1cccfa5089f733b7c8f35a78c7be80f15f513e0ea1ed9db09a0b6c6cbf",
+    "native/crates/ngc-core/src/three/geom.rs": "73275a7590ce17f52b1ae0d6170570cf71b497c157f36b2dcd16f9906d5157e3",
+    "native/crates/ngc-core/src/three/mod.rs": "9dc2d85139cdbb4841fbf20a817ce3c1b01511a54c788874887bb372cdb06fcd",
+    "native/crates/ngc-core/tests/geom.rs": "f4a563437323fc470d3359833556e02ded4c489197cca1691a0e0f15041b9ed1",
+    "native/crates/ngc-infantry/src/handkit.rs": "73a3ed0fde4e541afe44a1e7d620a828176b3636c939b298dc90851f9a928c40",
+    "native/crates/ngc-infantry/src/handposes.rs": "5b7ee5bd62977d997862fb23d6f70ca0298f5970b368ebd32946c95db40f0b9f",
+    "native/crates/ngc-infantry/src/handrig.rs": "f03a74343f38c6504106da56cf358cfa7d7a7fbdd24bf5827e2e62511322e0b4",
+    "native/crates/ngc-infantry/src/lib.rs": "b22e5f6cb4c40e6f5b4fab81cac7699048509943dff688bc175538e93df0a5d6",
+    "native/crates/ngc-infantry/src/meshkit.rs": "5884dcf8d4a861fc13228c29df8b66d841fa4049d9c0addefe89b37b235e3835",
+    "native/crates/ngc-infantry/src/soldiermodel.rs": "5c177f0f5a5191fb67f233336ef2f46224920953abecdbbc1434b9714b77eac3",
+    "native/crates/ngc-infantry/src/viewmodel.rs": "2d4060bfbc81c424b71d3224178b7bba53e10da123f1cb65f5b9376f14360a7d",
+    "native/crates/ngc-infantry/src/viewmodel/fitted.rs": "266d27dd2dae564b71ab6c632798d66ba4c76583d955d5184283bfca2c021df3",
+    "native/crates/ngc-infantry/src/viewmodel/initial.rs": "6828a5e36acfb9eae589e33ce848457d372bb6bd680df8922cfaedcc708bf604",
+    "native/crates/ngc-infantry/src/weaponmodels.rs": "f3c90cdd89dafad9780cbae111eb9bc8f9df47ff0681ec8e6f0688308f0598ef",
+    "native/crates/ngc-infantry/src/weaponmodels/common.rs": "f838ff844ef07b553d8630d9d2ec7edfdc8ce77e918291e3aa8d16f845ce4ee5",
+    "native/crates/ngc-infantry/src/weaponmodels/items.rs": "74c3b8cc21c6d29a7f25b04e56644e4c86db962e27475a7b41b3751d7c1f3537",
+    "native/crates/ngc-infantry/src/weaponmodels/m16.rs": "55e344601c536b5d4bce1940f4e2400f69872e45494e764ab7be8265c09e62c9",
+    "native/crates/ngc-infantry/src/weaponmodels/m1911.rs": "27eeb82d92a65d67a34d213c5de6d4d688e2adac02dbe1f7c526133acace037e",
+    "native/crates/ngc-infantry/src/weaponmodels/m203.rs": "f94b5af3a9ac01b9f46203d08ddfdcc3e716f3d8970c1a06a36f376fed785027",
+    "native/crates/ngc-infantry/src/weaponmodels/m60.rs": "77a001b0a0ea693106034129c03100cd15fd32a1e0a9f23f6ec240ce68e3e153",
+    "native/crates/ngc-infantry/src/weaponmodels/m72.rs": "e0e8b65b4867ab170295ab933306cb779f24a49f878e8f30ef484d9d5daa9049",
+    "native/crates/ngc-infantry/tests/fp_model.rs": "93f98eaec1a6c9bf78ce3ee04b8353a05822ae92ae2e2858b1e1e75f5f779d8a",
+    "native/crates/ngc-infantry/tests/grips.rs": "4de8e12e3d15135ecbe3dd4014ce5cd272aa9beb95c07c3239538120f7065f55",
+    "native/crates/ngc-infantry/tests/hand_model.rs": "2b7158b96ac1ae1e74b8952707b0fe7aec7cf72dac7a3e74848f618222992c11",
+    "native/crates/ngc-infantry/tests/handfits.rs": "bf599c207f469a4bcb2f5326f3c4904dc075cf0797ecf5f87020c6e0580e5e81",
+    "native/crates/ngc-infantry/tests/pose_support/mod.rs": "e16d393d76691c6b5a43d2948c4cab16f5946a3754d893fa61ec28f3332fc5ec",
+    "native/crates/ngc-infantry/tests/third_person_grip.rs": "c42df13f2477c782981e033fb4b46856c6090111882388475bb47970d526bf9e",
+    "native/crates/ngc-infantry/tests/weapon_models.rs": "7f5fba87b1a1f3f4ebb556239fb5f0c5a6dc3aded8a228a9ca0b3fd0874b9d86",
+    "native/crates/ngc-infantry/tests/weapon_support/mod.rs": "3028a22078e1d4cab0393b7c8972fcc25f7b88a0e7967bd1c6d70c2732d16043",
+    "native/golden/core/geom.json": "3b5f2b16f04299e23298c16ea2f195f84e7f0e8b232cb64590349d09d2df98cf",
+    "native/golden/infantry/fp-model.reference.json.gz": "d6018a36d1eb0a5b8a583942a244adf8af3eb908ca47d338e39556deff9ef024",
+    "native/golden/infantry/hand-model.reference.json.gz": "7766a6dee7b73942ccb1ad05dd95031f0a17d1cf64b37d01df03d60886761d6c",
+    "native/golden/infantry/weapon-models.reference.json.gz": "86e753b16c36223b5b7ab4be7841f10c55e1266f7b93fdc79e4c7da6f0bfcee4",
+    "tools/golden/core/geom.mjs": "4145c33be776593aee3378e00aeadbdb31f6d1823b5b4d42b1b31986a05d27f9",
+    "tools/golden/infantry/_support/run.mjs": "7545b719324a30d8d6b6ae1538dd49fb74ffa0ee6f37983f4ba3ea2700899718",
+    "tools/golden/infantry/fp-model.mjs": "964dcd0092eb3a9ddff59857fcbfd38f97b931adf6435d0563664f02c72099c1",
+    "tools/golden/infantry/golden-manifest.json": "4c1381452b5873af34742a32870300a20c66a7c3681f1a596b0c18fdec581d75",
+    "tools/golden/infantry/hand-model.mjs": "8c71f88af8ea28bf9ce011ce0e11daf288531675ae266c06f0cd0ab543c739d1",
+    "tools/golden/infantry/weapon-models.mjs": "4f190e1e1369846585eadedbb428fcb5096d3131600677344baa33c0b17355fc",
+    "tools/thirdpersongripbench.mjs": "cd3f53fd27615f62131eee1d1c5e2e67d1ce81a2180cf66d11ecd79353cfcf8f"
+  },
+  "evidence": {
+    "workspace": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/workspace.log.gz",
+      "bytes": 383803,
+      "sha256": "323ca87e91c0488224aeba39e1a928701d67944e3487f225bf94979068f5e9b1",
+      "raw_bytes": 13785474,
+      "raw_sha256": "406a7f2ab16db28298a545e32b574829874a471b6736523ce77e220d4a03508b"
+    },
+    "clippy": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/clippy.log",
+      "bytes": 70,
+      "sha256": "dd756d73eac8ebae32dd594b314d24b4fbe7ac4630b91ce602a9c1aad6fe445b"
+    },
+    "fmt": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "windows": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/windows.log",
+      "bytes": 645,
+      "sha256": "c1fce9e6512b18d9103d762d68a6ad6dcb147f669478c4e92493b02ae30dc292"
+    },
+    "goldens": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/goldens.log",
+      "bytes": 18830,
+      "sha256": "ef4fc0349a46e1c2980e41b90b09c64cd6d6846fe7a12debc7ba9129adda6e23"
+    },
+    "saved": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/saved.log",
+      "bytes": 9395,
+      "sha256": "77a352ef498a388e0617c354ad2c92c4cff623fdb3a808a15b706165ad016af0"
+    },
+    "audit": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/audit.log",
+      "bytes": 136,
+      "sha256": "8d20c89b43f808c883ab3d4b57e8001e8d6fe772148cdaa114db9c9a72c1fb9f"
+    },
+    "previous": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/previous.log",
+      "bytes": 42,
+      "sha256": "c1a889bfc608e543a628b300e9785eb6e76bfb606c4f705e16e60f20c4fceb20"
+    },
+    "source_tp": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/source_tp.log",
+      "bytes": 5385,
+      "sha256": "ce8a626c8c07961046251effc439e20741e1e14e1d736fc475066334b09d046a"
+    },
+    "core_geom": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/core_geom.log",
+      "bytes": 486,
+      "sha256": "5aac92dbea3595c3fce63e2bcd6cd345c1800c495ea4610fbc5611a9749d4c0c"
+    },
+    "tp_all_original": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/tp_all_original.log",
+      "bytes": 2246,
+      "sha256": "f1100743e150620aab58430b67221e203f8756aa8fd8ee982989085f053f1acb"
+    },
+    "weapons_first": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/weapons_first.log",
+      "bytes": 1453,
+      "sha256": "e4dc58888465354e00f5fda136305dcbf0d0f93a0ea30d1789e5b92442de96be"
+    },
+    "m203_corrected": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/m203_corrected.log",
+      "bytes": 1286,
+      "sha256": "219f5c17c6a4a5e19c67797f2222c0fcf34dda81b7ff8ebb894fe35f04f870c5"
+    },
+    "law_first": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/law_first.log",
+      "bytes": 4023,
+      "sha256": "02cffab75671220f2cb476c950b461e08f0f45ad7a9f89b98c3a7508c0ebce21"
+    },
+    "law_corrected": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/law_corrected.log",
+      "bytes": 736,
+      "sha256": "4f7c6603d67a2f6dcf3cf1ca20b14c4874729116c8b485ba9db092a39e6a6e55"
+    },
+    "pistol": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/pistol.log",
+      "bytes": 736,
+      "sha256": "fa2706350170f4293052b99e73cd599b4a487a9bbb204a0d3e56596d9d5f9329"
+    },
+    "m60": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/m60.log",
+      "bytes": 877,
+      "sha256": "2d9635066a8357f3979b7b79f8454e90605ec589f65dcf02f4eea160cd333faf"
+    },
+    "items_reticle": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/items_reticle.log",
+      "bytes": 877,
+      "sha256": "109feac1da1e2b58657141e24710ad4df50e2a9051e59f9d91ea4d69d92ba57b"
+    },
+    "grips": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/grips.log",
+      "bytes": 3227,
+      "sha256": "8923e76952ccd1008f8ae449c18fdbbfcb96ba783ff3094c05a3f1bc95eb9dc8"
+    },
+    "hand_leaves": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/hand_leaves.log",
+      "bytes": 1146,
+      "sha256": "c6e2eef7cf79cb0d2522cc153b2602ea6b55b0c3379490c41348b968aff5fc5c"
+    },
+    "hand_model": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/hand_model.log",
+      "bytes": 732,
+      "sha256": "5a58cb403e0bc1032987987ceffd13eb42b5861915c02f442e71c47a532386b8"
+    },
+    "fp_sdf_first_compile": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_sdf_first_compile.log",
+      "bytes": 672,
+      "sha256": "e316a13ba52b0d338424edb2568692a05ebd3f0e6405ca9f1d48f79441b355ff"
+    },
+    "fp_sdf_first_shape": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_sdf_first_shape.log",
+      "bytes": 5190,
+      "sha256": "d82bd4d4e023857c152a4622543d95eacd51769df5031e67f673b8c01ab458a7"
+    },
+    "fp_sdf_corrected": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_sdf_corrected.log",
+      "bytes": 695,
+      "sha256": "b5b12dc44cade641f2885d5e90049f235719d9b2219a38ea3d13b543d71d4488"
+    },
+    "fp_arms": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_arms.log",
+      "bytes": 1010,
+      "sha256": "6c83282c7a52d78c5f2c2d2c29451377a06270f690e99ffb668264ef3858e1fd"
+    },
+    "fp_initial_compile": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_initial_compile.log",
+      "bytes": 532,
+      "sha256": "2ba2293444510d77611582ec874176bd9011e87c31ef51e2cbd875c7e733d9e3"
+    },
+    "fp_initial": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_initial.log",
+      "bytes": 1251,
+      "sha256": "dc7c4fb3365ed6040774eaba5e9d450b11ea807cc1dc5be0eb1dfdd047fffcea"
+    },
+    "fp_model": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_model.log",
+      "bytes": 928,
+      "sha256": "aa972060e1c1f0201d19158f00abc4f279653bb1e9b2b755a8036b1ddc7c2018"
+    },
+    "fp_model_exporter_first": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/fp_model_exporter_first.log",
+      "bytes": 152,
+      "sha256": "a9300b4816e01915e4bb5608ac22df108683a69ffc51282814f105e7d915416a"
+    },
+    "clippy_first_hand": {
+      "file": "tools/golden/infantry/evidence/rs4-weapon-hand/clippy_first_hand.log",
+      "bytes": 1782,
+      "sha256": "85b8848f4a436a8e38528eec6f8e107274309962f09be2f1bf2928bba13e847f"
+    }
+  }
+}

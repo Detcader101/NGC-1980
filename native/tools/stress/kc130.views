@@ -1,0 +1,39 @@
+# KC-130R Hercules (c130model.rs, as flightline.rs builds her): model frame: wheels' bottom y -2.75, nose z -12.78,
+# tail z +16.99, span 40.98, fin top y 9.17. On the pad her wings reach past its edge.
+unit kc130
+length 29.8
+centre 0 3.4 2.1
+state parked -
+state ramp ramp=1,door=1
+state gearup gear=0,lift=5
+state flaps flap=1
+state surf ail=0.35,ele=0.35,rud=0.35
+state props n=1,t=0.21
+state burnt burnt=1
+
+turn front parked eye 0 1.5L -- front, eye height, 45 m
+turn front34 parked eye 45 1.5L -- three-quarter front
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+close nose parked g -4 3 -18 0 2.8 -12 -- the nose, radome and flight deck windows
+close engines parked g 12 3 -8 9 4.5 -2 -- the right engines and propellers
+close refuel parked g 18 4 6 13 5 4 -- the right refuelling pod and wingtip
+close gear parked g 5.2 1.0 -1 2.2 1.2 1.2 -- the right main gear sponson
+close tail parked g 6 4 26 0 6 17 -- the tail and the ramp from behind
+
+move ramp ramp g 2.5 3.0 28 0 2.5 14 -- the ramp down, the paratroop doors open
+move gearup gearup orbit 70 -8 1.0L 0 8.0 2.1 -- gear up, stood 5 m up (lift), from below
+move flaps flaps g 10 6 18 6 4 4 -- the flaps down, from behind right
+move surf surf g 10 7 28 0 6 15 -- ailerons, elevators, rudder deflected
+move props props eye 30 0.9L -- the propellers turning (a still)
+move burnt burnt eye 45 1.5L -- burnt
+
+lod at100 parked orbit 45 7 100 -- 100 m, 7 deg above (from the ground the land hides it)
+lod at300 parked orbit 45 9 300 -- 300 m, 9 deg above (from the ground the land hides it)
+lod at900 parked orbit 45 9 900 -- 900 m, 9 deg above (from the ground the land hides it)
+
+seat cargo ramp g 0 2.2 13 0 1.8 -5 75 0.05 -- the cargo hold from the ramp's hinge, forward

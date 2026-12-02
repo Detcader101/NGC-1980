@@ -1,0 +1,31 @@
+PASS initial grounded aircraft do not invent engine or flight events
+PASS SR-71 start cart and both running are observed separately
+PASS unchanged simulation state remains silent
+PASS SR-71 airborne sortie transition reaches the radio
+PASS camera power does not claim a completed photographic pass
+PASS no captured frames cannot produce film results
+PASS an ongoing pass cannot be announced complete
+PASS completed pass reports its actual count once
+PASS another completed pass with the same target count gets a fresh event
+PASS empty film is distinct from photographed targets
+PASS camera shutdown and actual return/final phases use the selected runway
+PASS touchdown and deployed drag chute come from separate observed states
+PASS a still active aircraft cannot be reported parked
+PASS hand-in completion survives same-frame parking and is deduplicated
+PASS same aircraft can fly and call another sortie
+PASS disappearance alone never claims successful recovery
+PASS duplicate SR-71 loss feeds produce one urgent call
+PASS one running C-130 engine does not claim all four
+PASS C-130 readiness and take-off are observed; altitude hold is not a return
+PASS C-130 return and final use the selected runway
+PASS C-130 recovery and hangar completion each speak once
+PASS engineers and RSO retain distinct unit-scoped intercom identities
+PASS replacement aircraft gets an observation baseline without false transitions
+PASS replacement using the same unit id has fresh dedup identity
+PASS new-game reset does not fabricate a take-off for an already airborne snapshot
+PASS real transitions resume after reset with fresh dedup keys
+PASS player Tomcat and controller use the game-assigned Victory 201 callsign
+PASS AI aircraft keeps its own modex identity
+PASS every unit event resolves an authored phrase with all variables supplied
+PASS new lines use the normal serialized voice pipeline with event-owned deduplication
+30/30 passed

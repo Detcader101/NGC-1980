@@ -1,0 +1,24 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.60s
+     Running tests/carrier_station.rs (native/target/debug/deps/carrier_station-3a8ec3c88a42f1ca)
+
+running 2 tests
+test original_carrier_readback_slowing_arrival_and_superseded_goal ... ok
+17 independent carrier station steps
+carrier exact recorded restores: 855 values, 855 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+carrier source orders and independent live watchers: 1143 values, 1143 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_carrier_factory_goal_identity_and_independent_watch_steps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/commandnet.rs (native/target/debug/deps/commandnet-993cd8315109958d)
+
+running 2 tests
+test original_readback_confirmation_revalidation_and_cancellation_assertions ... ok
+33 independently restored source transactions
+command net recorded state restores: 3775 values, 3775 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+command net independent single-step state and host effects: 4536 values, 4536 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_command_net_independent_transactions ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

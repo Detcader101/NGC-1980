@@ -1,0 +1,41 @@
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.06s
+     Running tests/skeleton.rs (native/target/debug/deps/skeleton-ca662589078233bb)
+
+running 1 test
+
+thread 'source_independent_skeleton_pose_terrain_and_low_contacts' (958599) panicked at /home/jayjay/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.154/src/value/index.rs:78:18:
+cannot access index 0 of JSON null
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:679:5
+   1: core::panicking::panic_fmt
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/panicking.rs:80:14
+   2: <usize as serde_json::value::index::Index>::index_or_insert
+             at /home/jayjay/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.154/src/value/index.rs:78:18
+   3: <serde_json::value::Value as core::ops::index::IndexMut<usize>>::index_mut
+             at /home/jayjay/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.154/src/value/index.rs:256:15
+   4: <ngc_infantry::soldiermodel::feet::Feet>::ground
+             at ./src/soldiermodel/feet.rs:23:118
+   5: ngc_infantry::soldiermodel::pose::pose_skeleton
+             at ./src/soldiermodel/pose.rs:23:241
+   6: skeleton::pose_support::step
+             at ./tests/pose_support/mod.rs:9:815
+   7: skeleton::source_independent_skeleton_pose_terrain_and_low_contacts
+             at ./tests/skeleton.rs:5:606
+   8: skeleton::source_independent_skeleton_pose_terrain_and_low_contacts::{closure#0}
+             at ./tests/skeleton.rs:5:63
+   9: <skeleton::source_independent_skeleton_pose_terrain_and_low_contacts::{closure#0} as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/ops/function.rs:250:5
+  10: <fn() -> core::result::Result<(), alloc::string::String> as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+test source_independent_skeleton_pose_terrain_and_low_contacts ... FAILED
+
+failures:
+
+failures:
+    source_independent_skeleton_pose_terrain_and_low_contacts
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+error: test failed, to rerun pass `-p ngc-infantry --test skeleton`

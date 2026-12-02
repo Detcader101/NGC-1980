@@ -1,0 +1,19 @@
+# What is wrong in each picture of the F/A-18A's sheet (edge1, 2026-11-23)
+close/maingear: the main tyre is an octagon with a flat white hub (as the F-14's); the trailing-arm strut is a plain box
+close/nosegear: the nose tyres are octagons
+close/lex: the skin behind the canopy is crumpled where the LEX meets the spine
+close/exhaust: white rectangular slabs stand out of each nozzle's rim
+close/canopy: the cockpit from outside is an empty dark tub with a boxy seat
+close/stores: the bombs read well (olive, yellow band); the pylons are flat plates
+close/markings: the FSD test scheme (white and blue, MARINES, BuNo 160778): not a 1980 squadron's (the type entered service in 1983)
+move/canopy: the open canopy's frame is a black wire outline, the glass almost invisible
+move/launch2: the afterburner plume is an opaque orange cone with faceted pink discs
+move/surfup: the tail number differs from copy to copy (5, 6, 11, 1, 8, 9): every build of the model draws the next number
+move/steer: the view missed the nose wheel (framing)
+move/burnt: the char barely darkens the paint
+seat/pilot: the cockpit reads (HUD, glareshield, the three displays); the displays and the dials are black: blank until the cockpit is updated with a flight state (the showcase does not)
+seat/panel: the gloves are low-poly green blocks on the stick and throttle; the consoles are flat dark plates
+seat/back: the seat's headrest is a plain green slab: no harness, no ejection handle, no head box detail
+lod/l1: level 1 (what is drawn at 190 m) is level 0 less small details: no pop
+lod/l2: level 2 drops the gear and the canopy frame: at 700 m she sits on the pad's surface
+lod/at300: from 300 m at 9 deg the jet reads as a pale shape with the blue fins: fine

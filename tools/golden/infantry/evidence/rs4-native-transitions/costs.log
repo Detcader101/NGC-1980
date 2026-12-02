@@ -1,0 +1,5 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.38s
+     Running `target/release/examples/native_transition_costs`
+action/Source/captured-tactical-rotation-transition: samples=4096 min_us=4.020000 mean_us=4.264339 worst_us=41.421000
+action/NativeHandTransitions/captured-tactical-rotation-transition: samples=4096 min_us=4.100000 mean_us=4.394544 worst_us=39.501000

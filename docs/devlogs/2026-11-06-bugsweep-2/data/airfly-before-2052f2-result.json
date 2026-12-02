@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "name": "airfly",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "9c0a20a4e83aa43c39ac558977da1b7920a586461a8569f0057967412c07f0f6",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/snap.mjs",
+    "scenes/airfly.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:36831/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "cat_runup",
+      "file": "01-cat_runup.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.8,
+      "litFraction": 0.9885,
+      "colors": 331
+    },
+    {
+      "name": "off_the_bow",
+      "file": "02-off_the_bow.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 125.5,
+      "litFraction": 0.9995,
+      "colors": 261
+    },
+    {
+      "name": "cap",
+      "file": "03-cap.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 158.6,
+      "litFraction": 0.9787,
+      "colors": 133
+    },
+    {
+      "name": "final",
+      "file": "04-final.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.2,
+      "litFraction": 1,
+      "colors": 44
+    },
+    {
+      "name": "trap",
+      "file": "05-trap.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.6,
+      "litFraction": 1,
+      "colors": 44
+    },
+    {
+      "name": "fight",
+      "file": "06-fight.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 122.2,
+      "litFraction": 0.9934,
+      "colors": 251
+    },
+    {
+      "name": "fight_shrike",
+      "file": "07-fight_shrike.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 145.1,
+      "litFraction": 0.9539,
+      "colors": 260
+    },
+    {
+      "name": "reaper",
+      "file": "08-reaper.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 145.5,
+      "litFraction": 0.9993,
+      "colors": 144
+    },
+    {
+      "name": "shahed_salvo",
+      "file": "09-shahed_salvo.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 78,
+      "litFraction": 1,
+      "colors": 74
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__F.speedUp = 0, __F.camMode = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "cat"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60 * 4; k++) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "climb"
+    },
+    {
+      "expr": "(() => { for (let k = 0; k < 60 * 30; k++) __F.step(); const u = __F.units[0]; return [u.pilot.state, +u.A.pos.y.toFixed(0)] })()",
+      "value": [
+        "cap",
+        362
+      ]
+    },
+    {
+      "expr": "(__F.units[0].A.fuel = 1850, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { let n = 0; while (n++ < 60 * 300 && ![\"final\"].includes(__F.units[0].pilot.state)) __F.step(); return __F.units[0].pilot.state })()",
+      "value": "final"
+    },
+    {
+      "expr": "(() => { let n = 0; while (n++ < 60 * 120 && !(__F.units[0].pilot.lso && __F.units[0].pilot.lso.R < 500)) __F.step(); return __F.units[0].pilot.lso })()",
+      "value": {
+        "R": 1083.3164285519854,
+        "latErr": -173.9267335533844,
+        "hErr": -12.689250344420444,
+        "aoa": 3.3445276907762103,
+        "eas": 86.83007745133965
+      }
+    },
+    {
+      "expr": "(__F.camMode = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { let n = 0; while (n++ < 60 * 25 && !__F.units[0].pilot.trapped && !__F.units[0].A.dead) __F.step(); return [__F.units[0].pilot.state, __F.units[0].pilot.trapped] })()",
+      "value": [
+        "waveoff",
+        null
+      ]
+    },
+    {
+      "expr": "(__F.speedUp = 0, __F.camMode = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { let n = 0; while (n++ < 60 * 25 && !__F.units.some(u => u.dying)) __F.step(); return __F.units.map(u => [u.name, u.pilot.state, u.pilot.mode, u.hp]) })()",
+      "value": [
+        [
+          "VICTORY 201",
+          "fight",
+          "intercept",
+          4
+        ],
+        [
+          "RW-4 SHRIKE",
+          "fight",
+          "intercept",
+          2
+        ]
+      ]
+    },
+    {
+      "expr": "(__F.follow = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__F.speedUp = 0, __F.camMode = 1, (() => { for (let k = 0; k < 60 * 20; k++) __F.step(); return 1 })())",
+      "value": 1
+    },
+    {
+      "expr": "(__F.speedUp = 0, __F.camMode = 1, (() => { for (let k = 0; k < 60 * 12; k++) __F.step(); return 1 })())",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__F.units[0].pilot.state === \"cap\"",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!!__F.units[0].pilot.trapped",
+      "ok": false,
+      "value": false
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T11:58:34.873Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 1/2 expects, 0 page errors, 0 console errors",
+  "durationMs": 73455,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/runs/2026-11-06_11-58-34-airfly"
+}

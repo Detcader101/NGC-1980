@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "UNQUALIFIED; qualification intentionally interrupted for CLD-20261114-002 hibernate notice",
+  "implementation_commit": "8e388dc3b68765de8b6a66cceb9b78c2bbe3d05f",
+  "last_qualified": "4184b4cb0ad6cef02f7f42ec391b4b379bc46ec1",
+  "stopped_process_group": 1147331,
+  "stopped_exit": 143,
+  "stopped_at": "first generation in --verify; no completed 2/2 or saved-byte check for this batch; workspace/Windows checks not started",
+  "time": "2026-11-14T01:42:08.952Z",
+  "checks": {
+    "scoped_native": "5 passed, no failed",
+    "clippy_all_targets_warnings_denied": "pass",
+    "scoped_fmt": "pass",
+    "schema_audit_pre": "pass",
+    "read_only_saved_fixture_hashes": "67/67 match committed manifest, no restore necessary",
+    "previous_64_hashes": "unchanged in committed manifest",
+    "full_workspace": "not run in interrupted batch",
+    "windows_gnu": "not run in interrupted batch",
+    "two_generation_determinism": "incomplete",
+    "all_saved_byte_checks": "not started"
+  },
+  "domain_manifest": {
+    "files": 67,
+    "cases": 7073,
+    "steps": 15979,
+    "bytes": 131252581
+  },
+  "modules": {
+    "queue": {
+      "cases": 3,
+      "steps": 30,
+      "restore_values": 2323,
+      "restore_exact": 2323,
+      "next_values": 2578,
+      "next_exact": 2578,
+      "outside": 0
+    },
+    "tracks": {
+      "cases": 1507,
+      "actions": 35,
+      "keyframes": 267,
+      "values": 11755,
+      "exact": 11755,
+      "outside": 0
+    },
+    "placement": {
+      "cases": 9,
+      "steps": 265,
+      "pure_fov_cases": 4,
+      "restore_sight_fov_values": 15162,
+      "restore_sight_fov_exact": 15162,
+      "next_values": 12985,
+      "next_exact": 12954,
+      "outside": 0,
+      "worst": 5.107e-15
+    }
+  },
+  "original_predicates": "240-frame full ADS suppression; soft gait and half-second lag; unchanged bounds",
+  "evidence": {
+    "scoped": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/scoped.log",
+      "bytes": 1944,
+      "sha256": "6e1898131502699a051062c7ce75298c656f14baaad7da5d4ab8b07fe3cefb58"
+    },
+    "clippy": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/clippy.log",
+      "bytes": 177,
+      "sha256": "b9887fab8c7f44e61787ff9540bd19764606d42b01d9d8937ca94b1fa38fc54e"
+    },
+    "fmt": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "audit_pre": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/audit_pre.log",
+      "bytes": 136,
+      "sha256": "3405e76b08e6a9b2f8d0ae1d461095dac7558122a1ee733346dcd9962a0d6207"
+    },
+    "partial_generation": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/partial_generation.log",
+      "bytes": 9091,
+      "sha256": "7432f86b4959d62acd18c63b4919f64631de3655492afb1a7cf6b376d9acc0f1"
+    },
+    "placement_first": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/placement_first.log",
+      "bytes": 778,
+      "sha256": "6dca569ca5bbd7aa15c34fb3d04e4e89655ff6f3a141c7d2c37b988775d85e38"
+    },
+    "events_tracks_first": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems-pending/events_tracks_first.log",
+      "bytes": 1199,
+      "sha256": "55e6d63c6ef28006ef88556296037f035e0c10c09c1779f71adbbf8e7ef6f3f3"
+    }
+  }
+}

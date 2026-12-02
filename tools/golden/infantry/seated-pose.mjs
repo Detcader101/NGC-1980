@@ -1,0 +1,3 @@
+import{P,poseAdapter}from'./_support/pose-state.mjs';import{exportGolden,trace}from'./_support/common.mjs';
+const adapter={...poseAdapter,create(init){return P.buildMarine(init.options);},read(sk){return{...poseAdapter.read(sk),blink:sk.person.meshes.map(m=>m.morphTargetInfluences||[])};}};
+await exportGolden('infantry/seated-pose',()=>[...[0,1,2,3,4,13].map(seed=>({seed,detail:'low',variation:false,pack:false,weapon:'M16A1'})),{seed:1,detail:'high',weapon:null,frags:0},{seed:2,detail:'high',weapon:'M16A1',frags:0},{seed:4,detail:'low',weapon:'M16A1',pack:true}].map(options=>trace(`initial/${JSON.stringify(options)}`,{options},[{dt:0,terrain:{kind:'none'},pose:{seat:true}}],adapter)));

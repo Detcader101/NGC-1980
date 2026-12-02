@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "title": "QA sweep: placement and clipping on and around the ALBATROSS",
+  "createdAt": "2026-11-10T23:01:20.744Z",
+  "artifacts": [
+    {
+      "file": "data/island0611-735a8c-result.json",
+      "bytes": 39022,
+      "sha256": "7805b037c394c09991ded507493a021b926988052376675d19468a68485196ab"
+    },
+    {
+      "file": "data/third0611-ba6399-result.json",
+      "bytes": 31152,
+      "sha256": "79295c341b3e52842d499008b803facbd839612bc9d625dcf22ae02a7270385e"
+    },
+    {
+      "file": "data/wells0711-b5c910-result.json",
+      "bytes": 24292,
+      "sha256": "0952d1c5a73cb9c54075934d6dd5858d048711f78d44b03c25bbe81354e972e7"
+    },
+    {
+      "file": "data/lines0711-aba4c0-result.json",
+      "bytes": 34790,
+      "sha256": "c4d9bdec7b45217eb35ca9966c6d7134d87c917fce23ec8a37d8db408c38868a"
+    },
+    {
+      "file": "data/band0-807b38-result.json",
+      "bytes": 18861,
+      "sha256": "c0be6ee8a9312c2824c927968fea443beb2959897ad7f955bad9189e98e9e5ad"
+    },
+    {
+      "file": "data/third-b1e993-result.json",
+      "bytes": 80987,
+      "sha256": "f9be32385c22c3197963137dda7c9be9f31946a5ba42a06f1635da3a22d3ac90"
+    },
+    {
+      "file": "data/tomcat-51b912-result.json",
+      "bytes": 29916,
+      "sha256": "41a827cc5fabbd3428bf69dd63b3d15c8dcca7a6ec4e9a4a34bb59f8ef5e6cbc"
+    },
+    {
+      "file": "data/kraken-686d22-result.json",
+      "bytes": 13529,
+      "sha256": "aff20295b0357b3c3614ce520d4951d07a69041744972f91c3e21391680bcf68"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 14809,
+      "sha256": "aef087e32ac26a3a05b3a1bd3be4175f54abb82ec8c6bd20c249f816a7e6f53d"
+    },
+    {
+      "file": "assets/ad6754a31033-11-in-ready-room-third.png",
+      "bytes": 314038,
+      "sha256": "ad6754a3103372be483dad55b414d619ab89634ca57cecac266fa399344d672f"
+    },
+    {
+      "file": "assets/df79d1c0b126-02-third-ready-room.png",
+      "bytes": 208088,
+      "sha256": "df79d1c0b126556f891b165c202e7708a471e2ce09749de2cd9cb1b54f56152e"
+    },
+    {
+      "file": "assets/6b4b7763f537-09-third-prifly-status-board.png",
+      "bytes": 400521,
+      "sha256": "6b4b7763f5372fd42fe51be154a73a74f386ca724c70ff6e54a2569f7750f6a6"
+    },
+    {
+      "file": "assets/2dba106e2e13-11-third-prifly-status-board.png",
+      "bytes": 398292,
+      "sha256": "2dba106e2e13c393f04d8e5837bb6236b82d6dabbbd2e7555063a77d3f53d3bb"
+    },
+    {
+      "file": "assets/be8f19ea8842-15-third-hangar-lift1.png",
+      "bytes": 216862,
+      "sha256": "be8f19ea8842aad390f7419b14d8c947e9ab13346a9debf8c65f83eab5a0963f"
+    },
+    {
+      "file": "assets/636a9902d854-17-third-hangar-lift1.png",
+      "bytes": 220522,
+      "sha256": "636a9902d854a5bccd76625da36c30b06df0850dfb1e5ff9432e9017b6f2302f"
+    },
+    {
+      "file": "assets/a68580cad440-06-third-flag-plot-fwd.png",
+      "bytes": 168534,
+      "sha256": "a68580cad440bb9144b7cce44553be64c11577b141e92856b6c6d19387f9a338"
+    },
+    {
+      "file": "assets/32661a77cc15-06-third-flag-plot-fwd.png",
+      "bytes": 376463,
+      "sha256": "32661a77cc15ef187f36b3db341a75c9ac3db1d80074c288dc70bd70cae1c917"
+    },
+    {
+      "file": "assets/6d3f5b01e16f-01-third-bridge.png",
+      "bytes": 146202,
+      "sha256": "6d3f5b01e16f39337e206eb5978d450f28ad3b6336929059bd5d0a9ecaa9568b"
+    },
+    {
+      "file": "assets/cd345c87c062-07-third-bridge.png",
+      "bytes": 404724,
+      "sha256": "cd345c87c0625358dea7d773ec34262d3b989caf5e83294989f9c594315a195d"
+    },
+    {
+      "file": "assets/c837313f2853-02-third-bridge-port.png",
+      "bytes": 201930,
+      "sha256": "c837313f2853780e9ef62a9195835ece119036206627e075a5358b8538bfaf40"
+    },
+    {
+      "file": "assets/7d82ca59f9b9-03-third-bridge-port-model-hidden.png",
+      "bytes": 204276,
+      "sha256": "7d82ca59f9b9b123916b3a24205610e3a1a13cfab859becc9a58a23ceb695503"
+    },
+    {
+      "file": "assets/b49bd74ce7f2-10-fp-well-o5-o7-head-looking-down.png",
+      "bytes": 375308,
+      "sha256": "b49bd74ce7f2723dce4b41d9632c0829fdf1bf7b77831abc1bdf81ce9ee98c0e"
+    },
+    {
+      "file": "assets/a859f95c36f8-30-fp-well-o5-o7-head-looking-down.png",
+      "bytes": 369727,
+      "sha256": "a859f95c36f80b2e4e0f84a82d03512105d8e8ca328cfacb2f2850fa4587006b"
+    },
+    {
+      "file": "assets/6a47b51f7f74-18-fp-port-door-shut-from-inside.png",
+      "bytes": 178785,
+      "sha256": "6a47b51f7f74ebea3726dc15a7de5832968ba10e468eecf7d13fbb9b15a6d974"
+    },
+    {
+      "file": "assets/36b5dcb06d2d-38-fp-port-door-shut-from-inside.png",
+      "bytes": 167802,
+      "sha256": "36b5dcb06d2df436de3293e668867fab416883a927ed4dbe0528362076f73ea2"
+    },
+    {
+      "file": "assets/e71ea9a5c338-17-lines-probe-third-bridge-wing-port.png",
+      "bytes": 599699,
+      "sha256": "e71ea9a5c338e73aa5be9602ef3d72720dac4352f4d1c26de2e9c9778e4b00bb"
+    },
+    {
+      "file": "assets/fae16c1124ab-18-lines-probe-third-bridge-wing-port-lines-hidden.png",
+      "bytes": 599769,
+      "sha256": "fae16c1124ab1154903b41d0614d3dd8c2cf6bca355c4084462dea7bf6c01823"
+    },
+    {
+      "file": "assets/fadad0bfe291-08-kraken-deck-close-old-placement-y0.png",
+      "bytes": 612122,
+      "sha256": "fadad0bfe29133e0ffb7b9fc6eac5cb93da15ea5d1ca19ae09668b667cc9076d"
+    },
+    {
+      "file": "assets/f4f9eb8d4c7d-05-kraken-deck-close.png",
+      "bytes": 492695,
+      "sha256": "f4f9eb8d4c7d47ca437f03184ba47eb0058d61fe1d2af20ef41ad0a9b71131bb"
+    },
+    {
+      "file": "assets/e09dda4852d4-10-tomcat-pilot-rio-over-right-shoulder.png",
+      "bytes": 509301,
+      "sha256": "e09dda4852d4d1256460e5af752d1097ccc71f6158a3fdf3c30436eb68e25e6f"
+    },
+    {
+      "file": "assets/7d628377eb72-16-tomcat-rio-pilot-close.png",
+      "bytes": 466169,
+      "sha256": "7d628377eb72d8284c945240e8d83d53d6d5e7fec386fc1eb54958e6e544a7f8"
+    },
+    {
+      "file": "assets/f01e2758e18f-25-tomcat-ext-canopy-crew-close.png",
+      "bytes": 586741,
+      "sha256": "f01e2758e18f25ea42d9f3a57f91adfcaba95582298f4d984984a936b2a15086"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 54628,
+      "sha256": "93a5bdb8081430917bc6637b40d48053604b33d1274d15accce1f14a7de75e90"
+    }
+  ]
+}

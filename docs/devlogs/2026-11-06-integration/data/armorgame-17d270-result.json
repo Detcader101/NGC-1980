@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "name": "armorgame",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "14e8ceb73ecc74d1fb35d38c0f9d0068ff78175e12a5d7a3080a8f5f804826cf",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/snap.mjs",
+    "scenes/armorgame.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:41757/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "m60-driver-periscopes",
+      "file": "01-m60-driver-periscopes.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101,
+      "litFraction": 0.8842,
+      "colors": 304
+    },
+    {
+      "name": "m60-driver-head-out",
+      "file": "02-m60-driver-head-out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 65.2,
+      "litFraction": 0.9783,
+      "colors": 309
+    },
+    {
+      "name": "m60-on-the-road-chase",
+      "file": "03-m60-on-the-road-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 92.6,
+      "litFraction": 0.9915,
+      "colors": 333
+    },
+    {
+      "name": "m60-climbing-the-hard",
+      "file": "04-m60-climbing-the-hard.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 91.9,
+      "litFraction": 0.988,
+      "colors": 413
+    },
+    {
+      "name": "out-at-the-hatch",
+      "file": "05-out-at-the-hatch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 103,
+      "litFraction": 0.9861,
+      "colors": 419
+    },
+    {
+      "name": "gunner-day-sight",
+      "file": "06-gunner-day-sight.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 29.9,
+      "litFraction": 0.538,
+      "colors": 262
+    },
+    {
+      "name": "gunner-day-fire",
+      "file": "07-gunner-day-fire.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 51.7,
+      "litFraction": 0.541,
+      "colors": 305
+    },
+    {
+      "name": "gunner-thermal-sight",
+      "file": "08-gunner-thermal-sight.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 25.1,
+      "litFraction": 0.5375,
+      "colors": 178
+    },
+    {
+      "name": "gunner-thermal-fire",
+      "file": "09-gunner-thermal-fire.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 44,
+      "litFraction": 0.5355,
+      "colors": 209
+    },
+    {
+      "name": "gunner-thermal-black-hot",
+      "file": "10-gunner-thermal-black-hot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 56.8,
+      "litFraction": 0.5443,
+      "colors": 195
+    },
+    {
+      "name": "gunner-station",
+      "file": "11-gunner-station.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76.5,
+      "litFraction": 0.9461,
+      "colors": 152
+    },
+    {
+      "name": "gunner-chase-reticle",
+      "file": "12-gunner-chase-reticle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.2,
+      "litFraction": 0.9889,
+      "colors": 325
+    },
+    {
+      "name": "m60-hit",
+      "file": "13-m60-hit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.6,
+      "litFraction": 0.9889,
+      "colors": 352
+    },
+    {
+      "name": "m113-on-the-moving-deck",
+      "file": "14-m113-on-the-moving-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 92.3,
+      "litFraction": 0.9949,
+      "colors": 396
+    },
+    {
+      "name": "m113-swimming",
+      "file": "15-m113-swimming.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 108.5,
+      "litFraction": 0.9925,
+      "colors": 333
+    },
+    {
+      "name": "m113-commander-afloat",
+      "file": "16-m113-commander-afloat.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 98.6,
+      "litFraction": 0.9924,
+      "colors": 288
+    },
+    {
+      "name": "lcm8-ramp-down",
+      "file": "17-lcm8-ramp-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.2,
+      "litFraction": 0.9948,
+      "colors": 515
+    },
+    {
+      "name": "lcm8-tank-ashore",
+      "file": "18-lcm8-tank-ashore.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 136,
+      "litFraction": 0.9961,
+      "colors": 476
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__A = {\n    T: () => __G.m60C, A: () => __G.m113C,\n    st: d => { const o = d.fm.origin(), f = d.fm; return { craft: __G.G.craft, seat: __G.crafts.seat, x: +o[0].toFixed(1), y: +o[1].toFixed(2), z: +o[2].toFixed(1), kmh: +(f.out.fwd * 3.6).toFixed(1), pitch: +f.out.pitch.toFixed(2), eng: f.eng.running, range: f.range, soil: f.soil.join('/'), afloat: f.water.afloat, depth: +f.water.depth.toFixed(2), drv: d.driver.state, dead: d.dead }; },\n    toDoor: (d, i) => { const s = d.seats[i], w = __G.crafts.toWorld(d, [s.door[0] * 1.25, 0, s.door[2]]); return __G.foot.spawnAt([{ x: w.x, y: d.fm.origin()[1] + 0.3, z: w.z, yaw: w.yaw }]); },\n    aimAt: (d, x, y, z) => { const p = d.V.turretPoint([0.55, 0.85, -0.9]), dx = x - p[0], dy = y - p[1], dz = z - p[2], l = Math.hypot(dx, dy, dz); d.aim.yaw = Math.atan2(-dx, -dz); d.aim.pitch = Math.asin(dy / l); d.aim.set = true; return Math.round(l); },\n    sightErr: d => { const s = d.V.sightDir(); return +(Math.hypot(Math.atan2(-s[0], -s[2]) - d.aim.yaw, Math.asin(s[1]) - d.aim.pitch) * 1000).toFixed(1); },\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const H = __G.HARDS.find(d => d.I === __G.HOME_B.isl), o = __A.T().fm.origin(); return { hardTop: H.at(H.u1 + 6).map(Math.round), m60: [o[0], o[2]].map(Math.round) }; })()",
+      "value": {
+        "hardTop": [
+          -1341,
+          1323
+        ],
+        "m60": [
+          -1333,
+          1315
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const s = __G.GR.motorPool(__G.HOME_B.isl, 4.6); window.__mp = s; __A.T().spawnAt(s); return s.name; })()",
+      "value": "HOME ISLAND MOTOR POOL"
+    },
+    {
+      "expr": "__A.toDoor(__A.T(), 0)",
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent",
+      "value": "Y: GET IN THE M60A3 TTS  (DRIVER)"
+    },
+    {
+      "expr": "(window.__p0 = __A.st(__A.T()), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ from: __p0, now: __A.st(__A.T()) })",
+      "value": {
+        "from": {
+          "craft": "m60",
+          "seat": 0,
+          "x": -1514.8,
+          "y": 9,
+          "z": 1525.4,
+          "kmh": 0,
+          "pitch": 0,
+          "eng": true,
+          "range": "N",
+          "soil": "paved/paved",
+          "afloat": false,
+          "depth": 0,
+          "drv": "idle",
+          "dead": false
+        },
+        "now": {
+          "craft": "m60",
+          "seat": 0,
+          "x": -1504.9,
+          "y": 9.07,
+          "z": 1529,
+          "kmh": 1.1,
+          "pitch": -0.08,
+          "eng": true,
+          "range": "H",
+          "soil": "paved/paved",
+          "afloat": false,
+          "depth": 0,
+          "drv": "idle",
+          "dead": false
+        }
+      }
+    },
+    {
+      "expr": "(() => { __A.T().spawnAt(Object.assign({}, window.__mp, { state: 'hot' })); const G = window.__WORLD.roadGraph(__G.HOME_B.isl.x, __G.HOME_B.isl.z, 200), R = G.roads.find(r => r.kind === 'zone') || G.roads[0]; const pts = []; for (let i = 4; i < R.xs.length; i += 2) pts.push([R.xs[i], R.zs[i]]); window.__road = pts; window.__paved = 0; setInterval(() => { if (__A.T().fm.soil.includes('paved') && __A.T().fm.out.fwd > 1) __paved++; }, 200); __A.T().order(pts, { speed: 5, arrive: 4 }); return pts.length; })()",
+      "value": 15
+    },
+    {
+      "expr": "__A.st(__A.T())",
+      "value": {
+        "craft": "m60",
+        "seat": 0,
+        "x": -1463.2,
+        "y": 8.95,
+        "z": 1542.3,
+        "kmh": 10.3,
+        "pitch": 0,
+        "eng": true,
+        "range": "L",
+        "soil": "paved/grass",
+        "afloat": false,
+        "depth": 0,
+        "drv": "driving",
+        "dead": false
+      }
+    },
+    {
+      "expr": "({ st: __A.st(__A.T()), drv: __A.T().driver.state })",
+      "value": {
+        "st": {
+          "craft": "m60",
+          "seat": 0,
+          "x": -1337.7,
+          "y": 12.65,
+          "z": 1568.6,
+          "kmh": -0.5,
+          "pitch": -0.03,
+          "eng": true,
+          "range": "N",
+          "soil": "paved/grass",
+          "afloat": false,
+          "depth": 0,
+          "drv": "arrived",
+          "dead": false
+        },
+        "drv": "arrived"
+      }
+    },
+    {
+      "expr": "(() => { const H = __G.HARDS.find(d => d.I === __G.HOME_B.isl), a = H.at(2), b = H.at(H.u1 + 18); __A.T().spawnAt({ x: a[0], z: a[1], yaw: H.yaw }); __A.T().order([b], { speed: 4, arrive: 4 }); return { from: a.map(Math.round), to: b.map(Math.round), rise: +(__G.terrainH(b[0], b[1]) - __G.terrainH(a[0], a[1])).toFixed(1) }; })()",
+      "value": {
+        "from": [
+          -1297,
+          1274
+        ],
+        "to": [
+          -1349,
+          1332
+        ],
+        "rise": 12
+      }
+    },
+    {
+      "expr": "(window.__y0 = __A.T().fm.origin()[1], window.__pmax = 0, window.__pt = setInterval(() => { __pmax = Math.max(__pmax, __A.T().fm.out.pitch); }, 100), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__A.st(__A.T())",
+      "value": {
+        "craft": "m60",
+        "seat": 0,
+        "x": -1297.5,
+        "y": 1.68,
+        "z": 1275.1,
+        "kmh": 7.8,
+        "pitch": 0.23,
+        "eng": true,
+        "range": "L",
+        "soil": "paved/paved",
+        "afloat": false,
+        "depth": 0,
+        "drv": "driving",
+        "dead": false
+      }
+    },
+    {
+      "expr": "({ st: __A.st(__A.T()), climbed: +(__A.T().fm.origin()[1] - __y0).toFixed(1), maxPitchDeg: +(__pmax * 57.3).toFixed(1), drv: __A.T().driver.state })",
+      "value": {
+        "st": {
+          "craft": "m60",
+          "seat": 0,
+          "x": -1346.7,
+          "y": 13.48,
+          "z": 1329.8,
+          "kmh": -0.4,
+          "pitch": -0.06,
+          "eng": true,
+          "range": "N",
+          "soil": "dirt/dirt",
+          "afloat": false,
+          "depth": 0,
+          "drv": "arrived",
+          "dead": false
+        },
+        "climbed": 12.1,
+        "maxPitchDeg": 14.1,
+        "drv": "arrived"
+      }
+    },
+    {
+      "expr": "(__G.foot.view = 'third', __G.foot.W.yaw += 2.5, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const T = __G.terrainH; for (const I of __G.ISLANDS) for (const tg of (I.structs || [])) { if (tg.dead || tg.side !== 2 || tg.kind === 'aa' || tg.kind === 'shipyard') continue; const ty = tg.y + Math.max(2, tg.h * 0.8); for (const r of [240, 300, 360, 420]) for (let k = 0; k < 36; k++) { const a = k * Math.PI / 18, x = tg.x + Math.cos(a) * r, z = tg.z + Math.sin(a) * r, g = T(x, z); if (g < 2.5 || Math.hypot(T(x + 3, z) - T(x - 3, z), T(x, z + 3) - T(x, z - 3)) / 6 > 0.12 || __G.BASES.some(b => Math.hypot(b.x - x, b.z - z) < 25)) continue; let ok = true; for (let s = 6; s < r - tg.r && ok; s += 3) { const f = s / r, px = x + (tg.x - x) * f, pz = z + (tg.z - z) * f, py = g + 2.8 + (ty - g - 2.8) * f; if (py < Math.max(T(px, pz), 0) + 0.8) ok = false; } if (!ok) continue; /* (ngc/armor-mission) no other structure (an AA gun) on the line: the first round killed one in front of the target */ for (const J of __G.ISLANDS) for (const o of (J.structs || [])) { if (o === tg || o.dead) continue; const ex = tg.x - x, ez = tg.z - z, L2 = ex * ex + ez * ez, u = Math.max(0, Math.min(1, ((o.x - x) * ex + (o.z - z) * ez) / L2)); if (Math.hypot(x + ex * u - o.x, z + ez * u - o.z) < (o.r || 3) + 3) { ok = false; break; } } if (!ok) continue; window.__tgt = tg; __A.T().spawnAt({ x, z, yaw: Math.atan2(-(tg.x - x), -(tg.z - z)), state: 'hot' }); return { at: [Math.round(x), Math.round(z), Math.round(g)], target: tg.kind, island: I.name, hp: tg.hp, d: r }; } } return null; })()",
+      "value": {
+        "at": [
+          -1379,
+          -1028,
+          33
+        ],
+        "target": "fuel",
+        "island": "NORTH ROCK",
+        "hp": 22,
+        "d": 240
+      }
+    },
+    {
+      "expr": "(__G.crafts.control('m60', 1, 'foot'), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__A.aimAt(__A.T(), __tgt.x, __tgt.y + Math.max(2, __tgt.h * 0.8), __tgt.z)",
+      "value": 239
+    },
+    {
+      "expr": "({ err_mrad: __A.sightErr(__A.T()), az: __A.T().V.az.toFixed(3) })",
+      "value": {
+        "err_mrad": 0,
+        "az": "0.004"
+      }
+    },
+    {
+      "expr": "document.getElementById('msg').textContent",
+      "value": ""
+    },
+    {
+      "expr": "__A.T().V.laser.range",
+      "value": 230
+    },
+    {
+      "expr": "({ range: __A.T().V.laser.range, fc: __A.T().V.fc.solved })",
+      "value": {
+        "range": 230,
+        "fc": true
+      }
+    },
+    {
+      "expr": "(window.__hp0 = __tgt.hp, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ hp0: __hp0, hp: __tgt.hp, dead: __tgt.dead, shots: __A.T().gunnery.stats })",
+      "value": {
+        "hp0": 22,
+        "hp": 10.713455329867582,
+        "dead": false,
+        "shots": {
+          "shots": 1,
+          "hits": 1,
+          "kills": 0,
+          "last": "fuel"
+        }
+      }
+    },
+    {
+      "expr": "(window.__hp1 = __tgt.hp, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ hp: __tgt.hp, dead: __tgt.dead, shots: __A.T().gunnery.stats })",
+      "value": {
+        "hp": 0,
+        "dead": true,
+        "shots": {
+          "shots": 2,
+          "hits": 2,
+          "kills": 0,
+          "last": "fuel"
+        }
+      }
+    },
+    {
+      "expr": "(() => { const T = __A.T(), o = T.fm.origin(), R = T.fm.R, THREE = __G.THREE; const at = new THREE.Vector3(o[0] + R[0] * 1.9, o[1] + 1.2, o[2] + R[6] * 1.9), dir = new THREE.Vector3(-R[0] * 900, -20, -R[6] * 900); for (let i = 0; i < 6; i++) __G.hurtPlayer(0.2, 'HIT', at, dir); return { comps: T.V.armor.COMPS.filter(c => c.hp < 1).map(c => c.id + ' ' + c.hp.toFixed(2)), msg: document.getElementById('msg').textContent }; })()",
+      "value": {
+        "comps": [],
+        "msg": "CANNON HIT  -  SIDER HELD"
+      }
+    },
+    {
+      "expr": "(() => { const T = __A.T(), o = T.fm.origin(), R = T.fm.R, THREE = __G.THREE; const at = new THREE.Vector3(o[0] - R[0] * 1.9, o[1] + 1.0, o[2] - R[6] * 1.9), dir = new THREE.Vector3(R[0] * 300, -10, R[6] * 300); __G.hurtPlayer(0.6, 'MISSILE', at, dir); return { comps: T.V.armor.COMPS.filter(c => c.hp < 1).map(c => c.id + ' ' + c.hp.toFixed(2)), kill: T.V.armor.cookoff, dead: T.dead, msg: document.getElementById('msg').textContent }; })()",
+      "value": {
+        "comps": [
+          "trackL 0.49"
+        ],
+        "kill": false,
+        "dead": false,
+        "msg": "PENETRATION  -  SIDEL"
+      }
+    },
+    {
+      "expr": "(__G.toHeli(\"BACK TO THE DECK\"), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const s = __G.GR.deckSpot(1); __A.A().spawnAt(s); return { spot: s.name, free: __G.GR.clearAt(s.x, s.z, 3.2, __A.A()) }; })()",
+      "label": "(ngc/armor-mission) the original deckSpot(1): the game skips occupied parks now (the fleet M35 on PARK 2)",
+      "value": {
+        "spot": "ALBATROSS DECK PARK 5",
+        "free": true
+      }
+    },
+    {
+      "expr": "(__G.crafts.control('m113', 1, 'foot'), __A.A().view = 'chase', __A.A().orbit.yaw = 2.2, __A.A().orbit.pitch = 0.35, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw + 0.6) * 700, c.p.z - Math.cos(c.yaw + 0.6) * 700); const o = __A.A().fm.origin(), l = __G.GR.toShip(c, o[0], o[1], o[2]); window.__dl = [l.x, l.z, c.p.x, c.p.z, c.yaw, l.y]; window.__t0 = __G.war.time; return __dl.map(v => +v.toFixed(2)); })()",
+      "value": [
+        -10.51,
+        -41.99,
+        -1140,
+        2220,
+        -1.57,
+        7.99
+      ]
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, o = __A.A().fm.origin(), l = __G.GR.toShip(c, o[0], o[1], o[2]); return { ship: [l.x, l.y, l.z].map(v => +v.toFixed(2)), was: [__dl[0], __dl[5], __dl[1]].map(v => +v.toFixed(2)), shipMoved: +Math.hypot(c.p.x - __dl[2], c.p.z - __dl[3]).toFixed(1), turned: +((c.yaw - __dl[4]) * 57.3).toFixed(1), heelDeg: +((c.att ? c.att.roll : 0) * 57.3).toFixed(1), y: +o[1].toFixed(2) }; })()",
+      "value": {
+        "ship": [
+          -10.51,
+          7.97,
+          -41.99
+        ],
+        "was": [
+          -10.51,
+          7.99,
+          -41.99
+        ],
+        "shipMoved": 25.5,
+        "turned": 25.5,
+        "heelDeg": -2.6,
+        "y": 8.59
+      }
+    },
+    {
+      "expr": "(() => { const H = __G.HARDS.find(d => d.I === __G.HOME_B.isl), p = H.at(12); __A.A().spawnAt({ x: p[0], z: p[1], yaw: H.yaw + Math.PI }); __G.crafts.control('m113', 0, 'swap'); __A.A().view = 'chase'; __A.A().orbit.yaw = 2.4; __A.A().orbit.pitch = 0.3; return [Math.round(p[0]), Math.round(p[1])]; })()",
+      "value": [
+        -1303,
+        1282
+      ]
+    },
+    {
+      "expr": "__A.st(__A.A())",
+      "value": {
+        "craft": "m113",
+        "seat": 0,
+        "x": -1283.7,
+        "y": -1.56,
+        "z": 1259.9,
+        "kmh": 20.1,
+        "pitch": 0.2,
+        "eng": true,
+        "range": "3",
+        "soil": "sand/sand",
+        "afloat": true,
+        "depth": 1.57,
+        "drv": "idle",
+        "dead": false
+      }
+    },
+    {
+      "expr": "({ st: __A.st(__A.A()), waterIn: +__A.A().fm.water.inside.toFixed(2) })",
+      "value": {
+        "st": {
+          "craft": "m113",
+          "seat": 0,
+          "x": -1267.4,
+          "y": -1.51,
+          "z": 1233,
+          "kmh": 8,
+          "pitch": 0.09,
+          "eng": true,
+          "range": "3",
+          "soil": "sand/sand",
+          "afloat": true,
+          "depth": 1.51,
+          "drv": "idle",
+          "dead": false
+        },
+        "waterIn": 0
+      }
+    },
+    {
+      "expr": "(__A.A().view = 'eye', __G.crafts.cycleSeat(1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.toHeli(), __G.armDelivery.runIn = 60, __G.G.mat = 300, __G.selIsl = __G.HOME_B.isl, __G.deliverArmour(\"m60\"), __G.armDelivery.runs.length)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.crafts.control('m60', 2, 'foot'), __A.T().view = 'chase', __A.T().orbit.yaw = 2.6, __A.T().orbit.pitch = 0.3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__A.T().orbit.yaw = 0.5, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ st: __A.st(__A.T()), gun: __A.T().V.armor.COMPS.find(c => c.id === \"gun\").hp })",
+      "value": {
+        "st": {
+          "craft": "m60",
+          "seat": 2,
+          "x": -513.6,
+          "y": 1.6,
+          "z": 1760.9,
+          "kmh": -0.8,
+          "pitch": 0.02,
+          "eng": true,
+          "range": "N",
+          "soil": "sand/sand",
+          "afloat": false,
+          "depth": 0,
+          "drv": "arrived",
+          "dead": false
+        },
+        "gun": 1
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__A.T().exists && !__A.T().dead",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.includes('M60A3')",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'm60' && __G.crafts.seat === 0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__A.st(__A.T()).x - __p0.x, __A.st(__A.T()).z - __p0.z) > 5",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__paved > 5",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.T().fm.origin()[1] - __y0 > 2 && __pmax > 0.1",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && Math.hypot(__G.foot.W.x - __A.T().fm.origin()[0], __G.foot.W.z - __A.T().fm.origin()[2]) < 5",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!!window.__tgt",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'm60' && __G.crafts.seat === 1 && __A.T().firstPerson()",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.T().V.laser.range > 200 && __A.T().V.fc.solved",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.T().gunnery.stats.hits >= 2 && __tgt.hp < __hp0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.T().V.armor.COMPS.some(c => c.hp < 1)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.A().exists",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, o = __A.A().fm.origin(), l = __G.GR.toShip(c, o[0], o[1], o[2]); return Math.hypot(l.x - __dl[0], l.z - __dl[1]) < 0.3 && Math.hypot(c.p.x - __dl[2], c.p.z - __dl[3]) > 10; })()",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.A().V.vane > 0.95 && __A.A().fm.water.pumps",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.A().fm.water.afloat && __A.A().fm.out.fwd * 3.6 > 3.5 && __A.A().fm.eng.running",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.armDelivery.runs.length === 1 && !!__G.armDelivery.runs[0].pl.hard",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__A.T().fm.origin()[1] > 1.2 && !__A.T().fm.water.afloat && __A.T().driver.state === 'arrived'",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T11:14:49.707Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 18/18 expects, 0 page errors, 0 console errors",
+  "durationMs": 2280718,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/runs/2026-11-06_11-14-49-armorgame"
+}

@@ -1,0 +1,310 @@
+{
+ "source": "side: Commons 'Kaiser M35A2 (1969), Dutch licence registration BE-40-51 pic3.JPG' (CC0, 3648 x 2736, Olympus E-520 at 11 mm: f = 2320 px on the 17.3 mm Four Thirds sensor), right side about 20-25 deg forward of square-on. Registered by a plane homography on the near-side tyres' tread tops and ground contacts (front 2360,1600 / 2381,2128; forward bogie 995,1500 / 1042,1940; rear bogie 688,1485 / 650,1853: tyre mid-planes; the hub nuts sit outboard of them on the deep dished wheels and project off-plane) at the TM's 154 in wheelbase (front axle to bogie centre) and 52 in bogie, tread tops at 1.016 m (9.00-20, r 0.508), that plane taken at x 0.98 m (between the front tyre's and the outer dual's centre planes). The camera recovered from the homography and the EXIF focal length maps each outline from its own plane: bed side 1.22 m (96 in width), cab and door 0.98 m, fender and step 1.12 m, hood side and radiator guard 0.55 m (INFERRED offsets, from the TM width and the front photos). Canvas cover outline kept as an extra line (built, not fitted). Fit columns z -0.5 .. 0.56 excluded (the fuel tank under the bed's front: two spans per column). Columns ahead of z -2.62 excluded from the bottom: the bumper is hidden behind flags in the photo (its height comes from the TM).",
+ "frame": "M35 model metres (m35model.js / m35.js): x right, y up, nose -z, origin on the ground midway between the front axle and the bogie centre; hubs at y 0.508 (9.00-20 radius), front axle z -1.9558, bogie axles z 1.2954 / 2.6162",
+ "out": "../../../game/js/units/wheeled/m35trace.json",
+ "module": "M35_TRACE",
+ "side": {
+  "image": "ref/m35a2-side.jpg",
+  "imageSize": [
+   3648,
+   2736
+  ],
+  "s": 120,
+  "z": [
+   -3.6,
+   4
+  ],
+  "y": [
+   -0.05,
+   3.2
+  ],
+  "x0": 0.98,
+  "K": {
+   "f": 2320,
+   "cx": 1824,
+   "cy": 1368
+  },
+  "pts3": [
+   [
+    [
+     2360,
+     1600
+    ],
+    [
+     0.914,
+     1.016,
+     -1.9558
+    ]
+   ],
+   [
+    [
+     2381,
+     2128
+    ],
+    [
+     0.914,
+     0,
+     -1.9558
+    ]
+   ],
+   [
+    [
+     995,
+     1500
+    ],
+    [
+     1.054,
+     1.016,
+     1.2954
+    ]
+   ],
+   [
+    [
+     1042,
+     1940
+    ],
+    [
+     1.054,
+     0,
+     1.2954
+    ]
+   ],
+   [
+    [
+     688,
+     1485
+    ],
+    [
+     1.054,
+     1.016,
+     2.6162
+    ]
+   ],
+   [
+    [
+     650,
+     1853
+    ],
+    [
+     1.054,
+     0,
+     2.6162
+    ]
+   ]
+  ],
+  "top": [
+   {
+    "x": 1.22,
+    "pts": [
+     [
+      370,
+      1238
+     ],
+     [
+      1480,
+      1268
+     ]
+    ]
+   },
+   {
+    "x": 0.98,
+    "pts": [
+     [
+      1633,
+      1287
+     ],
+     [
+      1633,
+      900
+     ],
+     [
+      1700,
+      880
+     ],
+     [
+      2050,
+      915
+     ],
+     [
+      2290,
+      955
+     ],
+     [
+      2300,
+      1195
+     ]
+    ]
+   },
+   {
+    "x": 0.55,
+    "pts": [
+     [
+      2300,
+      1195
+     ],
+     [
+      2400,
+      1205
+     ],
+     [
+      2917,
+      1233
+     ],
+     [
+      2925,
+      1300
+     ],
+     [
+      2935,
+      1690
+     ]
+    ]
+   }
+  ],
+  "bottom": [
+   {
+    "x": 1.22,
+    "pts": [
+     [
+      370,
+      1238
+     ],
+     [
+      370,
+      1377
+     ],
+     [
+      1250,
+      1428
+     ]
+    ]
+   },
+   {
+    "x": 1.12,
+    "pts": [
+     [
+      1250,
+      1428
+     ],
+     [
+      1250,
+      1540
+     ],
+     [
+      1252,
+      1761
+     ],
+     [
+      1630,
+      1765
+     ],
+     [
+      1650,
+      1817
+     ],
+     [
+      2017,
+      1817
+     ],
+     [
+      2040,
+      1700
+     ],
+     [
+      2117,
+      1483
+     ],
+     [
+      2700,
+      1483
+     ],
+     [
+      2767,
+      1683
+     ]
+    ]
+   },
+   {
+    "x": 0.55,
+    "pts": [
+     [
+      2767,
+      1683
+     ],
+     [
+      2935,
+      1720
+     ]
+    ]
+   }
+  ],
+  "extra": {
+   "stack": [
+    {
+     "x": 1.08,
+     "pts": [
+      [
+       2130,
+       800
+      ],
+      [
+       2130,
+       1000
+      ],
+      [
+       2128,
+       1500
+      ]
+     ]
+    }
+   ],
+   "cover": [
+    {
+     "x": 1.22,
+     "pts": [
+      [
+       370,
+       1238
+      ],
+      [
+       377,
+       854
+      ],
+      [
+       800,
+       800
+      ],
+      [
+       1515,
+       746
+      ],
+      [
+       1560,
+       800
+      ],
+      [
+       1600,
+       1000
+      ],
+      [
+       1620,
+       1240
+      ]
+     ]
+    }
+   ]
+  },
+  "exclude": {
+   "bottom": [
+    [
+     -0.5,
+     0.56
+    ],
+    [
+     -3.6,
+     -2.62
+    ]
+   ]
+  }
+ }
+}

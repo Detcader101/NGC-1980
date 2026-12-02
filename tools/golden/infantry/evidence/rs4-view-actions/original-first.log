@@ -1,0 +1,36 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.44s
+     Running tests/viewaction_bench.rs (native/target/debug/deps/viewaction_bench-b74cab7b00655429)
+
+running 6 tests
+
+thread 'original_m1911_locked_slide_waits_for_simulation_release' (52958) panicked at crates/ngc-infantry/tests/viewaction_bench.rs:177:17:
+assertion `left == right` failed
+  left: Number(1.0)
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test original_m1911_locked_slide_waits_for_simulation_release ... FAILED
+
+thread 'original_m1911_loaded_speed_reload_keeps_slide_closed' (52957) panicked at crates/ngc-infantry/tests/viewaction_bench.rs:204:9:
+assertion `left == right` failed
+  left: Number(0.0)
+ right: 0
+test original_m203_held_round_keeps_carrier_magazine ... ok
+test original_m1911_loaded_speed_reload_keeps_slide_closed ... FAILED
+test real_weapon_starts_keep_source_identity_until_replaced_even_between_presentations ... ok
+test original_cancel_retains_instantaneous_pose_and_returns_to_ready ... ok
+
+thread 'original_sparse_action_paths_keep_hands_and_weapon_continuous' (52960) panicked at crates/ngc-infantry/src/viewmodel/actions.rs:141:37:
+called `Option::unwrap()` on a `None` value
+test original_sparse_action_paths_keep_hands_and_weapon_continuous ... FAILED
+
+failures:
+
+failures:
+    original_m1911_loaded_speed_reload_keeps_slide_closed
+    original_m1911_locked_slide_waits_for_simulation_release
+    original_sparse_action_paths_keep_hands_and_weapon_continuous
+
+test result: FAILED. 3 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
+error: test failed, to rerun pass `-p ngc-infantry --test viewaction_bench`

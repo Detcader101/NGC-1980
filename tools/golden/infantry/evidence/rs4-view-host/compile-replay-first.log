@@ -1,0 +1,14 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0615]: attempted to take value of method `weapon` on type `&Viewmodel`
+   --> crates/ngc-infantry/tests/viewhost_support/mod.rs:151:10
+    |
+151 |         .weapon
+    |          ^^^^^^ method, not a field
+    |
+help: use parentheses to call the method
+    |
+151 |         .weapon()
+    |                ++
+
+For more information about this error, try `rustc --explain E0615`.
+error: could not compile `ngc-infantry` (test "viewhost") due to 1 previous error

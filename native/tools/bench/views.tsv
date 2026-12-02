@@ -1,0 +1,23 @@
+# name	kind	arguments (the program's; --shot is added by bench.sh). kind: still = a standing camera, moving = the camera travels.
+grass	still	--free --cam -1543,11.2,1478,-1556,10.5,1464 --frames 600
+pool	still	--free --cam -1422,11.2,1490,-1430,10.3,1497 --frames 600
+village	still	--free --cam -1405,13.5,1512,-1375,12.5,1492 --frames 600
+apron	still	--free --cam -7858,36.2,-722,-7874,34.0,-737 --frames 600
+deck	still	--free --cam -1126,9.8,2218,-1134,9.0,2210.5 --frames 600
+marine	still	--free --cam -1487.6,10.6,1531.6,-1490,10.35,1530 --frames 600
+sky	still	--free --cam -1543,12,1478,-1700,400,1000 --frames 600
+air320	still	--free --cam -1900,320,2000,-1350,0,1350 --frames 600
+high1200	still	--free --cam -2600,1200,2800,-1000,0,1000 --frames 600
+liftoff	moving	--autofly --chase 17,35,11 --frames 1300
+seat	moving	--autofly --cockpit --frames 1300
+deckhuey	moving	--deck --autofly --chase 15,40,5 --frames 1300
+jeep	moving	--drive --autodrive --frames 1200
+m60	moving	--drive m60 --autodrive --frames 1800
+jet	moving	--jet --autojet --frames 1200
+tomcat	moving	--tomcat --autotomcat --frames 2400
+warpad	moving	--war 4 --warp 600 --autofly --chase 17,35,11 --frames 1300
+wardeck	moving	--war 4 --warp 300 --deck --autofly --chase 15,40,5 --frames 1300
+jetseat	moving	--jet --autojet --cockpit --frames 1200
+tomcatseat	moving	--tomcat --autotomcat --cockpit --frames 2400
+foot	moving	--foot --autowalk --frames 6000
+footdeck	moving	--foot --autowalk --deck --frames 6000

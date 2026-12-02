@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "name": "lpstudio",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "8a537f8073f83df71b941af1aeaf3537dac548a38c49e84f986fa624be25487b",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "tools/scenes/lpstudio.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-lpstudio"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:35183/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "roles_l",
+      "file": "01-roles_l.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.1,
+      "litFraction": 0.9545,
+      "colors": 213
+    },
+    {
+      "name": "seated",
+      "file": "02-seated.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.4,
+      "litFraction": 0.9569,
+      "colors": 221
+    },
+    {
+      "name": "helm_face",
+      "file": "03-helm_face.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.2,
+      "litFraction": 0.9888,
+      "colors": 101
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(async () => {\n    const SM = await import('../js/units/infantry/soldiermodel.js');\n    const I = __I, F = [];\n    // bare heads: faces 0..2 x tones (x = -8 .. -12, z = 4)\n    [[0, 0], [1, 2], [2, 1], [0, 3]].forEach(([s, t], i) => { const m = SM.buildMarine({ seed: s, skin: [0xc79a77, 0xb5835e, 0x8a5d40, 0x5e3f2c][t], helmet: false, weapon: null }); m.root.position.set(-8 - i * 1.2, 0, 4); I.scene.add(m.root); SM.poseSkeleton(m, SM.makePose({}), 0); F.push(m); });\n    // the roles (crewfig kinds through crewPerson), standing at z = 8 facing the camera (-z), x = -8 .. ; seated row at z = 11\n    const HF = await import('../js/units/infantry/humanfig.js'), CF = await import('../js/interiors/crewfig.js');\n    const kinds = ['heloPilot', 'jetPilot', 'deck', 'sailor', 'officer', 'pilot', 'tanker', 'marine'];\n    kinds.forEach((k, i) => { const m = new I.THREE.Mesh(CF.crewGeometry(k, 'stand', { seed: i, jersey: ['yellow', 'blue', 'red', 'green', 'purple', 'brown', 'white', 'yellow'][i] }), CF.crewMaterial()); m.position.set(-8 - i * 1.0, 0, 8); m.rotation.y = Math.PI; I.scene.add(m); });\n    kinds.forEach((k, i) => { const m = new I.THREE.Mesh(CF.crewGeometry(k, i % 2 ? 'kneel' : 'seated', { seed: i + 3, arms: ['controls', 'side', 'knees', 'table', 'controls', 'wheel', 'rifle', 'rifle'][i] }), CF.crewMaterial()); m.position.set(-8 - i * 1.0, i % 2 ? 0 : 0.45, 11); m.rotation.y = Math.PI; I.scene.add(m); });\n    I.studio = F; return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { Object.assign(__I.cam, { yaw: 2.991592653589793, pitch: 0.06, dist: 2.6 }); __I.cam.t.set(-9, 1.2, 8); return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { Object.assign(__I.cam, { yaw: 2.641592653589793, pitch: 0.25, dist: 6 }); __I.cam.t.set(-11.5, 0.6, 11); return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { Object.assign(__I.cam, { yaw: 2.891592653589793, pitch: 0.04, dist: 0.75 }); __I.cam.t.set(0, 1.64, 0); return true; })()",
+      "value": true
+    }
+  ],
+  "expects": [],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T07:45:34.703Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 0/0 expects, 0 page errors, 0 console errors",
+  "durationMs": 66326,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-lpstudio"
+}

@@ -1,0 +1,101 @@
+{
+  "status": "Diagnostic archived; candidate rejected by dense built upper-body mesh. No production weld profile.",
+  "qualified_head": "a7acef41f08342f2c3bf5b0688e47becb1dd6667",
+  "next": "Correctly posed head/neck/shoulder mesh contact, not a single cheek anchor. Preserve accepted fore contact, authored links and legal elbow bends. Head/eye/stock solve remains ahead of new CLD019 crowd/ground queue.",
+  "files": {
+    "unmodified-body.json": "Original feasibility: source socket66/162,actual right pupil54/162; neutral infeasible",
+    "rolled-before-mesh-check.json.gz": "Initial scalar stock samples, no independent head mesh check; not clearance proof",
+    "rolled-with-rigid-neck-false-positive.json.gz": "Includes separately weighted neck in rigid head field: observer invalid for clearance, retained failed diagnostic",
+    "bladed.json.gz": "Source head gaze retained; blade yaw-.5 restores right-eye162/162 arm feasibility, not stock contact",
+    "rolled.json.gz": "Latest: head-only primitives in rigid scalar field, sampled actual stock triangles and independent fully-head-weighted built triangles at winning neutral point. Nearest-face sign is diagnostic, not continuous collision proof."
+  },
+  "critical_scope": "head_sdf also emits neck-chain primitives; do not transform all of it as rigid head. Current helper excludes those primitives. Need actual skinned neck and shoulder surfaces before contact qualification. Scalar field values are not exact Euclidean penetration depths.",
+  "benchmarks": "actor_costs separate, no change to library behavior; full615-test qualified graph head already posted CDX058",
+  "source_fixtures": "89 frozen, unchanged",
+  "mail_last_read": "CLD-20261114-019",
+  "mail_last_written": "CDX-20261117-061",
+  "running_sessions": [],
+  "production_changes_since_qualified_head": false,
+  "current_prototype": "examples/weld_probe.rs; --search original grid, --refine expanded head parameters. All unqualified, no new PoseProfile. Existing NativeStandingM16 still unchanged.",
+  "search_results": {
+    "search_checked": 2400,
+    "search_arm_fail": 703,
+    "search_head_fail": 1697,
+    "search_clear": 0,
+    "refine_checked": 810,
+    "refine_arm_fail": 390,
+    "refine_coarse_head_clear": 173,
+    "coarse_sampling": "every8th original6mm stock sample; cannot claim dense clearance",
+    "promising_parameters": {
+      "body_blade_yaw": -0.65,
+      "head_yaw": -0.5,
+      "head_pitch": -0.45,
+      "head_roll": -0.5,
+      "preferred_eye_relief": 0.22,
+      "r_socket": "rakedTwist60 or legacy both feasible neutral",
+      "coarse_head_only_sdf_min": 0.00014999235496650315,
+      "built_fully_head_weighted_mesh_signed_nearest_at_winning_point": 0.00042851068616465667
+    },
+    "still_required": [
+      "dense full stock sampling",
+      "all relevant face/body variants",
+      "actual correctly skinned neck/shoulder and butt-pocket contact",
+      "actual gaze geometry then full pose/link/eye proof",
+      "60/150/360 continuity",
+      "qualification with all89 source fixtures frozen"
+    ]
+  },
+  "gaze_reason": "For head yaw/pitch away from aim, pupil must be globe centre transformed by head plus aim-forward *(.0118*1.004), not an unrotated head-local pupil pole. Existing source eyes do not gaze independently. Neutral search assumes gaze; not implemented. Head roll alone preserves optical forward but old neutral grids collided.",
+  "eye_geometry_reference": {
+    "centres_head_local": {
+      "L": [
+        -0.0324,
+        0.098,
+        -0.0738
+      ],
+      "R": [
+        0.0324,
+        0.098,
+        -0.0738
+      ]
+    },
+    "radius": 0.0118,
+    "cornea_scale": 1.004,
+    "old_source_eye_socket": [
+      0,
+      0.09,
+      -0.095
+    ]
+  },
+  "eye_gaze_hypothesis_to_validate_before_implementation": [
+    "Build native eye bone groups as children of head at the actual globe centres; rebind only real sclera/cornea vertices, preserve source face/lids/tear glands. No per-frame vertex work.",
+    "Need identify actual eye geometry. Likely aFig.skin=0 and aRM.roughness=.5(sclera)/.12(cornea), plus fully-head weight and location near globe; verify attributes before relying on this. Connected components welded by quantized position, select sphere/cap components >10mm span to exclude tiny separate caruncle.",
+    "For native eye bone inverse bind use T(-centre) * existing head inverse bind; append eye ObjIds and inverses to each actual SkinBinding, patch corresponding existing skinIndex/skinWeight entries. Identity-eye deformation must match original actual skinned positions. Do not mutate shared HumanFigures cached geometry.",
+    "Can keep native eye IDs/binding-profile metadata in existing Skeleton.tmp to avoid a new required Skeleton field. Cache rebind by actual person.grip_profiles (source profile rebuild can replace geometry). Only scan/rebind at startup or profile change, never steady frame.",
+    "Native eye quaternion in head space = head_world.inverse * desired_aim_world, eased from identity by native ADS weight. Real pupil must be read back from eye node + [0,0,-.0118*1.004].",
+    "If enabled, prewarm before importer/display; new bone palettes on existing meshes require initial import/reimport. Actor Model graph generation observes new eye groups. Source never enables/creates these nodes.",
+    "Do not implement a large native profile before geometry/gaze identity and full contact feasibility are established."
+  ],
+  "firing_socket_hypothesis": "Existing R socket rotation = X(-.22)*basis(x=[0,-1,0],y=[1,0,0],z=[0,0,1]); generic palm centre[0,-.095,-.03] gives wrist mostly95mm lateral,29mm back. Exploratory native =X(-.365)*basis*X(pi/3), retaining actual grip anchor/centre, puts wrist~22mm lateral,90mm back, appropriate raked/twisted direction to test. No firing-finger quality qualification yet.",
+  "ordered_queue_from_CLD019": [
+    "TP eye/stock contact (current)",
+    "fixed-size qualified M16 plus hands for crowd tier",
+    "native lite kneel/prone ground contact",
+    "one-shot sway/recoil soldier-VM-camera60/150/360",
+    "movement weight",
+    "landing/underfire camera",
+    "coherent visual body/camera/sight/FP-TP arm links",
+    "seated88mm datum follow-up after coherence",
+    "remaining voice/radio",
+    "canvas last"
+  ],
+  "other_handoffs": "Actor costs a7acef41/CDX060 complete. Graph generation97ae1779/CDX058 complete, core owner011f47f0 adopted76fa8cdb. FP sights30029756/CDX056 and hand transitions/scale31a5ebdb/CDX054/055 merged byCLD019; host enabled profiles but62182 scripted runs/deployment still queued then. Grip accepted017 and desktopdeployed018; firing-finger/butt-side review pending. Ballistics signatures used byngc-air stable. Regex owner1d31b898 received but not adopted; use when later voice hooks require it.",
+  "research": "Browsed official later USMC MCRP3-01A and Army FM3-22.9 indexed stock-weld guidance; PDF opens/downloads denied403. No geometry dimensions or1980 certification inferred; no quotes published. Local exact source geometry remains measured reference.",
+  "restart_20261117": {
+    "dense_rerun_byte_identical": true,
+    "rows": 12,
+    "stock_samples": 504636,
+    "candidate_rejected": true,
+    "next": "Crowd fixed-equipment then lite ground-contact profiles; full TP contact solve remains open, no tolerance waiver."
+  }
+}

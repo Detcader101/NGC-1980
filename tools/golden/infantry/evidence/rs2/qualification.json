@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "base": "e799573c2f6159b243f9fb29dc2d1af16f480202",
+  "implementation_commit": "e3d9654ec43b42a00130c611456c716008fdf0eb",
+  "branch": "ngc/native-infantry-rs2",
+  "sha256": {
+    "native/crates/ngc-infantry/Cargo.toml": "580d328b079604216d2c9960cbff7f0306b4ff8264fac1d8d22c7a78e267b386",
+    "native/crates/ngc-infantry/src/inventory.data.json": "6b3620c150ff7f10c950741895094aa11c070b3c7b6b71ee7252d70da12d1452",
+    "native/crates/ngc-infantry/src/inventory.rs": "0e8b07b59f07dd728ad53ac27148735ffa90a2146c9b7e52b879d1bcb1573d20",
+    "native/crates/ngc-infantry/src/items.data.json": "880df6b84ee175c405e2a845728aa2f7e09f8767045b94a14b981d370d2e1a47",
+    "native/crates/ngc-infantry/src/items.rs": "ac7ce459dac2a8085ceebbadd8c70e12b39a8d7227451068aba617b2df730ec5",
+    "native/crates/ngc-infantry/src/items.source.json": "a2160216b7af72d0acd5f407fdc9b1ac8fc910e1a3964fbadbc6116678ba3c5d",
+    "native/crates/ngc-infantry/src/lib.rs": "4a47c0ce2f10193049b32eac3a209dccf0008bf4fb293aad6fb35354601b48a7",
+    "native/crates/ngc-infantry/src/marine.data.json": "fdc9f0a7de2f523db269c3112cbd9e0c44b49cdda5a670d1c6799c0dc9f1db8c",
+    "native/crates/ngc-infantry/src/marine.rs": "212db7a3e43a1accc0e7cf4daf3095a5b60f2910dbb9e6f29ecd85ed27014bc4",
+    "native/crates/ngc-infantry/tests/inventory.rs": "fc8d6925eaf9d740a1d14956c727a371de585fabfeae8d30490fc2a33269ce8b",
+    "native/crates/ngc-infantry/tests/marine.rs": "f14b1f255734addc044a91380e2145b7991e7c515934c4743bc6879f9e80aaf6",
+    "native/golden/infantry/inventory-more.reference.json": "19c0c950a85b447a9496d2e37595ce087e4b4aea59a7894e681f8c4a01c2dbd6",
+    "native/golden/infantry/marine.reference.json.gz": "8aefb7233d41d268de7077a8a17d1274f2e25baecef36a6e626cf629b43f3714",
+    "tools/golden/infantry/_support/audit.mjs": "aa5d25b5c75684334805ee3cc66033bff1c34f0ea6aba502a49e9649d0ec97cc",
+    "tools/golden/infantry/_support/common.mjs": "ecc9cc385ba0eb7c1fe2aca7410bf74277aed079065dca9e5f71e366e3e7bb83",
+    "tools/golden/infantry/_support/items-data.mjs": "ced1dfd570cb3c97ae6a743af0e75641631cf8b42c757d8953ba0ae818e37342",
+    "tools/golden/infantry/_support/marine-data.mjs": "99fcbf8533fabbe5409d64db5728c96e22b46407aadf811c288cf217d7dc4701",
+    "tools/golden/infantry/_support/provenance.mjs": "9d1f213656304e1a4a94e6414880480c234a2d62fd13b5346ead3186304df7ba",
+    "tools/golden/infantry/_support/run.mjs": "3c2b5a8d81485d26106f29bfe18a282c77fa34bc7bf622c780b59164c6992e55",
+    "tools/golden/infantry/inventory-more.mjs": "456483de331c154c43eb5abd0ddde1f71a49ecbe4623c99e304f7a136be71c71",
+    "tools/golden/infantry/marine.mjs": "591edd89c902e948ffd68a1856850a43a7921ebf9fa6cfa787dfa511b86ed41d"
+  },
+  "modules": {
+    "items": {
+      "cases": 454,
+      "exact": 694,
+      "velocity": {
+        "exact": 55,
+        "total": 55,
+        "tolerance": "DEFAULT"
+      }
+    },
+    "inventory": {
+      "cases": 20,
+      "steps": 52,
+      "exact": 34024
+    },
+    "inventory_more": {
+      "cases": 35,
+      "exact": 3139
+    },
+    "marine": {
+      "cases": 29,
+      "steps": 840,
+      "arithmetic_exact": 627,
+      "stepped_exact": 56007,
+      "stepped_total": 56007,
+      "stepped_tolerance": "DEFAULT"
+    }
+  },
+  "goldens": {
+    "files": 23,
+    "cases": 2131,
+    "steps": 4090,
+    "bytes": 13856231
+  },
+  "checks": {
+    "workspace": "workspace.log",
+    "crates": "crates.log",
+    "clippy": "clippy.log",
+    "format": "fmt.log",
+    "windows": "windows-check.log",
+    "two_generations": "determinism.log",
+    "saved_bytes": "provenance-check.log",
+    "audit": "audit.log"
+  },
+  "limits": [
+    "MarineHost not fully replaced; medical, marineai, richmarine, fieldcare and invbridge remain",
+    "groundwarbench section 4 remains",
+    "remaining task B, figures and canvas remain",
+    "No Windows runtime, visual, audio or renderer qualification"
+  ],
+  "workspace": {
+    "passed": 362,
+    "failed": 0,
+    "ignored": 2
+  }
+}

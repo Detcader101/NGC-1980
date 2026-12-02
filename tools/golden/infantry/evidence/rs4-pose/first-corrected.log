@@ -1,0 +1,19 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.08s
+     Running tests/skeleton.rs (native/target/debug/deps/skeleton-ca662589078233bb)
+
+running 1 test
+recorded skeleton transform/state restoration: 858432 values, 858432 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source one-step skeleton pose/terrain/contact: 872712 values, 869439 bit-identical (99.625 %), 0 outside rel 1e-9; worst rel err 1.500e0 at terrain/{"step":0.18}/0/4.bones.footR.world[8]
+test source_independent_skeleton_pose_terrain_and_low_contacts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+     Running tests/stancepath.rs (native/target/debug/deps/stancepath-19257d6ae8607431)
+
+running 1 test
+stance path routes and constrained floor poles: 1886 values, 1886 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_stance_routes_and_floor_poles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

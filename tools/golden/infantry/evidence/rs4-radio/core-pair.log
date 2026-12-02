@@ -1,0 +1,9 @@
+   Compiling ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.75s
+     Running tests/object3d.rs (target/debug/deps/object3d-215f6bd1ac08b363)
+
+running 1 test
+test restore_rotation_pair_keeps_both_recorded_values ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+

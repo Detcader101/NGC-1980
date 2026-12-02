@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 2,
+  "name": "bugsweep-deck",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "b62c08ef795826a332fa380b80d8b7fd9e1fb0f7a848822921182f13f9f0005a",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/bugsweep-deck.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "4ebb33d92ed7c94ba3fac693e60480443a8ad82b55256bbb1dea0a04d1fb0fee",
+    "dirty": true,
+    "status": "M game/js/ground.js\n M game/js/units/wheeled/motorpool.js\n M tools/scenes/escorts.mjs\n M tools/scenes/tomcatlook.mjs\n M tools/scenes/vehicle.mjs\n M tools/scenes/wheeledgame.mjs\n?? docs/ngc1980/evidence/bugsweep-2/\n?? docs/ngc1980/findings/bugsweep-2.md\n?? tools/scenes/bugsweep-deck.mjs\n?? tools/scenes/bugsweep-landrover.mjs\n?? tools/scenes/bugsweep-war.mjs"
+  },
+  "url": "http://127.0.0.1:34289/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "deck-m151-after-w-chase",
+      "file": "01-deck-m151-after-w-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 96,
+      "litFraction": 0.994,
+      "colors": 399
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__WG = {\n    st: V => { const S = V.sim; return { id: V.id, kmh: +S.kmh.toFixed(1), gear: S.gear, rpm: Math.round(S.eng.rpm), run: S.eng.running, clutchTq: Math.round(S.clutchTq || 0), contactF: Math.round(S.contactForce || 0), hull: S.hullContact, wheels: S.wheels.map(W => [Math.round(W.N), +W.omega.toFixed(1), Math.round(W.ts.Fx), +(W.ts.slide || 0).toFixed(2)]), vel: S.vel.map(v => +v.toFixed(2)), surf: ['tarmac','wet','dirt','grass','sand','mud','deck','rock','snow'][S.wheels[0].surf], plat: V.P.plat ? V.P.plat.type : null, t: +__G.war.time.toFixed(1), ev: __WG.ev.splice(0) }; },\n    ev: [],\n    loc: V => { const c = __G.war.carrier, S = V.sim, s = __G.GR.toShip(c, S.pos[0], S.pos[1], S.pos[2]); return { x: +s.x.toFixed(2), y: +s.y.toFixed(2), z: +s.z.toFixed(2) }; },\n    near: (V, local) => { const d = __G.crafts.toWorld(V, local); return __G.foot.spawnAt({ x: d.x, y: V.sim.pos[1] + 0.4, z: d.z, yaw: d.yaw - Math.PI / 2 }); },\n    deck: () => { const c = __G.war.carrier, GR = __G.GR, out = []; for (const b of __G.crafts.bounds()) { const s = GR.toShip(c, b.x, 8, b.z); if (Math.abs(s.x) < 40 && Math.abs(s.z) < 80) out.push({ id: b.id || b.def && b.def.id || '?', lx: +s.x.toFixed(1), lz: +s.z.toFixed(1), yaw: +(b.yaw - c.yaw).toFixed(2), hl: +b.hl.toFixed(1), hw: +b.hw.toFixed(1), y0: +b.y0.toFixed(1), y1: +b.y1.toFixed(1) }); } return out; },\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__G.GR.DECK_SPOTS",
+      "label": "deck parks (ship frame)",
+      "value": [
+        {
+          "name": "ALBATROSS DECK PARK 1",
+          "lx": 9.2,
+          "lz": -19,
+          "yaw": 0
+        },
+        {
+          "name": "ALBATROSS DECK PARK 2",
+          "lx": 9,
+          "lz": -40,
+          "yaw": 0
+        },
+        {
+          "name": "ALBATROSS DECK PARK 3",
+          "lx": -10.5,
+          "lz": -16,
+          "yaw": 0
+        },
+        {
+          "name": "ALBATROSS DECK PARK 4",
+          "lx": -10.5,
+          "lz": -29,
+          "yaw": 0
+        },
+        {
+          "name": "ALBATROSS DECK PARK 5",
+          "lx": -10.5,
+          "lz": -42,
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "expr": "__WG.deck()",
+      "label": "every craft footprint on the deck (ship frame; id, centre, yaw rel. to the ship, half length / width)",
+      "value": [
+        {
+          "id": "heli",
+          "lx": -5.5,
+          "lz": 32.3,
+          "yaw": 0,
+          "hl": 2.7,
+          "hw": 1.4,
+          "y0": 8,
+          "y1": 11.2
+        },
+        {
+          "id": "heli",
+          "lx": -5.5,
+          "lz": 38.2,
+          "yaw": 0,
+          "hl": 3.4,
+          "hw": 0.5,
+          "y0": 9.1,
+          "y1": 12
+        },
+        {
+          "id": "m113",
+          "lx": -10.5,
+          "lz": -16,
+          "yaw": 0,
+          "hl": 2.4,
+          "hw": 1.3,
+          "y0": 8,
+          "y1": 10.5
+        },
+        {
+          "id": "m151-11",
+          "lx": 9.2,
+          "lz": -19,
+          "yaw": 0,
+          "hl": 1.7,
+          "hw": 0.8,
+          "y0": 7.8,
+          "y1": 9.8
+        },
+        {
+          "id": "m35-12",
+          "lx": 9,
+          "lz": -39.6,
+          "yaw": 0,
+          "hl": 3.4,
+          "hw": 1.2,
+          "y0": 7.8,
+          "y1": 10.8
+        }
+      ]
+    },
+    {
+      "expr": "(() => { const V = __G.pool.list.find(V => V.type === 'm151' && V.home === 'deck'); window.__D = V; const c = __G.war.carrier, me = __WG.loc(V), L = V.sim.spec.dims.L;\n    const ahead = __WG.deck().filter(b => Math.abs(b.lx - me.x) < 2.5 && b.lz < me.z && b.id !== V.id).sort((a, b) => b.lz - a.lz)[0];\n    return { jeep: me, L, nose: +(me.z - L / 2).toFixed(2), ahead, gap: ahead ? +((me.z - L / 2) - (ahead.lz + ahead.hl)).toFixed(2) : null }; })()",
+      "label": "the deck M151, what stands ahead of its nose and the gap",
+      "value": {
+        "jeep": {
+          "x": 9.2,
+          "y": 8,
+          "z": -19
+        },
+        "L": 3.3781999999999996,
+        "nose": -20.69,
+        "ahead": {
+          "id": "m35-12",
+          "lx": 9,
+          "lz": -39.6,
+          "yaw": 0,
+          "hl": 3.4,
+          "hw": 1.2,
+          "y0": 7.8,
+          "y1": 10.8
+        },
+        "gap": 15.51
+      }
+    },
+    {
+      "expr": "__WG.near(__D, [-1.6, 0, 0.05])",
+      "value": true
+    },
+    {
+      "expr": "(() => { const S = __D.sim, s0 = S.step; S.step = (dt, c, env) => { const ev = s0(dt, c, env); for (const e of ev) if (e.e === 'impact' || e.e === 'scrape' || e.e === 'stall') { if (e.e === 'impact') __WG.impacts = (__WG.impacts || 0) + 1; __WG.ev.push({ e: e.e, id: e.id && typeof e.id === 'object' ? (e.id.id || e.id.label || 'craft') : e.id, speed: e.speed && +e.speed.toFixed(2), t: +__G.war.time.toFixed(1) }); } return ev; }; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw + 0.6) * 700, c.p.z - Math.cos(c.yaw + 0.6) * 700); window.__d0 = __WG.loc(__D); return Object.assign(__WG.st(__D), { loc: __d0 }); })()",
+      "label": "running, before W",
+      "value": {
+        "id": "m151-11",
+        "kmh": 0,
+        "gear": 0,
+        "rpm": 307,
+        "run": true,
+        "clutchTq": 0,
+        "contactF": 0,
+        "hull": 0,
+        "wheels": [
+          [
+            2790,
+            0,
+            17,
+            0
+          ],
+          [
+            2793,
+            0,
+            17,
+            0
+          ],
+          [
+            2600,
+            0,
+            -6,
+            0
+          ],
+          [
+            2603,
+            0,
+            -6,
+            0
+          ]
+        ],
+        "vel": [
+          0,
+          0,
+          0
+        ],
+        "surf": "deck",
+        "plat": "carrier",
+        "t": 5.5,
+        "ev": [],
+        "loc": {
+          "x": 9.2,
+          "y": 8,
+          "z": -19
+        }
+      }
+    },
+    {
+      "expr": "Object.assign(__WG.st(__D), { loc: __WG.loc(__D), thr: __D.inp.throttle })",
+      "label": "deck W held 1.5 s",
+      "value": {
+        "id": "m151-11",
+        "kmh": 10.6,
+        "gear": 1,
+        "rpm": 4396,
+        "run": true,
+        "clutchTq": -68,
+        "contactF": 0,
+        "hull": 0,
+        "wheels": [
+          [
+            2068,
+            7.7,
+            -98,
+            0
+          ],
+          [
+            2075,
+            7.7,
+            -100,
+            0
+          ],
+          [
+            3308,
+            13.3,
+            2380,
+            3
+          ],
+          [
+            3310,
+            16.3,
+            2456,
+            3
+          ]
+        ],
+        "vel": [
+          2.95,
+          -0.02,
+          -0.06
+        ],
+        "surf": "deck",
+        "plat": "carrier",
+        "t": 7.1,
+        "ev": [],
+        "loc": {
+          "x": 9.2,
+          "y": 8,
+          "z": -19.9
+        },
+        "thr": 1
+      }
+    },
+    {
+      "expr": "Object.assign(__WG.st(__D), { loc: __WG.loc(__D) })",
+      "label": "at 10 m: W off, brakes on",
+      "value": {
+        "id": "m151-11",
+        "kmh": 25.4,
+        "gear": 2,
+        "rpm": 3588,
+        "run": true,
+        "clutchTq": -105,
+        "contactF": 0,
+        "hull": 0,
+        "wheels": [
+          [
+            1782,
+            18.5,
+            -60,
+            0
+          ],
+          [
+            1853,
+            18.5,
+            -36,
+            0
+          ],
+          [
+            3573,
+            23.3,
+            2584,
+            1.35
+          ],
+          [
+            3793,
+            20.3,
+            1530,
+            0
+          ]
+        ],
+        "vel": [
+          7.04,
+          0.01,
+          -0.56
+        ],
+        "surf": "deck",
+        "plat": "carrier",
+        "t": 8.9,
+        "ev": [],
+        "loc": {
+          "x": 9.17,
+          "y": 8,
+          "z": -29.32
+        }
+      }
+    },
+    {
+      "expr": "Object.assign(__WG.st(__D), { loc: __WG.loc(__D), hud: document.getElementById(\"alt\").textContent, msg: document.getElementById(\"msg\").textContent })",
+      "label": "after W released",
+      "value": {
+        "id": "m151-11",
+        "kmh": -1.4,
+        "gear": 1,
+        "rpm": 634,
+        "run": true,
+        "clutchTq": 0,
+        "contactF": 0,
+        "hull": 0,
+        "wheels": [
+          [
+            2745,
+            -1.1,
+            36,
+            0
+          ],
+          [
+            2856,
+            -1.1,
+            40,
+            0
+          ],
+          [
+            2442,
+            -1.1,
+            46,
+            0
+          ],
+          [
+            2623,
+            -1.1,
+            51,
+            0
+          ]
+        ],
+        "vel": [
+          -0.38,
+          0,
+          0.07
+        ],
+        "surf": "deck",
+        "plat": "carrier",
+        "t": 10.6,
+        "ev": [],
+        "loc": {
+          "x": 9.16,
+          "y": 8,
+          "z": -33.77
+        },
+        "hud": "M151A2 MUTT  ·  DRIVER  ·  1 km/h  ·  1  634 RPM  ·  4x2  ·  DECK  ·  21°C  24 PSI",
+        "msg": ""
+      }
+    },
+    {
+      "expr": "({ gone: +(__d0.z - __WG.loc(__D).z).toFixed(2), impacts: __WG.impacts || 0, gapToTruck: +(__WG.deck().filter(b => b.id === \"m35-12\")[0].lz + 3.4 - (__WG.loc(__D).z - 1.7)).toFixed(2) })",
+      "label": "the stop",
+      "value": {
+        "gone": 14.6,
+        "impacts": 0,
+        "gapToTruck": -1
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.G.craft === __D.id",
+      "label": "in the deck M151",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__d0.z - __WG.loc(__D).z > 10 && (__D.sim.contactForce || 0) === 0 && !(__WG.impacts > 0)",
+      "label": "the deck M151 drove 10 m along the deck and stopped clear of everything (no impact event at all)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__D.P.plat === __G.war.carrier && Math.abs(__WG.loc(__D).x - __d0.x) < 1.5",
+      "label": "on the deck, straight along it",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T08:06:23.594Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "4ebb33d92ed7c94ba3fac693e60480443a8ad82b55256bbb1dea0a04d1fb0fee",
+    "dirty": true,
+    "status": "M game/js/ground.js\n M game/js/units/wheeled/motorpool.js\n M tools/scenes/escorts.mjs\n M tools/scenes/tomcatlook.mjs\n M tools/scenes/vehicle.mjs\n M tools/scenes/wheeledgame.mjs\n?? docs/ngc1980/evidence/bugsweep-2/\n?? docs/ngc1980/findings/bugsweep-2.md\n?? tools/scenes/bugsweep-deck.mjs\n?? tools/scenes/bugsweep-landrover.mjs\n?? tools/scenes/bugsweep-war.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "4ebb33d92ed7c94ba3fac693e60480443a8ad82b55256bbb1dea0a04d1fb0fee",
+    "dirty": true,
+    "status": "M game/js/ground.js\n M game/js/units/wheeled/motorpool.js\n M tools/armorgamebench.mjs\n M tools/commanderbench.mjs\n M tools/fishbench.mjs\n M tools/fishvisibilitybench.mjs\n M tools/navalunitsbench.mjs\n M tools/scenes/escorts.mjs\n M tools/scenes/tomcatlook.mjs\n M tools/scenes/vehicle.mjs\n M tools/scenes/wheeledgame.mjs\n M tools/visibilitybench.mjs\n M tools/worldsolidbench.mjs\n?? docs/ngc1980/evidence/bugsweep-2/\n?? docs/ngc1980/findings/bugsweep-2.md\n?? tools/scenes/bugsweep-deck.mjs\n?? tools/scenes/bugsweep-landrover.mjs\n?? tools/scenes/bugsweep-war.mjs"
+  },
+  "summary": "PASS: 3/3 expects, 0 page errors, 0 console errors",
+  "durationMs": 229605,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-06_08-06-23-bugsweep-deck"
+}

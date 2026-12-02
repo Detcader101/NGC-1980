@@ -1,0 +1,26 @@
+[package]
+name = "ngc-models-air"
+description = "NGC-1980 native: the aircraft models as data (ngc_geo::Model). First the UH-1H: game/js/hueyhifi.js (the model the game shows), its loft kit hueygeo.js, the station tables and the traced three-view."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-geo.workspace = true
+ngc-canvas.workspace = true
+# the instrument's PNG pictures (measure.rs)
+flate2.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+# the scale table (models-audit-air goal 0): the Marine, the vehicles, the carrier and the buildings beside the aircraft
+ngc-infantry.workspace = true
+ngc-models-ground.workspace = true
+ngc-models-naval.workspace = true
+ngc-models-world.workspace = true
+ngc-world.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

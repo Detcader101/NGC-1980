@@ -1,0 +1,59 @@
+{
+  "source_sha256": "d7467e68f57a5978251521b1610e4367762595e7652a00a909999a218c1e2785",
+  "CARE": {
+    "CALL": [
+      5,
+      11
+    ],
+    "BLEED_OUT": [
+      240,
+      720
+    ],
+    "TREAT": {
+      "doc": [
+        20,
+        45
+      ],
+      "buddy": [
+        40,
+        80
+      ]
+    },
+    "CONSCIOUS": 0.7,
+    "RTD": 0.5,
+    "DOC_RANGE": 160,
+    "BUDDY_RANGE": 28,
+    "PLAYER_RANGE": 90,
+    "QUIET": 12,
+    "CCP": 13,
+    "REACH": 1.3,
+    "JOBS": 3,
+    "CARRY_MIN": 12,
+    "DRAG_D": 0.85
+  },
+  "BLEED_ITEMS": {
+    "limb": [
+      "tq_cat",
+      "tq_strap",
+      "cravat",
+      "dressing_battle",
+      "dressing_field"
+    ],
+    "trunk": [
+      "quikclot",
+      "dressing_battle",
+      "dressing_field",
+      "chest_seal"
+    ]
+  },
+  "LATER": [
+    "needle_14g",
+    "chest_seal",
+    "iv_lr",
+    "splint_wire",
+    "sam_splint",
+    "morphine",
+    "ammonia",
+    "unit1_bag"
+  ]
+}

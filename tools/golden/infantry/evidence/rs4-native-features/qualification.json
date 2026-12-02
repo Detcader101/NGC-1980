@@ -1,0 +1,70 @@
+{
+  "profiles": [
+    "ClassProfile::NativeCombinedArms",
+    "SpecialistProfile::NativeSpecialists",
+    "SeatProfile::NativeSeatAccess"
+  ],
+  "defaults": "Source",
+  "base": "78448989f9fcb5f32dd09fe6daa98a49a3a82f1a",
+  "default_workspace": [
+    630,
+    0,
+    2
+  ],
+  "native_tests": 10,
+  "final_command_exit_code": 0,
+  "class_side_combinations": 10,
+  "direct_and_actual_rich_marine_paths": true,
+  "seat_attachment_frames": 570,
+  "fps": [
+    60,
+    150,
+    360
+  ],
+  "articulated_point_velocity": true,
+  "source_fixtures_unchanged": 89,
+  "source_fixture_cases": 9238,
+  "source_fixture_steps": 20032,
+  "source_tolerance_waivers": 0,
+  "commands": [
+    "cargo clippy -j 6 -p ngc-infantry --all-targets -- -D warnings",
+    "cargo test -j 6",
+    "cargo check -j 6 -p ngc-infantry -p ngc-radio --all-targets --target x86_64-pc-windows-gnu",
+    "cargo test -j 6 -p ngc-infantry --test native_classes --test native_seats -- --nocapture",
+    "cargo run -j 6 --release -p ngc-infantry --example native_feature_costs",
+    "cargo fmt --all --check",
+    "node tools/golden/infantry/_support/audit.mjs",
+    "git diff --exit-code -- native/golden"
+  ],
+  "all_commands_exit": 0,
+  "implemented": "Own class loadout data/materialization, actual Rifleman/InvBridge or RichMarine ownership, specialist action admission on actual Medical, seat attachment/atomic occupancy/capability rules, FootCraft handoff and existing seated-figure placement.",
+  "host_work": "Real vehicle/world adapters, controls/UI/cameras, correct per-class render weapon, actual observation optic presentation. Source FieldCare scheduler/job cancellation/shared RNG remain host-owned.",
+  "not_implemented": [
+    "new scoped-rifle asset/ballistic zero",
+    "repair effect",
+    "mortar effect",
+    "designator effect",
+    "qualified TP weld",
+    "coordinated recoil/sway profile"
+  ],
+  "scope": "Engine-free rules/APIs, no game deployment/rendered vehicle/collision/physics/optic/GPU performance claim. Source simulation/declarations/defaults/fixtures unchanged. Three-seat cheap clear-entry callback in release benchmark. Treatment benchmark starts the real action; it does not time full simulated treatment duration.",
+  "hashes": {
+    "audit.log.gz": "bfcefeb86429808d73b263556bf004de1e2cd9b323e532cf1b9b0235b9c2ff81",
+    "classes-first.log.gz": "80684c3169086f21b2fc355f3e5e85b2f5c96c58d056b9869823002773476649",
+    "clippy-final.log.gz": "446e3a731b8995b7c34c91db7027fb8c3d1b65789295f5599983ae717ffedc16",
+    "clippy-second.log.gz": "6662913b53c3ab86a4748f510d3a5cbc65f64cbb2bd25c41e7a80e033e6decf6",
+    "clippy.log.gz": "84db292bc35be7af6f6af5e275a64766117f226c37156b2b0765e6badd2126f2",
+    "fmt.log.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "native.json": "00adfef0ad16ce4e3a2cc4358d246e527a00a9a1fa433b1d0fe8b7bbca116651",
+    "release.log.gz": "e3a2e83925112aefcfaff0866f990d3549466c1d97925acefacd12aa32d6a16b",
+    "rules-first.log.gz": "0336a3b390d065263e074ac85248f20752115d5c8d5f674a42b017a9b224e254",
+    "rules-second.log.gz": "de57c8b6aaa77c58013ece74b380a37b3f2b3fe9a373a56a4356d677c822cc4f",
+    "rules-third.log.gz": "badbad7b1c7874a5177553e3c483228ea887b35441a0297913ce922fb5e36c8f",
+    "rules.log.gz": "3adc99ca90c15956e5f1f9a4a69c4d8390a7f4c8ae7f10101f56161aff8a0547",
+    "windows.log.gz": "02a9205254ac3dd14ad2706030c598aead05791370573492094f8dea768f6202",
+    "workspace-before-articulated-velocity.log.gz": "5d375bd9412af87e2dd04a2635045a101f59f693656b7ebf548b7163a786c0bb",
+    "workspace-before-rich-map.log.gz": "c0d541208ac96d0e612bb4f0af805f0d8f0f6b5e67bdadac070bcded82368607",
+    "workspace-before-tail-rollback.log.gz": "84b5bc4b8fc505ab086b3cb7ec8f62196724131aeba4a535994929aed9062fcb",
+    "workspace.log.gz": "46ff053b9c661c28f907408f3bbbd58f18a8aa06063f307ddefdb45801127248"
+  }
+}

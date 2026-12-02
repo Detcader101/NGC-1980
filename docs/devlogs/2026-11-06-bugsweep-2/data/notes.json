@@ -1,0 +1,272 @@
+{
+  "title": "Bug sweep 2: the deck jeep that would not move, the carrier shoved ashore, machines standing inside each other, tanks that sat nose-up",
+  "date": "2026-11-06",
+  "summary": [
+    "Branch ngc/bugsweep-2, off the integration head ngc/shader-library 4074cc1 (merged back as 192dd9d) and closed out on top of 684ca7c. Game bugs a player could hit, each fixed at its cause: the deck M151 parked 0.5 m behind the fleet's truck (W pinned it and the engine stalled); an enemy freighter that could never reach its delivery radius shoved the KRAKEN 170 m into a cliff coast, and its MV-22 flew into a 167 m wall; the STRIDERs holding a captured island all walked onto its pad's centre and stood inside one another; the two seized tanks sat 1.7-2.0 degrees nose-up on flat ground, because both still carried the M60A3's torsion-bar preload table (and the M1A2's seventh roadwheel had no entry at all, so it never bore), which also stopped the M1A2 pivoting; a T-90M at rest on a pad's concrete apron leaned 1.4 degrees because the ground sim called the apron grass under one track and dirt under the other; one non-finite number reaching the RUNAWAY audio threw inside the war's update every frame; a farm track climbed a 14 m cliff in 7 m.",
+    "Scenes and probes that hid or invented bugs were corrected: wheeledgame's ford finder could never find a ford and, once it could, the leg ran out of wall-clock time while the jeep needed 24 s of game time; its commandeered car was checked after it had crashed; escorts waited 15 s for a cat that DECK OPS now takes minutes to reach; tomcatlook ditched its own jet with a scripted pull; cockpit.json clicked on the window instead of the canvas; dev/air.html parked its carrier on what is now land. Sixteen failing node benches were triaged (four game bugs, twelve stale fixtures of the 2560 m zone). Every browser run here is SwiftShader on a shared PC at 0-4 fps (load 11-56): wall-clock waits prove nothing, game-time checks do. The closeout runs of 2026-11-10 (the owed list) passed: bugsweep-mbt 11/11, bugsweep-respawn 7/7, wheeledgame 27/27, airfly 2/2, smoke 5/5, check.mjs syntax / types / bench; groundwar fails one expect (the hover tank's crossing) exactly as the base does."
+  ],
+  "reproduce": "From tools/ on ngc/bugsweep-2: CHROME_PATH=/home/jayjay/.cache/chs/chrome.sh SNAP_NAV_MS=120000 node snap.mjs scenes/<scene> --no-benchmark for bugsweep-deck.mjs, bugsweep-war.mjs, bugsweep-mbt.mjs, bugsweep-ford.mjs, bugsweep-respawn.mjs, bugsweep-landrover.mjs, wheeledgame.mjs, airfly.mjs, groundwar.mjs, cockpit.json, vehicle.mjs, tomcatlook.mjs, smoke.json. Node: node tools/groundwarbench.mjs, node tools/runawaybench.mjs, node tools/transportbench.mjs, node tools/worldbench.mjs, node tools/check.mjs bench; the node evidence scripts in docs/ngc1980/evidence/bugsweep-2/ (strider-stack.mjs, mbt-trim-node.mjs, airsortie-node.mjs). 'Before' runs are the base 4074cc1 (deck) or the orchestrator's gate checkout at 192dd9d (the triage), read in place.",
+  "changes": [
+    {
+      "title": "The deck M151 drives: DECK PARK 2 moved up the lane",
+      "change": "game/js/ground.js: the fleet's M35A2 park on the ALBATROSS moved from ship-local z -25 to z -40, 15.9 m of clear lane ahead of a jeep on DECK PARK 1. Before, the jeep's nose stood 0.5 m behind the truck's tail on the same lane (the park's 3.6 m occupancy circle at its centre passed the jeep's box 4.3 m away): pressing W drove it into the truck, the contact held it at 4.6 kN with one rear wheel spinning at the 4400 rpm limiter through the open differential, and releasing W stalled the engine (STALLED - I TO RESTART). A player who got into the deck jeep saw an engine that revved and a jeep that did not move.",
+      "observed": "Before (the base 4074cc1): after 10 s of W the chase view shows the jeep 0.37 m from where it started, its nose under the M35's tailgate, 0 km/h, ENGINE OFF. After: the same probe drove the jeep 14.6 m up the lane (W released at 10 m and 25 km/h, brakes) and it stopped 1.3 m short of the truck, now past the island with open sea to starboard. In the real vehicle scene the deck leg (W to 8 m, then brakes) passes and the driver's view shows the M35 a few metres ahead.",
+      "checks": [
+        "bugsweep-deck.mjs on the base 4074cc1: FAIL 2/3, the 12 m drive expect failed (run 2026-11-06_07-35-43).",
+        "bugsweep-deck.mjs with PARK 2 at z -40: PASS 3/3, W off at 10 m / 25 km/h, stopped at 14.6 m, 0 impact events (run 2026-11-06_08-06-23).",
+        "vehicle.mjs: PASS 14/14 on the moved park (run 2026-11-06_08-39-43; look-wheels-naval had 13/14 on this leg)."
+      ],
+      "limitations": [
+        "A jeep with W held 4 s still meets the truck 16 m up the lane at 33 km/h: any deck has an end and the player steers. The scenes release W at 8 m and brake."
+      ],
+      "media": [
+        {
+          "run": "deck-before",
+          "shot": "deck-m151-after-w-chase",
+          "label": "Before (4074cc1)",
+          "caption": "W held 10 s: the jeep 0.37 m from its park, nose under the M35's tailgate, 0 km/h, ENGINE OFF after the stall.",
+          "reviewed": true
+        },
+        {
+          "run": "deck-after",
+          "shot": "deck-m151-after-w-chase",
+          "label": "After (PARK 2 at z -40)",
+          "caption": "The same probe: the jeep drove 14.6 m up the lane and stopped 1.3 m short of the truck, past the island.",
+          "reviewed": true
+        },
+        {
+          "run": "vehicle",
+          "shot": "on-deck-under-way-chase",
+          "label": "vehicle.mjs deck leg",
+          "caption": "The driver's view after the scene's deck leg (W to 8 m, brakes) with the ship under way: the M35 a few metres ahead.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Machines holding a captured island no longer stand inside one another",
+      "change": "game/js/units/runaway/squadai.js: a STRIDER holding a point (the 'defend' order the ground war gives every squad on an island its side holds) with no cover to take - nobody to hide from, or nothing that hides - now walks to a place of its own on a perimeter round the point: one ring for every squad holding that point, evenly spaced at half the order's radius, pulled in off water and out of obstacles (the Marines' AI already does this). Before, the fallback was the point itself for every machine of every squad, so they all walked onto the pad's centre and stopped inside one another. game/js/units/groundwar/groundsim.js: a 1.8 m walker separation as the safety net for the other places two squads' members can share (assault slots by index, flank points, a retreat rally). Vehicles in a mixed squad's overwatch now take places by rank among the squad's vehicles.",
+      "observed": "Before (the orchestrator's gate run on 192dd9d, 11 min of war): from t 429 the eight STRIDERs that took CINDER stood in two clumps on its pad, 7 pairs within 0.4 m of each other, and from t 549 the eight that took SPIRE likewise; no picture of it (the war is drawn near the player's ear only), the probe's bad list named them. After (2026-11-07_16-23-04, the same probe on this branch): the bad list is empty in all 10 snapshots (t 0-689); CINDER and SPIRE are each held by 8 STRIDERs in 'defend' on a ring 13.7-14.3 m from the pad, the closest pair 9.45 / 9.35 m apart; with the war's ear moved over CINDER all 8 run on the full walker sims and are drawn, still 9.45 m apart. Picture 07 shows the machines spaced round the pad among the sandbag rings.",
+      "checks": [
+        "bugsweep-war.mjs on the gate's 192dd9d: FAIL 1/2, 'no unit in the sea, inside another, NaN or stranded' (run 2026-11-06_14-07-24, gate checkout).",
+        "bugsweep-war.mjs on this branch: PASS 2/2 twice (2026-11-07_15-53-37 min pair 9.37 m; 2026-11-07_16-23-04 min pair 9.45 / 9.35 m), 0 page / console errors, crash ring E01-E05 / E08 / E09 empty.",
+        "Node: docs/ngc1980/evidence/bugsweep-2/strider-stack.mjs - 28 of 28 pairs within 1.2 m (min 0.00 m) before, min 10.0 m (kinematic) / 10.3 m (full walker sims) after; runawaybench 48/48, groundwarbench 35/35."
+      ],
+      "limitations": [
+        "One seeded war of 11 minutes; the gate saw the stacking on two islands, the rerun had two islands taken as well. The walker separation's balance effect was measured in 8-seed fight sets and is within the set-to-set spread (Math.random in the walker sims): no claim either way.",
+        "The battle maps have no island buildings as obstacles (finding (q), open): the ring is clear of the pad but the squad AI does not know about the buildings."
+      ],
+      "media": [
+        {
+          "run": "war-after",
+          "shot": "enemy-pad-from-the-air",
+          "label": "After (2026-11-07_16-23-04)",
+          "caption": "CINDER held by the enemy, seen from the air with the war's ear moved over it and the fog lifted: the STRIDERs stand spaced round the pad among the sandbag rings, none on top of another.",
+          "reviewed": true
+        },
+        {
+          "run": "war-after",
+          "shot": "war-map",
+          "label": "After: the map",
+          "caption": "The command map at the end of the same war: the islands each side holds.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "The seized tanks sit level on their torsion bars, and the M1A2 pivots",
+      "change": "game/js/units/groundwar/mbttrack.js: levelPreload() computes each seized MBT's torsion-bar preload per roadwheel station from its own stations and centre of gravity, by the rule the M60A3's table was made with (linear along the hull, mean 1, no pitching moment about the CG; it reproduces the M60A3's numbers exactly). Both the M1A2 and the T-90M had kept the M60A3's six-station table, made for a CG 0.16 m forward: the T-90M (CG 0.1 m aft) sat 1.71 degrees nose-up on flat ground, and the M1A2 has seven stations, so her rearmost roadwheels had no preload entry at all (NaN), never bore, and she sat 1.96 degrees nose-up - which the neutral pivot's slope test read as a hill (fixed earlier the same day to read the ground's grade). The M1A2's CG goes back to its tagged 0.15 m (moving it to 0 had only masked the table).",
+      "observed": "In the browser (2026-11-10_19-17-36, SANDBAR's battle, each tank in a frozen squad of its own, 10 + 3 s of war time at rest on the full track drive): M1A2 pitch 0.00 deg and roll 0.00 deg on 0.00 deg ground, roadwheel loads 39 42 44 47 49 52 54 kN left and right (all seven stations bearing; before the fix the seventh had a NaN preload and never bore); T-90M pitch 0.00, roll 0.00, loads 35 37 38 40 42 43 kN left and right. Both side views show the hull level on its tracks. The first run of the day (18-59-33, PASS 7/7, the same numbers) took the M1A2's side picture from inside a fuel-farm mesh; the probe now raycasts each camera spot and picks a clear flank.",
+      "checks": [
+        "bugsweep-mbt.mjs PASS 11/11, 0 page / console errors (2026-11-10_19-17-36): both tanks at rest on the full drive, pitch within 0.6 deg of the ground's grade, roll within 0.6 deg of the cross grade, and each camera's line of sight clear.",
+        "Node: docs/ngc1980/evidence/bugsweep-2/mbt-trim-node.mjs - M1A2 1.96 deg and T-90M 1.71 deg nose-up on flat paved ground before, 0.00 / 0.00 after; groundwarbench 35/35 with its new 'sits level at rest, every roadwheel bearing' check."
+      ],
+      "limitations": [
+        "The CGs are inferred (I-tagged in mbttrack.js); the tables now make each hull sit level whatever the CG, as the M60A3 is modelled. No moving-hull pitch figures were compared with published data."
+      ],
+      "media": [
+        {
+          "run": "mbt",
+          "shot": "m1a2-side",
+          "label": "M1A2 at rest",
+          "caption": "The M1A2 on SANDBAR's apron edge after 13 s at rest, seen from its left flank: level on its seven roadwheels (pitch 0.00 deg, roll 0.00 deg).",
+          "reviewed": true
+        },
+        {
+          "run": "mbt",
+          "shot": "t90m-side",
+          "label": "T-90M at rest",
+          "caption": "The T-90M on the concrete apron by the fuel farm, side view: level on its six roadwheels (pitch 0.00, roll 0.00).",
+          "reviewed": true
+        },
+        {
+          "run": "mbt",
+          "shot": "m1a2-front-quarter",
+          "label": "M1A2 front quarter",
+          "caption": "The M1A2 from its front quarter on the apron's edge, at rest and level.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "A tank at rest on a pad's apron no longer leans: the ground sim knows the apron is paved",
+      "change": "game/js/units/groundwar/groundsim.js: armorEnv.surface called ground above 1.2 m grass or dirt by a sine noise with no notion of the pad aprons, so the boundary could run between a tank's tracks; Bekker sinkage at ~80 kPa is ~5 cm on 'grass' (sandy loam) and ~0 on 'dirt' (clay), and a seized T-90M at rest on SANDBAR's concrete apron rolled 1.38 degrees. The ground sim now calls every pad's apron paved (onApron, the same rule the player's armour world, armorworld.js, has always used: 26 m round a pad, 20 m on a cave island).",
+      "observed": "Before (2026-11-07_17-07-14, the probe reading the ground the drive stands on): the T-90M at rest on SANDBAR's apron rolled -1.38 deg on ground with 0 relief and 0.00 deg cross grade, left loads 36-44 kN against right 35-43 kN - one track on 'grass', the other on 'dirt'; the roll expect failed (6/7). After (2026-11-10_19-17-36): roll 0.00 deg, loads equal left and right. A 1.4 deg roll is hard to see in a picture; the numbers are the evidence.",
+      "checks": [
+        "bugsweep-mbt.mjs FAIL 6/7 before (2026-11-07_17-07-14: T-90M roll -1.38 deg), PASS 11/11 after (2026-11-10_19-17-36).",
+        "Node: docs/ngc1980/evidence/bugsweep-2/mbt-roll-node.mjs through GS.addMBT on dead-flat ground - roll -1.38 before; 0.00 / 0.00 after, inside the apron and 60 m out (mbt-roll-node-before.txt / -after.txt). runawaybench 48/48, groundwarbench 35/35."
+      ],
+      "limitations": [
+        "Off the aprons a soil boundary under one track still tilts a tank at rest by a fraction of a degree, in the ground sim and for the player's M60 alike: what 5 cm of softer soil does, left as it is."
+      ],
+      "media": [
+        {
+          "run": "mbt-roll-before",
+          "shot": "t90m-front-quarter",
+          "label": "Before (c0be593^, roll -1.38 deg)",
+          "caption": "The T-90M at rest on the apron with one track on 'grass' and one on 'dirt' in the ground sim's soil noise: -1.38 deg of roll, barely visible at this angle.",
+          "reviewed": true
+        },
+        {
+          "run": "mbt",
+          "shot": "t90m-front-quarter",
+          "label": "After (roll 0.00 deg)",
+          "caption": "The same tank on the same spot from the same camera with the apron paved in the ground sim: 0.00 deg.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "One bad number no longer takes the whole ground war down through its audio",
+      "change": "game/js/units/runaway/rwaudio.js: a non-finite value (a NaN camera = the war's ear, or a unit at NaN) reaching WebAudio's setTargetAtTime threw a TypeError inside the war's update every frame, so the war's clock stopped and the view went black (seen only through a probe that followed the wrong object, but any upstream NaN would do the same in play). The listener keeps its last finite ear, distances and loop parameters read 0 when non-finite, and events, bursts and tones return on non-finite input.",
+      "observed": "Node, with a WebAudio mock whose AudioParam throws on a non-finite value as Chrome does (docs/ngc1980/evidence/bugsweep-2/rwaudio-nan-node.mjs): a NaN ear with loops() or an event, a unit at NaN, an event at NaN - 4 throws of 4 before, 0 after, and a finite STRIDER still sounds (servo gain > 0). In the browser the war probes since (bugsweep-war 2026-11-07_16-23-04, bugsweep-mbt) ran with 0 page and 0 console errors.",
+      "checks": [
+        "rwaudio-nan-node.mjs: 4 throws -> 0.",
+        "bugsweep-war.mjs PASS 2/2 and bugsweep-mbt.mjs PASS 11/11 with 0 page / console errors on this code."
+      ],
+      "limitations": [
+        "The guard hides the symptom of a NaN upstream rather than finding it; none has been seen in play."
+      ],
+      "media": []
+    },
+    {
+      "title": "The KRAKEN stays at sea; transports climb before a cliff",
+      "change": "game/js/war.js: an enemy freighter delivers at the hull-separation hold-off (+12 m) - its 75 m delivery radius lay inside the 82 m the separation keeps it from the carrier, so it never arrived and the separation shoved both hulls at ~2 m/s for ever, walking the KRAKEN 170 m into a cliff coast; a shoved hull is never moved into land; the ship mover's grounding guard also tests the heading it is turning onto. game/js/units/air/transportai.js: ground ahead above the aircraft holds the forward speed to what the climb rate can clear - the KRAKEN's MV-22 had flown into a 167 m wall at 92 m.",
+      "observed": "Node traces of the headless war (seed 1): before, the ground under the KRAKEN went from -14 m to +149..154 m between t 300 and 390 s; after, -14 m throughout, and the MV-22 is born on the deck and boards. No browser pictures of this change.",
+      "checks": [
+        "docs/ngc1980/evidence/bugsweep-2/kraken-track-before-fix.log / -after-fix.log (kraken-track.mjs).",
+        "transportbench green (check.mjs bench on 67a97a8: 88/91, the three left the orchestrator's known set)."
+      ],
+      "limitations": [
+        "Verified in node only; the war in the browser was not run to the KRAKEN's goal for this change."
+      ],
+      "media": []
+    },
+    {
+      "title": "Farm tracks no longer climb cliffs",
+      "change": "game/js/world/net.js: no farm is laid where its track would exceed the dirt-road grade limit x 1.15. A yard on a shelf 20 m under its road had left a 14 m step in 6.9 m (a 203 % grade) at the pin boundary, which a jeep or an AI car met as a wall.",
+      "observed": "worldbench: the \"no road steeper than 16 %\" check, which named the track at (4908, 4800), passes.",
+      "checks": [
+        "worldbench 6/6 (check.mjs bench on 67a97a8)."
+      ],
+      "limitations": [
+        "Node only."
+      ],
+      "media": []
+    },
+    {
+      "title": "The ford: 24 s of game time, inside the rating; the scene now measures game time",
+      "change": "tools/scenes/wheeledgame.mjs: the ford finder tested the shallows point itself for dry land (under water by construction), so no ford was ever found and the leg never ran; once it ran, the leg ended on a WALL-clock budget (260 samples of a 400 ms interval = 104 s), which at 1-4 fps is 10-40 s of game time. The track now samples every 0.4 s of game time, and the path's right-angle corners are chamfered 6 m: the driver.js follower asked for a turn tighter than the M151's 35.75 ft circle, ran 2.3 m wide over -0.52 m ground and waded 0.67 m (TOO DEEP, the jeep's rating is 0.53 m). New probe tools/scenes/bugsweep-ford.mjs: the same finder and follower, every sample on the game clock, the ground along the path.",
+      "observed": "Before (the gate on 192dd9d): the ford leg failed with the jeep still wading at 4 km/h two thirds through - the leg's 260 samples were WALL-clock (104 s), ~15 s of game time at the gate's 1-4 fps. The new ford probe (2026-11-06_16-43-21, the old right-angle path) showed the ford takes 24.3 s of game time, engine running, no hydrolock, but the follower cut the corner at P over -0.52 m ground and the wheels saw 0.67 m once (TOO DEEP against the jeep's 0.53 m). After (wheeledgame 2026-11-10_19-29-24, game-clock track, corners chamfered 6 m): the same ford at (4004, 1194), deepest sample 0.20 m, the picture in the water shows WADING 0.12 / 0.53 m at 10 km/h, out on the sand at 0 km/h with the engine running at 901 rpm; the whole scene passed 27/27.",
+      "checks": [
+        "wheeledgame.mjs in the gate on 192dd9d: FAIL 26/27, the ford leg (run 2026-11-06_10-43-50).",
+        "bugsweep-ford.mjs PASS 4/4 (2026-11-06_16-43-21): the ford in 24.3 s of game time.",
+        "wheeledgame.mjs PASS 27/27, 0 page / console errors (2026-11-10_19-29-24): 'forded (in and out again) and the engine ran on', max depth 0.20 m."
+      ],
+      "limitations": [
+        "The chamfered path was run once, on one ford; the M151's turning circle is not checked against every corner the follower may be given elsewhere.",
+        "SwiftShader at 1-2 fps: the scene's game-time samples make the leg independent of the frame rate, but the driving itself is the follower's, not a player's."
+      ],
+      "media": [
+        {
+          "run": "ford",
+          "shot": "in-the-ford-chase",
+          "label": "Ford probe, right-angle path",
+          "caption": "The old right-angle path: the follower cuts the corner over deeper ground and the HUD reads TOO DEEP (0.65 / 0.53 m) for a moment.",
+          "reviewed": true
+        },
+        {
+          "run": "wheeledgame-after",
+          "shot": "fording-chase",
+          "label": "wheeledgame, chamfered path",
+          "caption": "The chamfered path through the same shallows: WADING 0.12 / 0.53 m at 10 km/h, the jeep along the surf line.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Scenes that invented or hid bugs, corrected",
+      "change": "airfly.mjs ran dev/air.html, whose ALBATROSS sat at a fixed spot that has been HOME ISLAND's land since look-terrain: the AI Tomcat held for 'HIGH GROUND ON THE FINAL', waved off for terrain and ditched; game/dev/air.js now searches outward for deep water with a clear lane ahead and a clear pattern astern, and gives the AI the game's ground everywhere. cockpit.json dispatched its switch clicks on the window, which main.js has ignored since 2216951 (only a mousedown on the canvas works a switch, so HTML clicks never do); it now clicks the element under the switch, as a real click does. escorts.mjs waited 15 s for a cat that DECK OPS takes minutes to reach; tomcatlook.mjs ditched its own jet with a scripted pull and now flies the AI's climb-out recipe with alive expects. The commandeered Land Rover 'that would not drive' had driven into the next parked car before the scene looked. My own probes: bugsweep-landrover ran a page-side line in node (ReferenceError), bugsweep-respawn tried to lose the Huey with 60 hits (damage.js makes every failure survivable and the deck repairs it, so no respawn was ever tested) and now uses the game's own loss path, bugsweep-mbt followed the tank's sim object (no x/y/z: the camera and the war's ear went to NaN and every frame threw in the audio).",
+      "observed": "airfly.mjs (dev/air.html, the carrier searched into open water): PASS 2/2 twice (2026-11-06_16-57-30 and 2026-11-10_19-56-30): the AI Tomcat to CAP and back, trapped on the 3 wire; the REAPER view draws the islands round the origin again. Its SHAHED view is empty sea at ALT 4 m, the same on the gate's base run (open finding (t)). cockpit.json clicks the element under each switch: PASS 5/5, MAIN FUEL and FIRE EXT worked by a click on the canvas. bugsweep-landrover: the commandeered kerbside Land Rover goes 0 -> 25 km/h in 3 s with W held, then meets the car parked ahead and stalls with a coolant leak - the game drove it as asked. bugsweep-respawn now loses the Huey by the game's own loss path twice: NEW CREW each time, scene nodes 8628 -> 8631 -> 8631, the pool 6 -> 8 (two spawned) -> 6, lives 3 -> 2 -> 1; its pictures show the new Huey delivered into the last one's wreck fire (a new open finding, (s)). wheeledgame passes 27/27 with the deck leg and the commandeered car's leg.",
+      "checks": [
+        "airfly.mjs: PASS 2/2 (2026-11-10_19-56-30; the gate's 11-58-34 run on 192dd9d FAIL 1/2: held for high ground, waved off for terrain, ditched).",
+        "cockpit.json PASS 5/5 (2026-11-06_16-54-24; the gate's 16-13-09 run 3/5 with the clicks on window).",
+        "bugsweep-landrover.mjs PASS 4/4 (2026-11-06_16-59-19; the gate's 13-59-30 CRASH was my probe's node-side line).",
+        "bugsweep-respawn.mjs PASS 7/7, 0 page / console errors (2026-11-10_19-23-41; the gate's 14-02-46 5/6 never lost the Huey).",
+        "tomcatlook.mjs PASS 4/4 (2026-11-06_08-52-14): alive after the climb-out, at 1200 m and at 3000 m swept."
+      ],
+      "limitations": [
+        "escorts.mjs was not rerun after its fix in this branch (the run was stopped at the 09:55 pause); the orchestrator's suite reaches it."
+      ],
+      "media": [
+        {
+          "run": "airfly-after",
+          "shot": "trap",
+          "label": "airfly, dev/air.html",
+          "caption": "The AI Tomcat trapped on the 3 wire of the ALBATROSS in open water (lineup 0.3 m, glideslope -0.0 m, AoA 10.3).",
+          "reviewed": true
+        },
+        {
+          "run": "cockpit-after",
+          "shot": "03-engine-switched",
+          "label": "cockpit.json",
+          "caption": "The Huey's pedestal after the scene's click on the canvas worked the MAIN FUEL switch (the hint reads MAIN FUEL [OFF] - CLICK).",
+          "reviewed": true
+        },
+        {
+          "run": "landrover-after",
+          "shot": "car-after-w-chase",
+          "label": "bugsweep-landrover",
+          "caption": "After 3 s of W and 25 km/h the commandeered Land Rover has met the car parked ahead: STALLED, COOLANT LEAK - the crash the old scene checked after, not a car that would not drive.",
+          "reviewed": true
+        },
+        {
+          "run": "respawn-after",
+          "shot": "respawned",
+          "label": "bugsweep-respawn",
+          "caption": "NEW CREW - A NEW HUEY ON THE ALBATROSS after the loss: the new Huey stands on the deck spot inside the last one's wreck fire (open finding (s)).",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Sixteen failing node benches triaged",
+      "change": "Four were game bugs (groundwar: the M1A2 pivot; transport: the KRAKEN / freighter / cliff entries; world: the farm track; and the T-90M / M1A2 trim behind the pivot), twelve were stale fixtures or tests of the 2560 m zone: armorgame (12 tries), commander (zone-wide spots), fish / fishvisibility (the water off HOME is the mainland now), visibility (BOUND 2560; eight beach-less and five hard-less sites listed), worldsolid, navalunits (the adapter's ramp tip), unitcatalog (SR-71 and defence-sa2 cases), simbench (the fleets start 5 km apart: first contact at 6.4 min, the check wants 8), tomcat / tomcatsys (fingerprints re-baselined: only the deck and sea scenarios changed with look-units' gear stations).",
+      "observed": "node tools/check.mjs bench on this branch's head (2026-11-10): 91/92 checks passed; the one failure, radiodeskbench, cannot start its browser without CHROME_PATH (an environment requirement of the bench; run with CHROME_PATH it passes 39/39). On the base 4074cc1 the suite had 73/91.",
+      "checks": [
+        "node tools/check.mjs bench: 91/92 (logs tools/runs/check-2026-11-10T19-29-54-334Z).",
+        "node tools/check.mjs syntax: 837/837 modules; node tools/check.mjs types: 545 errors = the baseline 545."
+      ],
+      "limitations": [
+        "peoplebench, radiodeskbench and unit-groundbench were the orchestrator's known set and were not touched here."
+      ],
+      "media": []
+    }
+  ],
+  "limitations": [
+    "Every browser run is SwiftShader at 0-2 fps on a shared PC (load 14-27 during these runs): the war, ford and trim checks read game time and the sim's own numbers; nothing here measures frame rate.",
+    "groundwar.mjs: FAIL 9/10 on this branch (2026-11-10_20-10-33; 8/10 on a first run) and 9/10 on the base 6713a5b under the same load: the RW-7 hover tank never finishes its crossing to SANDBAR (still 2.7 km out after the scene's 150 s, ~370 m out after 480 s), base and branch alike - open finding (u), not this branch's change.",
+    "smoke.json: PASS 5/5 (2026-11-10_20-03-00).",
+    "Open, not fixed here: (q) the ground war's battle maps have no island buildings as obstacles; (s) the next Huey is delivered into the burning wreck of the last one; escorts.mjs was not rerun after its scene fix (the orchestrator's suite reaches it); unit-benchmark sr71 / defence-sa2 were not run in a browser (unitcatalogbench 7/7 in node)."
+  ]
+}

@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.94s
+     Running tests/deckcrew.rs (target/debug/deps/deckcrew-18cb4b98cc317b37)
+
+running 1 test
+deck crew state and query order: 5901 values, 5901 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+deck crew float32 buffers: 15641 values, 15641 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+deck crew independent restore: 19275 values, 19275 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+deck crew unrounded pose callbacks: 8730 values, 8730 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_constructors_and_independent_instanced_updates ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+

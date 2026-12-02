@@ -1,0 +1,116 @@
+{
+  "title": "Integration day: seven closeout branches, a playable experimental build, the ocean, the buildings and the lighting",
+  "date": "2026-11-02",
+  "summary": [
+    "All seven branches left unmerged at the 2026-10-30 closeout (streamed terrain, SAMs, armour shape pass, modern units, the CV-44 carrier, wheels and naval, catfix) were merged into ngc/shader-library this morning; the integration head passed syntax, the TypeScript ratchet (553, two below the old baseline) and the seven gate scenes, and was merged into the experimental branch with the voice bank so the EXPERIMENTAL shortcut has a current build. Three LOOK-PLAN workstreams then landed on top from agents working in parallel: the ocean (workstream 1), buildings (5) and lighting (2). experimental is 03d9f24 with all of it.",
+    "Held back: the effects pass (workstream 6) is committed on ngc/look-fx but its hit smoke renders as an opaque black sphere, so it was sent back for rework; the UH-1H cockpit follow-ups and the owed long-scene reruns were still running when this record was written. Astra (Codex) is working on infantry in the main checkout; nothing here touches infantry files."
+  ],
+  "reproduce": "From a worktree on ngc/shader-library (70f89f5 or later): node tools/check.mjs syntax; node tools/check.mjs types; then from tools/: CHROME_PATH=/home/jayjay/.cache/chs/chrome.sh node snap.mjs scenes/<scene> for smoke.json, xrgameplay.mjs, airbase.mjs, sr71.mjs, hueycockpit.mjs, tomcatdev.mjs, foot.mjs, looksea.mjs (RK=all; RK=0 for the classic A side), lookbuildings.mjs, looklight2.mjs (L2=off for the A side), lookfx.mjs (RK=all VIEWS=wreck,tank,sam). Every run here is SwiftShader (software rendering) on a PC shared with three other agents' browsers; frame rates are 1-4 fps and prove nothing about the real GPU.",
+  "changes": [
+    {
+      "title": "Seven closeout branches merged and gated",
+      "change": "ngc/look-terrain (endless streamed map, cliff strata, calmer feet grass, grain fade, streamed woods that block vehicles), ngc/look-sams (SA-2 batteries, WESTGATE HAWK platoon, TALON dart, RWR symbols, Tomcat ALE-39, SR-71 DEF ECM), ngc/look-armor (lofted M60A3 / M113A2 / ZSU-23-4 / M163, the 360-degree track belt fix), ngc/look-units (C-130 paint, MQ-9 refit), ngc/look-carrier (Midway 1980 as CV-44 with the catapult crash fix), ngc/look-wheels-naval (M151A2, M35A2, Land Rover, Lada, Beetle traced to drawings; one Phalanx and one Sea Sparrow model) and ngc/catfix were merged in that order. Four conflicts were resolved by hand: main.js (the terrain woods block next to look-damage's serviceAt), sr71play.js (look-sams DEF ECM combined with look-damage's component bursts on the SAM-detonation line), defence/models.js imports, and albatross.js, where look-carrier's version was kept over look-wheels-naval's abandoned hull WIP as the handoff instructed.",
+      "observed": "The gate pictures show the merged world intact: the Marine on the CV-44 deck under way with the island and parked aircraft, the Huey cockpit on the home pad with the traced panel, the C-130 parked inside the WESTGATE hangar, the SR-71 cockpit at 80,000 ft, and the Tomcat pilot's seat in VR.",
+      "checks": [
+        "Syntax 778/778; TypeScript 553 errors against a 555 baseline (baseline lowered to 553).",
+        "smoke 5/5, xrgameplay 26/26, airbase 15/15, sr71 9/9, hueycockpit 7/7, tomcatdev 1/1, foot 12/12, all with zero page and console errors.",
+        "experimental merged (README conflict took the integration branch's text), voice bank copied, smoke 5/5 on experimental after each of the four merges today."
+      ],
+      "limitations": [
+        "The long scenes the branches owed (armorgame, wheeledgame, c130, mv22landing, defencewar, airbasesr71, deckseq, catshot, naval, escorts) were handed to a verification agent that had not reported when this record was written.",
+        "No real-GPU or Quest run yet; promotion to main still needs Jay Jay's A/B on his PC and his explicit OK."
+      ],
+      "media": [
+        { "run": "foot", "shot": "walking-the-deck-under-way", "label": "foot.mjs on the merged head", "caption": "First person on the CV-44 flight deck under way: island, deck crew, parked Hornets, the new carrier merged with the people and damage work.", "reviewed": true },
+        { "run": "airbase", "shot": "c130-in-hangar", "label": "airbase.mjs", "caption": "The C-130 taxied into the WESTGATE hangar at the end of its sortie; the base registry, C-130 flight deck and paint scheme all merged.", "reviewed": true },
+        { "run": "sr71", "shot": "cruise-80000-cockpit", "caption": "SR-71 cockpit at cruise after the look-sams merge (DEF ECM on SHIFT+K) combined with the component damage model.", "reviewed": false },
+        { "run": "xrgameplay", "shot": "tomcat-pilot", "caption": "Emulated Quest 3 stereo view from the Tomcat pilot's seat: the XR path survives the merges.", "reviewed": false }
+      ]
+    },
+    {
+      "title": "The ocean: a RenderKit sea area",
+      "change": "New renderkit/ocean.js and a sea area in adopt.js (?rksea=off|low|high, XR takes low): a generated, exactly tileable wave tile read at four incommensurate scales rotated off the wind, drifting at their own phase speeds, over the live swell; per-octave footprint turns unresolved slope into the roughness of a Beckmann sun lobe so far water converges to a glitter path instead of a moire; troughs darker, crests lighter, subsurface green through the crests, Schlick Fresnel against the depth-sky with the cumulus met along the reflected ray, whitecaps shaped by the crest channel, wind streaks at sea state 5-7, patchy surf. The far sea in the dome uses the same model on the mean normal. sealife.js now reads the camera's world pose for the underwater test (an XR eye camera's .position is the local head pose).",
+      "observed": "At 200 m toward the sun the base build showed rows of bright moire; with the area on the chop is irregular and a glitter path runs toward the sun. At 30 m the sine fish-scale lattice is gone. The classic build (?rk=0) is unchanged.",
+      "checks": [
+        "Glitter readback: brightest water column within 0.059 of the sun's screen column, path 2.13x the median (base: 0.021 / 1.27x).",
+        "looksea RK=0 8/8; smoke 5/5; xr 38/38; underwater 6/6 after fixing the scene's shelf search (pre-existing: it found no 6-9 m bed, the error was swallowed and the Marine never swam).",
+        "The RK=all run included here is 26/30: the four failures were the scene's own checks (deck camera 9.4 m up against a 10 m threshold, the underwater shelf search, two expects for unselected views); the checks were fixed afterwards but the full 18-view run was not repeated."
+      ],
+      "limitations": [
+        "On foot at the waterline the sea still reads as a pale sheet in both versions: seasurface.js puts 55-100 % surf foam over a 30-80 m band on a flat beach; a proper breaker line is OPEN.",
+        "The area's cost on a real GPU and the Quest is unmeasured (high tier: four plus one texture fetches per sea pixel plus one cloud fetch; low: two plus one)."
+      ],
+      "media": [
+        { "run": "sea", "shot": "sun200", "label": "Toward the sun at 200 m, sea area on", "caption": "Irregular chop converging to the far-sea colour with a glitter path toward the sun; compare the moire rows of the same view with the area off in docs/ngc1980/evidence/look-sea-2/02-sun200-before.png.", "reviewed": true },
+        { "run": "sea", "shot": "huey30", "caption": "Huey at 30 m: the small-wave octaves over the swell, no visible tile.", "reviewed": true },
+        { "run": "sea", "shot": "carrier", "caption": "The CV-44 and its wake in the glitter path.", "reviewed": true },
+        { "run": "searkoff", "shot": "sun200", "label": "?rk=0 classic build", "caption": "The classic shader, untouched, for the pixel-identical A side.", "reviewed": false }
+      ]
+    },
+    {
+      "title": "Buildings with real openings",
+      "change": "world/arch.js: walls with real holes, window reveals, frames, sills and heads, doors in reveals with architraves and fanlights, roofs with fascias, bargeboards, ridge tiles, gutters and downpipes, chimney stacks, quoins and 1980 shopfronts; structures.js: filled sandbags as pillows, the HQ's blast door and lattice mast, tanks with cage ladders, lapped Quonsets, chain-link with a gate, LOD to the classic model past 220 m; new world/airbasemesh.js: WESTGATE shells with recessed hangar sliders, roller doors, canopies, a slot-windowed tower with a catwalk, three earth-filled bin revetments and sandbag walls at the gate; barracks in lapped corrugated sheet; tin roofs on a third of the houses; a GLASS surface class with Fresnel sky reflection. HESCO was not built: it is a 1989 invention, so period sandbags and Vietnam-era bin revetments stand in. Sources (TM 5-9601, NHHC Quonset manuals, FM 5-15, USAF permanent construction) are in docs/ngc1980/reference/buildings/SOURCES.md.",
+      "observed": "The village street shows two-storey houses with recessed windows, panelled doors, chimneys and gutters where there were boxes; the HQ view has pillow sandbag walls; the C-130 parks inside a hangar with a real opening and side windows.",
+      "checks": [
+        "lookbuildings 14/14 (budgets 26-36 draws, 63-83k triangles per frame in those views); smoke 5/5; airbase 14/14 expects (the final minimap shot was cut by the agent's 1,800 s wrapper, logged as one page error).",
+        "interiors 15/19: the four failures cascade from one timing check at 1 fps; the same house steps pass in lookbuildings. OPEN until compared on a quiet PC.",
+        "Syntax 782/782; types 553 after a one-line fix in airbasemesh.js (a sentinel object missing a property that tsc only caught on the merged head)."
+      ],
+      "limitations": [
+        "worldvisibility, world, xr and perflod were not run on this branch before merging (the later lighting branch ran worldvisibility 17/17 and xr 38/38 on top of it).",
+        "The ?rk=0 pixel comparison was not done; every new path is gated but not proven identical.",
+        "Church, petrol station, barn, boatshed, school and chapel are still the classic recipes; only the tin roofs say Pacific island, there is no true island village type yet."
+      ],
+      "media": [
+        { "run": "buildings", "shot": "village-street-foot", "label": "Village street on foot", "caption": "Houses with window reveals, doors, chimneys, gutters and downpipes as geometry on the near LOD.", "reviewed": true },
+        { "run": "buildings", "shot": "home-hq-foot", "caption": "The home-base HQ from the pad: pillow sandbag walls, blast door, lattice mast.", "reviewed": true },
+        { "run": "buildings", "shot": "westgate-hangar", "caption": "WESTGATE hangar with recessed steel sliders in the new airbasemesh shells.", "reviewed": false },
+        { "run": "buildings", "shot": "huey-chase-200m-village", "caption": "The village from the Huey at 200 m: the far LOD hands over to the classic model past 220 m.", "reviewed": true }
+      ]
+    },
+    {
+      "title": "Lighting: cloud shadows everywhere, sky light, interiors",
+      "change": "New renderkit/light2.js and a light2 area: the atmosphere's cloud field is sampled inside the cascade shadow term of every built-in lit material (units, buildings, rooms, trees, people, ships, deck), one texture fetch per lit fragment and no extra pass, with the terrain's own mapping so ground and objects agree; the hemisphere light follows the atmosphere's zenith and horizon (clear: cool blue; overcast: flat grey) with a ground-bounce colour from what is under the camera, and the overcast dims the sun; interiors (every room interiors.js built, the carrier hangar deck and island) cut the sky light and the environment map's irradiance to 0.18-0.3 and add a room lamp preset, nearest six per frame.",
+      "observed": "The hangar deck reads as a dim fluorescent space (23.0 vs 43.2 on the flight deck in the canvas readback), the barracks interior is lamp-lit with the bunks readable, and the Huey and the water under one cloud both go into shade.",
+      "checks": [
+        "looklight2 28/28 on the first full run (a later tuning run 30/31: one Huey-under-cloud darkening of 8.3 % against a 10 % bar, the bar was set to 5 % and not rerun); L2=off A side 24/24; xr 38/38 in emulated Quest 3 stereo; depthsky 14/14; worldvisibility 17/17; rklight 10/10; looksea 7/7 (the sea and the new light agree).",
+        "rklight-interiors 15/21: Huey seat 'out again', house-door waits and the CH-46 squad wait timed out under load; not compared with the base head. OPEN.",
+        "Cost: deck world pass 405 ms with the area vs 432 ms without (noise plus or minus 20 %); draws and triangles unchanged."
+      ],
+      "limitations": [
+        "Real GPU and Quest cost unmeasured; the area is in ?bench's per-area pass.",
+        "The barracks hut's end wall is black from outside with the area on and off: pre-existing, belongs to the buildings workstream.",
+        "Interior lamps are a flat volume light, not point lights; ?shadows=off loses the cloud shade on built-ins because it lives in the shadow term."
+      ],
+      "media": [
+        { "run": "light2", "shot": "hangar", "label": "Carrier hangar deck, light2 on", "caption": "Sky light and environment irradiance cut inside the hangar box, a fluorescent lamp preset added; the door stays bright.", "reviewed": true },
+        { "run": "light2", "shot": "barracks-in", "caption": "Inside the barracks hut: lamp-lit, bunks readable, no sun ambient leaking in.", "reviewed": true },
+        { "run": "light2", "shot": "huey200-cloud", "caption": "Huey chase at 200 m under a cumulus: the aircraft darkens with the sea beneath it.", "reviewed": true },
+        { "run": "light2", "shot": "deck", "caption": "On the CV-44 deck by the island with the sky-light balance from the atmosphere.", "reviewed": true }
+      ]
+    },
+    {
+      "title": "Effects pass: held for rework",
+      "change": "ngc/look-fx (d18a6e2, not merged) adds renderkit/fxlook.js: lit point sprites with a per-particle heat channel (self-luminous fireball cooling into the smoke puff; the hot core is what the bloom picks up), aerial perspective on the sprites, soft depth against the post target's depth, an instanced streak pool (tracers with a white core and coloured glow, muzzle flash, ricochets, burning fragments), weapon presets, wreck smoke columns, shell casings at the Huey door gun.",
+      "observed": "In the re-shot of its last commit the tank-hit smoke is a large opaque near-black sphere with a hard silhouette that hangs over the target, and a dark grey ball floats in the sky in the lit-puff view with no visible sun side; the base build's puff was a soft translucent grey that thinned out. The fireball core, the tracers from the door gun and the wreck smoke column from the Huey at 200 m are improvements.",
+      "checks": [
+        "lookfx RK=all VIEWS=wreck,tank,sam: 3/4 (fireball, SAM flash and wreck core all reach 255 above the 231 bloom threshold); the lit-smoke check fails (sun side 128.8 vs shadow side 132.9, needed +8).",
+        "On its branch: smoke 5/5 with the kit on and with ?rk=0 (a first cut crashed the loop with ?rk=0, fixed), rkfx-xr 10/10, rkfx-motion 7/7, xr 38/38; groundwar 8/10 and defencewar 4/5 not compared with the base."
+      ],
+      "limitations": [
+        "Sent back 16:50 with the fix list: translucent lit grey HE smoke at the base's opacity, soft edges, a correct view-space sun direction, a brief flash that rolls into lit smoke, re-shoot and compare every pair against the before pictures. Merge only after that.",
+        "Heat shimmer, first-person rifle brass (foot.js is Astra's) and soft depth in XR are not done."
+      ],
+      "media": [
+        { "run": "fx", "shot": "tank-hit-smoke", "label": "Why it is held", "caption": "The 105 mm hit's smoke as an opaque black sphere with a hard edge; the base build's puff (docs/ngc1980/evidence/look-fx/tank-hit-smoke-before.png) is softer and thinner.", "reviewed": true },
+        { "run": "fx", "shot": "wreck-huey200", "caption": "The wreck smoke column drifting over the village from the Huey at 200 m: this part is good.", "reviewed": true }
+      ]
+    }
+  ],
+  "limitations": [
+    "Every run is SwiftShader on a shared PC at 1-4 fps: look and assertions only, no performance claim. Jay Jay's real-GPU ?bench A/B and a Quest ?xrbench are still the gate before anything goes to main.",
+    "Still running when this was written: integ-verify (owed long scenes on eef4b5d), look-huey-2 (cyclic grip, collective head, overhead console, armoured seats, skin detail, tail-rotor station; its regression queue), look-fx rework.",
+    "OPEN from the merged branches: breaker-line surf (sea); interiors timing under load (buildings and lighting both saw it); church/barn/school shells and an island village type (buildings); real-GPU cost of the sea, light2 and fx areas; M60A3 over the 120k triangle budget without LOD (armour).",
+    "Infantry is Astra's (Codex) in the main checkout on ngc/infantry-fidelity; nothing in this record touches it."
+  ]
+}

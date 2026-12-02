@@ -1,0 +1,21 @@
+[package]
+name = "ngc-air"
+description = "NGC-1980 native: the flight models. Port of game/js/hueyfm.js (UH-1H), game/js/units/air/airframe.js + jetfm.js (the parametric fixed-wing airframe, F/A-18A), units/air/tomcatfm.js + tomcatsys.js (F-14A), and the other rotorcraft and aircraft."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-ground.workspace = true
+# (scale1: the rounds on Scale::Real fly on the infantry ballistics' drag tables and atmosphere: one physics)
+ngc-infantry.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+serde_json.workspace = true
+ngc-models-air.workspace = true
+
+[lints]
+workspace = true

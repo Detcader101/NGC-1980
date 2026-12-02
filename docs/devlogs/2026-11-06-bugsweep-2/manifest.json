@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "title": "Bug sweep 2: the deck jeep that would not move, the carrier shoved ashore, machines standing inside each other, tanks that sat nose-up",
+  "createdAt": "2026-11-10T20:28:05.123Z",
+  "artifacts": [
+    {
+      "file": "data/deck-before-738c40-result.json",
+      "bytes": 15502,
+      "sha256": "a7e045776c480826198ccc66e435bb82a438d690e31c464e072509bd4e9a9230"
+    },
+    {
+      "file": "data/deck-after-c7513f-result.json",
+      "bytes": 14218,
+      "sha256": "b53216e226e17ac277d4655f5d4ca1524487bd792a8434ea6739ba5d6a6d43f4"
+    },
+    {
+      "file": "data/vehicle-b404ed-result.json",
+      "bytes": 14258,
+      "sha256": "4fab4c044f7c36f61d3f4c13fc05cfa12ef0b0614195ea7a0a213bfdf12df17c"
+    },
+    {
+      "file": "data/tomcatlook-f9ff29-result.json",
+      "bytes": 10541,
+      "sha256": "0abf9446ab70da9105b169e50adacb1b62451a16c5bcaada2386bf3e03057f72"
+    },
+    {
+      "file": "data/ford-b2808c-result.json",
+      "bytes": 18378,
+      "sha256": "def20fcefd7ac2b5ba9cea0da32b173ca478d2228ff98d8f2b8798a8f108c852"
+    },
+    {
+      "file": "data/airfly-before-2052f2-result.json",
+      "bytes": 7458,
+      "sha256": "e786b3d640542c3dd1e71742c5e2b50be9b3a5496ce33838254dc6ea91521769"
+    },
+    {
+      "file": "data/airfly-after-2bd16e-result.json",
+      "bytes": 8225,
+      "sha256": "9e05057b38eceb8ca565fc6e8c3a0691646b0e47e347b10f5291e86849800075"
+    },
+    {
+      "file": "data/cockpit-before-ce940c-result.json",
+      "bytes": 6380,
+      "sha256": "ac2c6bc62992c479d7592588b6119a29e9bcac466fac680f70747f7dc0f2c19d"
+    },
+    {
+      "file": "data/cockpit-after-5f4b5a-result.json",
+      "bytes": 7210,
+      "sha256": "8e06058e090b0f6f75f69d3787f8914cf93635183eb7e14135c47ff6d012390b"
+    },
+    {
+      "file": "data/landrover-before-f49a53-result.json",
+      "bytes": 15090,
+      "sha256": "1905904d637a024403f158224ddf241105bbe83044a6ee0dd1d37140172754c3"
+    },
+    {
+      "file": "data/landrover-after-2d2360-result.json",
+      "bytes": 26729,
+      "sha256": "df2df8c03a15c519aae0bfb5a8d2d9978bc8386bddab6875b2e2f8087d79ae38"
+    },
+    {
+      "file": "data/war-before-dba9e4-result.json",
+      "bytes": 101994,
+      "sha256": "be7f5167c9048805c4d0d35aefbe0931dabf7b3938025c175a4328f077ae938c"
+    },
+    {
+      "file": "data/wheeledgame-before-56894b-result.json",
+      "bytes": 44745,
+      "sha256": "8a15abf3f52955832e946cdad52d5fe4a1cddbed375557b644d45ebfacc92439"
+    },
+    {
+      "file": "data/war-after-ea2cfb-result.json",
+      "bytes": 78556,
+      "sha256": "c49a47493bd0359c2a9e4e6a3c0b098a2420ad751bd43820c713f3ed86158d50"
+    },
+    {
+      "file": "data/mbt-dbf8aa-result.json",
+      "bytes": 26179,
+      "sha256": "1456b69e30fc07952cef158c6958eed638088c97e0903b1a9003bfb9b30e5cef"
+    },
+    {
+      "file": "data/mbt-roll-before-0ec181-result.json",
+      "bytes": 22418,
+      "sha256": "7a88f27a517d27cad1f5d125f8fd1a6fa757e917095c8edd913c35c5ae85973e"
+    },
+    {
+      "file": "data/respawn-before-4db7ed-result.json",
+      "bytes": 8289,
+      "sha256": "b3611359b3a023255ddf16e0ec4fadc1785a48616a0da75066329aff42a0f8ed"
+    },
+    {
+      "file": "data/respawn-after-dccb5a-result.json",
+      "bytes": 8550,
+      "sha256": "0474c86ac96be07e88ab521472028ebf5d0ae577362198a2398329a82f057770"
+    },
+    {
+      "file": "data/wheeledgame-after-76bbf0-result.json",
+      "bytes": 44390,
+      "sha256": "4eedaeb1fbcd1f9de11295b18f729f7f0cedff1cf8f84e1d00c8bee665cfc734"
+    },
+    {
+      "file": "data/groundwar-03b993-result.json",
+      "bytes": 20465,
+      "sha256": "3b6d6114f09eaae99550568e260ab7570f027323cb23e6e279d83a8732f4c38d"
+    },
+    {
+      "file": "data/smoke-04d588-result.json",
+      "bytes": 5389,
+      "sha256": "9b3a1f3a75da29bded5853fe71509b156cd7a544614b454aa6b7f8c7924cf0e7"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 28385,
+      "sha256": "471ebbd66ed667c06738db02bd13617831f81383e5d4bcfd02270c52b3692f30"
+    },
+    {
+      "file": "assets/16e7e625a04a-01-deck-m151-after-w-chase.png",
+      "bytes": 488723,
+      "sha256": "16e7e625a04ab1401676c57870f803a129365755023528b3eedb5209df5cd44f"
+    },
+    {
+      "file": "assets/20ffb1609895-01-deck-m151-after-w-chase.png",
+      "bytes": 503988,
+      "sha256": "20ffb16098953038f33519d349fb5c77e87a6493ee16b95e84b2e3fd02ae4eb8"
+    },
+    {
+      "file": "assets/d485932d0dc6-07-on-deck-under-way-chase.png",
+      "bytes": 447079,
+      "sha256": "d485932d0dc6578a67e212ff29ddb3fc1fab61c385e6f8484ba125d960840e44"
+    },
+    {
+      "file": "assets/9b48c5501cb5-07-enemy-pad-from-the-air.png",
+      "bytes": 623015,
+      "sha256": "9b48c5501cb557908faf6ef35d9505d37bb6e75efbd4e77c9c336052bcf5faac"
+    },
+    {
+      "file": "assets/908e9828fcd5-06-war-map.png",
+      "bytes": 502480,
+      "sha256": "908e9828fcd56dfbefa7764fcff6b2d2eba10292452138590a58acf8cdfd279b"
+    },
+    {
+      "file": "assets/8ce1cd0e6847-01-m1a2-side.png",
+      "bytes": 651397,
+      "sha256": "8ce1cd0e6847ce13d711aa837a430c833112296ffc8ace384ed59a8c1e573ac8"
+    },
+    {
+      "file": "assets/32271201b47f-03-t90m-side.png",
+      "bytes": 475941,
+      "sha256": "32271201b47fc1deee0f2b0f4daf17f80887aa0a06a54059a8e39ac51fbce56c"
+    },
+    {
+      "file": "assets/3fcb07e9a78f-02-m1a2-front-quarter.png",
+      "bytes": 599248,
+      "sha256": "3fcb07e9a78ff5963403d864b68a75eb04a563552aa9bfb764c5a492d2106b08"
+    },
+    {
+      "file": "assets/5ca4d3044f24-04-t90m-front-quarter.png",
+      "bytes": 504295,
+      "sha256": "5ca4d3044f245f28d9dfece56c8e87719c8b415fc333ee3244cbfb6d9e66fa90"
+    },
+    {
+      "file": "assets/f65f4863ff9a-04-t90m-front-quarter.png",
+      "bytes": 503246,
+      "sha256": "f65f4863ff9a3d63e23768df01f614b77ae646919a03a41a710d427539de21a9"
+    },
+    {
+      "file": "assets/efb5cb7a1e34-01-in-the-ford-chase.png",
+      "bytes": 635552,
+      "sha256": "efb5cb7a1e34eec4fedee1433e90892f7d3ccd50a3955da14cb3fdf845c06b98"
+    },
+    {
+      "file": "assets/0544a57b3f9a-07-fording-chase.png",
+      "bytes": 723340,
+      "sha256": "0544a57b3f9a256c0821225833f082d8c698896f876df454ee9116c28bb8c713"
+    },
+    {
+      "file": "assets/dbae5242e4c8-05-trap.png",
+      "bytes": 354291,
+      "sha256": "dbae5242e4c8ae91559a9da884a48c5f78e69cc398e47f50a61bbd7bae3eeb71"
+    },
+    {
+      "file": "assets/243257f8a6cf-03-03-engine-switched.png",
+      "bytes": 478244,
+      "sha256": "243257f8a6cf2edbc4fe62846efa233d5fdf0b97cad8ae764e86494c373cfe45"
+    },
+    {
+      "file": "assets/c40852bf99ee-03-car-after-w-chase.png",
+      "bytes": 612454,
+      "sha256": "c40852bf99ee9eb089a46370eceb288ab4eb99aa8c73c3eaf363f32a4bb617a4"
+    },
+    {
+      "file": "assets/5e9049e99b81-03-respawned.png",
+      "bytes": 648160,
+      "sha256": "5e9049e99b81b49c276305c2c49d94e27bd1e7d5cc03cbf4417814ceadb861a1"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 81066,
+      "sha256": "683bdc3cf4a68d9c7a7d72bc6a8b35e2adf46c15ba31801b6595fef50aac3a74"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "status": "QUALIFIED",
+  "implementation_commit": "0452dc814af561c9ddf1684e1218da9140159125",
+  "parent_qualified": "87b8dffe28fc7bb73a7082b6135810150d68c084",
+  "branch": "ngc/native-infantry-rs4",
+  "workspace": {
+    "passed": 573,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_all_targets": true,
+    "cargo_jobs_max": 6
+  },
+  "goldens": {
+    "files": 71,
+    "cases": 7157,
+    "steps": 16823,
+    "bytes": 132272412,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 71,
+    "previous_68_hashes": "unchanged",
+    "audit": "pass",
+    "frozen": true
+  },
+  "modules": {
+    "full_vm": {
+      "cases": 2,
+      "independent_steps": 124,
+      "restore_values": 236628,
+      "restore_exact": 236628,
+      "next_values": 238336,
+      "next_exact": 238223,
+      "outside": 0,
+      "worst": 1.866e-14,
+      "tolerance": "DEFAULT",
+      "global_rng_cursors": 124,
+      "global_rng_cursors_exact": 124
+    },
+    "allocations": {
+      "operations": 69,
+      "values": 1659,
+      "exact": 1659,
+      "outside": 0,
+      "tolerance": "EXACT"
+    },
+    "flash_and_sights": {
+      "geometries": 6,
+      "buffers": 26,
+      "buffers_hash_equal": 26,
+      "attribute_values": 11648,
+      "attribute_exact": 11648,
+      "transform_material_constructor_cursor_values": 168,
+      "exact": 168
+    }
+  },
+  "original_coupled_assertions": {
+    "test_groups": 9,
+    "firstperson_poses": 886,
+    "max_cuff_error": 2.9110293291727306e-16,
+    "ads_frames": 240,
+    "body_connected_frames": 540,
+    "throw_connected_frames": 492,
+    "gameplay_invariance_frames": 960,
+    "bounds": "unchanged"
+  },
+  "allocation_corrections": [
+    "Actual temporary nail SphereGeometry allocations in every hand description",
+    "Mesh.clone discarded default geometry/material, before copying ring/spoon"
+  ],
+  "release_costs": {
+    "units": "microseconds",
+    "samples": 4096,
+    "warmups": 256,
+    "columns": [
+      "min",
+      "mean",
+      "worst"
+    ],
+    "viewmodel_update": [
+      5.01,
+      5.325822,
+      36.8
+    ],
+    "standing_high_m16_pose": [
+      13.2,
+      13.854709,
+      49.181
+    ],
+    "action_state": [
+      4.22,
+      4.823758,
+      40.411
+    ],
+    "rich_marine_healthy_stand": [
+      25.85,
+      30.889531,
+      129.073
+    ],
+    "marine_ai_13_members_forced_think_no_targets": [
+      41.181,
+      43.253538,
+      167.264
+    ],
+    "fieldcare_9_healthy_no_casualty": [
+      0.46,
+      0.536533,
+      12.66
+    ]
+  },
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "0819a5265640a41c34f90587ba14251413cbfe874b2c6a438c2a194922969f8f",
+    "native/crates/ngc-infantry/examples/presentation_costs.rs": "789db27e4005f6139d50b9517bcb55785391c289c3c60879bb280d9b956674d5",
+    "native/crates/ngc-infantry/examples/runtime_costs.rs": "d3cd33ffa12063b17dd527463c76574dc8eab62e8fb54dff8556d4a49f5c7731",
+    "native/crates/ngc-infantry/src/bodyvm.rs": "b3bf3cb841e552dc35436825f9f3dde10d4b452f03709886a44e1adad1e894a6",
+    "native/crates/ngc-infantry/src/humanfig.rs": "6b3a39ebafd58421ffbeddfbbb36b94308daacc2b922c8a0b845fbd3eb239177",
+    "native/crates/ngc-infantry/src/throwvm.rs": "02400bf6a4c51d3e4ffe8f2205790ff0ca6a7fb65dc61fe8426dd605a56cd48a",
+    "native/crates/ngc-infantry/src/viewmodel.rs": "5aa39c2f35a4d8ed3abef3f41dfd7e385818b8c2aa4c0752731bf23128265aaf",
+    "native/crates/ngc-infantry/src/viewmodel/fitted.rs": "08dc6ef764ac657969ea7c67625a3b9a0c0038f89e5e252a4fc0e718f8c9bc69",
+    "native/crates/ngc-infantry/src/viewmodel/retained.rs": "9bcbd49430681d0e8cc2b2bc45caa08743d21fb2262a0156992f8f74f0317821",
+    "native/crates/ngc-infantry/src/weaponmodels.rs": "346f641594e018c959faef3428c767fc7cda2864976e80e3d0b091ba3b00ec7d",
+    "native/crates/ngc-infantry/src/weaponmodels/items.rs": "28ede7d566bd4f74bf66ef297bf7cfe0cb5555a8078a8dc84210f7fd9bd7f6ae",
+    "native/crates/ngc-infantry/tests/viewhost.rs": "90abdfab80f2a78476e4ecd04e6f234dea906486c85532ff253ff811a77fd1bf",
+    "native/crates/ngc-infantry/tests/viewhost_bench.rs": "70c9996c7956f94ad94ee31e7782cd4b371364557f435b372d229cdc5299fb9e",
+    "native/crates/ngc-infantry/tests/viewhost_effects.rs": "9c4964951737f2066dc2ee9364eb3e1a20af38471973b51b2929c823031bf8de",
+    "native/crates/ngc-infantry/tests/viewhost_rng.rs": "c87e5a72d1f4cdbbe32f12ced0727ee18c7791314b8eaa9b22ff8da0d8f4d660",
+    "native/crates/ngc-infantry/tests/viewhost_support/mod.rs": "c136f01b40fd3b71d05ee114cbffbf907fd53b463ec24cc9cccf30103972ac49",
+    "native/golden/infantry/viewhost-effects.reference.json": "35eeda8a6a9699679d26c07980cc688a031a68e12f8a1f86add6fdf0fc5dc533",
+    "native/golden/infantry/viewhost-rng.reference.json": "2af368af8a20106ac2e5fffc3fb8791125c717c6946085082087ee417e20bdb7",
+    "native/golden/infantry/viewhost.reference.json.gz": "ab8dd6e8d7bb2295b287f66e89573bf9c1b32e8a4ff07b16b119b60187535a7a",
+    "tools/golden/infantry/_support/run.mjs": "d16de1bbd770ae69010a5de86c09d8fac1e0f6e5c181602c0e1ee8f98f24b775",
+    "tools/golden/infantry/_support/view-host-state.mjs": "b8123fbdf2dec89ddd1c5fe4174d478c47ffa8d18c5a516c145b924025ed38b3",
+    "tools/golden/infantry/_support/view-pose-state.mjs": "c57a586ee8dd3d354c908d5a0452ca4eab14b3b335684025cdad9f4d33b0cacb",
+    "tools/golden/infantry/golden-manifest.json": "43683d9b6f562fb93f816d7d8d783ed2cb56dcc1a3ef66c9666f221d3d2f903b",
+    "tools/golden/infantry/viewhost-effects.mjs": "65bc4c3eba7e840fb9a3a577783ec7be0b8b7071367bd954acfb03361a92c719",
+    "tools/golden/infantry/viewhost-rng.mjs": "5d229a048d391f964c5943ba0176ebb2f52914f04bd90a4e62ae627695422720",
+    "tools/golden/infantry/viewhost.mjs": "f4e4207da5cebf0a8a505d83c68aaca1b76b221e39f0dcc4008f54eac095f031"
+  },
+  "evidence": {
+    "audit-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/audit-pre.log",
+      "bytes": 136,
+      "sha256": "230f8dfdd3b734650c43b9c9f7f48a20007e0530f705ac637352543a89ca37ff"
+    },
+    "audit.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/audit.log",
+      "bytes": 136,
+      "sha256": "230f8dfdd3b734650c43b9c9f7f48a20007e0530f705ac637352543a89ca37ff"
+    },
+    "clippy-final-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/clippy-final-pre.log",
+      "bytes": 70,
+      "sha256": "20b8fc4714452ef4c6a0c4252fafc06a2457eec2059ee690ee124f7c904511cc"
+    },
+    "clippy-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/clippy-pre.log",
+      "bytes": 177,
+      "sha256": "d873df93a69e52d3b62f927a034ad4de44108f0ea554f5bc903b401f5abf2ce1"
+    },
+    "clippy.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/clippy.log",
+      "bytes": 70,
+      "sha256": "7c958b867acc0452a58e559b4310ee00280193f2a5a46105e10217dafec5332c"
+    },
+    "compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/compile-first.log",
+      "bytes": 745,
+      "sha256": "33aec75ae0706cc6f9e9bc30b4ca1dced9e310286f2204bf5858620595f1cdbc"
+    },
+    "compile-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/compile-replay-first.log",
+      "bytes": 571,
+      "sha256": "3360cc1576bf8d93d13faa4d0d03a3828d89ee7180c2f76ca8c99bbe5a47bca1"
+    },
+    "coupled-complete.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/coupled-complete.log",
+      "bytes": 1229,
+      "sha256": "fb80cb275515931186dcfde093c54468c2f5bcf8918fa85387fc98e12691a1c5"
+    },
+    "coupled-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/coupled-first.log",
+      "bytes": 1647,
+      "sha256": "f63655c93cda70bc51c62738478492a2a12e776e2a86aa989b17b1a400225de1"
+    },
+    "determinism.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/determinism.log",
+      "bytes": 21544,
+      "sha256": "ddc02b566e898a5f7430cb1570af30cf5f334fc84b98a4b5f57dd4c3bb159835"
+    },
+    "effects-clone-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/effects-clone-corrected.log",
+      "bytes": 770,
+      "sha256": "9182ef82f4daebcc53f45d56d0d383237c1951fcbed1210e8e8be2be17e6d98b"
+    },
+    "effects-export-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/effects-export-corrected.log",
+      "bytes": 155,
+      "sha256": "ed1ebba3e9e2784bc28c6cce7fd81ace40748ab5014004eea5f972f59ad9974d"
+    },
+    "effects-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/effects-export-first.log",
+      "bytes": 980,
+      "sha256": "8f7d49d9a0d6f4a9cb55945ffe256156b4ec98311594c7d99c2a183b419b2422"
+    },
+    "export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/export-first.log",
+      "bytes": 1178,
+      "sha256": "effd3c2992a2b9393619731e7ec1ef947ca0a1b9f97e0fbee4e1ca16144827a0"
+    },
+    "export-null-slot-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/export-null-slot-corrected.log",
+      "bytes": 150,
+      "sha256": "95fe25b0b78c2994d6956984ee6b887bcced5515f5a73fafb84d187315cbf0e1"
+    },
+    "fmt-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/fmt-pre.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mesh-clone-allocation.json": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/mesh-clone-allocation.json",
+      "bytes": 376,
+      "sha256": "1ea176ab03f0b42b2d6c4d3ada1bc8c72e165e989ec2e1894882886f7efb1ce3"
+    },
+    "presentation-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/presentation-costs.log",
+      "bytes": 871,
+      "sha256": "2babf550eb6bd5124e83af45dfb3604f6bd1347ba4e09b2d2f1ee6674e75e710"
+    },
+    "replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/replay-first.log",
+      "bytes": 926,
+      "sha256": "a4cf699aa69c0a4e934a848432d2c096542009605e866266561e37139a6830df"
+    },
+    "rng-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/rng-export-first.log",
+      "bytes": 151,
+      "sha256": "a9bba75f46f8246890da27f6f5bbcae48c9c264b7feef54505f27dce404ffd2a"
+    },
+    "rng-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/rng-first.log",
+      "bytes": 3500,
+      "sha256": "f5509dcd9d94723cd632acc60ca1846130b5a81fac1f56cbd7c7450bb351983d"
+    },
+    "rng-nail-accounted.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/rng-nail-accounted.log",
+      "bytes": 2430,
+      "sha256": "d3edaf54d5b0f77020b186e9bea6bfab4d8f03109a2ed30272dec84f5d92c10d"
+    },
+    "run-results.json": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/run-results.json",
+      "bytes": 2377,
+      "sha256": "bd8ae2dce19f9c64083dd9e5df7569a6d01cb378a3f4a7fb45babded6a87fca8"
+    },
+    "runtime-costs-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/runtime-costs-first.log",
+      "bytes": 675,
+      "sha256": "dc5f4413b0eaf43a256f41b36777f36f3009bb820d42d6e9ac979a653baf8db2"
+    },
+    "runtime-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/runtime-costs.log",
+      "bytes": 561,
+      "sha256": "a4f73b03dc0dc7541bcfae43a945acd0cd825ead3118e46eedc7c3825b0b2b04"
+    },
+    "saved_bytes.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/saved_bytes.log",
+      "bytes": 10752,
+      "sha256": "9725d0f09e9d9d92b96d2b3287b83f82e9153ae248a8acd55c57504d0b79c1e0"
+    },
+    "scoped-effects-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/scoped-effects-first.log",
+      "bytes": 2320,
+      "sha256": "ff7aefceef1a1b8ffb0c7693289126a6b665781efb40e45817f183c7c2e57fa8"
+    },
+    "uuid-investigation.json": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/uuid-investigation.json",
+      "bytes": 9256,
+      "sha256": "3b1136d39235f9c88507f7941e97c1feef889fbcadf9ef2053e46f858bdd1bb1"
+    },
+    "windows.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/windows.log",
+      "bytes": 177,
+      "sha256": "a5142767b99ec02ac0edf6c162fed3c4567f36d2647889ba9b44f78f2473bcaf"
+    },
+    "workspace.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-view-host/workspace.log.gz",
+      "bytes": 14343,
+      "sha256": "0131a509cbfd5fbde4349ee599a61390bff3ac7978ae56856559636bbcf63175"
+    }
+  },
+  "open": [
+    "Separate first-person host mapping",
+    "Foot/footsim and pure MarineSim join, original assertions and host mapping",
+    "Remaining voice/radio pure rules",
+    "Explicit opt-in native standing-grip departure after parity",
+    "Canvas last; renderer/device/XR not claimed"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "name": "figure-quality-world",
+  "query": "?debug&auto&peace&rk=all&res=.7&seed=1980",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "1d04115ed394193cc231457d1be959e38df09ce8a7ace10f167bb4e3a9b5c193",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/tools/snap.mjs",
+    "tools/scenes/figure-quality-world.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/gate-world"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch-infantry-figure-quality",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/infantry-figure-quality",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "a9dd1a3c2ec9a5d3ff80969e9cd53e41c630e4ff273302caaa9b0f9f8d535fbd",
+    "dirty": true,
+    "status": "M MODLOG.md\n M game/js/interiors/crewfig.js\n M game/js/units/air/rotary/figures.js\n M game/js/units/infantry/humanfig.js\n M game/js/units/infantry/soldiermodel.js\n M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? docs/ngc1980/evidence/infantry-figure-quality/\n?? docs/ngc1980/findings/infantry-figure-quality.md\n?? docs/ngc1980/reference/infantry-figure-quality/\n?? tools/figurequalitybench.mjs\n?? tools/scenes/figure-quality-cost.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "url": "http://127.0.0.1:35891/?debug&auto&peace&rk=all&res=.7&seed=1980",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 70%",
+  "shots": [
+    {
+      "name": "deck-live-near",
+      "file": "01-deck-live-near.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 102.7,
+      "litFraction": 0.9995,
+      "colors": 447
+    },
+    {
+      "name": "deck-live-far",
+      "file": "02-deck-live-far.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 88.7,
+      "litFraction": 1,
+      "colors": 329
+    },
+    {
+      "name": "deck-crowd-40m",
+      "file": "03-deck-crowd-40m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114.4,
+      "litFraction": 0.9998,
+      "colors": 501
+    },
+    {
+      "name": "squad-stature-main-lighting",
+      "file": "04-squad-stature-main-lighting.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 106.1,
+      "litFraction": 0.9953,
+      "colors": 449
+    },
+    {
+      "name": "squadmate-1m5-main-lighting",
+      "file": "05-squadmate-1m5-main-lighting.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 105.1,
+      "litFraction": 0.9834,
+      "colors": 477
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(async()=>{\n        const G=__G,T=G.THREE,carrier=G.war.carrier,crew=carrier.parts.crew,members=crew.members;\n        const {RK}=await import('./js/renderkit/adopt.js');\n        G.G.bench=true;G.G.state='paused';G.cockpitCam=false;G.say('');G.G.msgT=0;\n        const style=document.createElement('style');style.textContent='body > :not(#gl):not(script):not(style){visibility:hidden!important}';document.head.appendChild(style);\n        const camera=new T.PerspectiveCamera(40,innerWidth/innerHeight,.05,2500),render=G.renderer.render.bind(G.renderer);\n        const selected=members.find(p=>p.jersey==='yellow')||members[0],at=new T.Vector3(),look=new T.Vector3();\n        const state=window.__deck={crew,members,camera,figures:RK.on('figures'),mode:'near'};\n        state.view=mode=>{\n          state.mode=mode;const w=G.GR.toWorld(carrier,selected.x,selected.z),d=mode==='near'?2.8:180;\n          const p=G.GR.toWorld(carrier,selected.x+d*.7,selected.z-d*.7),y=carrier.p.y+(selected.y??8);\n          camera.position.set(p.x,y+(mode==='near'?1.4:70),p.z);camera.lookAt(w.x,y+1,w.z);\n          camera.fov=mode==='near'?40:18;camera.updateProjectionMatrix();camera.updateMatrixWorld(true);\n        };\n        G.renderer.render=(scene,c)=>{\n          if(c!==G.zCam)return render(scene,c);\n          // Production visibility is distance-culled before rendering. An inspection camera must supply\n          // that same distance to the production tick, otherwise the unrelated player camera hides the crew.\n          const distance=Math.hypot(camera.position.x-carrier.p.x,camera.position.y-carrier.p.y,camera.position.z-carrier.p.z);\n          carrier.parts.tick(0,G.war.time,distance);\n          const r=render(scene,camera);\n          // onBeforeRender has now observed this camera; advance the existing LOD partition, at frozen time.\n          crew.update(0,G.war.time);return r;\n        };\n        state.info=()=>{\n          crew.group.updateWorldMatrix(true,true);let finite=true,draws=0,inFrame=0;\n          crew.group.traverseVisible(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))finite=false;if(o.isInstancedMesh){draws+=o.count>0?1:0;for(let i=0;i<o.count*16;i++)if(!Number.isFinite(o.instanceMatrix.array[i]))finite=false;}});\n          for(const m of members){at.set(m.x,(m.y??8)+1,m.z);crew.group.localToWorld(at);at.project(camera);if(Math.abs(at.x)<1&&Math.abs(at.y)<1&&at.z>-1&&at.z<1)inFrame++;}\n          return {mode:state.mode,members:members.length,identity:crew.members===members,finite,draws,inFrame,visible:crew.group.visible,\n            near:crew.people?.count??crew.J.count,far:crew.peopleFar?.count??0,hasLOD:!!crew.peopleFar,\n            compiled:G.renderer.info.programs.every(p=>!p.diagnostics||p.diagnostics.runnable!==false)};\n        };state.view('near');return {members:members.length,figures:state.figures};\n      })()",
+      "value": {
+        "members": 36,
+        "figures": true
+      }
+    },
+    {
+      "expr": "__deck.view(\"near\")",
+      "value": null
+    },
+    {
+      "expr": "__deck.info()",
+      "label": "Actual paused carrier crew, inspection camera",
+      "value": {
+        "mode": "near",
+        "members": 36,
+        "identity": true,
+        "finite": true,
+        "draws": 2,
+        "inFrame": 2,
+        "visible": true,
+        "near": 13,
+        "far": 23,
+        "hasLOD": true,
+        "compiled": true
+      }
+    },
+    {
+      "expr": "__deck.view(\"far\")",
+      "value": null
+    },
+    {
+      "expr": "__deck.info()",
+      "label": "Actual paused carrier crew, inspection camera",
+      "value": {
+        "mode": "far",
+        "members": 36,
+        "identity": true,
+        "finite": true,
+        "draws": 1,
+        "inFrame": 36,
+        "visible": true,
+        "near": 0,
+        "far": 36,
+        "hasLOD": true,
+        "compiled": true
+      }
+    },
+    {
+      "expr": "(()=>{const G=__G,D=__deck,c=G.war.carrier,m=D.members.find(p=>p.jersey==='yellow')||D.members[0],w=G.GR.toWorld(c,m.x,m.z),p=G.GR.toWorld(c,m.x+28.284,m.z-28.284),y=c.p.y+(m.y??8);D.camera.position.set(p.x,y+3,p.z);D.camera.lookAt(w.x,y+1,w.z);D.camera.fov=50;D.camera.updateProjectionMatrix();D.camera.updateMatrixWorld(true);return true;})()",
+      "value": true
+    },
+    {
+      "expr": "(async()=>{\n  const G=__G,T=G.THREE,D=__deck,C=G.war.carrier,{buildMarine,poseSkeleton,makePose}=await import('./js/units/infantry/soldiermodel.js');\n  const scene=G.war.ground.root.parent,models=[];const y=C.p.y+8;\n  for(let seed=0;seed<5;seed++){\n   const sk=buildMarine({seed,detail:'low',pack:false}),p=G.GR.toWorld(C,-5+seed*.75,20);sk.root.position.set(p.x,y,p.z);sk.root.rotation.y=C.yaw;scene.add(sk.root);poseSkeleton(sk,makePose({breath:Math.sin(seed),gait:'idle'}),2.7);models.push(sk);\n  }\n  const state=window.__figures={models,camera:D.camera,C,y,view:(near)=>{\n   const centre=G.GR.toWorld(C,-3.5,20),p=G.GR.toWorld(C,near?-3.3:-3.5,near?18.5:14);\n   D.camera.position.set(p.x,y+(near?1.6:1.3),p.z);D.camera.lookAt(centre.x,y+(near?1.57:1.0),centre.z);D.camera.fov=near?70:50;D.camera.updateProjectionMatrix();D.camera.updateMatrixWorld(true);\n   G.zCam.position.copy(D.camera.position);G.zCam.updateMatrixWorld(true);return true;\n  }};state.view(false);return models.map(sk=>({seed:sk.person.seed,chestY:sk.bones.chest.position.y,triangles:sk.person.tris}));\n })()",
+      "label": "Staged production near rigs in actual main-game scene; simulation paused, inspection camera",
+      "value": [
+        {
+          "seed": 0,
+          "chestY": 0.14,
+          "triangles": [
+            15974,
+            7744
+          ]
+        },
+        {
+          "seed": 1,
+          "chestY": 0.17,
+          "triangles": [
+            15606,
+            7812
+          ]
+        },
+        {
+          "seed": 2,
+          "chestY": 0.2,
+          "triangles": [
+            15973,
+            7780
+          ]
+        },
+        {
+          "seed": 3,
+          "chestY": 0.23,
+          "triangles": [
+            15974,
+            7740
+          ]
+        },
+        {
+          "seed": 4,
+          "chestY": 0.26,
+          "triangles": [
+            15606,
+            7816
+          ]
+        }
+      ]
+    },
+    {
+      "expr": "__figures.view(true)",
+      "value": true
+    }
+  ],
+  "expects": [
+    {
+      "expr": "(()=>{const s=__deck.info();return s.identity&&s.members>0&&s.finite&&s.visible&&s.draws>0&&s.inFrame>0&&s.compiled;})()",
+      "label": "near: actual carrier deck crew are finite, visible, instanced and compile",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return !__deck.figures || (s.hasLOD&&s.near+s.far===s.members&&s.near>0);})()",
+      "label": "near: active RenderKit deck LOD retains every persistent crew member",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return s.identity&&s.members>0&&s.finite&&s.visible&&s.draws>0&&s.inFrame>0&&s.compiled;})()",
+      "label": "far: actual carrier deck crew are finite, visible, instanced and compile",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return !__deck.figures || (s.hasLOD&&s.near+s.far===s.members&&s.far>0);})()",
+      "label": "far: active RenderKit deck LOD retains every persistent crew member",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(deck-live-far)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "__deck.info().finite && __deck.info().draws>0",
+      "label": "40 m production deck crowd remains instanced and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(squadmate-1m5-main-lighting)",
+      "ok": true,
+      "value": 0.9834
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T12:44:17.529Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch-infantry-figure-quality",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/infantry-figure-quality",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "a9dd1a3c2ec9a5d3ff80969e9cd53e41c630e4ff273302caaa9b0f9f8d535fbd",
+    "dirty": true,
+    "status": "M MODLOG.md\n M game/js/interiors/crewfig.js\n M game/js/units/air/rotary/figures.js\n M game/js/units/infantry/humanfig.js\n M game/js/units/infantry/soldiermodel.js\n M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? docs/ngc1980/evidence/infantry-figure-quality/\n?? docs/ngc1980/findings/infantry-figure-quality.md\n?? docs/ngc1980/reference/infantry-figure-quality/\n?? tools/figurequalitybench.mjs\n?? tools/scenes/figure-quality-cost.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "paused"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch-infantry-figure-quality",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "ngc/infantry-figure-quality",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "a9dd1a3c2ec9a5d3ff80969e9cd53e41c630e4ff273302caaa9b0f9f8d535fbd",
+    "dirty": true,
+    "status": "M MODLOG.md\n M game/js/interiors/crewfig.js\n M game/js/units/air/rotary/figures.js\n M game/js/units/infantry/humanfig.js\n M game/js/units/infantry/soldiermodel.js\n M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? docs/ngc1980/evidence/infantry-figure-quality/\n?? docs/ngc1980/findings/infantry-figure-quality.md\n?? docs/ngc1980/reference/infantry-figure-quality/\n?? tools/figurequalitybench.mjs\n?? tools/scenes/figure-quality-cost.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "summary": "PASS: 7/7 expects, 0 page errors, 0 console errors",
+  "durationMs": 191063,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/gate-world"
+}

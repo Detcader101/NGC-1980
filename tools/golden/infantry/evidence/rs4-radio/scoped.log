@@ -1,0 +1,103 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.28s
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_radio-bd559f565247c578)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/carrier_station.rs (native/target/debug/deps/carrier_station-3a8ec3c88a42f1ca)
+
+running 2 tests
+test original_carrier_readback_slowing_arrival_and_superseded_goal ... ok
+17 independent carrier station steps
+carrier exact recorded restores: 855 values, 855 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+carrier source orders and independent live watchers: 1143 values, 1143 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_carrier_factory_goal_identity_and_independent_watch_steps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/commandnet.rs (native/target/debug/deps/commandnet-993cd8315109958d)
+
+running 2 tests
+test original_readback_confirmation_revalidation_and_cancellation_assertions ... ok
+33 independently restored source transactions
+command net recorded state restores: 3775 values, 3775 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+command net independent single-step state and host effects: 4536 values, 4536 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_command_net_independent_transactions ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/corners.rs (native/target/debug/deps/corners-a14604e71b82b6f6)
+
+running 2 tests
+test fuel_decimal_ties_follow_js_to_fixed ... ok
+test js_numeric_spelling_and_niner_word_boundaries ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fieldstations.rs (native/target/debug/deps/fieldstations-11322a652adbf2b4)
+
+running 3 tests
+PASS move uses the real AI take objective, so arrival is recognized
+PASS ground squad cannot walk between islands
+PASS rally snapshots actual Command position
+PASS formation message changes squad formation
+PASS cease fire persists on squad
+PASS new movement does not silently resume fire
+PASS explicit resume returns fire decisions to squad leader
+PASS contact report has no access to hidden world enemies
+PASS stale perception is reported as last known, never current visual
+PASS named map point reaches actual ground controller
+PASS invalid map coordinates rejected
+PASS new war clears all orders, traffic and map points
+PASS new war resets unit callsigns
+PASS roster jet recall stays active while crew flies home
+PASS duplicate active recall cannot create another watcher or recall execution
+PASS roster jet recovery completes only when parked on deck
+PASS pilot takeover cancels automated jet recovery task
+PASS jet lost during recovery fails the task
+PASS Huey structured host result retains its actual recovery watcher
+PASS Huey recovery task follows host landing outcome
+test original_ground_radio_and_roster_recovery_assertions ... ok
+32 independently restored field actions/watch steps
+field stations exact independent restores: 8037 values, 8037 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+field source descriptors, actions, contacts and watchers: 11438 values, 11438 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_field_contacts_factories_and_independent_watch_steps ... ok
+PASS thirteenth immediate movement cannot execute or allocate a watcher
+PASS cease fire remains available with twelve open tasks
+PASS new movement reuses the same squad’s task slot
+PASS hold remains available and immediately closes superseded movement
+PASS freed movement slot accepts another squad
+PASS repeated immediate orders retain bounded history and live watchers
+test original_twelve_open_tasks_and_forty_history_limits ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/golden.rs (native/target/debug/deps/golden-e5b3b0f793864a2f)
+
+running 3 tests
+delivery: 192 values, 192 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+delivery: 192 values, 192 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+phrases: 59 cases, exact dialogue/strings/counts
+test delivery_all_golden_inputs ... ok
+test every_phrase_golden_case ... ok
+commands: 55 cases, exact strings/booleans/records
+test every_command_golden_case ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/grammar.rs (native/target/debug/deps/grammar-78739011c8dc9afb)
+
+running 1 test
+source command grammar: 2019 values, 2019 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_grammar_priority_unique_order_and_two_thousand_cap ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests ngc_radio
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

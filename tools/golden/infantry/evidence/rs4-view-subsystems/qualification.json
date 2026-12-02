@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "status": "QUALIFIED",
+  "implementation_commit": "8e388dc3b68765de8b6a66cceb9b78c2bbe3d05f",
+  "restart_handoff_commit": "332caff6551aa4662a1f90d6fcf7a7bd21670cca",
+  "parent_qualified": "4184b4cb0ad6cef02f7f42ec391b4b379bc46ec1",
+  "branch": "ngc/native-infantry-rs4",
+  "workspace": {
+    "passed": 554,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_all_targets": true,
+    "cargo_jobs_max": 6
+  },
+  "goldens": {
+    "files": 67,
+    "cases": 7073,
+    "steps": 15979,
+    "bytes": 131252581,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 67,
+    "previous_64_hashes": "unchanged",
+    "audit": "pass",
+    "frozen": true
+  },
+  "modules": {
+    "queue": {
+      "cases": 3,
+      "steps": 30,
+      "restore_values": 2323,
+      "restore_exact": 2323,
+      "next_values": 2578,
+      "next_exact": 2578,
+      "outside": 0
+    },
+    "tracks": {
+      "cases": 1507,
+      "actions": 35,
+      "keyframes": 267,
+      "values": 11755,
+      "exact": 11755,
+      "outside": 0
+    },
+    "placement": {
+      "cases": 9,
+      "steps": 265,
+      "pure_fov_cases": 4,
+      "restore_sight_fov_values": 15162,
+      "restore_sight_fov_exact": 15162,
+      "next_values": 12985,
+      "next_exact": 12954,
+      "outside": 0,
+      "worst": 5.107e-15
+    }
+  },
+  "original_predicates": "240-frame full ADS suppression; soft gait and half-second lag; unchanged bounds",
+  "release_costs": {
+    "command": "cargo run --release -j 6 -p ngc-infantry --example presentation_costs",
+    "cpu": "AMD Ryzen 9 9950X3D",
+    "platform": "WSL Linux",
+    "warmups": 256,
+    "samples": 4096,
+    "units": "microseconds",
+    "columns": [
+      "min",
+      "mean",
+      "worst"
+    ],
+    "placement": [
+      0.57,
+      0.599285,
+      12.481
+    ],
+    "queue_new_shot_allocation_enqueue_take": [
+      0.14,
+      0.160475,
+      11.411
+    ],
+    "action_sample": [
+      0.05,
+      0.32747,
+      10.33
+    ],
+    "pose_standing_high_m16_flat_ground": [
+      12.97,
+      13.714521,
+      76.672
+    ]
+  },
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "cbe322d44608d9096ccce2f0efb7f14612128ae7737b76dfd041dd2f8153fab6",
+    "native/crates/ngc-infantry/src/viewmodel.rs": "6cb95a64143d1acb957e807a178554046e28a0bd8f9780ba14d9cc79d1f40e48",
+    "native/crates/ngc-infantry/src/viewmodel/events.rs": "513b8ef246254f8bebf9e85a6f85ab6c6393ac52ec97092a2614eebccb42a8b0",
+    "native/crates/ngc-infantry/src/viewmodel/placement.rs": "ff52f53cb5c19e70a0e4b1b084e80f83ef04d035fd2cbb4b259db629a3ac1008",
+    "native/crates/ngc-infantry/src/viewmodel/tracks.data.json": "bdea03a5594ceacd8602fc0892c96ddffe9a01b695da4080e9b69780a937e618",
+    "native/crates/ngc-infantry/src/viewmodel/tracks.rs": "951883316ead3587b698674032111154148a9fa2a6ec4a60f730f8074a80cda9",
+    "native/crates/ngc-infantry/tests/viewevents.rs": "f48bdaa0bbe474d5744eee74a75898d6c4a609d32d50cb4827bad9b9e665f466",
+    "native/crates/ngc-infantry/tests/viewplacement.rs": "6d036e257d7a2d8814d5af0e9a7b666a6ad77a7fc7bf3d14ebbcd23c84d8c711",
+    "native/crates/ngc-infantry/tests/viewtracks.rs": "70c1adaf574ef2e78210b430f70df7e2d3befd28b2b58c6a02a4d75ad1b4c27b",
+    "native/golden/infantry/viewevents.reference.json": "aacc96e6cc6d643a25b9b1f656b6e107725cec3805f9284a8b7b5b2c3b85a9e4",
+    "native/golden/infantry/viewplacement.reference.json.gz": "a2f738023f1a1efc62f7c0f14dc02d9ad66b4e5f46effdc41d7895e39aa002dc",
+    "native/golden/infantry/viewtracks.reference.json": "67d75aaa1dbb7d15c00e9bcebb7cd7358f41b87ba3626d6d312cd46dcc14c20a",
+    "tools/golden/infantry/_support/run.mjs": "0a2bb741daea6021c04aa4dbca198ddee6191d168ee8605c31736cfe3fa083c8",
+    "tools/golden/infantry/_support/view-events-state.mjs": "2d80694f3a83c6751eb5a15e9904f33e1f10e986ed0ab1cf36e940030439672d",
+    "tools/golden/infantry/_support/view-placement-state.mjs": "712c9046cc876db3827854a6a9b061d66626ebedf4da9fc7fcd893c244f5c39c",
+    "tools/golden/infantry/golden-manifest.json": "22800f8ef64d352e07bb09f7e015f96b1575001464c164237628346d3faf4e20",
+    "tools/golden/infantry/viewevents.mjs": "fcac4314333a530cfdf6ada363d540acf79b977bcc733a8a3bf32c5eb9858623",
+    "tools/golden/infantry/viewplacement.mjs": "d723ab746fa8f236caef3858d306a87bc8a70c4e1011d054e24776fff6e055ec",
+    "tools/golden/infantry/viewtracks.mjs": "c0900e489b8e23e0239a473730f297101cb9672321b16d3d19b35aa3c772d13e",
+    "native/crates/ngc-infantry/examples/presentation_costs.rs": "17b2f4fa67f94f71054f070f5595c1599b126fae9ca081099a53f76e1ee5101f"
+  },
+  "evidence": {
+    "audit.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/audit.log",
+      "bytes": 136,
+      "sha256": "3405e76b08e6a9b2f8d0ae1d461095dac7558122a1ee733346dcd9962a0d6207"
+    },
+    "clippy-costs-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/clippy-costs-first.log",
+      "bytes": 817,
+      "sha256": "e2b78dd232d9315134493347ecc0d7ba5d99c96e9c074c8241b14f9a003d0a51"
+    },
+    "clippy-with-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/clippy-with-costs.log",
+      "bytes": 177,
+      "sha256": "557c0f07dad68f51d553bdf17703dbef555d07edf5cbf30e00ae3408ab9fa94d"
+    },
+    "clippy.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/clippy.log",
+      "bytes": 70,
+      "sha256": "bf407c5f01067fab815737b53ca1cdcadc55c305a559876ae780aaa26f2d21ba"
+    },
+    "determinism.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/determinism.log",
+      "bytes": 20328,
+      "sha256": "6b017e0f7ca76f9747736741ab440b51aabc46ed4fea11e801471534421a6cd3"
+    },
+    "fmt-with-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/fmt-with-costs.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "release-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/release-costs.log",
+      "bytes": 1566,
+      "sha256": "58414e455ac72f623cb32a2202d9ea3faab4c9f050477710922af0df11650aab"
+    },
+    "run-results.json": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/run-results.json",
+      "bytes": 1805,
+      "sha256": "b7fd2192fa2c082c91c7d3e60a90426717386747298bd95bb95de57bb3a84280"
+    },
+    "saved_bytes.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/saved_bytes.log",
+      "bytes": 10144,
+      "sha256": "665428ed45b4a54f6e2aa5494464b82f6d411f67eb9fed8de8d7d1d96844d238"
+    },
+    "support-hand-source.json": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/support-hand-source.json",
+      "bytes": 972,
+      "sha256": "ca82d72210e81a1becd60dcae76c006cded9dd7be85aa353df831f5e725778cf"
+    },
+    "windows-with-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/windows-with-costs.log",
+      "bytes": 177,
+      "sha256": "45697b64d3a8ba8497d5eda0324eda64e4946e85fe876dea3ceafcdb9da63c99"
+    },
+    "windows.log": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/windows.log",
+      "bytes": 1179,
+      "sha256": "ca5206e98982f733e22971b1a56bb4dd6dcbf3654caf86629c04b937bf68703b"
+    },
+    "workspace.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-view-subsystems/workspace.log.gz",
+      "bytes": 13664,
+      "sha256": "f3e7ec8398bce2c06e89c006af9a9a8b4de00855aa4c69f93be3f89b62943e1c"
+    }
+  },
+  "open": [
+    "Action identity/transitions and mechanical/hand-channel pass",
+    "Retained VM models/effects, source RNG accounting and full coupled assertions",
+    "First-person host mapping after qualification",
+    "CLD14-005 foot/footsim, voice/radio, opt-in native grip, canvas last"
+  ],
+  "benchmark_lint_correction": "First clippy of new example rejected a constant assert used to require release mode; changed only that out-of-timing guard to if cfg!(debug_assertions) + process::exit. All-target clippy/Windows/fmt then pass. First log retained; no numerical change."
+}

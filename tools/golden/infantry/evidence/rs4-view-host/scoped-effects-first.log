@@ -1,0 +1,39 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 7.15s
+     Running tests/viewhost.rs (native/target/debug/deps/viewhost-ebf4477902c5ddbd)
+
+running 1 test
+124 independent full VM/effect steps
+VM full raw pose/effect/cache/stream restore: 236628 values, 236628 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+VM independently stepped retained host/effects: 238336 values, 238223 bit-identical (99.953 %), 0 outside rel 1e-9; worst rel err 1.866e-14 at effects/71/55.flash.quaternion[1]
+VM stepped global stream cursor: 124 values, 124 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test retained_vm_effects_and_caches_from_every_recorded_source_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.79s
+
+     Running tests/viewhost_effects.rs (native/target/debug/deps/viewhost_effects-1bb6d40ed9279207)
+
+running 1 test
+actual flash/LAW-reticle buffers: 6 geometries, 26 buffers (26 hash-equal), 11648 attribute values, 11648 bit-identical (100.000 %), worst rel err 0.000e0
+flash transforms/materials and overlay global cursors: 168 values, 161 bit-identical (95.833 %), 7 outside rel 0e0; worst rel err 8.601e-1 at body/1.cursor
+    throw/0.cursor: got 3479287342.0 want 2719569278.0
+    throw/0.draws: got 104.0 want 120.0
+    law/0.cursor: got 1139522750.0 want 379804686.0
+    body/1.cursor: got 574959074.0 want 4110208306.0
+    throw/1.cursor: got 2079242602.0 want 559806474.0
+    throw/1.draws: got 104.0 want 120.0
+    law/1.cursor: got 499196074.0 want 3274727242.0
+
+thread 'actual_flash_planes_overlay_constructor_draws_and_default_law_reticle' (149869) panicked at crates/ngc-infantry/tests/viewhost_effects.rs:103:5:
+assertion failed: acc.report()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test actual_flash_planes_overlay_constructor_draws_and_default_law_reticle ... FAILED
+
+failures:
+
+failures:
+    actual_flash_planes_overlay_constructor_draws_and_default_law_reticle
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p ngc-infantry --test viewhost_effects`

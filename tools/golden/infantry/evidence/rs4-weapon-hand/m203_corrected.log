@@ -1,0 +1,20 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.00s
+     Running tests/rifle_model.rs (native/target/debug/deps/rifle_model-c2c4173a3a7f102d)
+
+running 1 test
+M16 source model buffers: 22 geometries, 106 buffers (106 hash-equal), 454272 attribute values, 454272 bit-identical (100.000 %), worst rel err 0.000e0
+M16 source tree/materials/anchors/moving parts: 8820 values, 8820 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_rifle_geometry_parts_materials_and_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/weapon_models.rs (native/target/debug/deps/weapon_models-837cedef93fe1e35)
+
+running 1 test
+source weapon model buffers: 32 geometries, 152 buffers (152 hash-equal), 691008 attribute values, 691008 bit-identical (100.000 %), worst rel err 0.000e0
+source weapon models hierarchy/parts/anchors/state: 8310 values, 8310 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_weapon_models_parts_and_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

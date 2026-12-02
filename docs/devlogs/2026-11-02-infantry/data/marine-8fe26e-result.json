@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 2,
+  "name": "marine",
+  "query": "?debug&auto",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "9bbf470c9cf25c0e4163aee57aeb8805241e9fe1cba11dfcbc295edfc8014e8d",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/marine.mjs",
+    "--seed",
+    "1980",
+    "--out",
+    "tools/runs/infantry-marine-after"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "?? docs/ngc1980/INFANTRY_FIDELITY.md"
+  },
+  "url": "http://127.0.0.1:46337/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "4 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "walking-the-deck-in-a-seaway",
+      "file": "01-walking-the-deck-in-a-seaway.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76.5,
+      "litFraction": 0.9741,
+      "colors": 653
+    },
+    {
+      "name": "aiming-down-the-sights",
+      "file": "02-aiming-down-the-sights.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 84,
+      "litFraction": 0.9758,
+      "colors": 619
+    },
+    {
+      "name": "trooper-down-third-person",
+      "file": "03-trooper-down-third-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 73.8,
+      "litFraction": 0.9636,
+      "colors": 639
+    },
+    {
+      "name": "reloading",
+      "file": "04-reloading.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 79.6,
+      "litFraction": 0.972,
+      "colors": 652
+    },
+    {
+      "name": "bleeding",
+      "file": "05-bleeding.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 80.1,
+      "litFraction": 0.9702,
+      "colors": 703
+    },
+    {
+      "name": "health-screen",
+      "file": "06-health-screen.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 31.5,
+      "litFraction": 0.6748,
+      "colors": 425
+    },
+    {
+      "name": "applying-tourniquet",
+      "file": "07-applying-tourniquet.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.5,
+      "litFraction": 0.694,
+      "colors": 428
+    },
+    {
+      "name": "health-after-treatment",
+      "file": "08-health-after-treatment.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.3,
+      "litFraction": 0.693,
+      "colors": 453
+    },
+    {
+      "name": "gear-screen",
+      "file": "09-gear-screen.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 29.2,
+      "litFraction": 0.5454,
+      "colors": 224
+    },
+    {
+      "name": "back-in-the-world-wounded",
+      "file": "10-back-in-the-world-wounded.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.1,
+      "litFraction": 0.9681,
+      "colors": 690
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__F = {\n    m: () => __G.marine,\n    loc: () => { const c = __G.war.carrier, W = __G.foot.W, s = __G.GR.toShip(c, W.x, W.y, W.z); return { x: +s.x.toFixed(2), y: +s.y.toFixed(2), z: +s.z.toFixed(2) }; },\n    sea: () => { const a = __G.war.carrier.att; return { heave: +a.heave.toFixed(3), pitchDeg: +(a.pitch * 57.3).toFixed(2), rollDeg: +(a.roll * 57.3).toFixed(2), speed: +__G.war.carrier.speed.toFixed(2) }; },\n    aimAt: (x, y, z) => { const S = __G.marine.S, dx = x - S.eye.x, dy = y - S.eye.y, dz = z - S.eye.z; return __G.marine.aim(Math.atan2(-dx, -dz), Math.atan2(dy, Math.hypot(dx, dz))); },\n    rifle: () => __G.marine.inv.slots.primary,\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw) * 900, c.p.z - Math.cos(c.yaw) * 900); return __F.sea(); })()",
+      "value": {
+        "heave": 0.087,
+        "pitchDeg": -0.04,
+        "rollDeg": 0.19,
+        "speed": 0
+      }
+    },
+    {
+      "expr": "document.getElementById('msg').textContent",
+      "value": "OUT OF THE UH-1H HUEY  -  Y BY A DOOR TO GET BACK IN"
+    },
+    {
+      "expr": "({ sea: __F.sea(), load: +__G.marine.S.load.toFixed(1), weap: document.getElementById(\"weap\").textContent })",
+      "value": {
+        "sea": {
+          "heave": -0.045,
+          "pitchDeg": 0.07,
+          "rollDeg": 0.15,
+          "speed": 1.24
+        },
+        "load": 28.2,
+        "weap": "M16A1  SEMI  ·  0-300  ·  MAG UNCHECKED (L)  ·  6 MAGS"
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw, -0.05), window.__l0 = __F.loc(), window.__sea = [], window.__seaI = setInterval(() => __sea.push(__F.sea()), 200), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(clearInterval(__seaI), { from: __l0, to: __F.loc(), sea: __sea.slice(-3), rollRange: Math.max(...__sea.map(s => s.rollDeg)) - Math.min(...__sea.map(s => s.rollDeg)), heaveRange: Math.max(...__sea.map(s => s.heave)) - Math.min(...__sea.map(s => s.heave)) })",
+      "value": {
+        "from": {
+          "x": -3.07,
+          "y": 8,
+          "z": 30.11
+        },
+        "to": {
+          "x": -3.07,
+          "y": 7.99,
+          "z": 18.69
+        },
+        "sea": [
+          {
+            "heave": 0.006,
+            "pitchDeg": -0.12,
+            "rollDeg": 2.26,
+            "speed": 2.75
+          },
+          {
+            "heave": 0.006,
+            "pitchDeg": -0.12,
+            "rollDeg": 2.26,
+            "speed": 2.75
+          },
+          {
+            "heave": 0.007,
+            "pitchDeg": -0.12,
+            "rollDeg": 2.56,
+            "speed": 2.85
+          }
+        ],
+        "rollRange": 2.4,
+        "heaveRange": 0.06
+      }
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, W = __G.foot.W, l = __F.loc(), p = __G.GR.fromShip(c, l.x, 8, l.z - 30, {}); window.__tg = __G.marine.addFigure(p.x, __G.GR.deckH(p.x, p.z), p.z, c.yaw + Math.PI, { ship: c }); return { at: [p.x, p.z] }; })()",
+      "value": {
+        "at": [
+          -413.6898540520659,
+          572.7753507331532
+        ]
+      }
+    },
+    {
+      "expr": "(__G.marine.input({ ads: true }), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const r = __tg.sk.bones.chest.getWorldPosition(new __G.THREE.Vector3()); return __F.aimAt(r.x, r.y, r.z); })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const r = __tg.sk.bones.chest.getWorldPosition(new __G.THREE.Vector3()); __F.aimAt(r.x, r.y, r.z); return __G.marine.input({ fire: true }); })()",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ fire: false })",
+      "value": true
+    },
+    {
+      "expr": "!__tg.alive",
+      "value": true
+    },
+    {
+      "expr": "({ stats: __G.marine.stats, tgHits: __tg.hits, alive: __tg.alive, rifleRds: __G.marine.R.cur.rounds })",
+      "value": {
+        "stats": {
+          "shots": 1,
+          "impacts": 0,
+          "hits": 1,
+          "downs": 1
+        },
+        "tgHits": 2,
+        "alive": false,
+        "rifleRds": 19
+      }
+    },
+    {
+      "expr": "(__G.marine.input({ ads: false }), __G.marine.view = \"third\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = \"first\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { window.__mag0 = __F.rifle().slots.mag; window.__rds0 = __G.marine.MS.inv && [...(function* w(r) { yield r; for (const k in r.slots || {}) if (r.slots[k]) yield* w(r.slots[k]); for (const g of r.grids || []) for (const o of g) yield* w(o); })(__G.marine.inv)].filter(o => o.id === 'mag_m16_20').reduce((s, m) => s + m.ammo.reduce((a, x) => a + x[1], 0), 0); __G.marine.press('reload'); return { mag0: __mag0.uid, rounds: __rds0 }; })()",
+      "value": {
+        "mag0": 20,
+        "rounds": 138
+      }
+    },
+    {
+      "expr": "({ newMag: __F.rifle().slots.mag.uid, newRounds: __F.rifle().slots.mag.ammo.reduce((a, x) => a + x[1], 0), hud: document.getElementById(\"weap\").textContent })",
+      "value": {
+        "newMag": 21,
+        "newRounds": 20,
+        "hud": "M16A1  SEMI  ·  0-300  ·  MAG UNCHECKED (L)  ·  6 MAGS"
+      }
+    },
+    {
+      "expr": "(() => { __G.marine.MS.reseed(1980); const W = __G.foot.W, M = __G.marine.M, fx = Math.cos(W.yaw), fz = -Math.sin(W.yaw); __G.hurtPlayer(0.2, 'HIT', { x: W.x - fx * 0.1, y: W.y + 0.6, z: W.z - fz * 0.1 }, { x: -30, y: 0, z: 10 }, 'b');\n      if (!M.bleeds.some(b => b.region.startsWith('leg') && !b.stopped && b.type === 'arterial')) M.bleeds.push({ id: 900, region: 'legL', zone: 'thigh', type: 'arterial', rate: 500, ctl: 'tq', name: 'FEMORAL A.', clot: 0, ctrl: 1, t: 0, dressed: false, packed: false, stopped: false });\n      window.__leg = M.bleeds.find(b => b.region.startsWith('leg') && !b.stopped && b.type === 'arterial').region; return { hits: M.log.filter(e => e.type === 'hit').map(e => e.region + '/' + e.zone), bleed: Math.round(M.bleedRate()), leg: __leg }; })()",
+      "value": {
+        "hits": [
+          "legL/shin"
+        ],
+        "bleed": 556,
+        "leg": "legL"
+      }
+    },
+    {
+      "expr": "__leg",
+      "value": "legL"
+    },
+    {
+      "expr": "({ dressing: [999.5,102.484375], leg: [640.4706420898438,530.0859222412109] })",
+      "value": {
+        "dressing": [
+          999.5,
+          102.484375
+        ],
+        "leg": [
+          640.4706420898438,
+          530.0859222412109
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const M = __G.marine.M; let t = 0; while (M.action && t < 120) { M.update(0.25, {}); t += 0.25; } return { t, bleed: Math.round(M.bleedRate()) }; })()",
+      "value": {
+        "t": 40,
+        "bleed": 353
+      }
+    },
+    {
+      "expr": "({ action: __G.marine.M.action && __G.marine.M.action.label })",
+      "value": {
+        "action": "IMPROVISED TOURNIQUET"
+      }
+    },
+    {
+      "expr": "(() => { const M = __G.marine.M; let t = 0; while (M.action && t < 200) { M.update(0.25, {}); t += 0.25; } return { t, bleed: Math.round(M.bleedRate()), tq: M.regions[__leg].tq.length, blood: M.vitals().bloodMl }; })()",
+      "value": {
+        "t": 73,
+        "bleed": 11,
+        "tq": 1,
+        "blood": 4351
+      }
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, d = __G.crafts.toWorld(__G.heliC, [2.6, -1.84, -1.9]); return __G.foot.spawnAt({ x: d.x, y: __G.GR.deckH(d.x, d.z), z: d.z, yaw: d.yaw + Math.PI / 2 }); })()",
+      "value": true
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.exists && __G.foot.W.plat === __G.war.carrier && __G.marine.R.cur.key === 'M16A1'",
+      "label": "out on the deck as the Marine with his M16A1",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__F.loc().x - __l0.x) < 1 && __G.foot.W.plat === __G.war.carrier && __G.foot.W.onGround && Math.abs(__F.loc().y - 8) < 0.15",
+      "label": "walked the moving, rolling deck: straight, on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__sea.some(s => Math.abs(s.heave) > 0.005 || Math.abs(s.rollDeg) > 0.02)",
+      "label": "the ship really was moving in the sea",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.stats.shots >= 1 && __G.marine.stats.hits >= 1",
+      "label": "rounds left the muzzle and hit the figure (hitboxes)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.vm.animation.shots === __G.marine.stats.shots && __G.marine.vm.animation.queued === 0",
+      "label": "Every live-game shot reaches presentation once across simulation and render substeps",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__tg.alive",
+      "label": "the trooper went down",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__F.rifle().slots.mag !== __mag0 && __G.marine.R.cur.mag.inst === __F.rifle().slots.mag && __G.marine.I.isWithin(__mag0, __G.marine.inv) && !__G.marine.I.isWithin(__mag0, __F.rifle())",
+      "label": "tactical reload: a fresh magazine from the pouches in the rifle, the old one back in a pouch",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.bleedRate() > 200 && __G.foot.alive",
+      "label": "hit in the leg and bleeding hard",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.ui === 'health' && !!document.querySelector('.ngc-med.on')",
+      "label": "H opens the health screen (mouse released)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.action && /dress/i.test(__G.marine.M.action.label + __G.marine.M.action.kind)",
+      "label": "dressing dragged onto the leg: applying",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.action && /tourniquet/i.test(__G.marine.M.action.label || __G.marine.M.action.kind)",
+      "label": "cravat dragged onto the leg: an improvised tourniquet",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.regions[__leg].tq.length > 0 && __G.foot.alive",
+      "label": "tourniquet on the leg, still alive",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.ui === 'gear' && !!document.querySelector('.ngc-inv.on')",
+      "label": "Tab switches to the gear screen",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__G.marine.ui && __G.G.state === \"play\"",
+      "label": "Esc closes the screen (and not the game)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.startsWith('Y: GET IN THE UH-1H')",
+      "label": "at the Huey door",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'heli' && !__G.foot.exists",
+      "label": "back in the Huey",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.vm.animation.queued === 0 && __G.marine.vm.kick.z === 0 && __G.marine.vm.motion.land === 0",
+      "label": "Leaving infantry clears queued events and transient weapon motion",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:46:49.823Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "?? docs/ngc1980/INFANTRY_FIDELITY.md"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md"
+  },
+  "summary": "PASS: 17/17 expects, 0 page errors, 0 console errors",
+  "durationMs": 187181,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-marine-after"
+}

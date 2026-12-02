@@ -1,0 +1,15 @@
+# Infantry doctrine evidence for the next native equipment revision
+
+Read on 2026-11-17 while game pictures and timing runs are held. These are primary government documents, not another game's tables. No publication scans or external game files were copied into the repository. The qualified `NativeCombinedArms` kits remain supported-arsenal prototypes; this research does not silently change them or certify their quantities.
+
+|Primary source|Read evidence|Consequence for our next data revision|
+|---|---|---|
+|USMC FMFM6-5, approved16December1974, reprint approved28April1977; [primary scan/OCR](https://archive.org/stream/fmfm-6-5-marine-rifle-squad-1978/FMFM%206-5%20Marine%20Rifle%20Squad%201978_djvu.txt), paragraphs1201–1203, printed pages2–4|A squad leader plus three four-man teams: team leader, automatic rifleman and two riflemen, one designated grenadier. Organic arms are M16s; the grenadier has an attached M203. Machineguns are supplementary.|Keep automatic rifleman distinct from the M60 gunner class. Do not put a belt-fed gun in every organic fire team or turn all specialists into organic squad slots. Counts here describe this edition, not a later reorganization.|
+|USMC FMFM6-4,17February1978; [primary manual](https://www.generalstaff.org/MAN/USMC/FMFM_06-4_1978.pdf), section1203 located|Period company/platoon reference located. Full PDF exceeded the web reader's size limit; weapons-platoon equipment/counts have not yet been checked.|Do not invent M60 section counts, mortar allocation or ammunition weights from a later manual. These remain follow-up reading.|
+|Hawaii Marine,20May1977, printed page5, “Corps reestablishes sniper MOS”; [primary Marine newspaper](https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_19030.pdf#page=5)|Contemporary report describes a programme for sixteen trained Marines/eight two-man teams per battalion and eight M40A1 rifles, with a cadre regiment-level organization.|This is a reported programme, not proof of every1980unit's actual issue. It establishes a period M40A1 direction for a real sniper asset rather than certifying the provisional M16/observation kit.|
+
+The newspaper identifies new stock/barrel/trigger-guard changes, but this is not a dimensional/optical specification. No 1980 optic model, magnification, eye relief, zero or completed M40A1 geometry is qualified here. The generic4x/80mm observation data in `classes.rs` remains an original provisional requirement, not a historical sniper-rifle claim.
+
+Next evidence needed: the period weapons-platoon table, sniper technical/optical manual with issue dates, corpsman equipment and Marine body-armour issue, and engineer attachment/equipment tables. Keep proposed native doctrine/issue data distinct from Source's carried inventory declarations until those facts and assets are tested. No Source file, frozen fixture, timing sample or gameplay default was changed by these notes.
+
+Improvements: contemporary organization evidence and explicit missing equipment evidence, so the next native issue profile can be authored without inheriting another game's balance or certifying placeholders.

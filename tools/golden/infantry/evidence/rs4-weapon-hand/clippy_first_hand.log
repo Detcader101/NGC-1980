@@ -1,0 +1,27 @@
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error: casting to the same type is unnecessary (`u32` -> `u32`)
+   --> crates/ngc-infantry/src/meshkit.rs:684:13
+    |
+684 |             Color::from_hex(base as f64).multiply_scalar(1.0 - amount + 2.0 * amount * n).get_hex() as u32
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: try: `Color::from_hex(base as f64).multiply_scalar(1.0 - amount + 2.0 * amount * n).get_hex()`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#unnecessary_cast
+    = note: `-D clippy::unnecessary-cast` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::unnecessary_cast)]`
+
+error: called `unwrap` on `opened` after checking its variant with `is_some`
+   --> crates/ngc-infantry/src/viewmodel.rs:144:22
+    |
+143 |                 let source = if opened.is_some() && bind.index_primitives.contains(i) {
+    |                                 ---------------- the check is happening here
+144 |                     &opened.as_ref().unwrap().prims[*i]
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try using `if let` or `match`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#unnecessary_unwrap
+    = note: `-D clippy::unnecessary-unwrap` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::unnecessary_unwrap)]`
+
+error: could not compile `ngc-infantry` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `ngc-infantry` (lib test) due to 2 previous errors

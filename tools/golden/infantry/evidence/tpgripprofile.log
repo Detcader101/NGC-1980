@@ -1,0 +1,140 @@
+{
+  "surfaces": [
+    {
+      "lod": "hero",
+      "profile": "tube28",
+      "side": "L",
+      "vertices": 847,
+      "inside3mm": 0,
+      "contacts3mm": 38,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.775
+    },
+    {
+      "lod": "hero",
+      "profile": "tube28",
+      "side": "R",
+      "vertices": 850,
+      "inside3mm": 0,
+      "contacts3mm": 39,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.744
+    },
+    {
+      "lod": "hero",
+      "profile": "tube41",
+      "side": "L",
+      "vertices": 843,
+      "inside3mm": 0,
+      "contacts3mm": 44,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.282
+    },
+    {
+      "lod": "hero",
+      "profile": "tube41",
+      "side": "R",
+      "vertices": 840,
+      "inside3mm": 0,
+      "contacts3mm": 41,
+      "contactBands": 4,
+      "minimumClearanceMM": -0.133
+    },
+    {
+      "lod": "near",
+      "profile": "tube28",
+      "side": "L",
+      "vertices": 468,
+      "inside3mm": 0,
+      "contacts3mm": 22,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.589
+    },
+    {
+      "lod": "near",
+      "profile": "tube28",
+      "side": "R",
+      "vertices": 470,
+      "inside3mm": 0,
+      "contacts3mm": 18,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.609
+    },
+    {
+      "lod": "near",
+      "profile": "tube41",
+      "side": "L",
+      "vertices": 470,
+      "inside3mm": 0,
+      "contacts3mm": 24,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.081
+    },
+    {
+      "lod": "near",
+      "profile": "tube41",
+      "side": "R",
+      "vertices": 470,
+      "inside3mm": 0,
+      "contacts3mm": 24,
+      "contactBands": 4,
+      "minimumClearanceMM": 0.276
+    },
+    {
+      "lod": "mid",
+      "profile": "tube28",
+      "side": "L",
+      "vertices": 134,
+      "inside3mm": 0,
+      "contacts3mm": 4,
+      "contactBands": 2,
+      "minimumClearanceMM": 1.734
+    },
+    {
+      "lod": "mid",
+      "profile": "tube28",
+      "side": "R",
+      "vertices": 135,
+      "inside3mm": 0,
+      "contacts3mm": 2,
+      "contactBands": 2,
+      "minimumClearanceMM": 2.001
+    },
+    {
+      "lod": "mid",
+      "profile": "tube41",
+      "side": "L",
+      "vertices": 140,
+      "inside3mm": 0,
+      "contacts3mm": 5,
+      "contactBands": 2,
+      "minimumClearanceMM": 0.174
+    },
+    {
+      "lod": "mid",
+      "profile": "tube41",
+      "side": "R",
+      "vertices": 137,
+      "inside3mm": 0,
+      "contacts3mm": 8,
+      "contactBands": 3,
+      "minimumClearanceMM": 1.507
+    }
+  ],
+  "geometryBufferBytes": {
+    "perCombination": {
+      "{\"L\":null,\"R\":null}": 5544628,
+      "{\"L\":null,\"R\":\"tube28\"}": 5544380,
+      "{\"L\":null,\"R\":\"tube41\"}": 5544268,
+      "{\"L\":\"tube28\",\"R\":null}": 5544204,
+      "{\"L\":\"tube28\",\"R\":\"tube28\"}": 5543956,
+      "{\"L\":\"tube28\",\"R\":\"tube41\"}": 5543844,
+      "{\"L\":\"tube41\",\"R\":null}": 5545420,
+      "{\"L\":\"tube41\",\"R\":\"tube28\"}": 5545172,
+      "{\"L\":\"tube41\",\"R\":\"tube41\"}": 5545060
+    },
+    "threeUsedOptionalCombinations": 16634684,
+    "allEightOptionalCombinations": 44356304
+  }
+}
+PASS 12 actual LOD hand surfaces; 9 finite profile combinations reused across 4 cycles; exact geometry/mesh/material/skeleton restoration; 16634684 bytes for three optional high-detail combinations.

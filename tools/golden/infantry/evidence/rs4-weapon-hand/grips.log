@@ -1,0 +1,82 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+warning: unused import: `ngc_core::three::Vector3`
+ --> crates/ngc-infantry/tests/grips.rs:2:5
+  |
+2 | use ngc_core::three::Vector3;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-infantry` (test "grips") generated 1 warning (run `cargo fix --test "grips" -p ngc-infantry` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.51s
+     Running tests/figure_rng.rs (native/target/debug/deps/figure_rng-a3c779587ee446fe)
+
+running 1 test
+"build/0" draws=484 want=484
+"pose/1" draws=2336 want=2336
+"pose/2" draws=0 want=0
+"pose/3" draws=0 want=0
+"pose/4" draws=0 want=0
+"build/5" draws=52 want=52
+"pose/6" draws=488 want=488
+"pose/7" draws=0 want=0
+"pose/8" draws=0 want=0
+"pose/9" draws=0 want=0
+"build/10" draws=53 want=53
+"pose/11" draws=2268 want=2268
+"pose/12" draws=0 want=0
+"pose/13" draws=0 want=0
+"pose/14" draws=0 want=0
+"build/15" draws=54 want=54
+"pose/16" draws=488 want=488
+"pose/17" draws=0 want=0
+"pose/18" draws=0 want=0
+"pose/19" draws=0 want=0
+"build/20" draws=241 want=241
+"pose/21" draws=0 want=0
+"pose/22" draws=0 want=0
+"pose/23" draws=0 want=0
+"pose/24" draws=0 want=0
+"build/25" draws=52 want=52
+"pose/26" draws=0 want=0
+"pose/27" draws=0 want=0
+"pose/28" draws=0 want=0
+"pose/29" draws=0 want=0
+"build/30" draws=53 want=53
+"pose/31" draws=492 want=492
+"pose/32" draws=0 want=0
+"pose/33" draws=0 want=0
+"pose/34" draws=0 want=0
+"build/35" draws=53 want=53
+"pose/36" draws=488 want=488
+"pose/37" draws=0 want=0
+"pose/38" draws=0 want=0
+"pose/39" draws=0 want=0
+"build/40" draws=52 want=52
+"pose/41" draws=2324 want=2324
+"pose/42" draws=0 want=0
+"pose/43" draws=0 want=0
+"pose/44" draws=0 want=0
+source figure global draws and cursor: 810 values, 810 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_cold_and_warm_seating_global_stream ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/grips.rs (native/target/debug/deps/grips-111cee9e2fada9d2)
+
+running 1 test
+grip rig independent restore: 5599 values, 5599 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source fitted TP rigs/skinned hands/care: 87010 values, 81600 bit-identical (93.782 %), 0 outside rel 1e-9; worst rel err 5.729e-11 at fitted/M1911A1/pistol.surfaces[0].hands.R[560][0]
+test source_fitted_third_person_rigs_surfaces_and_care_regrip ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running tests/seated_pose.rs (native/target/debug/deps/seated_pose-cca41b13728640f3)
+
+running 1 test
+seated constructor recorded pre-step state: 7714 values, 7714 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source initial seated pose and weapon IK: 9810 values, 9810 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_initial_seated_pose_on_fresh_recorded_constructor_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+

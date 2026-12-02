@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_tour_a",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "ade6b8c0757ed0eb3ad2a8d4176ecad124380cf84bb2d816540384b308c0378c",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_tour_a.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:40797/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "tomcat-pilot-ahead",
+      "file": "01-tomcat-pilot-ahead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86.4,
+      "litFraction": 0.9121,
+      "colors": 506
+    },
+    {
+      "name": "tomcat-pilot-panel",
+      "file": "02-tomcat-pilot-panel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 50.7,
+      "litFraction": 0.8573,
+      "colors": 414
+    },
+    {
+      "name": "tomcat-pilot-left-console",
+      "file": "03-tomcat-pilot-left-console.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.9,
+      "litFraction": 0.8174,
+      "colors": 350
+    },
+    {
+      "name": "tomcat-pilot-right-console",
+      "file": "04-tomcat-pilot-right-console.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 41.6,
+      "litFraction": 0.8816,
+      "colors": 356
+    },
+    {
+      "name": "tomcat-pilot-left-rail",
+      "file": "05-tomcat-pilot-left-rail.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 85.6,
+      "litFraction": 0.9953,
+      "colors": 418
+    },
+    {
+      "name": "tomcat-pilot-right-rail",
+      "file": "06-tomcat-pilot-right-rail.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 78.8,
+      "litFraction": 0.9948,
+      "colors": 391
+    },
+    {
+      "name": "tomcat-pilot-canopy-up",
+      "file": "07-tomcat-pilot-canopy-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 141.3,
+      "litFraction": 0.9958,
+      "colors": 295
+    },
+    {
+      "name": "tomcat-pilot-lap",
+      "file": "08-tomcat-pilot-lap.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 41.5,
+      "litFraction": 0.8883,
+      "colors": 299
+    },
+    {
+      "name": "tomcat-pilot-rio-over-left-shoulder",
+      "file": "09-tomcat-pilot-rio-over-left-shoulder.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 79.7,
+      "litFraction": 0.955,
+      "colors": 416
+    },
+    {
+      "name": "tomcat-pilot-rio-over-right-shoulder",
+      "file": "10-tomcat-pilot-rio-over-right-shoulder.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 68.8,
+      "litFraction": 0.9389,
+      "colors": 359
+    },
+    {
+      "name": "tomcat-rio-ahead",
+      "file": "11-tomcat-rio-ahead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 74.6,
+      "litFraction": 0.9163,
+      "colors": 435
+    },
+    {
+      "name": "tomcat-rio-panel",
+      "file": "12-tomcat-rio-panel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.7,
+      "litFraction": 0.8674,
+      "colors": 326
+    },
+    {
+      "name": "tomcat-rio-left",
+      "file": "13-tomcat-rio-left.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 81.8,
+      "litFraction": 0.9812,
+      "colors": 414
+    },
+    {
+      "name": "tomcat-rio-right",
+      "file": "14-tomcat-rio-right.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77.7,
+      "litFraction": 0.9907,
+      "colors": 366
+    },
+    {
+      "name": "tomcat-rio-canopy-up",
+      "file": "15-tomcat-rio-canopy-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 128.4,
+      "litFraction": 0.9952,
+      "colors": 396
+    },
+    {
+      "name": "tomcat-rio-pilot-close",
+      "file": "16-tomcat-rio-pilot-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86.1,
+      "litFraction": 0.9383,
+      "colors": 433
+    },
+    {
+      "name": "tomcat-rio-lap",
+      "file": "17-tomcat-rio-lap.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.9,
+      "litFraction": 0.9029,
+      "colors": 271
+    },
+    {
+      "name": "tomcat-rio-behind",
+      "file": "18-tomcat-rio-behind.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 74,
+      "litFraction": 0.9914,
+      "colors": 374
+    },
+    {
+      "name": "tomcat-chase-on-the-cat",
+      "file": "19-tomcat-chase-on-the-cat.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 85.1,
+      "litFraction": 0.9821,
+      "colors": 405
+    },
+    {
+      "name": "tomcat-ext-front-quarter",
+      "file": "20-tomcat-ext-front-quarter.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.7,
+      "litFraction": 0.9975,
+      "colors": 449
+    },
+    {
+      "name": "tomcat-ext-side",
+      "file": "21-tomcat-ext-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114,
+      "litFraction": 0.9986,
+      "colors": 326
+    },
+    {
+      "name": "tomcat-ext-rear-quarter",
+      "file": "22-tomcat-ext-rear-quarter.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 87.1,
+      "litFraction": 0.9836,
+      "colors": 408
+    },
+    {
+      "name": "tomcat-ext-nose-gear-shuttle-close",
+      "file": "23-tomcat-ext-nose-gear-shuttle-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 61.5,
+      "litFraction": 0.9924,
+      "colors": 350
+    },
+    {
+      "name": "tomcat-ext-main-gear-close",
+      "file": "24-tomcat-ext-main-gear-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 57.8,
+      "litFraction": 0.9868,
+      "colors": 295
+    },
+    {
+      "name": "tomcat-ext-canopy-crew-close",
+      "file": "25-tomcat-ext-canopy-crew-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.7,
+      "litFraction": 0.9925,
+      "colors": 447
+    },
+    {
+      "name": "tomcat-ext-canopy-crew-side",
+      "file": "26-tomcat-ext-canopy-crew-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 115.7,
+      "litFraction": 0.9943,
+      "colors": 427
+    },
+    {
+      "name": "tomcat-ext-from-the-deck-ahead",
+      "file": "27-tomcat-ext-from-the-deck-ahead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 95.4,
+      "litFraction": 0.9972,
+      "colors": 425
+    },
+    {
+      "name": "tomcat-ext-underside-stores",
+      "file": "28-tomcat-ext-underside-stores.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 64.6,
+      "litFraction": 0.9784,
+      "colors": 339
+    },
+    {
+      "name": "tomcat-approach-cockpit",
+      "file": "29-tomcat-approach-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 84.2,
+      "litFraction": 0.937,
+      "colors": 304
+    },
+    {
+      "name": "tomcat-approach-chase",
+      "file": "30-tomcat-approach-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 132.9,
+      "litFraction": 0.9995,
+      "colors": 344
+    },
+    {
+      "name": "tomcat-trap-chase",
+      "file": "31-tomcat-trap-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 108.4,
+      "litFraction": 0.9989,
+      "colors": 488
+    },
+    {
+      "name": "tomcat-trapped-cockpit",
+      "file": "32-tomcat-trapped-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 72,
+      "litFraction": 0.9409,
+      "colors": 352
+    },
+    {
+      "name": "tomcat-trapped-hook-close",
+      "file": "33-tomcat-trapped-hook-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 60.1,
+      "litFraction": 0.9766,
+      "colors": 364
+    },
+    {
+      "name": "tomcat-trapped-side",
+      "file": "34-tomcat-trapped-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.3,
+      "litFraction": 0.9938,
+      "colors": 224
+    },
+    {
+      "name": "tomcat-trapped-gear-close",
+      "file": "35-tomcat-trapped-gear-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 59,
+      "litFraction": 0.9936,
+      "colors": 379
+    },
+    {
+      "name": "fp-tomcat-parked-from-the-ladder",
+      "file": "36-fp-tomcat-parked-from-the-ladder.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 81,
+      "litFraction": 0.9402,
+      "colors": 372
+    },
+    {
+      "name": "tp-tomcat-parked-from-the-ladder",
+      "file": "37-tp-tomcat-parked-from-the-ladder.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.3,
+      "litFraction": 0.9358,
+      "colors": 343
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    // the Marine on the ship: ship frame (lx, y above the waterline, lz), facing yawRel (0 the bow, PI aft, -PI/2 starboard); tw: the tower frame\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    __Q.look = (yawRel, pitch = 0) => (__G.marine.aim(__G.war.carrier.yaw + yawRel, pitch), 1);\n    __Q.loc = () => { const c = __G.war.carrier, F = __G.foot.W, s = __G.GR.toShip(c, F.x, F.y, F.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.toHeli(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.T = __G.tomcatC.TP, window.A = T.A, __G.cockpitCam = true, window.__cc0 = T.cockpitCam, T.cockpitCam = (cam, dt, head) => { if (window.__hy) { head.yaw = __hy[0]; head.pitch = __hy[1]; } return __cc0(cam, dt, head); }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, 0], 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "tomcat-pilot-ahead (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "tomcat-pilot-ahead",
+      "value": {
+        "persons": [],
+        "near": {
+          "wsBow<Group<tomcatCockpit<tomcat": 0.74,
+          "Mesh<Group<Group<Group": 0.77,
+          "Mesh<Group<tomcatCockpit<tomcat": 0.67,
+          "Mesh<tomcatCockpit<tomcat<Scene": 0.67
+        }
+      }
+    },
+    {
+      "expr": "(window.__hy = [0, -0.4], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0.95, -0.7], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [-0.95, -0.7], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [1.5, -0.15], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [-1.5, -0.15], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, 0.75], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, -1.05], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [2.45, -0.15], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [-2.45, -0.15], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.crafts.cycleSeat(1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, 0], 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "tomcat-rio-ahead (persons within 1.6 m)",
+      "value": [
+        "pilotPerson<Group<tomcatCockpit<tomcat"
+      ]
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "tomcat-rio-ahead",
+      "value": {
+        "persons": [],
+        "near": {
+          "Mesh<Group<tomcatCockpit<tomcat": 0.74,
+          "Mesh<Group<Group<tomcatCockpit": 0.71,
+          "Mesh<seat<tomcatCockpit<tomcat": 0.65,
+          "Mesh<tomcatCockpit<tomcat<Scene": 0.77
+        }
+      }
+    },
+    {
+      "expr": "(window.__hy = [0, -0.45], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [1.4, -0.1], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [-1.4, -0.1], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, 0.7], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, 0.12], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [0, -1], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = [3, -0.1], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const T3 = __G.THREE, C = T.cockpit, g = C.group, model = T.model.group, out = {};\n      const glass = []; model.traverse(o => { if (/canopyGlass|wsGlass|canopyAft/.test(o.name)) glass.push(o); });\n      for (const [n, pan] of [['pilotPerson', 0.33], ['rioPerson', 0.38]]) { const ms = []; g.traverse(o => { if (o.name === n) ms.push(o); }); const m = ms.find(o => o.visible) || ms[0]; if (!m) { out[n] = 'absent'; continue; }\n        const pos = m.geometry.attributes.position; let pelvis = 9, headTop = -9, hz = 0, hx = 0; for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i); if (Math.abs(x) < 0.12 && Math.abs(z) < 0.12 && y < pelvis) pelvis = y; if (y > headTop) { headTop = y; hz = z; hx = x; } }\n        const topL = new T3.Vector3(hx, headTop, hz).applyMatrix4(m.matrix), top = topL.clone(); m.parent.localToWorld(top);\n        const up = new T3.Vector3(0, 1, 0).applyQuaternion(model.getWorldQuaternion(new T3.Quaternion()));\n        const rc = new T3.Raycaster(top, up, 0, 2.5), hits = []; for (const o of glass) o.raycast(rc, hits);\n        out[n] = { origin: m.position.toArray().map(v => +v.toFixed(2)), pelvisBottomY: +(m.position.y + pelvis).toFixed(3), panTopY: pan, onPan: +(m.position.y + pelvis - pan).toFixed(3), helmetTop: topL.toArray().map(v => +v.toFixed(3)), glassAboveHelmet: hits.length ? +Math.min(...hits.map(h => h.distance)).toFixed(3) : null, variants: ms.length }; }\n      return out; })()",
+      "label": "crew figures vs pan / canopy / headbox (cockpit frame)",
+      "value": {
+        "pilotPerson": {
+          "origin": [
+            0,
+            0.25,
+            -5.36
+          ],
+          "pelvisBottomY": 0.22,
+          "panTopY": 0.33,
+          "onPan": -0.11,
+          "helmetTop": [
+            0.08,
+            1.221,
+            -5.351
+          ],
+          "glassAboveHelmet": 0.256,
+          "variants": 1
+        },
+        "rioPerson": {
+          "origin": [
+            0,
+            0.3,
+            -4.11
+          ],
+          "pelvisBottomY": 0.27,
+          "panTopY": 0.38,
+          "onPan": -0.11,
+          "helmetTop": [
+            -0.004,
+            1.274,
+            -4.137
+          ],
+          "glassAboveHelmet": 0.308,
+          "variants": 6
+        }
+      }
+    },
+    {
+      "expr": "(__G.crafts.cycleSeat(1), window.__hy = null, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.cockpitCam = false, T.snapChase(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "A.pos.y - (__G.war.carrier.p.y + 8)",
+      "label": "Tomcat CG height over the deck",
+      "value": 2.256732950356353
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [12,2.5,-16], [0,0.3,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [16,1,1], [0,0.3,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [-10,3,14], [0,0.6,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [-2.8,-1.2567329503563531,-10.5], [0,-1.956732950356353,-6.8])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [4.5,-1.3567329503563532,-2.5], [1.6,-2.056732950356353,0.3])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [3.6,1.3,-8], [0,0.6,-5])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [4.5,0.9,-5.5], [0,0.6,-5.5])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [-1.5,-0.656732950356353,-24], [0,-0.3,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [4,-1.8567329503563532,4], [0,-0.8,-2])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.gap(T.model.group)",
+      "label": "the Tomcat on the cat (lowest point vs floor)",
+      "value": {
+        "minY": 7.805,
+        "x": -1128.03,
+        "z": 2217.31,
+        "name": "tyre",
+        "floor": 7.997,
+        "gap": -0.192
+      }
+    },
+    {
+      "expr": "__Q.off()",
+      "value": 1
+    },
+    {
+      "expr": "(() => {\n      const c = __G.war.carrier, FD = T.FD; c.path = [];\n      { const clear = y => { for (let lz = 40; lz <= 560; lz += 8) for (const lx of [-20, -2.5, 15]) { const co = Math.cos(y), si = Math.sin(y); if (__G.terrainH(c.p.x + lx * co + lz * si, c.p.z - lx * si + lz * co) > -0.5) return false; } return true; };\n        for (let k = 0; k < 36; k++) { const y = c.yaw + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * Math.PI / 18; if (clear(y)) { c.yaw = y; c.w = 0; break; } } }\n      const aimZ = 41 - 8.0, gs = 3.5 * Math.PI / 180, dist = 450, aoa = 10.5 * Math.PI / 180;\n      const loc = (x, z) => { const co = Math.cos(c.yaw), si = Math.sin(c.yaw), dx = x - c.p.x, dz = z - c.p.z; return [dx * co - dz * si, dx * si + dz * co]; };\n      const toW = (lx, lz) => { const co = Math.cos(c.yaw), si = Math.sin(c.yaw); return [c.p.x + lx * co + lz * si, c.p.z - lx * si + lz * co]; };\n      const [x, z] = toW(-2.5, aimZ + dist);\n      A.reset(x, 0, z, c.yaw, { running: true, airborne: true, alt: 8 + 2.4 + Math.tan(gs) * dist - 2.38, speed: 34 + c.speed });\n      A.gear = A.gearCmd = 1; A.flapSel = 2; A.surf.flap = 1; A.hook = A.hookCmd = 1; A.sweep = 20; A.fuel = 2500; for (const e of A.eng) e.n = 0.85;\n      A.stores.forEach((s, i) => s.on = i < 2); T.sweep.mode = 'AUTO'; T.hudAuto = true; FD.reset(); FD.gi = 0;\n      let thrI = 0.55; window.__trap = null;\n      T.autopilot = (A, dt) => {\n        for (const e of A.events) if (e.e === 'trap') window.__trap = e.wire;\n        const o = { pitch: 0, roll: 0, yaw: 0, throttle: [0, 0], brakeL: 0, brakeR: 0 };\n        if (A.trapWire || A.wire) { const t = A.wire && A.wire.held === 0 ? 0.8 : 0; o.throttle = [t, t]; T.thr = t; if (!A.wire) o.brakeL = o.brakeR = 1; return o; }\n        if (A.onGround) { o.throttle = [0.8, 0.8]; return o; }\n        const [lx, lz] = loc(A.pos.x, A.pos.z), R = lz - aimZ, yDes = 8 + 2.4 + Math.tan(gs) * Math.max(0, R);\n        const vyDes = -Math.tan(gs) * 28 + 0.25 * (yDes - A.pos.y), aerr = A.alpha - aoa;\n        thrI = Math.max(0, Math.min(0.79, thrI + aerr * 0.8 * dt)); const t = Math.max(0, Math.min(1, thrI + aerr * 3)); T.thr = t;\n        o.throttle = [t, t]; o.pitch = FD.pitchFor(Math.cos(A.attitude().pitch) + 0.12 * (vyDes - A.vel.y), dt);\n        const vx = A.vel.x * Math.cos(c.yaw) - A.vel.z * Math.sin(c.yaw);\n        o.roll = Math.max(-1, Math.min(1, (-(lx + 2.5) * 0.01 - vx * 0.04 - A.attitude().roll) * 1.5 - A.w.x * 0.2));\n        return o;\n      };\n      return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.cockpitCam = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.cockpitCam = false, T.snapChase(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ wire: A.trapWire, alive: T.alive, loss: T.lastLoss })",
+      "label": "the trap",
+      "value": {
+        "wire": 1,
+        "alive": true
+      }
+    },
+    {
+      "expr": "(T.autopilot = null, __G.cockpitCam = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [6,-1.0567329503563532,7], [0,-1.956732950356353,5])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [16,1.5,2], [0,0.3,0])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.cam(__G.crafts.get(\"tomcat\"), [4.5,-1.3567329503563532,-2.5], [1.6,-2.056732950356353,0.3])",
+      "value": 1
+    },
+    {
+      "expr": "__Q.gap(T.model.group)",
+      "label": "the Tomcat trapped on the deck (lowest point vs floor)",
+      "value": {
+        "minY": 7.922,
+        "x": -1146.23,
+        "z": 2217.5,
+        "name": "hookShoe",
+        "floor": 7.993,
+        "gap": -0.071
+      }
+    },
+    {
+      "expr": "__Q.off()",
+      "value": 1
+    },
+    {
+      "expr": "(T.cockpitCam = __cc0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "fp-tomcat-parked-from-the-ladder (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "fp-tomcat-parked-from-the-ladder",
+      "value": {
+        "persons": [],
+        "near": {
+          "Mesh<seat<tomcatCockpit<tomcat": 0.16,
+          "Mesh<Group<Group<tomcatCockpit": 0.23
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.toHeli(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const r = __G.renderer.info.render; return { calls: r.calls, tris: r.triangles, fps: document.getElementById('dbg') && document.getElementById('dbg').textContent }; })()",
+      "value": {
+        "calls": 1,
+        "tris": 1,
+        "fps": "1 fps  ·  res 60%"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.tomcatC.TP.A.cat && __G.tomcatC.TP.A.cat.state === \"hold\"",
+      "label": "the Tomcat on cat 1",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "tomcat-pilot-ahead: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.crafts.seat === 1",
+      "label": "the RIO seat",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "tomcat-rio-ahead: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const C = T.cockpit; let m = null; C.group.traverse(o => { if (o.name === 'pilotPerson') m = o; }); if (!m) return true; const pos = m.geometry.attributes.position; let top = -9, hz = 0; for (let i = 0; i < pos.count; i++) { const y = pos.getY(i); if (y > top) { top = y; hz = pos.getZ(i); } } const y = m.position.y + top, z = m.position.z - hz; return !(y > 0.83 && z > -5.07 && z < -4.83); })()",
+      "label": "the pilot person's helmet is not inside the headbox",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs((__Q.gap(T.model.group) || { gap: 0 }).gap) <= 0.2",
+      "label": "the Tomcat on the cat: lowest point within 0.2 m of the floor (floating / sunk check)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "T.alive && A.trapWire > 0 && T.stoppedOnDeck()",
+      "label": "trapped and stopped on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs((__Q.gap(T.model.group) || { gap: 0 }).gap) <= 0.2",
+      "label": "the Tomcat trapped on the deck: lowest point within 0.2 m of the floor (floating / sunk check)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "ok": false,
+      "msg": "waitFor timed out: __G.G.craft === \"foot\""
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "fp-tomcat-parked-from-the-ladder: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T18:59:31.837Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": true,
+    "status": "M tools/scenes/qa_tour_a.mjs"
+  },
+  "summary": "FAIL: 9/10 expects, 0 page errors, 0 console errors",
+  "durationMs": 1509520,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-10_18-59-31-qa_tour_a"
+}

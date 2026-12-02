@@ -1,0 +1,41 @@
+# LVTP-7 (lvtp7model.rs + lvtp7interior.rs): model frame y 0 = the ground; bow z -4.48, stern z +3.56. The roster's
+# owed pictures (findings/native-roster-ground2.md) are the `owed` set, in world metres, with the units they named.
+unit lvtp7-pose
+length 8.0
+centre 0 1.5 -0.4
+state parked -
+state open ramp=1,door=1,cargo=1,hatch_driver=1,hatch_cmdr=1,turret_az=0.52
+state ramp ramp=1
+state turret turret_az=1.57,mg_el=0.6
+state burnt burnt=1
+state o-shut - lvtp7
+state o-ramp - lvtp7-ramp
+
+turn front parked eye 0 1.5L -- front, eye height, 12 m
+turn front34 parked eye 45 1.5L -- three-quarter front
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+close bow parked g -1.8 2.0 -7.0 0 1.4 -4.0 -- the bow plane and the driver's station
+close turret parked g 2.6 4.4 -1.4 0.6 3.0 -1.6 -- the turret (the cupola, .50 and 40 mm)
+close running parked g 3.2 0.8 -0.4 1.6 0.6 0 -- road wheels and track (right)
+
+move open open eye 135 1.3L -- everything open: ramp, door, cargo hatches, crew hatches; turret 30 deg
+move ramp ramp g 0 1.8 8.0 0 1.2 2 -- the ramp down: the troop compartment
+move turret turret g 2.6 4.4 -1.4 0.6 3.0 -1.6 -- turret 90 deg, the guns raised
+move burnt burnt eye 45 1.5L -- burnt
+
+lod at30 parked orbit 45 4 30 -- 30 m, 4 deg above (from the ground the land hides it)
+lod at120 parked orbit 45 7 120 -- 120 m, 7 deg above (from the ground the land hides it)
+lod at400 parked orbit 45 9 400 -- 400 m (the model's own level from 250 m), 9 deg above (from the ground the land hides it)
+
+owed lvtp7-faceted-front-left o-shut w -1510.8 9.6 1536 -1500.4 10.3 1530 -- owed: the faceted hull, front left
+owed lvtp7-ramp-rear-left o-ramp w -1491 11.2 1533 -1498 10.2 1530 -- owed: ramp down, rear left
+owed lvtp7-ramp-straight-in o-ramp w -1492.5 10.7 1530 -1500 10.3 1530 -- owed: straight in through the ramp
+owed lvtp7-seat-driver o-shut w -1502.83 11.37 1530.93 -1508 11.2 1530.93 75 0.05 -- owed: the driver's seat
+owed lvtp7-seat-trpcmdr o-shut w -1501.74 11.42 1531.14 -1507 11.2 1531.14 75 0.05 -- owed: the troop commander's seat
+owed lvtp7-seat-gunner o-shut w -1501.43 11.66 1528.95 -1507 11.5 1528.95 75 0.05 -- owed: the gunner's seat
+owed lvtp7-seat-troop-left o-ramp w -1499.5 10.74 1530.78 -1499.5 10.6 1527 75 0.05 -- owed: a troop seat, left

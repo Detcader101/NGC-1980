@@ -1,0 +1,301 @@
+{
+  "cold_library_observations": [
+    {
+      "build_us": 192216.554,
+      "detail": "high",
+      "first_pose_dt0_us": 109.553,
+      "profile": "Source",
+      "seed": 1
+    },
+    {
+      "build_us": 116729.229,
+      "detail": "high",
+      "first_pose_dt0_us": 75.892,
+      "profile": "Source",
+      "seed": 2
+    },
+    {
+      "build_us": 33138.339,
+      "detail": "high",
+      "first_pose_dt0_us": 48.171,
+      "profile": "Source",
+      "seed": 4
+    },
+    {
+      "build_us": 174782.417,
+      "detail": "high",
+      "first_pose_dt0_us": 28637.126,
+      "profile": "NativeStandingM16",
+      "seed": 1
+    },
+    {
+      "build_us": 116427.752,
+      "detail": "high",
+      "first_pose_dt0_us": 18263.409,
+      "profile": "NativeStandingM16",
+      "seed": 2
+    },
+    {
+      "build_us": 30727.05,
+      "detail": "high",
+      "first_pose_dt0_us": 18192.088,
+      "profile": "NativeStandingM16",
+      "seed": 4
+    },
+    {
+      "build_us": 62319.077,
+      "detail": "low",
+      "first_pose_dt0_us": 76.412,
+      "profile": "Source",
+      "seed": 1
+    },
+    {
+      "build_us": 40470.992,
+      "detail": "low",
+      "first_pose_dt0_us": 64.492,
+      "profile": "Source",
+      "seed": 2
+    },
+    {
+      "build_us": 16806.27,
+      "detail": "low",
+      "first_pose_dt0_us": 50.701,
+      "profile": "Source",
+      "seed": 4
+    },
+    {
+      "build_us": 63506.420999999995,
+      "detail": "low",
+      "first_pose_dt0_us": 11962.729,
+      "profile": "NativeStandingM16",
+      "seed": 1
+    },
+    {
+      "build_us": 41066.644,
+      "detail": "low",
+      "first_pose_dt0_us": 5558.415,
+      "profile": "NativeStandingM16",
+      "seed": 2
+    },
+    {
+      "build_us": 13875.299,
+      "detail": "low",
+      "first_pose_dt0_us": 5337.7210000000005,
+      "profile": "NativeStandingM16",
+      "seed": 4
+    }
+  ],
+  "scope": "CPU crate spans only. Cold rows are one observation per seed in a fresh HumanFigures library for each detail/profile; process-wide immutable caches may already be initialized. Native first dt0 preparation is separate from build. Warm construction:8warmups then64samples over already-prepared seed1/2/4. Warm pose:256warmups then4096samples at150fps. make_pose/input assembly, drop/deallocation, importer/renderer and actual world terrain are excluded; flat-height callback work/calls included only in that scenario. Shared PC, no frame-time/importer attribution without host measurement.",
+  "warm_library": [
+    {
+      "build": {
+        "mean_us": 4384.853453125,
+        "min_us": 4100.535,
+        "samples": 64,
+        "worst_us": 5519.755
+      },
+      "detail": "high",
+      "first_pose_dt0": {
+        "mean_us": 50.62149999999998,
+        "min_us": 45.341,
+        "samples": 64,
+        "worst_us": 139.743
+      },
+      "profile": "Source"
+    },
+    {
+      "build": {
+        "mean_us": 4351.6421875,
+        "min_us": 3923.7819999999997,
+        "samples": 64,
+        "worst_us": 4935.882
+      },
+      "detail": "high",
+      "first_pose_dt0": {
+        "mean_us": 704.9462187500001,
+        "min_us": 553.612,
+        "samples": 64,
+        "worst_us": 1033.082
+      },
+      "profile": "NativeStandingM16"
+    },
+    {
+      "build": {
+        "mean_us": 1092.67834375,
+        "min_us": 975.29,
+        "samples": 64,
+        "worst_us": 1338.8580000000002
+      },
+      "detail": "low",
+      "first_pose_dt0": {
+        "mean_us": 37.971140625000004,
+        "min_us": 30.801,
+        "samples": 64,
+        "worst_us": 63.831
+      },
+      "profile": "Source"
+    },
+    {
+      "build": {
+        "mean_us": 1088.1537968749994,
+        "min_us": 991.0909999999999,
+        "samples": 64,
+        "worst_us": 1255.066
+      },
+      "detail": "low",
+      "first_pose_dt0": {
+        "mean_us": 214.80834374999995,
+        "min_us": 176.45399999999998,
+        "samples": 64,
+        "worst_us": 320.70599999999996
+      },
+      "profile": "NativeStandingM16"
+    }
+  ],
+  "warm_poses": [
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.171174804687483,
+        "min_us": 11.98,
+        "samples": 4096,
+        "worst_us": 108.553
+      },
+      "profile": "Source",
+      "scenario": "idle_no_height"
+    },
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.143148925781327,
+        "min_us": 12.001000000000001,
+        "samples": 4096,
+        "worst_us": 162.07299999999998
+      },
+      "profile": "Source",
+      "scenario": "aim_no_height"
+    },
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 78336,
+      "pose": {
+        "mean_us": 14.702804443359383,
+        "min_us": 13.39,
+        "samples": 4096,
+        "worst_us": 130.293
+      },
+      "profile": "Source",
+      "scenario": "walk_flat_height"
+    },
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.115527099609361,
+        "min_us": 12.02,
+        "samples": 4096,
+        "worst_us": 123.89899999999999
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "idle_no_height"
+    },
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.563633789062532,
+        "min_us": 12.34,
+        "samples": 4096,
+        "worst_us": 100.812
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "aim_no_height"
+    },
+    {
+      "detail": "high",
+      "height_callback_calls_including_256_warmups": 78336,
+      "pose": {
+        "mean_us": 14.950770263671881,
+        "min_us": 13.53,
+        "samples": 4096,
+        "worst_us": 110.013
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "walk_flat_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.307115722656231,
+        "min_us": 12.08,
+        "samples": 4096,
+        "worst_us": 129.66299999999998
+      },
+      "profile": "Source",
+      "scenario": "idle_no_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.299082275390647,
+        "min_us": 12.11,
+        "samples": 4096,
+        "worst_us": 105.003
+      },
+      "profile": "Source",
+      "scenario": "aim_no_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 78336,
+      "pose": {
+        "mean_us": 15.24202221679687,
+        "min_us": 13.59,
+        "samples": 4096,
+        "worst_us": 96.392
+      },
+      "profile": "Source",
+      "scenario": "walk_flat_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 13.730217285156284,
+        "min_us": 12.341,
+        "samples": 4096,
+        "worst_us": 149.603
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "idle_no_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 0,
+      "pose": {
+        "mean_us": 14.321441650390648,
+        "min_us": 12.690000000000001,
+        "samples": 4096,
+        "worst_us": 117.88199999999999
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "aim_no_height"
+    },
+    {
+      "detail": "low",
+      "height_callback_calls_including_256_warmups": 78336,
+      "pose": {
+        "mean_us": 15.9418015136719,
+        "min_us": 13.971,
+        "samples": 4096,
+        "worst_us": 119.05199999999999
+      },
+      "profile": "NativeStandingM16",
+      "scenario": "walk_flat_height"
+    }
+  ]
+}

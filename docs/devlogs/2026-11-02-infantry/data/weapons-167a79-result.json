@@ -1,0 +1,883 @@
+{
+  "schemaVersion": 2,
+  "name": "infantrydrills",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "843c0a5d82c2ad0885bc2c9ce42f6fafa58b3ebe23c2f15209b54d86f0864cc4",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/infantrydrills.mjs",
+    "--out",
+    "tools/runs/infantry-drills-after"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "url": "http://127.0.0.1:37577/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "tac_mag_out",
+      "file": "01-tac_mag_out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.4,
+      "litFraction": 0.9989,
+      "colors": 160
+    },
+    {
+      "name": "tac_pouch",
+      "file": "02-tac_pouch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114,
+      "litFraction": 0.998,
+      "colors": 142
+    },
+    {
+      "name": "tac_mag_in",
+      "file": "03-tac_mag_in.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 116.7,
+      "litFraction": 0.9978,
+      "colors": 153
+    },
+    {
+      "name": "bolt_locked",
+      "file": "04-bolt_locked.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 118.8,
+      "litFraction": 0.9998,
+      "colors": 144
+    },
+    {
+      "name": "speed_drop",
+      "file": "05-speed_drop.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 120.2,
+      "litFraction": 0.9989,
+      "colors": 156
+    },
+    {
+      "name": "speed_bolt_release",
+      "file": "06-speed_bolt_release.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 121.5,
+      "litFraction": 0.9967,
+      "colors": 151
+    },
+    {
+      "name": "ia_pull",
+      "file": "07-ia_pull.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 122.9,
+      "litFraction": 0.9956,
+      "colors": 153
+    },
+    {
+      "name": "check_mag",
+      "file": "08-check_mag.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 123.2,
+      "litFraction": 0.9973,
+      "colors": 170
+    },
+    {
+      "name": "m203_quadrant_150",
+      "file": "09-m203_quadrant_150.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.4,
+      "litFraction": 0.9951,
+      "colors": 156
+    },
+    {
+      "name": "m203_after",
+      "file": "10-m203_after.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.1,
+      "litFraction": 0.9933,
+      "colors": 169
+    },
+    {
+      "name": "m203_reload_open",
+      "file": "11-m203_reload_open.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.4,
+      "litFraction": 0.9967,
+      "colors": 151
+    },
+    {
+      "name": "m60_bipod_ads",
+      "file": "12-m60_bipod_ads.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.5,
+      "litFraction": 0.9935,
+      "colors": 133
+    },
+    {
+      "name": "m60_hot_barrel",
+      "file": "13-m60_hot_barrel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 121.4,
+      "litFraction": 0.9936,
+      "colors": 153
+    },
+    {
+      "name": "m60_barrel_change",
+      "file": "14-m60_barrel_change.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 118.1,
+      "litFraction": 0.9895,
+      "colors": 147
+    },
+    {
+      "name": "law_extend",
+      "file": "15-law_extend.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.6,
+      "litFraction": 0.9974,
+      "colors": 161
+    },
+    {
+      "name": "law_sights",
+      "file": "16-law_sights.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114.3,
+      "litFraction": 0.9897,
+      "colors": 157
+    },
+    {
+      "name": "law_after",
+      "file": "17-law_after.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.8,
+      "litFraction": 0.9993,
+      "colors": 139
+    },
+    {
+      "name": "m1911_ads",
+      "file": "18-m1911_ads.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.2,
+      "litFraction": 0.9907,
+      "colors": 162
+    },
+    {
+      "name": "m1911_inspect",
+      "file": "19-m1911_inspect.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114.8,
+      "litFraction": 0.9969,
+      "colors": 165
+    },
+    {
+      "name": "third_aim",
+      "file": "20-third_aim.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.2,
+      "litFraction": 0.997,
+      "colors": 139
+    },
+    {
+      "name": "third_sprint",
+      "file": "21-third_sprint.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.7,
+      "litFraction": 0.9986,
+      "colors": 138
+    },
+    {
+      "name": "third_kneel",
+      "file": "22-third_kneel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.2,
+      "litFraction": 0.9971,
+      "colors": 132
+    },
+    {
+      "name": "third_prone",
+      "file": "23-third_prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 105.9,
+      "litFraction": 0.9825,
+      "colors": 134
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__I.aimTarget(100), __I.advance(0.4))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('reload'), __I.advance(0.45))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "tactical",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(1.3)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "tactical",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(1.5)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 21,
+        "act": "tactical",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(1.2)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 21,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.W.mode = 2, __I.advance(2.2, { ads: true, fire: true }), __I.advance(0.2, { fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 0,
+        "act": null,
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "(__I.press('reloadSpeed'), __I.advance(0.35, { ads: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": "speed",
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "__I.advance(1.6)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": "speed",
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "__I.advance(0.6)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.W.chamber = { round: 'M193', state: 'spent' }, __I.W.malf = 'stovepipe', __I.W.malfKnown = false, __I.press('ia'), __I.advance(1.0))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 19,
+        "act": "ia",
+        "malf": "stovepipe",
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(2.6)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('checkMag'), __I.advance(0.8))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "checkMag",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(1.2)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('gl'), __I.advance(0.1), __I.W.mode = 1, __I.W.setSight(4), __I.aimAt(14, 1.0, -150), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(2.4, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 0,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('reload'), __I.advance(1.2, { ads: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": "reload",
+        "malf": null,
+        "bolt": "open"
+      }
+    },
+    {
+      "expr": "__I.advance(2.6)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('gl'), __I.advance(0.2))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('slot2'), __I.advance(3.2), __I.input({ stance: 'prone' }), __I.advance(2.5))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 100,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.input({ bipod: true }), __I.advance(0.2), __I.aimTarget(300), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 100,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.W.barrel.temp = 520, __I.advance(0.6, { ads: true, fire: true }), __I.advance(0.4, { ads: false, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 94,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.press('barrel'), __I.advance(3.2))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 94,
+        "act": "barrel",
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "__I.advance(6.5)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 94,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.input({ stance: 'crouch' }), __I.press('slot3'), __I.advance(3.0), __I.press('law'), __I.advance(1.4))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "crouch",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "extend",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(1.8), __I.press('law'), __I.advance(0.8), __I.aimAt(14, 1.4, -150), __I.advance(0.9, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "crouch",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(1.6, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "crouch",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.input({ stance: 'stand' }), __I.advance(2.0), __I.press('slot3'), __I.advance(1.5), __I.aimTarget(25), __I.advance(0.6, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 7,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.W.key",
+      "value": "M1911A1"
+    },
+    {
+      "expr": "(__I.advance(0.4, { ads: false }), __I.press('inspect'), __I.advance(0.9))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": "inspect",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(2)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.press('slot1'), __I.advance(2.0), __I.third = true, __I.advance(0.3, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(1.5, { ads: false, move: [0, 1], sprint: true }))",
+      "value": {
+        "pos": [
+          -0.4,
+          0,
+          -2.26
+        ],
+        "stance": "stand",
+        "speed": 4.61,
+        "ads": 0,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(0.5, { move: [0, 0], sprint: false, stance: 'crouch' }), __I.advance(1.2))",
+      "value": {
+        "pos": [
+          -0.59,
+          0,
+          -3.93
+        ],
+        "stance": "crouch",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.input({ stance: 'prone' }), __I.advance(2.2), __I.advance(0.5, { ads: true }))",
+      "value": {
+        "pos": [
+          -0.59,
+          0,
+          -3.93
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__I.W.mag && __I.W.mag.rounds >= 18 && !__I.W.act",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.bolt === 'locked'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.bolt === 'fwd' && __I.W.chamber && __I.W.mag.rounds > 0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.items.length >= 1",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.W.malf && __I.W.chamber && __I.W.chamber.state === 'live'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.barrel.temp < 100",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:43:47.742Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "summary": "PASS: 6/6 expects, 0 page errors, 0 console errors",
+  "durationMs": 55943,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-drills-after"
+}

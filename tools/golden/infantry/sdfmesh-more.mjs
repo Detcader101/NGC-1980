@@ -1,0 +1,2 @@
+import{surfaceMore}from'./_support/surface-more.mjs';import{exportGolden,pure}from'./_support/common.mjs';
+await exportGolden('infantry/sdfmesh-more',()=>{const cases=[];for(const kind of ['fold','field','clip','paint','band'])for(const cell of [.025,.035])for(const iters of [0,1,3])cases.push(pure(`${kind}/${cell}/${iters}`,'surfaceMore',[kind,cell,iters],surfaceMore(kind,cell,iters)));return cases;});

@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-media",
+  "query": "?debug&auto&peace&res=0.45",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "eafb652d36ecea190fe84a0d7b535f54b4dae0e0027ab02678ecabb88d198dfe",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/infantry-media.mjs",
+    "--capture",
+    "--out",
+    "tools/runs/infantry-media-reviewed"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n M docs/ngc1980/INFANTRY_ANIMATION.md\n M tools/infantryanimationbench.mjs\n M tools/scenes/infantry-handling.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json\n?? tools/scenes/infantry-media.mjs"
+  },
+  "url": "http://127.0.0.1:35683/?debug&auto&peace&res=0.45",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "third-walk",
+      "file": "01-third-walk.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.3,
+      "litFraction": 0.9965,
+      "colors": 92
+    },
+    {
+      "name": "third-run",
+      "file": "02-third-run.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.4,
+      "litFraction": 0.9975,
+      "colors": 87
+    },
+    {
+      "name": "third-strafe",
+      "file": "03-third-strafe.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.6,
+      "litFraction": 0.9965,
+      "colors": 91
+    },
+    {
+      "name": "third-crouch",
+      "file": "04-third-crouch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114.5,
+      "litFraction": 0.9972,
+      "colors": 102
+    },
+    {
+      "name": "third-prone",
+      "file": "05-third-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.8,
+      "litFraction": 0.9845,
+      "colors": 102
+    },
+    {
+      "name": "preview-seated",
+      "file": "06-preview-seated.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.5,
+      "litFraction": 0.9933,
+      "colors": 64
+    },
+    {
+      "name": "preview-climb",
+      "file": "07-preview-climb.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 106.3,
+      "litFraction": 0.9884,
+      "colors": 67
+    },
+    {
+      "name": "preview-swim",
+      "file": "08-preview-swim.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.1,
+      "litFraction": 0.986,
+      "colors": 63
+    },
+    {
+      "name": "preview-selfaid",
+      "file": "09-preview-selfaid.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.3,
+      "litFraction": 0.9939,
+      "colors": 54
+    },
+    {
+      "name": "pistol-idle",
+      "file": "10-pistol-idle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 125.2,
+      "litFraction": 0.9995,
+      "colors": 119
+    },
+    {
+      "name": "machine-gun-idle",
+      "file": "11-machine-gun-idle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.6,
+      "litFraction": 0.9978,
+      "colors": 121
+    },
+    {
+      "name": "launcher-idle",
+      "file": "12-launcher-idle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 122.7,
+      "litFraction": 0.9982,
+      "colors": 124
+    },
+    {
+      "name": "law-idle",
+      "file": "13-law-idle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 120.9,
+      "litFraction": 0.9888,
+      "colors": 135
+    },
+    {
+      "name": "launcher-round-in-hand",
+      "file": "14-launcher-round-in-hand.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 122.4,
+      "litFraction": 0.9983,
+      "colors": 124
+    }
+  ],
+  "clips": [
+    {
+      "name": "third-walk",
+      "file": "01-third-walk.mp4",
+      "contact": "01-third-walk-contact.png",
+      "poster": "01-third-walk-poster.png",
+      "requestedDurationMs": 4500,
+      "wallMs": 4516.503363,
+      "requestedFps": 15,
+      "bytes": 95666,
+      "audio": false,
+      "durationSeconds": 3.451733,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.41420796,
+          "litFraction": 0.9966724537037037,
+          "fingerprint": "75ea8f9"
+        },
+        {
+          "time": 1.7258665,
+          "litFraction": 0.9966724537037037,
+          "fingerprint": "3811111f"
+        },
+        {
+          "time": 3.03752504,
+          "litFraction": 0.9976851851851852,
+          "fingerprint": "9a252f81"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "third-run",
+      "file": "02-third-run.mp4",
+      "contact": "02-third-run-contact.png",
+      "poster": "02-third-run-poster.png",
+      "requestedDurationMs": 4500,
+      "wallMs": 4509.057670000002,
+      "requestedFps": 15,
+      "bytes": 94662,
+      "audio": false,
+      "durationSeconds": 3.3812,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.405744,
+          "litFraction": 0.996045524691358,
+          "fingerprint": "6d8755d9"
+        },
+        {
+          "time": 1.6906,
+          "litFraction": 0.9949845679012346,
+          "fingerprint": "3eab3908"
+        },
+        {
+          "time": 2.9754560000000003,
+          "litFraction": 0.9971064814814815,
+          "fingerprint": "8e64b2bd"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "third-strafe",
+      "file": "03-third-strafe.mp4",
+      "contact": "03-third-strafe-contact.png",
+      "poster": "03-third-strafe-poster.png",
+      "requestedDurationMs": 4500,
+      "wallMs": 4513.163869999997,
+      "requestedFps": 15,
+      "bytes": 101062,
+      "audio": false,
+      "durationSeconds": 3.4996,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.419952,
+          "litFraction": 0.9949363425925926,
+          "fingerprint": "ef7404ba"
+        },
+        {
+          "time": 1.7498,
+          "litFraction": 0.9956597222222222,
+          "fingerprint": "8aacbbaf"
+        },
+        {
+          "time": 3.079648,
+          "litFraction": 0.9959490740740741,
+          "fingerprint": "65dcf914"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "pistol-handling",
+      "file": "04-pistol-handling.mp4",
+      "contact": "04-pistol-handling-contact.png",
+      "poster": "04-pistol-handling-poster.png",
+      "requestedDurationMs": 5000,
+      "wallMs": 5014.659077999997,
+      "requestedFps": 15,
+      "bytes": 33018,
+      "audio": false,
+      "durationSeconds": 3.2878,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.39453599999999994,
+          "litFraction": 0.9990837191358025,
+          "fingerprint": "dfdf7aa7"
+        },
+        {
+          "time": 1.6439,
+          "litFraction": 0.9985532407407407,
+          "fingerprint": "94699c4d"
+        },
+        {
+          "time": 2.893264,
+          "litFraction": 0.9992766203703703,
+          "fingerprint": "c61dcf86"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "machine-gun-handling",
+      "file": "05-machine-gun-handling.mp4",
+      "contact": "05-machine-gun-handling-contact.png",
+      "poster": "05-machine-gun-handling-poster.png",
+      "requestedDurationMs": 11500,
+      "wallMs": 11516.658229,
+      "requestedFps": 15,
+      "bytes": 195236,
+      "audio": false,
+      "durationSeconds": 10.0252,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 1.2030239999999999,
+          "litFraction": 0.9964313271604939,
+          "fingerprint": "258c8ffb"
+        },
+        {
+          "time": 5.0126,
+          "litFraction": 0.9971547067901234,
+          "fingerprint": "a8fb31bd"
+        },
+        {
+          "time": 8.822176,
+          "litFraction": 0.9989390432098766,
+          "fingerprint": "d22f377c"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "launcher-handling",
+      "file": "06-launcher-handling.mp4",
+      "contact": "06-launcher-handling-contact.png",
+      "poster": "06-launcher-handling-poster.png",
+      "requestedDurationMs": 5500,
+      "wallMs": 5505.942557999995,
+      "requestedFps": 15,
+      "bytes": 63899,
+      "audio": false,
+      "durationSeconds": 2.991867,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.35902404,
+          "litFraction": 0.9975405092592593,
+          "fingerprint": "159632e6"
+        },
+        {
+          "time": 1.4959335,
+          "litFraction": 0.9978780864197531,
+          "fingerprint": "d1d66877"
+        },
+        {
+          "time": 2.63284296,
+          "litFraction": 0.9972993827160493,
+          "fingerprint": "394f5f05"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    },
+    {
+      "name": "law-handling",
+      "file": "07-law-handling.mp4",
+      "contact": "07-law-handling-contact.png",
+      "poster": "07-law-handling-poster.png",
+      "requestedDurationMs": 4500,
+      "wallMs": 4508.9429399999935,
+      "requestedFps": 15,
+      "bytes": 49030,
+      "audio": false,
+      "durationSeconds": 2.899067,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.34788804,
+          "litFraction": 0.9989872685185185,
+          "fingerprint": "2508a9a2"
+        },
+        {
+          "time": 1.4495335,
+          "litFraction": 0.9970100308641975,
+          "fingerprint": "3469859d"
+        },
+        {
+          "time": 2.55117896,
+          "litFraction": 0.9865933641975309,
+          "fingerprint": "58b8568"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    }
+  ],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[0,1],\"walk\":true,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"third-walk\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "third-walk",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[0,1],\"walk\":false,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"third-run\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "third-run",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[1,0],\"walk\":true,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"third-strafe\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "third-strafe",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[0,1],\"walk\":true,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[0,1],\"walk\":false,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => {\n      __I.playback.paused = true; __I.clear(); __I.teleport(0, -30, 0);\n      __I.S.headYaw = __I.S.headPitch = 0;\n      __I.third = true; __I.scope = false;\n      __I.advance(1.2, {\"move\":[1,0],\"walk\":true,\"freeLook\":true,\"look\":[0.65,-0.08]});\n      __I.playback.paused = false;\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.playback.paused = true, __I.clear(), __I.advance(1, {move:[0,0]}))",
+      "value": {
+        "pos": [
+          7.84,
+          0,
+          -30
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(2, {stance:\"crouch\"})",
+      "value": {
+        "pos": [
+          7.84,
+          0,
+          -30
+        ],
+        "stance": "crouch",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(2.5, {stance:\"prone\"})",
+      "value": {
+        "pos": [
+          7.84,
+          0,
+          -30
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(() => {\n      const i = __I.POSES.findIndex(([name]) => name === \"seated\");\n      __I.marines.forEach((m, j) => { m.root.visible = i === j; });\n      __I.models.forEach(m => { m.group.visible = false; });\n      __I.cam.t.set(i * 2.4, .9, 0); __I.cam.yaw = 2.5; __I.cam.pitch = .12; __I.cam.dist = 4.4; __I.render();\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => {\n      const i = __I.POSES.findIndex(([name]) => name === \"climb\");\n      __I.marines.forEach((m, j) => { m.root.visible = i === j; });\n      __I.models.forEach(m => { m.group.visible = false; });\n      __I.cam.t.set(i * 2.4, .9, 0); __I.cam.yaw = 2.5; __I.cam.pitch = .12; __I.cam.dist = 4.4; __I.render();\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => {\n      const i = __I.POSES.findIndex(([name]) => name === \"swim\");\n      __I.marines.forEach((m, j) => { m.root.visible = i === j; });\n      __I.models.forEach(m => { m.group.visible = false; });\n      __I.cam.t.set(i * 2.4, .9, 0); __I.cam.yaw = 2.5; __I.cam.pitch = .12; __I.cam.dist = 4.4; __I.render();\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => {\n      const i = __I.POSES.findIndex(([name]) => name === \"selfaid\");\n      __I.marines.forEach((m, j) => { m.root.visible = i === j; });\n      __I.models.forEach(m => { m.group.visible = false; });\n      __I.cam.t.set(i * 2.4, .9, 0); __I.cam.yaw = 2.5; __I.cam.pitch = .12; __I.cam.dist = 4.4; __I.render();\n    })()",
+      "value": null
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"pistol-idle\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "pistol-idle",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "(async () => { const {makeItem}=await import(\"/js/units/infantry/weapons.js\"); __I.R.inv.add(makeItem(\"M60-belt\")); })()",
+      "value": null
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"machine-gun-idle\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "machine-gun-idle",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5); __I.press(\"gl\"); __I.advance(.1); })()",
+      "value": null
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"launcher-idle\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "launcher-idle",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "{\"measurementDeferred\":\"law-idle\",\"reason\":\"Capture-only run; use the original fixture on an idle host for timing.\"}",
+      "value": {
+        "measurementDeferred": "law-idle",
+        "reason": "Capture-only run; use the original fixture on an idle host for timing."
+      }
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5); __I.press(\"gl\"); __I.advance(.1); })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.press(\"reload\"), __I.advance(1/120), __I.advance(__I.W.act.dur*.68-__I.W.act.t))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": "reload",
+        "malf": null,
+        "bolt": "open"
+      }
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.press(\"reload\"), __I.advance(1/120))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": "tactical",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "(async () => { const {makeItem}=await import(\"/js/units/infantry/weapons.js\"); __I.R.inv.add(makeItem(\"M60-belt\")); })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.press(\"reload\"), __I.advance(1/120))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 100,
+        "act": "reload",
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5); __I.press(\"gl\"); __I.advance(.1); })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.press(\"reload\"), __I.advance(1/120))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "reload",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    },
+    {
+      "expr": "(() => { __I.scope=false; __I.aimTarget(100); __I.advance(.5);  })()",
+      "value": null
+    },
+    {
+      "expr": "(__I.press(\"law\"), __I.advance(1/120))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "extend",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.playback.paused=false",
+      "value": false
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__I.S.gait === \"walk\" && __I.S.speed > 1.4",
+      "label": "walk: production soldier reaches the requested gait",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Object.values(__I.me.bones).every(b => b.matrixWorld.elements.every(Number.isFinite))",
+      "label": "walk: posed skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.gait === \"run\" && __I.S.speed > 2.4",
+      "label": "run: production soldier reaches the requested gait",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Object.values(__I.me.bones).every(b => b.matrixWorld.elements.every(Number.isFinite))",
+      "label": "run: posed skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.gait === \"walk\" && __I.S.pose().moveR > 1",
+      "label": "strafe: production soldier reaches the requested gait",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Object.values(__I.me.bones).every(b => b.matrixWorld.elements.every(Number.isFinite))",
+      "label": "strafe: posed skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.gait === \"walk\" && __I.S.speed > 1.4",
+      "label": "walk: recorded movement remains active",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.gait === \"run\" && __I.S.speed > 2.4",
+      "label": "run: recorded movement remains active",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.gait === \"walk\" && __I.S.pose().moveR > 1",
+      "label": "strafe: recorded movement remains active",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.stance === \"crouch\" && __I.S.stanceT === 1",
+      "label": "Standing solve permits the crouch transition",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.stance === \"prone\" && __I.S.stanceT === 1",
+      "label": "Standing solve permits the prone transition",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.marines.every(m => Object.values(m.bones).every(b => b.matrixWorld.elements.every(Number.isFinite)))",
+      "label": "seated: special-pose skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.marines.every(m => Object.values(m.bones).every(b => b.matrixWorld.elements.every(Number.isFinite)))",
+      "label": "climb: special-pose skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.marines.every(m => Object.values(m.bones).every(b => b.matrixWorld.elements.every(Number.isFinite)))",
+      "label": "swim: special-pose skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.marines.every(m => Object.values(m.bones).every(b => b.matrixWorld.elements.every(Number.isFinite)))",
+      "label": "selfaid: special-pose skeleton stays finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.root.visible && Number.isFinite(__I.vm.model.group.position.length())",
+      "label": "pistol: production model is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.root.visible && Number.isFinite(__I.vm.model.group.position.length())",
+      "label": "machine-gun: production model is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.root.visible && Number.isFinite(__I.vm.model.group.position.length())",
+      "label": "launcher: production model is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.root.visible && Number.isFinite(__I.vm.model.group.position.length())",
+      "label": "law: production model is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.handRound.visible && __I.vm.handRound.parent.visible && !__I.vm.handMagazine.visible",
+      "label": "M203 held round is visible without an extra rifle magazine",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"tactical\"",
+      "label": "pistol: requested handling actually starts",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.W.act",
+      "label": "pistol: recorded handling returns to ready",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.mag?.rounds > 0",
+      "label": "pistol: reload leaves ammunition in the weapon",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"reload\"",
+      "label": "machine-gun: requested handling actually starts",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.W.act",
+      "label": "machine-gun: recorded handling returns to ready",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.mag?.rounds > 0",
+      "label": "machine-gun: reload leaves ammunition in the weapon",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"reload\"",
+      "label": "launcher: requested handling actually starts",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.W.act",
+      "label": "launcher: recorded handling returns to ready",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.chamber?.state === \"live\"",
+      "label": "M203 reload chambers a round",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"extend\"",
+      "label": "law: requested handling actually starts",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.W.act",
+      "label": "law: recorded handling returns to ready",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.law === \"extended\"",
+      "label": "LAW extension completes",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:13:24.412Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n M docs/ngc1980/INFANTRY_ANIMATION.md\n M tools/infantryanimationbench.mjs\n M tools/scenes/infantry-handling.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json\n?? tools/scenes/infantry-media.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n M docs/ngc1980/INFANTRY_ANIMATION.md\n M tools/infantryanimationbench.mjs\n M tools/scenes/infantry-handling.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json\n?? tools/scenes/infantry-media.mjs"
+  },
+  "summary": "PASS: 32/32 expects, 0 page errors, 0 console errors",
+  "durationMs": 88866,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-media-reviewed"
+}

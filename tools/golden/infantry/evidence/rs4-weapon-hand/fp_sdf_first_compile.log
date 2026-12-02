@@ -1,0 +1,15 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0616]: field `attributes` of struct `ngc_geo::geometry::BufferGeometry` is private
+  --> crates/ngc-infantry/tests/handfits.rs:17:14
+   |
+17 |             .attributes
+   |              ^^^^^^^^^^ private field
+   |
+help: a method `attributes` also exists, call it with parentheses
+   |
+17 |             .attributes()
+   |                        ++
+
+For more information about this error, try `rustc --explain E0616`.
+error: could not compile `ngc-infantry` (test "handfits") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...

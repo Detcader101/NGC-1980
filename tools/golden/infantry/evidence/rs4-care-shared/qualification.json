@@ -1,0 +1,31 @@
+{
+  "default_workspace": {
+    "passed": 587,
+    "failed": 0,
+    "existing_ignored": 2
+  },
+  "frozen_fieldcare_operations_each_path": 2946,
+  "restore_values_each_path_exact": 3872329,
+  "next_values_each_path_exact": 3875157,
+  "paths": [
+    "owned RichMarine",
+    "Rc<RefCell<RichMarine>>"
+  ],
+  "callback_borrows_checked": true,
+  "all79fixtures_unchanged": true,
+  "release_calls": 4096,
+  "warmups": 256,
+  "aborted_check": "Initial --workspace cargo test included engine/app compilation; interrupted only own cargo PID577443 (exit130), then completed default workspace as required. First generic compile caught an external-medical guard lifetime; fixed before both-path proof. All logs retained.",
+  "evidence_sha256": {
+    "audit.log": "0fd2417e1f489809e81a21b2c955ce52242a243e364e330dbae2e5a8348fe6c5",
+    "care-generic-first.log": "3c1415b1817a32c2cb029879f74ca187f7ee32c77a8ab0f094608284ef3aaf4b",
+    "care-generic-owned.log": "2c2d2a70979291dc13e3b5d510015bf2b7c8b5d7927c99ca9e3f36bfec005634",
+    "care-owned-and-shared.log": "d654ef39f04862c528ec7083a7c186301b9c9e8fc6f0dd9032ccc377dc553323",
+    "clippy.log": "d8959eafa548f932cd3e6ef4e5674192ddcf713abf308927944854147416407a",
+    "costs.log": "03623d562aceb00807d3bc670c3192a2bffc3e0623b0eb0d0356ea7c61c4f0ab",
+    "default-workspace.log.gz": "309780e6466c13b0348e266b20e07e0f886c923f907deeef965fd240070b8aa5",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "windows.log": "4f6ba969d0aa032f8d549b8e44372df89613b1ff5514f2f94c4dbbce7d0946f3",
+    "workspace.log.gz": "d606a0e342749b29fec58d9a4a12259f574fedc0265c93f107ff8c05f454f0ec"
+  }
+}

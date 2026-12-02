@@ -1,0 +1,5 @@
+# datasets, environments, checkpoints stay outside the repository (~/.cache/ngc-policy1); only small weights here
+*.bin
+*.pt
+__pycache__/
+venv/

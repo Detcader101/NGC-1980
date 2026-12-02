@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "implementation_commit": "d47bfeb2ba2919644eb686cf8237153f42826338",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "215d0a5c01ee6764a5ba71937bdf6cfca78352eb",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "13b17356c4161aed0f41c4d6d9eea461ef77cb6a714b0008663d4c796fe46f45",
+    "game/js/units/infantry/figgeo.js": "bbf62534fd7e332ba46ffc8e398e8be63d33699a44035a70d0432c7c41f281cc",
+    "game/js/units/infantry/grenademodel.js": "42ca309f57360e912175ee3f5d8536c6e19d7d131971de5c0d0f36c6d31988df",
+    "game/js/units/infantry/humanfig.js": "edfa022f0edd1167c32ca4f18c91e721c2b2bf03136e3a32110b1591c93ed393",
+    "game/js/units/wheeled/wheeledcraft.js": "b33d3dfec9de997ef60560778b059a938b808bb7c6c6e8ee6412d4529617a179",
+    "native/crates/ngc-geo/src/model.rs": "5c4a15cac7c309141e17bf4900fc43a3952296f7d5e0b6939b43c109cd4cb694",
+    "native/crates/ngc-infantry/src/figgeo.rs": "c19ae7aade5d52f723cc0a5f039344d28372e501bf0e290b19ef756cd1865b85",
+    "native/crates/ngc-infantry/src/grenademodel.rs": "6451c10d98b9c419ac380bb382a7a33b8da1410b1dae3c5642d9f75fe5daa49b",
+    "native/crates/ngc-infantry/src/humanfig.rs": "947605f33af573746d28845eee1452161c87bdfa67cac638fb465c1c69c6b176",
+    "native/crates/ngc-infantry/src/humanfig/attach.rs": "a9897f98463dda5f951710afd2dccaa0cab04966cbf8575c2ce2d392d124e67b",
+    "native/crates/ngc-infantry/src/humanfig/gear.rs": "a97afb09d0ec22caf9cab49b0008b36e9e9bb8ea6ad7be2ca1be8f0fa1f58aaa",
+    "native/crates/ngc-infantry/src/humanfig/headgear.rs": "a11fd844ea6dda7e95290551144b513d20f97533a7021ef1b41512c3922dbb79",
+    "native/crates/ngc-infantry/src/humanfig/marine_geometry.rs": "e5286929450392a8b7758be9e5ac0aa82f40285c07d2038988d225c2cb10f755",
+    "native/crates/ngc-infantry/src/humanfig/people.rs": "4730b98849b179e33e71386167e60f446626447b89dbae70b0ba5a3cfdece7c5",
+    "native/crates/ngc-infantry/src/humanfig/person_geometry.rs": "61f6f692527104dd70d1c484f61c3655756f721505dc3466f6c5abb39e5b159c",
+    "native/crates/ngc-infantry/src/lib.rs": "55a02400522254db6a984824755fc9c1ccd44c5b8ebbe52d4ed4f6bfc9d08e76",
+    "native/crates/ngc-infantry/src/soldiermodel.rs": "a62bfa031818ab60fdf794349a2967d9dbab84817adf6ea58d100fa2d96617a1",
+    "native/crates/ngc-infantry/src/vehiclefig.rs": "c682a7cc29b04dcaf12f9f1e4f91ce8b747b040b82335eae35439d600126499c",
+    "native/crates/ngc-infantry/tests/attached_figures.rs": "9b7b1570ccdd4aff881d59317b262898a43c1d907ee1137c0b177d24db82d43f",
+    "native/crates/ngc-infantry/tests/grenade_figures.rs": "5e2983182656808b6509eec9d9fda605f6207981cc9d89d41e1c41ac8ad9b6b5",
+    "native/crates/ngc-infantry/tests/marine_figures.rs": "293f0ea561887a21227ae92f70416d511c0783bf65c6d544a5f53e34168ae72c",
+    "native/crates/ngc-infantry/tests/person_figures.rs": "186c646a5465a4dd9603bbad0d396d6788ddcd5f0adaccb2e35259f7ff6a3a51",
+    "native/crates/ngc-infantry/tests/vehicle_driver.rs": "9adee754f321da276104bf26ca699322c096aa6fb61895c56ffdb691128654e6",
+    "native/golden/infantry/attached-figures.reference.json.gz": "9afbd6f0bb045f5860ac3a766d906c7c3d09ed3981d5c912fe2cc4361692c2b8",
+    "native/golden/infantry/grenade-figures.reference.json": "83b55a219400db6dea18d7200bdfaf21d2fc68fa6ebae2d4bbba69389a8c1103",
+    "native/golden/infantry/marine-figures.reference.json.gz": "88dda6dbeeaed515c7d2ac5639df21a300e16e6688e92682695bd7cc02bdeff5",
+    "native/golden/infantry/person-figures.reference.json.gz": "b5358ceba42f414edc425dd39d3dd6e2847cac6b860abb3ec52a40b5c8a57d8f",
+    "native/golden/infantry/vehicle-driver.reference.json": "9d6abc7152203aff83dec77b9dcd7aec9b1090cee81425905f06b52612995165",
+    "tools/golden/infantry/_support/provenance.mjs": "55fcb4c53e2fe15aae9e58eafcfba4c8bcf7f90e7983882105416d69bcb5dc05",
+    "tools/golden/infantry/_support/run.mjs": "75268687a435abcb7e2d6a6fed806a4d1a20a1263e9365d75c12ff86d38b7af3",
+    "tools/golden/infantry/attached-figures.mjs": "66e87aa9b95303b15c281f29b3e840ced9383022c333fcca19ab625e7a35a00f",
+    "tools/golden/infantry/golden-manifest.json": "4a814cd437d92ec06995be12b2bfc7b6675f42cf0d8d7eac838508482f083fd6",
+    "tools/golden/infantry/grenade-figures.mjs": "be5da32729a0e6f1e4b24f19a20a66b7beb2a0f222a2715685fa4fe3f504c10f",
+    "tools/golden/infantry/marine-figures.mjs": "86ef84c0dfbee5013d8724127b744ed522b4204314d293893ffc6bd50630891e",
+    "tools/golden/infantry/person-figures.mjs": "90d0b7a21e7361b139185ba9e125209e7e2131b2f73bdf5e973237e38cd10fd6",
+    "tools/golden/infantry/vehicle-driver.mjs": "77b9d355ad808e004a13265e6e5a39d6e7979a419c731a98e6c655c49b75c323"
+  },
+  "scope": "Complete source humanfig person and Marine geometry, crewPerson, attachMarine/setGripProfiles and Model skin/morph descriptions; grenades; civilian vehicle driver. Soldier pose/weapon chain and uniformed seated driver still follow.",
+  "marine": {
+    "cases": 47,
+    "buffers": 423,
+    "hash_equal_buffers": 423,
+    "attributes": 15264120,
+    "exact_attributes": 15264120,
+    "lids": 1593571,
+    "exact_lids": 1593571,
+    "original_facebench": "all five faces x six LODs within unchanged Marine budgets; kneel floor bound unchanged",
+    "kneel_min_y": -0.010039955377578735
+  },
+  "people": {
+    "cases": 67,
+    "buffers": 549,
+    "hash_equal_buffers": 549,
+    "attributes": 11519256,
+    "exact_attributes": 11519256,
+    "roles": 9
+  },
+  "grenades": {
+    "cases": 11,
+    "buffers": 55,
+    "hash_equal_buffers": 55,
+    "attributes": 140448,
+    "exact_attributes": 140448
+  },
+  "attached": {
+    "cases": 16,
+    "geometries": 36,
+    "buffers": 324,
+    "hash_equal_buffers": 324,
+    "attributes": 13161648,
+    "exact_attributes": 13161648,
+    "morphs": 1331516,
+    "exact_morphs": 1331516,
+    "binding_tree_lod_profile_checks": 20696,
+    "exact_binding_tree_lod_profile_checks": 20696
+  },
+  "civilian": {
+    "cases": 10,
+    "geometries": 30,
+    "buffers": 120,
+    "hash_equal_buffers": 120,
+    "attributes": 10560,
+    "exact_attributes": 10560,
+    "tree_material_checks": 1080,
+    "exact_tree_material_checks": 1080,
+    "global_rng_draws": 41,
+    "streams": "seven constant / three varying, same fifth shirt-choice draw and cursor"
+  },
+  "first_failure": {
+    "entry": "CDX-20261113-021",
+    "resolved": "CDX-20261113-022",
+    "observed": "native1 vs JS41 global draws: source Three UUID side effects",
+    "fix": "retain source4+1+8+8+8+12 cursor; unchanged41-draw assertion and varying-stream replay",
+    "retained": "civil-pre-fix.log"
+  },
+  "workspace": {
+    "passed": 500,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included, clean"
+  },
+  "native_model_regressions": {
+    "passed": 4,
+    "failed": 0,
+    "ignored": 0,
+    "includes": "actual Huey pilot/cockpit slots and Albatross36/live tug"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_geo_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 47,
+    "cases": 4186,
+    "steps": 15340,
+    "bytes": 86789005,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 47,
+    "audit": "pass",
+    "previous_42": "unchanged"
+  },
+  "model_description_extensions": [
+    "skins",
+    "morph_targets"
+  ],
+  "early_app_notice": "CDX-20261113-023: renderer must consume Model skins/morphs/lods; no app edit",
+  "core_request": "CDX-20261113-024: raw Euler/quaternion pair restoration for next pose replay. No core edit.",
+  "production_war_core_workspace_app_edits": false,
+  "new_dependencies": false,
+  "tolerance_exceptions": [],
+  "remaining": "Full soldier pose/weapon chain, uniformed seated/rotary driver, crewfig seated-rifle/crewMesh, remaining taskB, canvas"
+}

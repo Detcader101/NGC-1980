@@ -1,0 +1,6 @@
+import {adapter} from './_support/foot-craft-state.mjs';
+import {exportGolden,trace} from './_support/common.mjs';
+await exportGolden('infantry/foot-marine',()=>{
+ const commands=[{op:'projection'},{op:'hud'},{op:'hud',spec:{door:{label:'HUEY',seatName:'DOOR GUNNER'}}},{op:'marinePatch',value:{ui:true}},{op:'hud'},{op:'marinePatch',value:{ui:false,detection:3}},{op:'projection'},{op:'key',code:'KeyZ'},{op:'key',code:'KeyH'},{op:'key',code:'KeyC'},{op:'look',dx:4,dy:-5},{dt:.125,input:{mx:2}},{op:'afterWar'},{op:'camera',dt:.05},{op:'render',dt:.02,time:3,fp:true},{op:'overlay'},{op:'hurt',amount:.5,why:'RICOCHET',at:{x:0,y:1,z:0},dir:{x:0,y:0,z:1},kind:{type:'bullet'}},{op:'projection'},{dt:.1,input:{kill:true}},{op:'projection'},{op:'key',code:'KeyZ'},{op:'look',dx:2,dy:3},{dt:.25,input:{}},{op:'render',dt:.01,time:4,fp:true},{op:'hud'},{op:'exit'},{op:'overlay'},{op:'spawn',spots:[{x:203,y:8,z:10,yaw:0}],opts:{fresh:true}},{op:'kill',why:'MANUAL'},{op:'kill',why:'DUPLICATE'},{op:'spawn',spots:[{x:0,y:0,z:20}],opts:{fresh:true}},{op:'hurt',amount:2,why:'SHELL',at:null},{op:'camera',dt:.1},{op:'render',dt:.03,time:7,fp:false},{op:'projection'}];
+ return[trace('source real-controller forwarding and craft lifetime',{marine:true,place:[203,8,10,0]},commands,adapter)];
+});

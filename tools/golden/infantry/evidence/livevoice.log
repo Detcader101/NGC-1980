@@ -1,0 +1,22 @@
+PASS speaker identity and delivery are deterministic
+PASS installed male cast alternates and warning voice stays female
+PASS urgent delivery changes synthesis cadence independently of playback speed
+PASS speech text cannot inject SSML tags
+PASS spoken abbreviations are expanded while sentence boundaries remain
+PASS invalid and oversized utterances are rejected
+PASS outer silence is trimmed and voiced RMS normalized to quiet consistent level
+PASS malformed synthesis output cannot reach the browser
+PASS voice service requires its same-origin custom header
+PASS cross-origin voice requests are refused
+PASS service rejects empty calls before synthesis
+PASS service returns normalized PCM with the selected installed actor
+PASS complete-line cache avoids resynthesizing an identical call
+PASS one synthesis request contains the entire punctuated reply and delivery
+PASS cancelled synthesis cannot become ready after its response arrives
+PASS client decodes a whole line and preserves actor identity
+PASS decoded PCM is reused from a bounded client cache
+PASS client bounds work to two requests and six waiting lines
+PASS stopping audio cancels active and waiting synthesis work
+PASS no installed service leaves generated/silent fallback in control
+PASS ordinary static host is never asked for an unadvertised voice endpoint
+21/21 passed

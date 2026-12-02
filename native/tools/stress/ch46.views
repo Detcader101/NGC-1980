@@ -1,0 +1,35 @@
+# CH-46 Sea Knight (ch46model.rs): model frame: wheels' bottom y -1.80, nose z -10.67, aft rotor tip z +11.32.
+unit ch46-pose
+length 22
+centre 0 2.2 0.3
+state parked -
+state ramp ramp=1
+state turning nr=1,run=1,n1=1,coll=0.4,light=1,t=0.37
+state coning nr=1,run=1,coll=1,cone=0.12,t=0.37
+state flapping nr=1,run=1,coll=0.5,f_tx=0.15,f_ty=0.1,a_tx=-0.15,a_ty=-0.1,t=0.37
+state droop nr=0.05
+state gun gun_az=1.2,gun_el=-0.6,firing=1
+state burnt burnt=1
+
+turn front parked eye 0 1.3L -- front, eye height, 29 m
+turn front34 parked eye 45 1.3L -- three-quarter front
+turn side parked eye 90 1.3L -- right side
+turn rear34 parked eye 135 1.3L -- three-quarter rear
+turn rear parked eye 180 1.3L -- rear
+turn above34 parked orbit 35 35 1.3L -- three-quarter from above
+turn top parked orbit 90 86 1.2L -- top
+
+close nose parked g -3 2.4 -11 0 2.0 -6.5 -- the nose and the cockpit glazing
+close sponson parked g 4 1.0 -1 2 0.8 0 -- the right sponson and main gear
+close aft parked g 3 5 7 0 4.4 5 -- the aft pylon and its engines
+
+move ramp ramp g 1.5 2.4 10 0 1.6 4 -- the ramp down
+move turning turning eye 45 1.3L -- rotors at 100 % (a still)
+move coning coning orbit 90 4 1.1L -- full collective, coning 0.12
+move flapping flapping orbit 90 4 1.1L -- tip-path planes tilted (fwd / aft opposite)
+move droop droop orbit 90 4 1.1L -- rotors at 5 %: the droop
+move gun gun g 4 2.2 -4 1.6 1.8 -4.5 -- the door gun aimed down and forward
+move burnt burnt eye 45 1.3L -- burnt
+
+lod at100 parked orbit 45 7 100 -- 100 m, 7 deg above (from the ground the land hides it)
+lod at300 parked orbit 45 9 300 -- 300 m, 9 deg above (from the ground the land hides it)

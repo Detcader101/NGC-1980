@@ -1,0 +1,526 @@
+{
+ "namaqualand_boulder_05": {
+  "kind": "rock",
+  "mesh_kb": 160,
+  "shapes": [
+   {
+    "nodes": "namaqualand_boulder_05",
+    "source_tris": 89618,
+    "scale": 1.4662,
+    "size_m": [
+     1.364,
+     0.538,
+     0.748
+    ],
+    "lods": [
+     {
+      "tris": 4000,
+      "verts": 2319,
+      "err": 0.0053
+     },
+     {
+      "tris": 900,
+      "verts": 617,
+      "err": 0.0129
+     },
+     {
+      "tris": 200,
+      "verts": 182,
+      "err": 0.0321
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 427366,
+    "w": 1024,
+    "h": 1024
+   },
+   "n": {
+    "bytes": 672126,
+    "w": 2048,
+    "h": 1024
+   },
+   "m": {
+    "bytes": 81248,
+    "w": 1024,
+    "h": 512
+   }
+  },
+  "meanLinear": [
+   0.3771,
+   0.2633,
+   0.152
+  ],
+  "factorClip": 0.0097,
+  "cover": 0.631,
+  "tex_kb": 1153
+ },
+ "rock_07": {
+  "kind": "rock",
+  "mesh_kb": 159,
+  "shapes": [
+   {
+    "nodes": "rock_07",
+    "source_tris": 14844,
+    "scale": 6.2446,
+    "size_m": [
+     0.169,
+     0.144,
+     0.32
+    ],
+    "lods": [
+     {
+      "tris": 4000,
+      "verts": 2314,
+      "err": 0.0026
+     },
+     {
+      "tris": 899,
+      "verts": 600,
+      "err": 0.0073
+     },
+     {
+      "tris": 199,
+      "verts": 166,
+      "err": 0.0205
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 309034,
+    "w": 1024,
+    "h": 1024
+   },
+   "n": {
+    "bytes": 385654,
+    "w": 2048,
+    "h": 1024
+   },
+   "m": {
+    "bytes": 29698,
+    "w": 1024,
+    "h": 512
+   }
+  },
+  "meanLinear": [
+   0.1507,
+   0.0903,
+   0.0497
+  ],
+  "factorClip": 0.2332,
+  "cover": 0.518,
+  "tex_kb": 707
+ },
+ "namaqualand_stones_01": {
+  "kind": "stone",
+  "mesh_kb": 100,
+  "shapes": [
+   {
+    "nodes": "namaqualand_stones_01_b",
+    "source_tris": 9086,
+    "scale": 13.2487,
+    "size_m": [
+     0.151,
+     0.084,
+     0.081
+    ],
+    "lods": [
+     {
+      "tris": 800,
+      "verts": 500,
+      "err": 0.0113
+     },
+     {
+      "tris": 160,
+      "verts": 129,
+      "err": 0.0302
+     },
+     {
+      "tris": 40,
+      "verts": 46,
+      "err": 0.0685
+     }
+    ]
+   },
+   {
+    "nodes": "namaqualand_stones_01_c",
+    "source_tris": 19794,
+    "scale": 19.2586,
+    "size_m": [
+     0.104,
+     0.057,
+     0.098
+    ],
+    "lods": [
+     {
+      "tris": 799,
+      "verts": 484,
+      "err": 0.0161
+     },
+     {
+      "tris": 159,
+      "verts": 121,
+      "err": 0.0402
+     },
+     {
+      "tris": 39,
+      "verts": 40,
+      "err": 0.0802
+     }
+    ]
+   },
+   {
+    "nodes": "namaqualand_stones_01_e",
+    "source_tris": 11160,
+    "scale": 17.8474,
+    "size_m": [
+     0.111,
+     0.077,
+     0.112
+    ],
+    "lods": [
+     {
+      "tris": 799,
+      "verts": 519,
+      "err": 0.0117
+     },
+     {
+      "tris": 159,
+      "verts": 132,
+      "err": 0.0303
+     },
+     {
+      "tris": 39,
+      "verts": 48,
+      "err": 0.0712
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 98348,
+    "w": 512,
+    "h": 512
+   },
+   "n": {
+    "bytes": 188380,
+    "w": 1024,
+    "h": 512
+   },
+   "m": {
+    "bytes": 27636,
+    "w": 512,
+    "h": 256
+   }
+  },
+  "meanLinear": [
+   0.2948,
+   0.2194,
+   0.1542
+  ],
+  "factorClip": 0.0014,
+  "cover": 0.532,
+  "tex_kb": 307
+ },
+ "rock_09": {
+  "kind": "stone",
+  "mesh_kb": 35,
+  "shapes": [
+   {
+    "nodes": "rock_09_LOD0",
+    "source_tris": 12416,
+    "scale": 13.8289,
+    "size_m": [
+     0.074,
+     0.033,
+     0.145
+    ],
+    "lods": [
+     {
+      "tris": 800,
+      "verts": 523,
+      "err": 0.0079
+     },
+     {
+      "tris": 160,
+      "verts": 137,
+      "err": 0.0209
+     },
+     {
+      "tris": 40,
+      "verts": 50,
+      "err": 0.0504
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 99046,
+    "w": 512,
+    "h": 512
+   },
+   "n": {
+    "bytes": 123478,
+    "w": 1024,
+    "h": 512
+   },
+   "m": {
+    "bytes": 12354,
+    "w": 512,
+    "h": 256
+   }
+  },
+  "meanLinear": [
+   0.076,
+   0.0443,
+   0.0215
+  ],
+  "factorClip": 0.0898,
+  "cover": 0.538,
+  "tex_kb": 229
+ },
+ "wild_rooibos_bush": {
+  "kind": "bush",
+  "mesh_kb": 1913,
+  "shapes": [
+   {
+    "nodes": "wild_rooibos_bush_a",
+    "source_tris": 13151,
+    "scale": 2.317,
+    "size_m": [
+     0.697,
+     0.539,
+     0.843
+    ],
+    "lods": [
+     {
+      "tris": 13151,
+      "verts": 16227,
+      "cards": "1840/1840",
+      "bark": 3511
+     },
+     {
+      "tris": 5510,
+      "verts": 7135,
+      "cards": "788/1840",
+      "bark": 1404
+     }
+    ]
+   },
+   {
+    "nodes": "wild_rooibos_bush_b",
+    "source_tris": 6287,
+    "scale": 2.3094,
+    "size_m": [
+     0.524,
+     0.541,
+     0.475
+    ],
+    "lods": [
+     {
+      "tris": 6287,
+      "verts": 7420,
+      "cards": "756/756",
+      "bark": 2353
+     },
+     {
+      "tris": 2463,
+      "verts": 3092,
+      "cards": "296/756",
+      "bark": 940
+     }
+    ]
+   },
+   {
+    "nodes": "wild_rooibos_bush_c",
+    "source_tris": 4204,
+    "scale": 2.788,
+    "size_m": [
+     0.425,
+     0.448,
+     0.472
+    ],
+    "lods": [
+     {
+      "tris": 4204,
+      "verts": 5147,
+      "cards": "576/576",
+      "bark": 1121
+     },
+     {
+      "tris": 1691,
+      "verts": 2160,
+      "cards": "231/576",
+      "bark": 447
+     }
+    ]
+   },
+   {
+    "nodes": "wild_rooibos_bush_d",
+    "source_tris": 2684,
+    "scale": 2.9766,
+    "size_m": [
+     0.327,
+     0.42,
+     0.384
+    ],
+    "lods": [
+     {
+      "tris": 2684,
+      "verts": 3285,
+      "cards": "374/374",
+      "bark": 854
+     },
+     {
+      "tris": 1121,
+      "verts": 1402,
+      "cards": "145/374",
+      "bark": 342
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 220828,
+    "w": 1024,
+    "h": 1024
+   },
+   "a": {
+    "bytes": 29960,
+    "w": 1024,
+    "h": 1024
+   }
+  },
+  "meanLinear": [
+   0.0899,
+   0.0664,
+   0.0395
+  ],
+  "factorClip": 0.0111,
+  "cover": 0.111,
+  "tex_kb": 245
+ },
+ "namaqualand_boulder_03": {
+  "kind": "rock",
+  "mesh_kb": 154,
+  "shapes": [
+   {
+    "nodes": "boulder_03_LOD0",
+    "source_tris": 64826,
+    "scale": 0.6524,
+    "size_m": [
+     2.407,
+     1.473,
+     3.065
+    ],
+    "lods": [
+     {
+      "tris": 3999,
+      "verts": 2221,
+      "err": 0.0044
+     },
+     {
+      "tris": 899,
+      "verts": 554,
+      "err": 0.0099
+     },
+     {
+      "tris": 199,
+      "verts": 151,
+      "err": 0.0239
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 474446,
+    "w": 1024,
+    "h": 1024
+   },
+   "n": {
+    "bytes": 436184,
+    "w": 2048,
+    "h": 1024
+   },
+   "m": {
+    "bytes": 63276,
+    "w": 1024,
+    "h": 512
+   }
+  },
+  "meanLinear": [
+   0.1669,
+   0.0975,
+   0.0483
+  ],
+  "factorClip": 0.1045,
+  "cover": 0.648,
+  "tex_kb": 951
+ },
+ "namaqualand_boulder_04": {
+  "kind": "rock",
+  "mesh_kb": 152,
+  "shapes": [
+   {
+    "nodes": "boulder_04",
+    "source_tris": 59066,
+    "scale": 0.793,
+    "size_m": [
+     2.522,
+     1.9,
+     2.496
+    ],
+    "lods": [
+     {
+      "tris": 4000,
+      "verts": 2181,
+      "err": 0.0063
+     },
+     {
+      "tris": 900,
+      "verts": 537,
+      "err": 0.0148
+     },
+     {
+      "tris": 200,
+      "verts": 147,
+      "err": 0.0363
+     }
+    ]
+   }
+  ],
+  "files": {
+   "c": {
+    "bytes": 463852,
+    "w": 1024,
+    "h": 1024
+   },
+   "n": {
+    "bytes": 506716,
+    "w": 2048,
+    "h": 1024
+   },
+   "m": {
+    "bytes": 71918,
+    "w": 1024,
+    "h": 512
+   }
+  },
+  "meanLinear": [
+   0.1966,
+   0.1085,
+   0.0577
+  ],
+  "factorClip": 0.0445,
+  "cover": 0.613,
+  "tex_kb": 1018
+ }
+}

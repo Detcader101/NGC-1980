@@ -1,0 +1,13 @@
+file:///home/jayjay/thrust-zarch-native-infantry-rs/game/js/foot.js:420
+    const deck = W.plat ? (W.plat.type === 'carrier' ? (W.plat.side === 1 ? 'ALBATROSS' : 'KRAKEN') : W.plat.type.toUpperCase()) + ' ' : '';
+                                                                                                                  ^
+
+TypeError: Cannot read properties of undefined (reading 'toUpperCase')
+    at F.hud (file:///home/jayjay/thrust-zarch-native-infantry-rs/game/js/foot.js:420:115)
+    at Object.step (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/foot-craft-state.mjs:21:769)
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:60:13)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/foot.mjs:11:14
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/foot.mjs:3:7
+
+Node.js v22.23.3

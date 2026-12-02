@@ -1,0 +1,278 @@
+{
+  "title": "NGC-1980 — infantry and crew figure quality, phase 1",
+  "date": "2026-11-06",
+  "summary": "Phase 1 adds persistent clothing/kit shapes, fitted seated passenger rifles, bounded near-squad stature and blinking, and corrects inherited prone boot clearance. It remains below the requested MW2019 character bar; phase 2 will address the missing cloth/PBR and layered-gear fidelity. This report deliberately includes the earlier stochastic-fixture failures alongside the final deterministic acceptance runs; see the treatment-test explanation.",
+  "reproduce": "Branch ngc/infantry-figure-quality off 4074cc1. Latest frozen game SHA a9dd1a3c2ec9a5d3ff80969e9cd53e41c630e4ff273302caaa9b0f9f8d535fbd. Chrome 156 / SwiftShader, seed 1980, 1280×720; one owned browser at a time. See branch findings for exact scene commands, revisions, exclusions and all Node logs. Final serial scene summaries are in closeout-scene-index.json; production game content remains frozen throughout qualification.",
+  "changes": [
+    {
+      "title": "Crew kit and cloth silhouettes",
+      "change": "Flattened cloth panels replace muscle-shaped coat surfaces; explicit collars, pocket flaps, vest closures and harness straps survive coarse SDF tiers. The HGU visor now faces forward and covers the eyes.",
+      "observed": "The paired role views show persistent pocket/placket outlines and the jet visor/harness. Sleeves, float-coat lower edge, faces and generic static nonseated rifle poses remain rough.",
+      "checks": [
+        "Latest full Node sweep: 18/18 benches pass. Types 545 unchanged. Near body census 22,794 → 15,974 triangles; hero 65,278 → 32,938. Counts exclude weapon and pack.",
+        "Classic rk=0:12/12 baseline and12/12 candidate, all12 PNGs byte-identical. Exact hashes retained in classic-parity.json.",
+        "Reflective tape and zip conform to garment triangles: static gap1.5 mm; nine baked pose/tier cases below2.5 mm.",
+        "Full syntax831/831; type diagnostics545 against baseline545."
+      ],
+      "limitations": [
+        "These dimensions fit the existing body; dated uniform/kit measurement overlays are incomplete. Triangle reductions do not establish frame-time improvement.",
+        "Counts are specific configurations, not universal role budgets: the face fixture records crew/sailor15,660 and near/jetPilot18,458 triangles. Those populations still need reduction/refinement in phase 2."
+      ],
+      "media": [
+        {
+          "run": "beforeStudio",
+          "shot": "roles_l",
+          "label": "Before — unchanged 4074cc1",
+          "caption": "Same role camera and RenderKit setting; original eye exposure and garment surface.",
+          "reviewed": true
+        },
+        {
+          "run": "afterStudio",
+          "shot": "roles_l",
+          "label": "Candidate — frozen a9dd1a3c",
+          "caption": "Forward visor, harness and persistent garment details. Studio lighting; actual game views follow.",
+          "reviewed": true
+        },
+        {
+          "run": "beforeStudio",
+          "shot": "helm_face",
+          "label": "Before — helmet/collar close view",
+          "reviewed": true
+        },
+        {
+          "run": "afterStudio",
+          "shot": "helm_face",
+          "label": "Candidate — flat chinstrap and collar",
+          "caption": "Pointed collar and chinstrap follow the head. Face proportions/bank retained.",
+          "reviewed": true
+        },
+        {
+          "run": "beforeCrew",
+          "shot": "tomcat_crew_close",
+          "label": "Before — shared Tomcat crew preview",
+          "reviewed": true
+        },
+        {
+          "run": "afterCrew",
+          "shot": "tomcat_crew_close",
+          "label": "Phase 1 — forward visor and harness",
+          "caption": "Production shared crew geometry in the aircraft preview. Live cockpit adoption is owned separately by qa-sweep.",
+          "reviewed": true
+        },
+        {
+          "run": "xrGameplay",
+          "shot": "tomcat-rio",
+          "label": "Live RIO seat — cockpit adoption still pending on this base",
+          "caption": "The inherited white pilot placeholder is still visible. The qa-sweep adoption is on its own branch; no aircraft change is included here. Stereo mirror from IWER.",
+          "reviewed": true
+        },
+        {
+          "run": "beforeFaces",
+          "shot": "hero0_front",
+          "label": "Before — face studio",
+          "reviewed": true
+        },
+        {
+          "run": "afterFaces",
+          "shot": "hero0_front",
+          "label": "Phase 1 — face bank retained",
+          "caption": "The face remains visibly stylised; cloth, blink and rig changes do not establish the MW2019 skin/eye bar.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "A supported rifle in the cabin",
+      "change": "Live seated lite Marines use the fitted soldier rig, and baked rifle passengers use the same pose/weapon. Both transport-carry hands grip the handguard; standing firing grips retain their original contract.",
+      "observed": "The seated production model now visibly grasps the handguard with both hands. Arms retain their original lengths and boots remain within the tested floor tolerance.",
+      "checks": [
+        "Actual hand-surface proxy contact at hero, near and mid: both hands contact the handguard; zero penetrations beyond 3 mm. Five stature variants restore reachable seated carry.",
+        "peoplebench 7/7; unit-groundbench 15/15; transitions 264/264; terrain 195/195 in the latest Node sweep.",
+        "dressing-candidate-transitions: PASS: 16/16 expects, 0 page errors, 0 console errors",
+        "gate-infantry-terrain: PASS: 25/25 expects, 0 page errors, 0 console errors",
+        "gate-infantry-integration: PASS: 19/19 expects, 0 page errors, 0 console errors",
+        "gate-foot: PASS: 12/12 expects, 0 page errors, 0 console errors",
+        "gate-xrgameplay: PASS: 26/26 expects, 0 page errors, 0 console errors",
+        "gate-smoke: PASS: 5/5 expects, 0 page errors, 0 console errors"
+      ],
+      "limitations": [
+        "Proxy handguard contact does not certify every triangle intersection during seat entry/exit. The cabin images use the production preview scene, not live transport gameplay.",
+        "Door-gunner M60D and crew-chief contact poses remain unfinished phase-2 work.",
+        "The original transition fixture sometimes generated no bleeding and therefore no treatment. Retained failed runs are diagnostic; the final dressing fixture supplies a known wound before real KeyK treatment. It pauses only the reached active pose for still inspection, then resumes production cancellation. No medical gameplay code changed."
+      ],
+      "media": [
+        {
+          "run": "people",
+          "shot": "seated",
+          "label": "Production seated model",
+          "caption": "The figure study includes a pack. Cabin-specific builders omit the pack and reuse this fitted seated grip.",
+          "reviewed": true
+        },
+        {
+          "run": "people",
+          "shot": "prone",
+          "label": "Prone model after boot-weight correction",
+          "caption": "Rigid toe/heel/sole weights and heel-envelope clearance address the inherited negative-floor geometry.",
+          "reviewed": true
+        },
+        {
+          "run": "beforeCabin",
+          "shot": "cabin-production-troops-door",
+          "label": "Before — production Huey cabin geometry",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "cabin-production-troops-door",
+          "label": "Phase 1 — production Huey cabin geometry",
+          "caption": "Rifles and fitted transport grasps replace empty passenger hands. Hands, sleeves and generic door-gunner presentation remain visibly rough.",
+          "reviewed": true
+        },
+        {
+          "run": "foot",
+          "shot": "out-on-deck-first-person",
+          "label": "Live first-person view beside the Huey",
+          "caption": "Production foot scene at45% render resolution. The HUD1fps is an overloaded SwiftShader observation, not a benchmark result.",
+          "reviewed": true
+        },
+        {
+          "run": "foot",
+          "shot": "out-on-deck-third-person",
+          "label": "Live third-person view on the deck",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "People under the actual game lighting",
+      "change": "Near squad rigs have three torso builds and five bounded trunk lengths, plus seeded quiet idle head/upper-body motion. Arm/leg lengths and the player/seated reference rig remain authoritative.",
+      "observed": "The latest main-game captures show a staged five-person lineup and 1.5 m inspection view on the carrier. Production deck crew remain instanced. The inspected prior-draft views are retained separately with their exact source identity.",
+      "checks": [
+        "PASS: 7/7 expects, 0 page errors, 0 console errors",
+        "Five measured near-squad heights1.735–1.857 m in boots; fixed arm/leg links verified in figurequalitybench."
+      ],
+      "limitations": [
+        "Latest world captures use the frozen candidate. Older stature-world draft captures retain their separate provenance and do not count as final gates. Simulation is paused and the inspection camera/Marine lineup are scripted.",
+        "The crowd camera is40m from one selected crew position; other crew lie at mixed depths and can be occluded. It preserves production instancing, but does not certify every member or detailed faces at40m.",
+        "Trunk-length stature is an upright presentation variant: it fades to the reference trunk in low poses and seats to preserve authored reach/contact. It is not a fully correlated anthropometric rig.",
+        "Float-coat reflective patches follow each LOD surface; the underlying coat hem and cloth silhouette still need the phase 2 mesh/material work."
+      ],
+      "media": [
+        {
+          "run": "beforeWorld",
+          "shot": "squadmate-1m5-main-lighting",
+          "label": "Before — actual game lighting, same 1.5 m camera",
+          "reviewed": true
+        },
+        {
+          "run": "world",
+          "shot": "squadmate-1m5-main-lighting",
+          "label": "Phase 1 — actual game lighting, same 1.5 m camera",
+          "reviewed": true
+        },
+        {
+          "run": "world",
+          "shot": "squad-stature-main-lighting",
+          "label": "Phase 1 — actual game lighting/post",
+          "reviewed": true
+        },
+        {
+          "run": "world",
+          "shot": "deck-crowd-40m",
+          "label": "Production deck crowd — 40 m",
+          "reviewed": true
+        },
+        {
+          "run": "beforeWorld",
+          "shot": "deck-live-near",
+          "label": "Before — production deck crew near view",
+          "reviewed": true
+        },
+        {
+          "run": "world",
+          "shot": "deck-live-near",
+          "label": "Phase 1 — deck crew; coat edge remains rough",
+          "caption": "This close view exposes the remaining garment-edge and hand limitations. Raised arms crop at the camera boundary.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Emulated stereo infantry",
+      "change": "The test-only fixture reads both actual XR framebuffer viewports from the same production render after the weapon overlay.",
+      "observed": "Left/right image artifacts and nonblack assertions are retained; manual review status is explicit below.",
+      "checks": [
+        "PASS: 7/7 expects, 0 page errors, 0 console errors (baseline)",
+        "PASS: 7/7 expects, 0 page errors, 0 console errors",
+        "PASS: 26/26 expects, 0 page errors, 0 console errors"
+      ],
+      "limitations": [
+        "IWER/SwiftShader emulation; no physical headset or GPU comfort qualification.",
+        "The near Marine is staged2.5 m ahead of the actual stereo camera; simulation is paused solely for the matched inspection.",
+        "The staged low-detail Marine retains a coarse carry silhouette and does not establish near-hand or clothing fidelity."
+      ],
+      "media": [
+        {
+          "run": "stereo",
+          "shot": "marine-tracked-weapon-left-framebuffer",
+          "label": "left XR framebuffer",
+          "reviewed": true
+        },
+        {
+          "run": "stereo",
+          "shot": "marine-tracked-weapon-right-framebuffer",
+          "label": "right XR framebuffer",
+          "reviewed": true
+        },
+        {
+          "run": "beforeStereo",
+          "shot": "near-figure-inspection-left-framebuffer",
+          "label": "Before — near Marine, left eye",
+          "reviewed": true
+        },
+        {
+          "run": "stereo",
+          "shot": "near-figure-inspection-left-framebuffer",
+          "label": "Phase 1 — near Marine, left eye",
+          "reviewed": true
+        },
+        {
+          "run": "stereo",
+          "shot": "near-figure-inspection-right-framebuffer",
+          "label": "Phase 1 — near Marine, right eye",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Treatment-pose regression",
+      "change": "The reach fixture now supplies a known dressing wound before the original KeyK treatment handler, rather than assuming a random ballistic wound always bleeds.",
+      "observed": "Both baseline and candidate retain an active40s dressing at the aid endpoint and restore the weapon after production cancellation.",
+      "checks": [
+        "PASS: 16/16 expects, 0 page errors, 0 console errors",
+        "PASS: 16/16 expects, 0 page errors, 0 console errors"
+      ],
+      "limitations": [
+        "A page-side observation pauses only the reached active pose for still inspection. No treatment duration or medical game source changed. The earlier two stochastic-fixture failures are intentionally included in this report; they are not final acceptance runs. No full40s hand-drill or motion-clip claim."
+      ],
+      "media": [
+        {
+          "run": "transitions",
+          "shot": "self-aid-connected-wrists",
+          "label": "Active production self-aid endpoint",
+          "reviewed": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This increment is below the requested MW2019/Reforger figure-quality bar. Height/carry diversity for every crew/civilian population, further cloth/hand/face refinement and comprehensive clipping review remain open.",
+    "Rendered gates and explicit both-eye emulation results are listed with exact source fingerprints; no physical headset/GPU comfort claim. Still captures do not establish every intermediate animation frame.",
+    "Frame cost is qualification pending: Claude confirms no quiet benchmark window while the shared full-suite campaign runs. Baseline checkout and identical cost fixture retained.",
+    "The live Tomcat cockpit sphere replacement is owned by qa-sweep on its own branch; the unapplied adoption patch and coordination are documented. No aircraft change was merged here.",
+    "No push or merge. Step-4 foot locks remain parked.",
+    "Lazy fitted cabin passengers can increase total cabin CPU/buffer/draw cost despite the smaller individual body census. Additional finite geometry variants/morphs need a measured memory/runtime pair.",
+    "Earlier reporting incorrectly carried18/18 forward into the height-varied4dcd draft; audit found terrain194/195. The corrected frozen candidate restores low-pose trunk reference and adds30 stature/contact cases; its final Node summary is18/18. Both failed drafts and this correction remain in the findings.",
+    "Interrupted captures and the first hidden-eye export attempt are explicitly excluded and retained in the branch findings. The final stereo retake asserts that the exported eye image is visible; final media is manually inspected."
+  ]
+}

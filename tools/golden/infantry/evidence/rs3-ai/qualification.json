@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "implementation_commit": "65a3745428164d335286a340b18666720a9eaf93",
+  "parent_qualified_commit": "749c6b58343a5d1b87b5d7871796bea0ac421c6b",
+  "branch_base": "ad28e6ae518c9aa1359255aee51abf4f990c5f02",
+  "branch": "ngc/native-infantry-rs3",
+  "source_sha256": {
+    "native/crates/ngc-infantry/src/fieldcare.data.json": "0289bfee11ab86bae5ed6c05abee597aef2b2cc479b773661d918fba5cc8c353",
+    "native/crates/ngc-infantry/src/fieldcare.rs": "e853550cd589bc77560828a00b1b9b1e8ccbe1d103a5648491547843823a02ce",
+    "native/crates/ngc-infantry/src/lib.rs": "dc40690ccab01ba7f4993d49db4614ecbfcf00d4c6f33e95f3fdea4979a2663f",
+    "native/crates/ngc-infantry/src/marineai.data.json": "162b27f6c500d9cc032a4b4e92d291427f9b3877f70093d13ba2c96571255323",
+    "native/crates/ngc-infantry/src/marineai.rs": "e64e3de248dfa3a98d0ba989d94911291b0556b2cd15b5ea945c4fdfef69c2dc",
+    "native/crates/ngc-infantry/tests/marineai.rs": "cbffd0b472023699e2c3d77f4af02d447f283f95c426188ee91a1a69f4252b42",
+    "native/crates/ngc-infantry/tests/pickaid.rs": "aeaad5ddd21b936e60a418682dc20a3e766c40a1c50f57404a3f8f0446261990",
+    "native/golden/infantry/marineai.reference.json.gz": "9eb5a723345e33e022eb243ff4cd88dccb6d915c15ce85ea1bd92715bfbfd9cc",
+    "native/golden/infantry/pickaid.reference.json.gz": "13769be5b2a762f4a786dac32e962b67f12aaeeac16b57700582eabb539eb4ae",
+    "tools/golden/infantry/_support/fieldcare-data.mjs": "cd4095b4ae70615be5c32cf94d88d5c1b6e279ccfa9dd086eb1d113eb9a44e1c",
+    "tools/golden/infantry/_support/marineai-data.mjs": "b11ee68bc50d970ab5cdeac7a9339e56942cc7c4f7e8f862e2b4a5a3b2fb3723",
+    "tools/golden/infantry/_support/marineai-oracle.mjs": "ece7927deab7cbc7dde08192a955777d2aff7dae51e5ca89b71af0c7c085ee60",
+    "tools/golden/infantry/_support/run.mjs": "861a44469b2562215fdf7b1ccb19726954efc4cc137320600931dbbf8c127e0b",
+    "tools/golden/infantry/marineai.mjs": "46f18bb1817737b83c12db40728555b761dd6ee983d33c56bfe67ac57a1f5bdf",
+    "tools/golden/infantry/pickaid.mjs": "974d876b50b0b00f2bcfa7f75ee625828ba2da423e69048fcfa958128e646212"
+  },
+  "workspace": {
+    "passed": 397,
+    "failed": 0,
+    "ignored": 2
+  },
+  "marineai": {
+    "cases": 89,
+    "isolated_steps": 1488,
+    "world_calls": 88704,
+    "construction_and_restore": {
+      "values": 1525206,
+      "exact": 1525206,
+      "tolerance": "EXACT"
+    },
+    "isolated_outputs": {
+      "values": 1551088,
+      "exact": 1551036,
+      "worst_relative_error": 3.764e-16,
+      "tolerance": "DEFAULT"
+    }
+  },
+  "pickaid": {
+    "cases": 630,
+    "values": 432,
+    "exact": 432,
+    "tolerance": "EXACT"
+  },
+  "goldens": {
+    "files": 26,
+    "cases": 2958,
+    "steps": 6802,
+    "bytes": 16722775
+  },
+  "checks": {
+    "workspace": "workspace.log",
+    "replay": "replay.log.gz",
+    "clippy": "clippy.log",
+    "windows": "windows-check.log",
+    "format": "fmt.log",
+    "domain_determinism": "domain-determinism.log",
+    "saved_bytes": "saved-bytes.log",
+    "audit": "audit.log"
+  },
+  "lint_request": "CDX-20261113-006: workspace neg_cmp_op_on_partial_ord; narrow local allow retains JS !(frags > 0).",
+  "limits": [
+    "FieldCare::step and richmarine/invbridge plus required weapons/soldier/rifleman remain open.",
+    "No complete MarineHost adapter or groundwarbench section 4 yet.",
+    "World behavior is a host trait: golden query tape compares call order, arguments and outputs.",
+    "Figures precede remaining task B after the required stack; canvas follows.",
+    "No merge/rebase/push, core/workspace/app/game-source edit or new dependency.",
+    "No Windows runtime, visual, physical audio or renderer qualification."
+  ]
+}

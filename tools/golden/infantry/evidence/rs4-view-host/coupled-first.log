@@ -1,0 +1,27 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+warning: unused imports: `ObjId` and `Quaternion`
+ --> crates/ngc-infantry/tests/viewhost_bench.rs:5:13
+  |
+5 |     three::{ObjId, Quaternion, Vector3},
+  |             ^^^^^  ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-infantry` (test "viewhost_bench") generated 1 warning (run `cargo fix --test "viewhost_bench" -p ngc-infantry` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.17s
+     Running tests/viewhost_bench.rs (native/target/debug/deps/viewhost_bench-eab51060232d674a)
+
+running 9 tests
+test original_full_ads_suppresses_all_decorative_motion_in_the_retained_model ... ok
+test original_weapon_support_contacts_and_overlay_connected_wrists ... ok
+test original_cached_weapons_reset_mechanics_and_transient_reset_preserves_gameplay ... ok
+test original_fixed_step_events_survive_until_render ... ok
+test original_brass_expiration_reuses_geometry_and_flash_latches_until_a_frame ... ok
+PASS original886 retained weapon/action/body/degenerate poses; max cuff0.00000000000000029110293291727306
+test original_firstperson_886_pose_cuff_finite_and_overlay_sequence ... ok
+test original_presentation_leaves_gameplay_identical_through_real_actions_and_shots ... ok
+test original_body_overlay_zero_weight_entry_exit_is_continuous_on_rifle_and_mg ... ok
+test original_queued_event_substeps_authority_overflow_and_old_weapon_contracts ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+

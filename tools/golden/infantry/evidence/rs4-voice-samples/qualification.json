@@ -1,0 +1,45 @@
+{
+  "default_workspace": [
+    596,
+    0,
+    2
+  ],
+  "source_cases": 21,
+  "isolated_whole_operations": 84,
+  "speech_and_decode_values_exact": 268,
+  "f32_bits_exact": 256,
+  "complete_restore_values_exact": 1236055,
+  "next_pcm_cache_request_values_exact": 1286040,
+  "source_fifo_default": true,
+  "native_lru_opt_in": true,
+  "previous84frozenfixtures_unchanged": true,
+  "new_frozen_sha256": "7191487d735fd82964d722076cb9534adab7cef6769ec70362ee0254ec126a46",
+  "new_generations_identical": true,
+  "all85_audited": {
+    "files": 85,
+    "cases": 9177,
+    "steps": 19698,
+    "bytes": 137362212
+  },
+  "samples_per_timing": 4096,
+  "warmups": 256,
+  "core_expm1_request": "CDX041; local marked x.exp_m1 helper; all source Float32 bits exact",
+  "scope": "Engine-free bank loader/assembly/cache identities. Host owns I/O, gzip, audio-device import/playback. Voice scheduler/hooks/local synthesis still queued. Native byte limit counts cache decoded frames only.",
+  "logs_sha256": {
+    "audit.log": "36a9f6c14b399b4397f21bf053a3757cbbd3b1d1f39bb7a831d312c9e90ef41a",
+    "check-first.log": "e2cf8f2445ced8f6ce085a64921648110c1ddc44e6f0b381cce1c6753b3a8e8b",
+    "clippy.log": "88ea206b1de88d4211264fdfc8afc6c287d21ffa1c175ed2b5c574a1f97eecb7",
+    "costs.log": "4082b2159a42989cf4185caae085425a06a01673975f912cd80ff248d862827b",
+    "default-workspace.log.gz": "1d8c256742ff45df49c0f9fcc1c039a729c27837be4a698d20f3e02eb6bf536a",
+    "export-check.log": "11b3de049c16fc387a6ad19fd1ca65d8aa62ec72932c554e132dbb43489e3c7c",
+    "export-final-check.log": "11b3de049c16fc387a6ad19fd1ca65d8aa62ec72932c554e132dbb43489e3c7c",
+    "export-final.log": "11b3de049c16fc387a6ad19fd1ca65d8aa62ec72932c554e132dbb43489e3c7c",
+    "export-first.log": "11b3de049c16fc387a6ad19fd1ca65d8aa62ec72932c554e132dbb43489e3c7c",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-cache-policy.log": "d835b2b26a6bdf1cdbc0ac8a993f029495b06f3e74b1f64d67fc8a1959f76d5b",
+    "isolated-first.log": "8ef7919454df0a5750cfb7eac942a28c331ffdb8abd783d4ccee35216f2a85e5",
+    "isolated-ticket.log": "df272009bc658b48338cdff428f2312448ae1841ea1d1bd127851e0f160288df",
+    "isolated.log": "ff36c629a425883d4e79c2d2056a2ebffecef72aabf4954673d0ae5cd2ef28a9",
+    "windows.log": "b4ea2628a17b84b05155b40828a456a1422af8f3aba26c8abbe77357cf351d93"
+  }
+}

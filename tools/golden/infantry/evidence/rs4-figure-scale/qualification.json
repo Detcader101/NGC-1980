@@ -1,0 +1,31 @@
+{
+  "source_native_rows": 90,
+  "values": 2234,
+  "exact_values": 2208,
+  "outside_default": 0,
+  "worst_relative_error": 4.359e-16,
+  "source_regenerations_byte_identical": 2,
+  "source_sha256": "b2d04bc40fcf344d750d98b15930ce30ce5ceaa50970e1520bbbb1410d51b6a8",
+  "native_sha256": "6c4e370729161b416c2dbe1adea0b50c44c5e2db03e1c9fe5bdfe93b101cf0e4",
+  "anthropometric_basis": "repo declared rig50th175cm/body178cm; primary ANSUR I1988Army1774men verified aggregate,not1980USMCpercentile certification",
+  "no_model_rescale": true,
+  "runtime_changes": "none in scale measurement; native hand transition code qualified separately in same batch",
+  "scope": "Posed vertex bounds/rig-eye references, explicit canonical seeds/detail/stances; body bounds exclude weapon for full soldiers; crowd bounds include attached weapon; seated/fp coordinates described separately.",
+  "logs_sha256": {
+    "ansur-aggregate.json": "0ee5d268f5bef510e7998c7e341bb67a34339c7d3c2d72eb0dce4e73fb7f2fcd",
+    "anthropometry-fetch.log": "6f0a7c6584ccdbb71620c880a53b91c0e1f1ca86d31a3294965bd6fb8c911d19",
+    "clippy.log": "99e9d111aa8f72723369ccfb9c766a8417ea63da8ec3f17ebd466ac96b4ec5c0",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native-final.log": "5eb8ac8ca63a1f517931d3c89f674b76dca756302d59c0caf580ddb286698fb8",
+    "native-first.log": "9317bdd625d765eb9f36aa7bcf16bea91d01f9b3e09add1fde8d9092249fb0cd",
+    "native.json": "6c4e370729161b416c2dbe1adea0b50c44c5e2db03e1c9fe5bdfe93b101cf0e4",
+    "repeat.json": "89ab902a52314390f7a9b33dfa2e58c9f7374bc368d7123aca4d4927928b22be",
+    "source-final.log": "7d323fa909fcbf28d3304b3d3d1138d171c425cacb7ca5b83fec20b5ebe4ab23",
+    "source-first.log": "d925fd9a680daa3449c3488d6018c2ee5294de952c5ca355bebf2e358be3f6bb",
+    "source-refined.log": "2725b32cda2a9cb15b23a1aebc1087b2614a880838835502bf68db5bbd5927f7",
+    "source-repeat.log": "7d323fa909fcbf28d3304b3d3d1138d171c425cacb7ca5b83fec20b5ebe4ab23",
+    "source.json": "b2d04bc40fcf344d750d98b15930ce30ce5ceaa50970e1520bbbb1410d51b6a8",
+    "summary.json": "c90890f9cd1a41470217c045ff7c3005e471072a6c2f83628480eb765f03116c",
+    "windows.log": "ed3bd3092eb1a556d01b468668892fd69d831490471a84e74e9b2af1a6d95607"
+  }
+}

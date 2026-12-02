@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "name": "sr71",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "025f377de5050094d1be4c9e67516438b1cba87f0c9f7f2a9ca68a93094d6dc2",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/snap.mjs",
+    "scenes/sr71.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:38275/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "on-the-strip-chase",
+      "file": "01-on-the-strip-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 108.5,
+      "litFraction": 0.9999,
+      "colors": 243
+    },
+    {
+      "name": "cockpit-on-the-strip",
+      "file": "02-cockpit-on-the-strip.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 61.9,
+      "litFraction": 0.7727,
+      "colors": 291
+    },
+    {
+      "name": "cockpit-left-side-panel-throttles",
+      "file": "03-cockpit-left-side-panel-throttles.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 38.5,
+      "litFraction": 0.6516,
+      "colors": 320
+    },
+    {
+      "name": "rso-cockpit",
+      "file": "04-rso-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24,
+      "litFraction": 0.4357,
+      "colors": 184
+    },
+    {
+      "name": "climb-out",
+      "file": "05-climb-out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 131,
+      "litFraction": 0.9996,
+      "colors": 298
+    },
+    {
+      "name": "cruise-80000-chase",
+      "file": "06-cruise-80000-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.3,
+      "litFraction": 0.9891,
+      "colors": 405
+    },
+    {
+      "name": "cruise-80000-cockpit",
+      "file": "07-cruise-80000-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 27.5,
+      "litFraction": 0.6536,
+      "colors": 443
+    },
+    {
+      "name": "cruise-80000-look-down-right",
+      "file": "08-cruise-80000-look-down-right.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 26.4,
+      "litFraction": 0.5162,
+      "colors": 412
+    },
+    {
+      "name": "after-the-pass-map",
+      "file": "09-after-the-pass-map.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 80.8,
+      "litFraction": 0.9889,
+      "colors": 324
+    },
+    {
+      "name": "sam-in-the-air",
+      "file": "10-sam-in-the-air.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 84.2,
+      "litFraction": 0.9997,
+      "colors": 299
+    },
+    {
+      "name": "crew-out-beside-it",
+      "file": "11-crew-out-beside-it.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.7,
+      "litFraction": 0.9582,
+      "colors": 451
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.S = __G.sr71C, window.P = S.P, window.A = P.A, window.ff = (sec, fn) => { for (let t = 0; t < sec; t += 0.05) { if (fn) fn(); P.update(0.05); if (!P.alive) break; } return { kias: A.kias, alt: A.altFt, mach: A.mach, x: A.pos.x, y: A.pos.y, dead: A.dead, ground: A.onGround }; }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(P.view = \"cockpit\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.yaw = 0, __G.head.pitch = 0, __G.crafts.active.look(200, 80), window.__lk = { yaw: __G.head.yaw, pitch: __G.head.pitch }, { yaw: __G.head.yaw, pitch: __G.head.pitch })",
+      "value": {
+        "yaw": -0.5,
+        "pitch": -0.2
+      }
+    },
+    {
+      "expr": "(__G.sr71C.holdLook = true, __G.head.yaw = 0.9, __G.head.pitch = -0.35, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.yaw = 0, __G.head.pitch = 0, P.seat = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(P.seat = 0, P.view = \"chase\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(P.thr = 1, P.thrDetent = false, window.__ov0 = P.override, P.override = c => { const p = A.attitude().pitch; c.pitch = A.kias > 190 && A.pos.y < 400 ? Math.max(-1, Math.min(1, (0.16 - p) * 6 - A.w.y * 2)) : 0; }, ff(60, () => { if (!A.onGround && A.pos.y > 30 && A.gearCmd) P.cmd(\"gear\"); if (A.keas > 380) P.thr = Math.min(P.thr, 0.62); }))",
+      "value": {
+        "kias": 423.807036670354,
+        "alt": 2674.41968854342,
+        "mach": 0.6698711415321704,
+        "x": -8360,
+        "y": 473.9736504008031,
+        "dead": false,
+        "ground": false
+      }
+    },
+    {
+      "expr": "(P.override = window.__ov0, A.ap.on = true, A.ap.pitch = \"att\", A.ap.att = 0.12, A.ap.roll = \"hdg\", A.ap.hdg = A.heading, { kias: A.kias, alt: A.altFt, gear: A.gearCmd, dead: A.dead })",
+      "value": {
+        "kias": 423.83895021690904,
+        "alt": 2675.4528756861273,
+        "gear": 0,
+        "dead": false
+      }
+    },
+    {
+      "expr": "(S.placeInAir(-1280 - 3000, 0, 150, -Math.PI / 2, { ft: 80000, mach: 3.2, fuelLb: 45000, thr: 0.8 }), (__G.G.craft !== \"sr71\" && __G.crafts.control(\"sr71\", 0, \"spawn\")), A.ap.on = true, A.ap.pitch = \"alt\", A.ap.alt = A.pos.y, A.ap.roll = \"hdg\", A.ap.hdg = A.heading, P.recon.on = true, P.view = \"chase\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(P.view = \"cockpit\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.yaw = 1.3, __G.head.pitch = -0.25, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.yaw = 0, __G.head.pitch = 0, P.view = \"chase\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "ff(14)",
+      "value": {
+        "kias": 787.1617876298785,
+        "alt": 79919.00143644161,
+        "mach": 3.199959750358469,
+        "x": 7307.804580655316,
+        "y": 19922.421567052836,
+        "dead": false,
+        "ground": false
+      }
+    },
+    {
+      "expr": "({ ok: P.recon.ok, frames: P.recon.frames, seen: P.recon.seen.size, pass: P.recon.pass ? P.recon.pass.found.length : 0, x: A.pos.x })",
+      "value": {
+        "ok": true,
+        "frames": 48.89960000000028,
+        "seen": 28,
+        "pass": 28,
+        "x": 7323.635417069494
+      }
+    },
+    {
+      "expr": "(P.cmd(\"recon\"), { intel: (__G.fog.intel || []).length, feed: [...document.querySelectorAll(\"#feed div\")].slice(-3).map(d => d.textContent) })",
+      "value": {
+        "intel": 34,
+        "feed": [
+          "SAM LAUNCH  -  IRONHOLD SA-2  3 KM"
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const I = __G.war.islands.find(I => I.owner === 2 && (I.kind === \"radar\" || I.kind === \"hq\")); window.__site = I ? I.name : null; if (!I) return null; S.placeInAir(I.x - 25000, 0, I.z, -Math.PI / 2, { ft: 75000, mach: 3.1, fuelLb: 40000, thr: 0.85 }), (__G.G.craft !== \"sr71\" && __G.crafts.control(\"sr71\", 0, \"spawn\")); A.ap.on = true; A.ap.pitch = \"alt\"; A.ap.alt = A.pos.y; A.ap.roll = \"hdg\"; A.ap.hdg = A.heading; P.samSoon(); return I.name; })()",
+      "value": "IRONHOLD"
+    },
+    {
+      "expr": "ff(6)",
+      "value": {
+        "kias": 826.2757505684843,
+        "alt": 75036.44276325498,
+        "mach": 3.1092483232637944,
+        "x": -20485.74120303309,
+        "y": 18514.379263790444,
+        "dead": false,
+        "ground": false
+      }
+    },
+    {
+      "expr": "({ site: window.__site, sams: P.sams.length })",
+      "value": {
+        "site": "IRONHOLD",
+        "sams": 1
+      }
+    },
+    {
+      "expr": "(ff(90, () => {}), { sams: P.sams.length, damage: A.damage, alive: P.alive, feed: [...document.querySelectorAll(\"#feed div\")].slice(-4).map(d => d.textContent) })",
+      "value": {
+        "sams": 1,
+        "damage": 0,
+        "alive": true,
+        "feed": [
+          "SAM LAUNCH  -  IRONHOLD SA-2  24 KM"
+        ]
+      }
+    },
+    {
+      "expr": "(() => { for (const I of __G.war.islands) for (const s of I.structs) if (s.sam && !s.dead) s.mesh.userData.refill(); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const I = __G.war.islands.find(I => I.name === window.__site); S.placeInAir(I.x - 20000, 0, I.z, -Math.PI / 2, { ft: 30000, keas: 320, fuelLb: 40000, thr: 0.66 }), (__G.G.craft !== \"sr71\" && __G.crafts.control(\"sr71\", 0, \"spawn\")); A.ap.on = true; A.ap.pitch = \"alt\"; A.ap.alt = A.pos.y; A.ap.roll = \"hdg\"; A.ap.hdg = A.heading; P.samSoon(); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(ff(80), { sams: P.sams.length, damage: A.damage, alive: P.alive, feed: [...document.querySelectorAll(\"#feed div\")].slice(-4).map(d => d.textContent) })",
+      "value": {
+        "sams": 1,
+        "damage": 0.1035917800225798,
+        "alive": true,
+        "feed": [
+          "LEFT ENGINE DAMAGED  -  CIT OVER 427 C",
+          "SAM LAUNCH  -  IRONHOLD SA-2  5 KM",
+          "SAM FELL SHORT  -  MISS 5.2 KM",
+          "SAM LAUNCH  -  IRONHOLD SA-2  10 KM"
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const B = __G.PAD, x = B.x, z = B.z;   /* (ngc/look-terrain: on the home pad; HOME_B + 45 m is village ground on the new land, no room to get out) */ P.alive = true; A.damage = 0; __G.commander.lossMode = false; __G.commander.close();   /* (ngc/sr71-fix: the slow pass can be a kill - the SAM hits at random past the ECM - and the loss opens the board, which then takes every key, Y too) */ S.out = true; S.home = null; S.crew = false; S.placeOnGround(x, __G.terrainH(x, z), z, 0, { hot: false });   /* (ngc/sr71-fix: out = the air base flag that she is out of her shelter, basesr71.js; without it present() is false and Y cannot get out) */ __G.crafts.control(\"sr71\", 0, \"spawn\"); return [x, z]; })()",
+      "value": [
+        -1500,
+        1530
+      ]
+    },
+    {
+      "expr": "({ craft: __G.G.craft })",
+      "value": {
+        "craft": "foot"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "A.onGround && A.eng.every(e => e.run) && !A.dead",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__lk.yaw + 0.5) < 0.01 && Math.abs(__lk.pitch + 0.2) < 0.01",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!A.dead && !A.onGround && A.gearCmd === 0 && A.pos.y > 100",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "P.recon.seen.size > 0 && (__G.fog.intel || []).length > 0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "P.sams.length > 0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "P.alive && A.damage === 0 && /FELL SHORT/.test(document.querySelector(\"#feed\").textContent)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "A.damage > 0 || !P.alive || /DEF SYSTEMS/.test(document.querySelector(\"#feed\").textContent)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "S.canExit() === \"\" && __G.G.craft === \"sr71\"",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === \"foot\"",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:15:58.340Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 9/9 expects, 0 page errors, 0 console errors",
+  "durationMs": 390419,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/runs/2026-11-02_12-15-58-sr71"
+}

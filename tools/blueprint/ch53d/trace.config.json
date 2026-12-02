@@ -1,0 +1,13 @@
+{
+ "image": "../../../native/tools/blueprint/src/ch53/traceable4.png",
+ "out": "trace.json",
+ "source": "Wikimedia Commons File:Sikorsky_CH-53D_Sea_Stallion_Drawing.svg (Jetijones, 2011, CC BY 3.0: a vector three-view of the CH-53D), rasterized at 4x (3524 x 1764) with the main rotor blades, the main hub disc of the top view, the side view's main and tail rotor blades and the front view's blades removed (tools/blueprint/ch53d/traceable.sh). One scale for the three views: 78.04 px/m (19.51 SVG px/m) from the main rotor diameter in the top view (the blade tips 429.6 SVG px apart = 72 ft 3 in, 22.02 m: US Navy fact file; NASA TM-81238 table 1 R = 11.01 m). Checks of the drawing against the documents (findings/native-roster-air2.md): the keel 0.497 m above the wheels' ground line (Sikorsky SER 651195 keel WL 87 and the ground WL 69 from NASA TM-81238's tail rotor hub WL 272 + 8 ft and the 24 ft 11 in overall height: 0.46 m), the main rotor hub 4.72 m above the ground (NASA: WL 257.0, 4.78 m), the fuselage 20.31 m long (Navy fact file 67 ft 2.5 in, 20.49 m: -0.9 %); the drawing's tail rotor hub lies 0.5 m higher than NASA TM-81238 puts it (WL 272.0): the documents win there",
+ "frame": "CH-53D model metres (ch53dmodel.rs): x right, y up, z aft (nose -z); z 0 at the main rotor shaft (FS 336.4: NASA TM-81238 table 1, the hub 0.112 m aft of the c.g. at FS 332.0; side px 2208.6 = the rotor head's centre; top px 742.0); y 0 on the ground (side py 1576 and front py 687.6: the wheels' bottoms); WL = 69 + y / 0.0254; FS = 336.4 + z / 0.0254. Top view centre line py 881.8, front view centre line px 2599.6. Side and top views nose left (the top view seen from above: the aircraft's right side up)",
+ "threshold": 150, "eraseLen": 900, "dilate": 2,
+ "side": { "x0": 1724, "x1": 3318, "rows": [1060, 1574], "s": 78.04, "zAtX0": -6.2097, "groundPx": 1576, "yGround": 0.0,
+   "centre": [[-6.2, 1.3], [-4.0, 1.6], [6.0, 1.7], [8.0, 2.0], [10.0, 2.5], [11.5, 3.3], [12.6, 4.6], [14.2, 5.3]],
+   "exclude": { "top": [[-0.98, 0.80], [1.9, 2.05], [7.3, 7.75], [12.55, 14.3]], "bottom": [[-5.75, -4.95], [1.45, 2.25], [11.8, 12.75]] } },
+ "top": { "x0": 210, "x1": 1880, "rows": [700, 1060], "s": 78.04, "xRef": 742.0, "zRef": 0.0, "centrePx": 881.8, "probe": [0], "zMax": 12.0,
+   "exclude": [[-4.25, 3.45]] },
+ "front": { "rows": [180, 686], "cols": [2330, 2870], "s": 78.04, "centrePx": 2599.6, "groundPx": 687.6, "yGround": 0.0 }
+}

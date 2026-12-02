@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "name": "bugsweep-respawn",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "24ccfec4560339c0f35398e9f6da8770f9f56dbea419cbcbc3809d3ac353ed4e",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/snap.mjs",
+    "scenes/bugsweep-respawn.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:46125/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "before",
+      "file": "01-before.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.8,
+      "litFraction": 0.9947,
+      "colors": 457
+    },
+    {
+      "name": "lost",
+      "file": "02-lost.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 80.7,
+      "litFraction": 0.9946,
+      "colors": 495
+    },
+    {
+      "name": "respawned",
+      "file": "03-respawned.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82,
+      "litFraction": 0.9947,
+      "colors": 458
+    },
+    {
+      "name": "respawned-twice",
+      "file": "04-respawned-twice.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.9,
+      "litFraction": 0.9946,
+      "colors": 468
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__SCN = (() => { let s = __G.war.carrier.mesh; while (s.parent) s = s.parent; return s; })(), window.__C = () => { let n = 0, vis = 0, huey = 0; __SCN.traverse(o => { n++; if (o.visible) vis++; if (/huey|uh1|rotor/i.test(o.name || '')) huey++; }); return { nodes: n, visible: vis, hueyNamed: huey, warUnits: __G.war.units.length, pool: __G.pool.list.filter(V => V.exists).length, poolAll: __G.pool.list.length, lives: __G.G.lives, alive: __G.Z.alive, craft: __G.G.craft, state: __G.G.state, mat: __G.G.mat }; }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__c0 = __C(), __c0)",
+      "label": "counts at the start",
+      "value": {
+        "nodes": 8628,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 90.63531
+      }
+    },
+    {
+      "expr": "(() => { let n = 0; while (__G.Z.alive && n < 60) { __G.hurtPlayer(0.5, 'TEST', null, null); n++; } return { hits: n, alive: __G.Z.alive, lives: __G.G.lives, msg: document.getElementById('msg').textContent }; })()",
+      "label": "the Huey shot down",
+      "value": {
+        "hits": 60,
+        "alive": true,
+        "lives": 3,
+        "msg": "FUEL TANK HIT  -  LEAKING"
+      }
+    },
+    {
+      "expr": "(window.__c1 = __C(), __c1)",
+      "label": "counts after the respawn",
+      "value": {
+        "nodes": 8631,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 92.84027999999999
+      }
+    },
+    {
+      "expr": "(() => { const P = __G.pool, I = __G.ISLANDS.find(I => I.owner === 1 && I.pad); const a = P.spawnM151(I), b = P.spawnM35(I); window.__sp = [a, b]; return { a: a && a.id, b: b && b.id, ...__C() }; })()",
+      "label": "two vehicles spawned",
+      "value": {
+        "a": "m151-13",
+        "b": "m35-14",
+        "nodes": 8631,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 8,
+        "poolAll": 8,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 93.47529
+      }
+    },
+    {
+      "expr": "(() => { const P = __G.pool; const r = __sp.map(V => V ? P.remove(V) : null); return { removed: r, ...__C() }; })()",
+      "label": "both removed",
+      "value": {
+        "removed": [
+          true,
+          true
+        ],
+        "nodes": 8631,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 94.09028999999998
+      }
+    },
+    {
+      "expr": "(window.__c2 = __C(), __c2)",
+      "label": "counts after spawn + remove",
+      "value": {
+        "nodes": 8631,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 94.42028999999998
+      }
+    },
+    {
+      "expr": "(() => { let n = 0; while (__G.Z.alive && n < 60) { __G.hurtPlayer(0.5, 'TEST', null, null); n++; } return n; })()",
+      "label": "lost again",
+      "value": 60
+    },
+    {
+      "expr": "(window.__c3 = __C(), __c3)",
+      "label": "counts after the second respawn",
+      "value": {
+        "nodes": 8631,
+        "visible": 7720,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 94.74026999999998
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!__G.Z.alive",
+      "label": "the Huey is lost",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "__c1.alive && __c1.craft === \"heli\" && __G.H.landed",
+      "label": "back in a Huey on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__c1.lives === __c0.lives - 1 || __c1.lives === __c0.lives",
+      "label": "one life gone (or the fleet counter, not lives)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__c1.nodes - __c0.nodes) <= 40 && __c1.warUnits <= __c0.warUnits + 4 && __c1.poolAll === __c0.poolAll",
+      "label": "no orphaned scene nodes, units or vehicles after the respawn",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__c2.poolAll === __c1.poolAll && Math.abs(__c2.nodes - __c1.nodes) <= 40",
+      "label": "the pool and the scene are back where they were",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__c3.nodes - __c1.nodes) <= 40 && __c3.poolAll === __c1.poolAll",
+      "label": "no growth per respawn cycle",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T14:02:46.439Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 5/6 expects, 0 page errors, 0 console errors",
+  "durationMs": 278342,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/runs/2026-11-06_14-02-46-bugsweep-respawn"
+}

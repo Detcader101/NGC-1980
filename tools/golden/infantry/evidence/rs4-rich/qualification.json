@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "implementation_commit": "5e2163311f6f9dbe7ac2479703d06ff4a6d2d5dc",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "e053f1705a17e60347d0ada0b1c68960ae2b5ba9",
+  "source_sha256": {
+    "native/crates/ngc-infantry/src/invbridge.rs": "6e01f18d56433d6a78bfda2c5fad2745ba3eec882ca064058d78a2463852c741",
+    "native/crates/ngc-infantry/src/lib.rs": "4737efdec9b83872814c5f3efe0f5693c5b3f2d97cafbe73ba24c50cc2d3fa95",
+    "native/crates/ngc-infantry/src/richmarine.rs": "f04427cc7f3d46d814245022a306bd66a4fcfcfdba81bf35ba38643393e32d01",
+    "native/crates/ngc-infantry/src/rifleman.data.json": "81a20a050324428be0b5b7034744ffdce052b2b11c4baac1ce6dd1f3c0a4b7a8",
+    "native/crates/ngc-infantry/src/rifleman.rs": "330a5e71368b560fc4e1503894700e26ac1d8bba83f0a72ba1a0071a04b16b40",
+    "native/crates/ngc-infantry/src/rifleprojectile.rs": "65e33a89131687b669400c882225f19dc0a5841ecaaa3b55660ff9c7037ec122",
+    "native/crates/ngc-infantry/src/soldier.data.json": "b4cba394889923b264d7ae9d8e55d6a44cc29a9e27c9fa45cb415fe9fe72e28e",
+    "native/crates/ngc-infantry/src/soldier.rs": "af5273f88d6f1638e8cbc763679fd86270a097d670e1cc5e465d5ec58c511349",
+    "native/crates/ngc-infantry/src/weapons.data.json": "d91c9747a13f917babc5bd8cf43931a9fe246785848c322b01cbed0eaad6165d",
+    "native/crates/ngc-infantry/src/weapons.rs": "d90604367dc76d13016f04c7e2133cc1b9d32894954394a2aa7c8c76b29f4828",
+    "native/crates/ngc-infantry/tests/common/invbridge.rs": "85388ea69b9e91ab2bd82e467e245107596b7ec7096c59e8348e89fab8856559",
+    "native/crates/ngc-infantry/tests/common/mod.rs": "1c39642dfb5f7233792584073f547626fe5afe8249d367f93c6d1f216ab3308d",
+    "native/crates/ngc-infantry/tests/invbridge.rs": "c1051e4ed6f0d5eb21140eee64eba8baf99d0755153864ffbd35afdea00aba35",
+    "native/crates/ngc-infantry/tests/richmarine.rs": "f2fb6a7f6f65b8847ed5da59d63ffe31de1edb9cdc47d974cbc73001f9a6bb65",
+    "native/crates/ngc-infantry/tests/richmarine_bench.rs": "fbe720d08cb79ddb583f3b6ece59685e939c6ca941ec49e9d0df0c853dcca277",
+    "native/crates/ngc-infantry/tests/rifleman.rs": "c0c2f9b613dcd2286178da2ad175204a73b46feaba603637ff26a921b39e66d4",
+    "native/crates/ngc-infantry/tests/soldier.rs": "2ea55c2caba9ea9388e68c97c4665f887848085e9665edde010a2ef332fb7254",
+    "native/crates/ngc-infantry/tests/soldier_bench.rs": "6a22aa2765b56fa0faa88d3c35508510be9a144fa20c0a9fdc05c2a659796633",
+    "native/crates/ngc-infantry/tests/weapons.rs": "37f95d983a3c3d9d53b2aa1678246fc8ad8e8673a36f7f8442fc8fd2c6643289",
+    "native/crates/ngc-infantry/tests/weapons_bench.rs": "66c4d98cde431ff2113973609f49adf5a66d79723284b9dd3b2a684ed934a553",
+    "native/golden/infantry/invbridge.reference.json.gz": "24e9dea8cd54340c2217f1dc36dc7ef8eb4112d2fc9bfbd3bb79c6a9266b0879",
+    "native/golden/infantry/richmarine.reference.json.gz": "8e90af34e7782c7873c061fb05fc0959d50e565dc61c196a5afaff697037881a",
+    "native/golden/infantry/rifleman-more.reference.json.gz": "9728442feda554d8667d122376b339f3b43261c6b4081fb71a4ff37cbbff9342",
+    "native/golden/infantry/soldier-more.reference.json.gz": "b583b20621597a050c8d2a0794d7a73604d501c2a3274c302b8c9d116b85c686",
+    "native/golden/infantry/weapons-more.reference.json.gz": "1cad51d2037331dd3583e55f00f344e8e54a7f61d9065d28ca9d6a4c80856038",
+    "tools/golden/infantry/_support/invbridge-state.mjs": "68d2801ee7c408e9266ca9bf0bb7845fb49221cf526aaa8b2bb0fbf22a0d9c6f",
+    "tools/golden/infantry/_support/oracle.mjs": "6c4a5910aa801360a5a5bebb2275f10d7923344e946bd9f01a110f54d0bf1d1e",
+    "tools/golden/infantry/_support/richmarine-state.mjs": "51fb2b587b6feb8e2e24bdb4a41d80f3fe37e8aa4742b9f5288163a7efda891c",
+    "tools/golden/infantry/_support/rifleman-data.mjs": "54cd3d7c763ccaa7eae0d67c75372156a22bcb84c07319cb9adf7ab87ca25f9d",
+    "tools/golden/infantry/_support/run.mjs": "dc5d930a56141ed39b7c32f2f941e33bc8b0568ad633ca4461c8e4f08627b3c7",
+    "tools/golden/infantry/_support/soldier-data.mjs": "bbb2a8374d14fab2bd14d450d2c80e0628fc2d650f08e9c430e73be8c0f26f8d",
+    "tools/golden/infantry/_support/weapons-data.mjs": "d3e90c72884243d9b55d7503f2c916543bb093664b678f3047a746a316f5836c",
+    "tools/golden/infantry/invbridge.mjs": "2aafb0a5e43eca4e8f2647ae572c2dd932a72d1807e294d5fedbd0c928079904",
+    "tools/golden/infantry/richmarine.mjs": "753eac3ef3e7eba3f2e03a7c7f92ba6c6c59843c22464ccf4b9b178cc320dc55",
+    "tools/golden/infantry/rifleman-more.mjs": "7cf7ac820ac05429abf9d5f74da964954a282f533517a56e0dda8e9a25f37ae2",
+    "tools/golden/infantry/soldier-more.mjs": "d71ead0753c4752fcf76827c541f513fae27fcd259b9695f9e4a5ff9454b61f7",
+    "tools/golden/infantry/weapons-more.mjs": "e53f191aec1546ebb99f1a33dafd1e92b7935fda507f99b7d8ff4dcc06ecf00c"
+  },
+  "workspace": {
+    "passed": 479,
+    "failed": 0,
+    "ignored": 2
+  },
+  "comparison_counts": "Acc values include numeric leaves, exact nonnumeric leaves, keys and lengths; every numeric value meets the stated tolerance.",
+  "weapons": {
+    "isolated_steps": 1517,
+    "arithmetic": {
+      "values": 821,
+      "exact": 821,
+      "tolerance": "EXACT"
+    },
+    "sights": {
+      "values": 41,
+      "exact": 41
+    },
+    "base": {
+      "values": 50841,
+      "exact": 50841
+    },
+    "more": {
+      "values": 297170,
+      "exact": 297167,
+      "worst_relative_error": 2.719e-16
+    }
+  },
+  "soldier": {
+    "isolated_steps": 2670,
+    "constructors": {
+      "values": 1521,
+      "exact": 1521,
+      "tolerance": "EXACT"
+    },
+    "metabolic": {
+      "values": 216,
+      "exact": 216,
+      "tolerance": "EXACT"
+    },
+    "base": {
+      "values": 272284,
+      "exact": 272214,
+      "worst_relative_error": 1.551e-15
+    },
+    "more": {
+      "values": 342044,
+      "exact": 341955,
+      "worst_relative_error": 2.51e-15
+    }
+  },
+  "rifleman": {
+    "isolated_steps": 1296,
+    "constructors_restore": {
+      "values": 560574,
+      "exact": 560574,
+      "tolerance": "EXACT"
+    },
+    "output": {
+      "values": 556789,
+      "exact": 556719,
+      "worst_relative_error": 1.844e-14
+    }
+  },
+  "invbridge": {
+    "isolated_steps": 392,
+    "output": {
+      "values": 716601,
+      "exact": 716571,
+      "worst_relative_error": 5.745e-15
+    }
+  },
+  "richmarine": {
+    "isolated_steps": 1368,
+    "constructors_restore": {
+      "values": 1168824,
+      "exact": 1168824,
+      "tolerance": "EXACT"
+    },
+    "output": {
+      "values": 1159666,
+      "exact": 1159596,
+      "worst_relative_error": 3.662e-15
+    },
+    "original_bench_cost_ms_per_sim_s": 1.32,
+    "unchanged_cost_threshold_ms_per_sim_s": 4
+  },
+  "goldens": {
+    "files": 32,
+    "cases": 3436,
+    "steps": 12367,
+    "bytes": 19861967
+  },
+  "checks": {
+    "workspace": "workspace.log",
+    "clippy": "clippy.log",
+    "windows": "windows-check.log",
+    "format": "fmt.log",
+    "determinism": "determinism.log",
+    "saved_bytes": "saved-bytes.log",
+    "audit": "audit.log",
+    "replay": "replay.log.gz"
+  },
+  "limits": [
+    "Full FieldCare::step remains the next unqualified batch; only pick_aid was previously integrated.",
+    "Whole groundwarbench4 and remaining field-care/integration buddyaidbench assertions still need the full care loop and test host.",
+    "No figures/rest-of-task-B/canvas completion claim.",
+    "No tolerance exception, bound change or JS/gameplay fix. CDX-011/012 parity failures resolved.",
+    "No source/war/core/workspace/app edit, new dependency, merge/rebase/push.",
+    "No Windows runtime/render/audio/device qualification."
+  ]
+}

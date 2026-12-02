@@ -1,0 +1,8 @@
+{
+ "image": "../../../docs/ngc1980/reference/m60a3/ms52223-sheet1-traceable-front.png",
+ "out": "trace-front.json",
+ "source": "MS52223(AT) sheet 1 front view (see side.config.json). Crop x 1050-1900, y 400-1100 resampled vertically by 4.182/4.253. Scale 4.182 px/in = 164.65 px/m from the 143 in width over the tracks (598 px, native x 1126-1724); vertical labels 129-3/16 and 136-3/8 read +0.0 % after the resample, the 69-1/16 turret datum line +1.4 %. Centre line at native x 1425 (midway between the 143 in extension lines; the drawn centre line through the gun is at 1432.5, 1.8 in right of it)",
+ "frame": "M60A3 hull frame: x right (the tank's right is the drawing's left: front view, looking aft), y up from the ground (native y 1033 = crop 622.4)",
+ "threshold": 140, "eraseLen": 420, "dilate": 2,
+ "front": { "rows": [20, 622], "cols": [10, 840], "s": 164.65, "centrePx": 375, "groundPx": 622.4, "yGround": 0 }
+}

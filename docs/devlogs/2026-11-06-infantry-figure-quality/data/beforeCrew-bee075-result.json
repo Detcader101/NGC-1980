@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "name": "lpcrews",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "145205216ffbeb0c87b7a5a1b4900aa2ffb0978b143c8f0f0a7602a1f23c4cd6",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "tools/scenes/lpcrews.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-lpcrews"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:46065/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "tomcat_cockpit",
+      "file": "01-tomcat_cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 70.1,
+      "litFraction": 0.984,
+      "colors": 165
+    },
+    {
+      "name": "tomcat_crew_close",
+      "file": "02-tomcat_crew_close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76.3,
+      "litFraction": 0.953,
+      "colors": 132
+    },
+    {
+      "name": "tomcat_crew_side",
+      "file": "03-tomcat_crew_side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 106.2,
+      "litFraction": 0.997,
+      "colors": 84
+    },
+    {
+      "name": "tomcat_front34",
+      "file": "04-tomcat_front34.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.1,
+      "litFraction": 0.9991,
+      "colors": 120
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => { const A = __A, [y, p, d, x, yy, z] = '2.3,0.45,8,0,0.8,-5'.split(',').map(Number); Object.assign(A.cam, { yaw: y, pitch: p, dist: d }); A.cam.t.set(x || 0, yy || 0, z || 0); A.S.canopy = 1; return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const A = __A, [y, p, d, x, yy, z] = '2.0,0.35,3.2,0,0.9,-5'.split(',').map(Number); Object.assign(A.cam, { yaw: y, pitch: p, dist: d }); A.cam.t.set(x || 0, yy || 0, z || 0); A.S.canopy = 1; return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const A = __A, [y, p, d, x, yy, z] = '1.5708,0.2,3.6,0,0.9,-4.8'.split(',').map(Number); Object.assign(A.cam, { yaw: y, pitch: p, dist: d }); A.cam.t.set(x || 0, yy || 0, z || 0); A.S.canopy = 0; return true; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const A = __A, [y, p, d, x, yy, z] = '2.4,0.3,26,0,0,0'.split(',').map(Number); Object.assign(A.cam, { yaw: y, pitch: p, dist: d }); A.cam.t.set(x || 0, yy || 0, z || 0); A.S.canopy = 0; return true; })()",
+      "value": true
+    }
+  ],
+  "expects": [],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T08:01:35.359Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 0/0 expects, 0 page errors, 0 console errors",
+  "durationMs": 78412,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-lpcrews"
+}

@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "status": "QUALIFIED",
+  "implementation_commit": "de46aa561e95b0c60ac3e1a4654bd4be8f6b97f2",
+  "implementation_batch_base": "a9c5ed58e25a0576e64b4ac79dd9d30ebc9104e5",
+  "parent_qualified": "3ec7a0a0f48f1e0129a448b9112d295f390fdd35",
+  "branch": "ngc/native-infantry-rs4",
+  "workspace": {
+    "passed": 586,
+    "failed": 0,
+    "ignored": 2
+  },
+  "checks": {
+    "workspace_fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_all_targets": true,
+    "cargo_jobs_max": 6,
+    "mutable_input_api": "all Rust checks repeated after refinement; no exporter/oracle/fixture changes"
+  },
+  "goldens": {
+    "files": 79,
+    "cases": 8092,
+    "steps": 19604,
+    "bytes": 135954121,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 79,
+    "previous_74_hashes": "unchanged",
+    "audit": "pass",
+    "frozen": true
+  },
+  "modules": {
+    "foot": {
+      "cases": 391,
+      "independent_steps": 613,
+      "raw": 74497,
+      "raw_exact": 74497,
+      "next": 74682,
+      "next_exact": 74682,
+      "ordered_calls": 115592,
+      "ordered_calls_exact": 115592,
+      "outside": 0
+    },
+    "foot_leaves": {
+      "cases": 3,
+      "independent_steps": 417,
+      "raw": 12737,
+      "raw_exact": 12737,
+      "next": 12664,
+      "next_exact": 12664,
+      "ordered_calls": 2385,
+      "ordered_calls_exact": 2385,
+      "outside": 0
+    },
+    "foot_marine_forwarding": {
+      "cases": 1,
+      "independent_steps": 35,
+      "raw": 4041,
+      "raw_exact": 4041,
+      "next": 4073,
+      "next_exact": 4073,
+      "ordered_calls": 262,
+      "ordered_calls_exact": 262,
+      "outside": 0,
+      "scope": "external-controller fixture, not whole marine.js"
+    },
+    "marine_camera": {
+      "cases": 1,
+      "independent_steps": 120,
+      "raw": 21949,
+      "raw_exact": 21949,
+      "next": 21955,
+      "next_exact": 21950,
+      "ordered_calls": 658,
+      "ordered_calls_exact": 658,
+      "outside": 0,
+      "worst_relative": 2.594e-16
+    },
+    "marine_input": {
+      "cases": 1,
+      "independent_steps": 230,
+      "raw": 74980,
+      "raw_exact": 74980,
+      "next": 74756,
+      "next_exact": 74756,
+      "ordered_calls": 3393,
+      "ordered_calls_exact": 3393,
+      "outside": 0
+    }
+  },
+  "original_movement_assertions": {
+    "footbench_source": 28,
+    "footbench_native": 28,
+    "marinebench_source": 23,
+    "marinebench_native": 23,
+    "bounds": "unchanged"
+  },
+  "release_costs": {
+    "units": "microseconds",
+    "warmups": 256,
+    "samples": 4096,
+    "columns": [
+      "min",
+      "mean",
+      "worst"
+    ],
+    "Walker::step/walking/road/flat/1-60s": [
+      2.5,
+      2.660409,
+      32.971
+    ],
+    "FootCraft::update/default-slots/keyboard-walk/flat/1-60s": [
+      4.1,
+      4.42655,
+      39.391
+    ],
+    "MarineInput::prepare_frame/keyboard-walk/no-UI/no-burden/1-60s": [
+      0.66,
+      0.719307,
+      21.211
+    ],
+    "MarineSim::step/healthy/rifleman/walking/flat/1-60s": [
+      62.061,
+      79.946483,
+      285.036
+    ],
+    "MarineCamera::step/first/walking-body/1-60s": [
+      0.37,
+      0.389999,
+      12.8
+    ],
+    "RichMarine::step/healthy/rifleman/stand/flat": [
+      27.851,
+      37.826965,
+      169.963
+    ],
+    "MarineAi::update/13-members/forced-think/no-targets": [
+      40.211,
+      42.853964,
+      169.573
+    ],
+    "FieldCare::step/9-healthy-members/no-casualty": [
+      0.45,
+      0.556762,
+      23.601
+    ],
+    "PlacementState::step/rifle/walk/no-events": [
+      0.58,
+      0.606656,
+      15.0
+    ],
+    "EventQueue/new-shot-enqueue-and-take": [
+      0.13,
+      0.135608,
+      0.19
+    ],
+    "action_sample/M16A1/tactical/L": [
+      0.06,
+      0.343835,
+      18.78
+    ],
+    "ActionState::step/M16A1/tactical/warm": [
+      3.93,
+      4.600792,
+      38.711
+    ],
+    "Viewmodel::update/M16A1/walk/warm/no-events": [
+      4.64,
+      5.264063,
+      409.719
+    ],
+    "pose_skeleton/M16A1/high/stand/flat-ground": [
+      13.08,
+      13.986328,
+      53.881
+    ]
+  },
+  "scope_limits": [
+    "Foot placeholder mesh/ensureLadders/constructor UUID data not claimed",
+    "No DOM/UI/audio/render-device execution",
+    "No whole marine.js grenade/loot/care controller claim",
+    "Real input/camera pure rules are implemented and independently qualified"
+  ],
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "cbbec1767ba370e780bddef9430800c184e3ac4afdf280215e29eb06329e4f0c",
+    "native/crates/ngc-infantry/examples/runtime_costs.rs": "de72e442a53285da5761bc517df0a3764900b5c5bec311e8a2e0fd9c191a620e",
+    "native/crates/ngc-infantry/src/foot.rs": "ad553f96b216f56f5ad4847d914359f043568dc68a3e56614a3431a881d4f0ab",
+    "native/crates/ngc-infantry/src/foot/input.rs": "45a0f0a8ee1731c8c2a4f993bc71475e0f1f72656ad4dec348e750a5c852c982",
+    "native/crates/ngc-infantry/src/lib.rs": "1d3fe7c19ef842dae438d971ad798ba273493117b3933e72603ae567227e6e71",
+    "native/crates/ngc-infantry/tests/foot.rs": "5a1cac590248c9287e910f105ab0a01f7cd77ad1faef560e6ee87ab073f3cf10",
+    "native/crates/ngc-infantry/tests/foot_craft_support/leaves.rs": "7c438a132210d9a69d16f03978895aef6fea3746c5a94e123aaa4173e5776219",
+    "native/crates/ngc-infantry/tests/foot_craft_support/marine.rs": "2f2460e1cd502adbc6703a3f9abf6c4ce0ac9e0f19dfea22d6f166054284f28b",
+    "native/crates/ngc-infantry/tests/foot_craft_support/mod.rs": "57d18a8c0f676e486dfd43076cdf3e7d4fe7467b1de3602ededb3697db4b83f7",
+    "native/crates/ngc-infantry/tests/foot_craft_support/real_camera.rs": "f4637e125748c4ec420ad8ebbade0e9852c11a5a3087754ffb491e49a226f819",
+    "native/crates/ngc-infantry/tests/foot_craft_support/real_input.rs": "8bd9c99e682604524f6e64c9733e01065b3a8615edda7b808c9350e8f04830f5",
+    "native/golden/infantry/foot-leaves.reference.json": "34bcb754a90cc874e199d48397f23a18b07e0f921d7f1d3bb5d36f0be5ddafd5",
+    "native/golden/infantry/foot-marine.reference.json": "3c16960552a80b34416d562fa802d7e7ed14cfbbd977d84b49e50df0d79a8913",
+    "native/golden/infantry/foot.reference.json.gz": "fa286e154e758b72afbb40533ef0da47acb809a1777caa83b0f0af4990dadc3f",
+    "native/golden/infantry/marine-camera.reference.json": "cd454ec313ec7648dbdd5d55ce9d82767f19bbdf5a5ed11de1cfd9f78091ba4e",
+    "native/golden/infantry/marine-input.reference.json.gz": "a7e483a815b182bb6ff5aa8e42d15cc7078fc169e715e2321455096a59260df4",
+    "tools/golden/infantry/_support/foot-craft-state.mjs": "396feea548de4803c847464e9e098e945aff4bd23e82c4c38e5d7382d1d79f96",
+    "tools/golden/infantry/_support/foot-marine-controller.mjs": "df3f21fc664d2798c7a8f99ddf2f0d58158d1c57e6d991d73738c3c68fd9b595",
+    "tools/golden/infantry/_support/run.mjs": "c899eb3ff62d4b3397584429150441827030adc29b031c3fd535ff05cc543741",
+    "tools/golden/infantry/evidence/rs4-foot-craft/state.json": "6699f5a1d6f1785d5ca58683593e77774eebf4b10191b5b2e52cdecf6ac40847",
+    "tools/golden/infantry/foot-leaves.mjs": "824b917a61c9350078fd65a5ed0378dcd86669a97886a9e2ca9b3f4a81be63bb",
+    "tools/golden/infantry/foot-marine.mjs": "9009492d8745720513b24bf14555160dab81fcd4e1d38b09f0869ce5c761994f",
+    "tools/golden/infantry/foot.mjs": "188b755727d0d3aed93e75f4f72649c8a549587bca1b4aaa2248e134b3e5d89e",
+    "tools/golden/infantry/golden-manifest.json": "3ec5154da65973b3b8a392f391d36960043ae7f874eed0d2de2feb325e94af0d",
+    "tools/golden/infantry/marine-camera.mjs": "6531b275e36099cdc333b0e0de4532222f7b625a6f290534631ff03d86f41b46",
+    "tools/golden/infantry/marine-input.mjs": "1ea541af4dd881fb975ce9c683ab5c92210fef65a70b6ea448ab88580c9babe7"
+  },
+  "evidence": {
+    "all-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/all-replay-first.log",
+      "bytes": 1893,
+      "sha256": "d94b6a72ce60ec9778f08c5ba5383ba5b61a768a35168140dbd05cfe2574442a"
+    },
+    "audit-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/audit-mutable-api.log",
+      "bytes": 136,
+      "sha256": "0fd2417e1f489809e81a21b2c955ce52242a243e364e330dbae2e5a8348fe6c5"
+    },
+    "audit-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/audit-pre.log",
+      "bytes": 136,
+      "sha256": "0fd2417e1f489809e81a21b2c955ce52242a243e364e330dbae2e5a8348fe6c5"
+    },
+    "audit.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/audit.log",
+      "bytes": 136,
+      "sha256": "0fd2417e1f489809e81a21b2c955ce52242a243e364e330dbae2e5a8348fe6c5"
+    },
+    "camera-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/camera-export-first.log",
+      "bytes": 152,
+      "sha256": "3cf8b71d68ca74afcc50e6dd4bbd0f53a7dc876ff990fb82172b5a54a5672d38"
+    },
+    "camera-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/camera-replay-first.log",
+      "bytes": 2514,
+      "sha256": "3eae69a38044718fc84be403c9efa57c4f8824ff54b73c9199c7ba669422418e"
+    },
+    "clippy-camera-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-camera-pre.log",
+      "bytes": 1159,
+      "sha256": "ffca98102cb42080b7aaaa68a18e97a97773d763650aaab14149824db49e594e"
+    },
+    "clippy-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-first.log",
+      "bytes": 177,
+      "sha256": "b939e33ecfdfe4ebb7a2eba499e05e192b0c2a9abbf9dc085295b11e52fde1bc"
+    },
+    "clippy-initializer-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-initializer-corrected.log",
+      "bytes": 177,
+      "sha256": "9f1f6d007a30d7047d6969ac7e1bf095ebaf94f4442a0c06f687f3af1bb2ac7a"
+    },
+    "clippy-input-final-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-input-final-pre.log",
+      "bytes": 177,
+      "sha256": "240c06e3137ba147f5c85fac735f4e47fb9c92487d6985af4116fbae39a82620"
+    },
+    "clippy-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-mutable-api.log",
+      "bytes": 177,
+      "sha256": "f46cf8cbdcf7e680a30dd6dcee93d247db8add882e19f7fc3f85383d5de67f50"
+    },
+    "clippy-world-supertrait.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy-world-supertrait.log",
+      "bytes": 1328,
+      "sha256": "c2a1e66084c454cd355beaf0df148cd69417711b2d90b9cdbe5bdedc93326603"
+    },
+    "clippy.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/clippy.log",
+      "bytes": 70,
+      "sha256": "bf407c5f01067fab815737b53ca1cdcadc55c305a559876ae780aaa26f2d21ba"
+    },
+    "compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/compile-first.log",
+      "bytes": 177,
+      "sha256": "c7c2314963ab69af5421101c3c6ec39c4998a96709908cd0c63823901c58936b"
+    },
+    "determinism.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/determinism.log",
+      "bytes": 23960,
+      "sha256": "2950d01c31eeba7fde88484f737642485be2eee7b94303b3a9dc15058f540545"
+    },
+    "export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/export-first.log",
+      "bytes": 1607,
+      "sha256": "c1147b46add29b3299e410e2ff5ccf3f5a4021de328fe6b8bbab8c54c7dbfffa"
+    },
+    "export-host-metadata-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/export-host-metadata-corrected.log",
+      "bytes": 148,
+      "sha256": "442188d7846ac25476c48d634f5b3097352aad70b8dbd8a83ed63eb6fa906862"
+    },
+    "export-key-order-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/export-key-order-corrected.log",
+      "bytes": 1069,
+      "sha256": "6e2a180dd888b8712cffd3117fa716e986cf408b1daa6b51e5e538ef0b71eaa9"
+    },
+    "fmt-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/fmt-mutable-api.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-workspace-final.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/fmt-workspace-final.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "frozen-after-helper-extension.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/frozen-after-helper-extension.log",
+      "bytes": 148,
+      "sha256": "442188d7846ac25476c48d634f5b3097352aad70b8dbd8a83ed63eb6fa906862"
+    },
+    "frozen-check-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/frozen-check-mutable-api.log",
+      "bytes": 114,
+      "sha256": "745f75ae43b5d1e66945276699bf5150db38f385bdca30611d03af918775cf93"
+    },
+    "frozen-check.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/frozen-check.log",
+      "bytes": 64,
+      "sha256": "6b2baea7265a105a76c76bad60a2840cf5fa7119b99d9d41b3505cebfa68120f"
+    },
+    "input-compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/input-compile-first.log",
+      "bytes": 177,
+      "sha256": "a0b0b4d6fb053dec44d97ce8026e96bee4fbe088f07c1922da82ed6fb666b770"
+    },
+    "input-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/input-export-first.log",
+      "bytes": 153,
+      "sha256": "efd6721eaa81df4435d5ecdd7a8593640dcb98aebdda80d3b427b1abedeaf6a8"
+    },
+    "input-parameter-encoder-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/input-parameter-encoder-corrected.log",
+      "bytes": 3079,
+      "sha256": "45fa2263dadc5b08e1c3e1c628ee638d9d2e25ea506942246d48f7b9f4f4d1c0"
+    },
+    "input-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/input-replay-first.log",
+      "bytes": 4098,
+      "sha256": "8f85dfa93c0a7f558eb99dcc37e8b90090a3e2556777f043af9a159546214a7c"
+    },
+    "leaves-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/leaves-export-first.log",
+      "bytes": 150,
+      "sha256": "f3354d647ec5adec98b9ea58971be63de45b57ebc457756ca63ad05c570bbfac"
+    },
+    "leaves-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/leaves-replay-first.log",
+      "bytes": 1378,
+      "sha256": "412226e0ef5a8dd92d1d7c2288e17b16e971a368fa6844bf73f1bf1724b0c9ae"
+    },
+    "marine-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/marine-export-first.log",
+      "bytes": 150,
+      "sha256": "f18ac9a9491e542dd461844714551e76f5fb80aeb2514ee52701d10990a53541"
+    },
+    "mutable-frame-api-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/mutable-frame-api-corrected.log",
+      "bytes": 3079,
+      "sha256": "24914dea2253935cf867a525476e98544dbe7946e7c8903f4131ea9fb39f4f14"
+    },
+    "mutable-frame-api-replay.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/mutable-frame-api-replay.log",
+      "bytes": 1100,
+      "sha256": "9397d13c0f3e0c386992d2486719be1727c7d579f911fb94286e4d5059780270"
+    },
+    "presentation-costs-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/presentation-costs-mutable-api.log",
+      "bytes": 879,
+      "sha256": "8b0e523d3504a0a3fb28a791629fee28214a39d0ec09a8a4f781cc9490ad594d"
+    },
+    "presentation-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/presentation-costs.log",
+      "bytes": 880,
+      "sha256": "c331dbae87836be4b67eefcbebfede2917b548b6ae9d79ff539869e44c9b6f21"
+    },
+    "replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/replay-first.log",
+      "bytes": 877,
+      "sha256": "615aa440ff5b8c047fee30f8f0b96cd7b362ea3f642b52a3c83cf9453815bd03"
+    },
+    "replay-shared-helper.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/replay-shared-helper.log",
+      "bytes": 517,
+      "sha256": "10938b65c726c8e8a3fed74c8adc35e9c09edc24e12de529d52cb16628d54c2e"
+    },
+    "runtime-costs-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/runtime-costs-mutable-api.log",
+      "bytes": 1261,
+      "sha256": "64fd5757da3ac8faa1f2548c00262f1067f226bad205ec464a6465c3178cc7e1"
+    },
+    "runtime-costs-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/runtime-costs-pre.log",
+      "bytes": 1022,
+      "sha256": "d1cc1079233ba63a794d3e024bc52baef07ddff0d0d3e96f01c4397d713defb9"
+    },
+    "runtime-costs-with-real-input-camera.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/runtime-costs-with-real-input-camera.log",
+      "bytes": 1261,
+      "sha256": "cfbb259260470e3236a1c67165a1367c06d89cce489aea5797fb47be5cdb2b1a"
+    },
+    "runtime-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/runtime-costs.log",
+      "bytes": 1154,
+      "sha256": "ed8a143dd90023d8423d8a8ef9ab766463655c8d2525f5b9bce811e482bfe2ae"
+    },
+    "scoped-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/scoped-mutable-api.log",
+      "bytes": 7113,
+      "sha256": "8859e87c5c63eedc7e9aceaa66f6805d8c24c2dc2e3d27beff388e980d64050d"
+    },
+    "scoped-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/scoped-pre.log",
+      "bytes": 1893,
+      "sha256": "7a2f128f20ff952312999074db8be855aef11a7763bc53417b34aa75db6f6c15"
+    },
+    "scoped.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/scoped.log",
+      "bytes": 7113,
+      "sha256": "30415f0579d09c238d0f81665ed56b732ba9e9cc1c091398bb550cf8d643ab0c"
+    },
+    "state.json": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/state.json",
+      "bytes": 10252,
+      "sha256": "6699f5a1d6f1785d5ca58683593e77774eebf4b10191b5b2e52cdecf6ac40847"
+    },
+    "windows-gnu-mutable-api.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/windows-gnu-mutable-api.log",
+      "bytes": 177,
+      "sha256": "b9887fab8c7f44e61787ff9540bd19764606d42b01d9d8937ca94b1fa38fc54e"
+    },
+    "windows-gnu.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/windows-gnu.log",
+      "bytes": 177,
+      "sha256": "7201e2ffe518630ad52e6dead46430a58900972579df3b46d3771632de7763eb"
+    },
+    "workspace-mutable-api.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/workspace-mutable-api.log.gz",
+      "bytes": 14975,
+      "sha256": "1a57f37e8f4e7f9c3cdb47224d94b5ec3463d9e74c302741f6e499c27ca06195"
+    },
+    "workspace.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-foot-craft/workspace.log.gz",
+      "bytes": 14992,
+      "sha256": "16864e06a00ecdc2f7a1fa734dbd231b5ebac9b6729fff0e00393e2b0f27a2fa"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+PASS gait 0 m/s periodic and alternating: {"seam":0,"opposition":0,"maxLift":0}
+PASS gait 0.1 m/s periodic and alternating: {"seam":8.533062784144011e-9,"opposition":2.3462135012586316e-16,"maxLift":0.023333333333333338}
+PASS gait 1.52 m/s periodic and alternating: {"seam":4.838310263544089e-8,"opposition":1.2490009027033011e-15,"maxLift":0.0907981000420613}
+PASS gait 2.74 m/s periodic and alternating: {"seam":5.7932399211146914e-8,"opposition":1.1102230246251565e-15,"maxLift":0.13959583742064385}
+PASS gait 5.8 m/s periodic and alternating: {"seam":1.0273769868174298e-7,"opposition":1.5838025335668249e-15,"maxLift":0.22998636363327887}
+PASS forward 1.52 m/s: support boot holds ground and limb lengths: {"maxSlide":1.3427073474666367e-15,"limbError":2.220446049250313e-16,"lowestSole":0.003896796247723905}
+PASS backward 1.52 m/s: support boot holds ground and limb lengths: {"maxSlide":1.4229301284793645e-15,"limbError":2.220446049250313e-16,"lowestSole":0.0038930516059739323}
+PASS strafe 1.52 m/s: support boot holds ground and limb lengths: {"maxSlide":1.3517848686956847e-15,"limbError":1.1102230246251565e-16,"lowestSole":0.003999999999999684}
+PASS diagonal 1.52 m/s: support boot holds ground and limb lengths: {"maxSlide":1.2994827337208943e-15,"limbError":2.220446049250313e-16,"lowestSole":0.003960768645701537}
+PASS forward 2.74 m/s: support boot holds ground and limb lengths: {"maxSlide":1.3608726004012153e-15,"limbError":3.3306690738754696e-16,"lowestSole":0.0039361133789225095}
+PASS backward 2.74 m/s: support boot holds ground and limb lengths: {"maxSlide":1.373340159806892e-15,"limbError":2.220446049250313e-16,"lowestSole":0.0039272098393207805}
+PASS strafe 2.74 m/s: support boot holds ground and limb lengths: {"maxSlide":1.3529241734648802e-15,"limbError":2.220446049250313e-16,"lowestSole":0.003999999999999726}
+PASS diagonal 2.74 m/s: support boot holds ground and limb lengths: {"maxSlide":1.897149936107019e-15,"limbError":2.220446049250313e-16,"lowestSole":0.003961868728364348}
+PASS forward 5.8 m/s: support boot holds ground and limb lengths: {"maxSlide":2.701431795413705e-15,"limbError":5.551115123125783e-16,"lowestSole":0.003974443454814819}
+PASS backward 5.8 m/s: support boot holds ground and limb lengths: {"maxSlide":2.7110037367691198e-15,"limbError":4.440892098500626e-16,"lowestSole":0.003960434563572354}
+PASS strafe 5.8 m/s: support boot holds ground and limb lengths: {"maxSlide":2.6911460315028915e-15,"limbError":4.440892098500626e-16,"lowestSole":0.003999999999999712}
+PASS diagonal 5.8 m/s: support boot holds ground and limb lengths: {"maxSlide":3.1421469200065623e-15,"limbError":5.551115123125783e-16,"lowestSole":0.003985018977613483}
+PASS stance blends remain finite at lean and breathing extremes
+PASS special pose bypasses standing foot solve down
+PASS special pose bypasses standing foot solve seat
+PASS special pose bypasses standing foot solve climb
+PASS special pose bypasses standing foot solve swim
+PASS seat mode starts from the grounded standing pose: 2.990857748484428e-13
+PASS climb mode starts from the grounded standing pose: 1.0674931859750787e-13
+PASS swim mode starts from the grounded standing pose: 4.0344383477916607e-13
+PASS tactical: no midpoint wrist teleport: 0.01683665254707503
+PASS speed: no midpoint wrist teleport: 0.01683665254707503
+PASS reload: no midpoint wrist teleport: 0.01683665254707503
+PASS charge: no midpoint wrist teleport: 0.007981592228702851
+PASS ia: no midpoint wrist teleport: 0.007981592228702851
+PASS checkMag: no midpoint wrist teleport: 0.00432391953950846
+PASS lateral head bob crosses both sides without phase-wrap kick: {"minBob":-0.0063791580092214225,"maxBob":0.006379158009226279,"maxJump":0.0003339106328316256}
+PASS pose uses simulation stride length
+PASS stance transition exports the stride actually used by the simulation
+PASS stationary swimming has no wrist jump at cycle wrap: 0.0021239217586057377
+PASS ladder: leaving the overlay preserves its wrist target: 0
+PASS aid: leaving the overlay preserves its wrist target: 0.00018714213082604808
+PASS self-aid dressing is hidden when swimming takes over
+38 passed, 0 failed

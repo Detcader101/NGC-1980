@@ -1,0 +1,24 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.48s
+     Running tests/footplatform.rs (native/target/debug/deps/footplatform-899f2c82eeda3d5d)
+
+running 1 test
+44 independently restored platform steps
+platform restoration: 710 values, 710 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+platform transforms/carry/settle: 2506 values, 2482 bit-identical (99.042 %), 0 outside rel 1e-9; worst rel err 7.330e-16 at 26/toShip.y
+platform world arguments: 264 values, 264 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_ship_transforms_and_independently_restored_carry_settle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/footsim.rs (native/target/debug/deps/footsim-ba783355a6eb80e0)
+
+running 1 test
+968 independent walker steps
+walker source raw state/scratch restoration: 44454 values, 44454 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+walker independent movement/world/event steps: 44504 values, 44504 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+walker world arguments: 208137 values, 208137 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_walker_from_every_recorded_state_including_world_queries_and_scratch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+

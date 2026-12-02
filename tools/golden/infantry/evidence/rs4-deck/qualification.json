@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "implementation_commit": "4bba5be9648fd2c5ec276f017cb7061a64e1f496",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "ea4cc9fe0c5d0ba3788316b6c99b3fc6f3a15b30",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "385d41c1c91b90ea589c74dad5add514f27688e86ffaef7445a2bd526f7b4a88",
+    "game/js/units/infantry/figinst.js": "f55d596de45ff62c3c7487069be2731f928faa671ed296b0804bc74a146829fa",
+    "game/js/units/infantry/humanfig.js": "edfa022f0edd1167c32ca4f18c91e721c2b2bf03136e3a32110b1591c93ed393",
+    "game/js/units/naval/deckcrew.js": "2eef2f50a0c364094d0010202f255e2df6aa11573e9d214c89e7e776a70f758d",
+    "native/crates/ngc-geo/src/model.rs": "950ee8332bce46d1e17ad4644735aee40b9772c1cca36bd36119fb070edcf21a",
+    "native/crates/ngc-infantry/src/deckcrew.rs": "7f691432700e3c0bc0893b0a6b5eeb3c76a30d4f7e9db646cad379d58a526b0b",
+    "native/crates/ngc-infantry/src/figinst.rs": "4bd55deafcb859d019a3519770922e6cc6aa6283504df98d7ea21cab0ad99fae",
+    "native/crates/ngc-infantry/src/humanfig.rs": "54e99a806b295bc44e404d37bfafdbc983b95e9e51edf5f8ffdf39075ce51b1e",
+    "native/crates/ngc-infantry/src/humanfig/people.rs": "936beccff3245ff9f832f401480fca246990e0f88b26ce2dfc9d958098a438a6",
+    "native/crates/ngc-infantry/src/humanhead.rs": "18a0b4cc89d056d12ee2202573078f150d7d6ba40106d85ce3d07b3acee134f9",
+    "native/crates/ngc-infantry/src/lib.rs": "ebaeb853a1b9cfae61555b7c1bfcd001e199219b82c0f7f5baae10c9941774eb",
+    "native/crates/ngc-infantry/tests/deck_bench.rs": "24d7c5a9720c6c3ec6aa1bf19d0d789af8a8f8ae943b23afdcd9d34b142f4d3a",
+    "native/crates/ngc-infantry/tests/deck_figures.rs": "4bd70b014c5f7a5c8f56e8bf1b9b2e67512ed88b88f10a189d2668ca56cafc92",
+    "native/crates/ngc-infantry/tests/deckcrew.rs": "51dc2e1c91a60833dc42672655246b7c19844175e28f9448705244fcbf3ba6b3",
+    "native/crates/ngc-infantry/tests/humanhead.rs": "04991b54a7b13c1ce31b61f668689579744602b78bc9c9f332641c529c2f5cdf",
+    "native/golden/infantry/deck-figures.reference.json.gz": "e3b4ed40fd2bc163bb2a7c5939653375e782e4291439cb51a5c3d7e3e3fc5f1c",
+    "native/golden/infantry/deckcrew.reference.json": "73519847c90676ffbfd2ae464aee5e6ab3b1ca0cdd4d645a831979acb735630f",
+    "native/golden/infantry/humanhead.reference.json.gz": "e8f5dc47b1bc0f6832dfd5a2cf83d9252a8be091016a37977c4833a7a9346195",
+    "tools/golden/infantry/_support/figurebench/lib.rs": "cb545ae93fbeb2092c046281bf13687d5e2ad1606cd59b30d0007748c3559db7",
+    "tools/golden/infantry/_support/figurebench/run.mjs": "0d7aae892fedba8713ddd78079696f98115e88e363a228b4d061bf3226e43b7a",
+    "tools/golden/infantry/_support/run.mjs": "21da1926bfb0c151abd292fd3c1a62b0df4d523a84b881dba1305bf6ee549ade",
+    "tools/golden/infantry/deck-figures.mjs": "43e4455d55b7ca53b5226c2005b27f3da8ee67ba80622cc6fde8a25eefb9080e",
+    "tools/golden/infantry/deckcrew.mjs": "678c38dc706d1c8d7db08f9743e164cd1bbda720d4795c0fa108297cc44f1950",
+    "tools/golden/infantry/golden-manifest.json": "d3337af341bdc240716f86573a73e31760e26e0cf6055c29f2391bcd4ebd05b2",
+    "tools/golden/infantry/humanhead.mjs": "e75b5817a1992ce89067dfcbfac15893e2de47834366cbf4275bd963d2ec1c45"
+  },
+  "scope": "Full source heads; complete default deck role, rest instancing and source crewUpdater; actual Albatross 36 crew attachment. Other people/Marine/crew/rotary paths remain.",
+  "heads": {
+    "cases": 330,
+    "float32_checks": 1396884,
+    "float32_exact": 1396884,
+    "metadata_checks": 514742,
+    "metadata_exact": 514742,
+    "skin_checks": 195663,
+    "skin_exact": 194368,
+    "worst_relative_error": 5.574e-14,
+    "tolerance": "DEFAULT for unrounded weights; EXACT pure curves/face selection; F32 typed surfaces all actually identical",
+    "pure_checks": 284,
+    "pure_exact": 284,
+    "original_head_budgets": "five faces x six levels, unchanged"
+  },
+  "deck_geometry": {
+    "cases": 38,
+    "buffers": 316,
+    "hash_equal_buffers": 316,
+    "attributes": 6411184,
+    "exact_attributes": 6411184
+  },
+  "crew": {
+    "cases": 34,
+    "independent_updates": 27,
+    "state_and_queries": 5901,
+    "exact_state_and_queries": 5901,
+    "typed_buffer_checks": 15641,
+    "exact_typed_buffer_checks": 15641,
+    "restore_checks": 19275,
+    "exact_restores": 19275,
+    "unrounded_pose_checks": 8730,
+    "exact_unrounded_pose_checks": 8730
+  },
+  "original_benches": {
+    "people_crowd_contract": true,
+    "reflective_bands_count_min": 3,
+    "coat_gap_max": 0.0025,
+    "measured_max_gap": 0.0024600934717680474,
+    "tiers": [
+      "mid",
+      "crowd",
+      "far"
+    ],
+    "baked_poses": [
+      "stand",
+      "seated",
+      "kneel"
+    ],
+    "thresholds_changed": false
+  },
+  "native_model_integration": {
+    "passed": 4,
+    "failed": 0,
+    "ignored": 0,
+    "actual_albatross_crew": 36,
+    "retains": "all existing objects and transforms; exactly two mesh children under existing group; live tug driver; Huey pilot and cockpit regressions included"
+  },
+  "workspace": {
+    "passed": 494,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included, clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 42,
+    "cases": 4035,
+    "steps": 15340,
+    "bytes": 40436491,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 42,
+    "previous_39": "unchanged",
+    "audit": "pass"
+  },
+  "model_description_extensions": [
+    "instance_counts",
+    "instance_attributes"
+  ],
+  "early_app_notice": "CDX-20261113-019: respect active counts, per-instance limb/skin/color attributes and lp-deckcrew-v1 patch; no application edit by this batch",
+  "js_defects_carried": [
+    "walk advances at most one segment and retains old segment endpoints/length within current step",
+    "return-to-post captures yaw before resetting the member yaw"
+  ],
+  "production_war_core_workspace_app_edits": false,
+  "new_dependencies": false,
+  "tolerance_exceptions": [],
+  "remaining": "Vehicle drivers via rotary Marine and civilian figure, other human/crew paths, remaining task B, canvas"
+}

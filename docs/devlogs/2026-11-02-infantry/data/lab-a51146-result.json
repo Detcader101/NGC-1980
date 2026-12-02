@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-lab",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "8ffeffe71f21d19702b21c9cb57ca992892b5fd830b9b0ef2f91cf2cbe29c44f",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/infantry-lab.mjs",
+    "--out",
+    "tools/runs/infantry-lab-after"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "url": "http://127.0.0.1:46869/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "animation-review-desk",
+      "file": "01-animation-review-desk.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.1,
+      "litFraction": 0.999,
+      "colors": 157
+    },
+    {
+      "name": "animation-review-narrow",
+      "file": "02-animation-review-narrow.png",
+      "w": 390,
+      "h": 844,
+      "meanLuma": 79.7,
+      "litFraction": 0.9824,
+      "colors": 126
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "window.__labTime=__I.W.act.t",
+      "value": 0.008333333333333333
+    },
+    {
+      "expr": "__I.advance(.55)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": "tactical",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(5)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 21,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.advance(.6)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 7,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__I.playback.paused",
+      "label": "Review starts paused when requested",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.model?.group.visible",
+      "label": "Paused review opens with a posed weapon",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"tactical\"",
+      "label": "Review button starts the production reload",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__I.W.act.t-window.__labTime-1/60)<1e-6",
+      "label": "Single step advances exactly 1/60 second",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.playback.rate === .25",
+      "label": "Quarter-speed playback is selected",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.third",
+      "label": "Review can show the same action in third person",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.R.glMode && __I.W.key === \"M203\"",
+      "label": "Launcher control selects the production M203",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__I.R.glMode",
+      "label": "Launcher control returns to the rifle",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.key === \"M1911A1\" && __I.vm.model.group.name === \"M1911A1\"",
+      "label": "Weapon selection changes production simulation and model",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.ads>.99",
+      "label": "Review aim control reaches iron sights",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.querySelector(\"#animation-lab\").getBoundingClientRect().right <= innerWidth",
+      "label": "Review controls fit a narrow viewport",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:43:20.273Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "19d40df44bfacc13438ec9bb09ab267c2155ffc5",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "d2d6979c7a233de8c8c2e0cd0fcca8f3093d274f",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M game/dev/infantry.html\n M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/viewmodel.js\n M tools/scenes/marine.mjs\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? game/dev/infantry-lab.js\n?? game/js/units/infantry/animation.js\n?? game/js/units/infantry/handrig.js\n?? tools/infantryanimationbench.mjs\n?? tools/infantryhostbench.mjs\n?? tools/scenes/infantry-fidelity.mjs\n?? tools/scenes/infantry-handling.mjs\n?? tools/scenes/infantry-lab.mjs"
+  },
+  "summary": "PASS: 11/11 expects, 0 page errors, 0 console errors",
+  "durationMs": 16265,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-lab-after"
+}

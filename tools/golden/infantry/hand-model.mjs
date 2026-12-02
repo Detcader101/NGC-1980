@@ -1,0 +1,5 @@
+import './_support/three.mjs';
+import {exportGolden,pure} from './_support/common.mjs';
+import {digest} from '../geo/_support/digest.mjs';
+const {buildHand}=await import('../../../game/js/units/infantry/handrig.js');
+await exportGolden('infantry/hand-model',()=>['L','R'].map(side=>{const hand=buildHand(side);hand.updateMatrixWorld(true);const list=[];hand.traverse(o=>list.push(o));let mesh;hand.traverse(o=>{if(o.isSkinnedMesh)mesh=o;});return pure(side,'buildHand',[side],{geometry:digest(mesh.geometry),objects:list.map(o=>({name:o.name,parent:o.parent?list.indexOf(o.parent):-1,visible:o.visible,world:o.matrixWorld.elements})),material:{type:mesh.material.type,vertexColors:mesh.material.vertexColors,shininess:mesh.material.shininess,specular:mesh.material.specular.toArray(),side:mesh.material.side},skin:{mesh:list.indexOf(mesh),bones:mesh.skeleton.bones.map(b=>list.indexOf(b)),inverse:mesh.skeleton.boneInverses.map(m=>m.toArray()),bind:mesh.bindMatrix.toArray(),bindInverse:mesh.bindMatrixInverse.toArray()},wrist:hand.userData.wrist.toArray()});}));

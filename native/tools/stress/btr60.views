@@ -1,0 +1,47 @@
+# BTR-60PB (btr60model.rs, native): model frame y 0 = the ground; bow z -3.73, stern z +3.32. The roster's owed
+# pictures are the `owed` set (world metres, the units they named).
+unit btr60-pose
+length 7.1
+centre 0 1.3 -0.2
+state parked -
+state open steer=0.26,turret_az=0.70,gun_el=0.21,crew_hatch=1,troop_hatch=1
+state steerr steer=-0.45
+state roll roll=0.12
+state gunup turret_az=-1.57,gun_el=0.9
+state visors visors_shut=1
+state burnt burnt=1
+state o-shut - btr60
+state o-open - btr60-open
+
+turn front parked eye 0 1.5L -- front, eye height, 10.6 m
+turn front34 parked eye 45 1.5L -- three-quarter front
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+close bow parked g -1.6 2.0 -6.2 0 1.6 -3.0 -- the bow and the driver's visors
+close turret parked g 2.4 3.6 -0.2 0 2.4 -0.6 -- the turret (KPVT, PKT)
+close wheels parked g 2.8 0.7 -2.0 1.3 0.6 -1.6 -- the front wheels (right)
+
+move steerr steerr g -0.4 4.4 -5.6 0 0.4 -2.2 -- front wheels steered right, from above
+move roll roll eye 0 1.5L -- the hull rolled 0.12 rad on its suspension
+move gunup gunup eye 45 1.4L -- turret 90 deg right, the guns at +0.9 rad
+move visors visors g -1.6 2.0 -6.2 0 1.6 -3.0 -- the driver's visors shut
+move burnt burnt eye 45 1.5L -- burnt
+
+lod at30 parked orbit 45 4 30 -- 30 m, 4 deg above (from the ground the land hides it)
+lod at120 parked orbit 45 7 120 -- 120 m, 7 deg above (from the ground the land hides it)
+lod at400 parked orbit 45 9 400 -- 400 m (the model's own level from 250 m), 9 deg above (from the ground the land hides it)
+
+owed btr60-side-left o-shut w -1500 10.3 1542 -1500 10.2 1530 -- owed: left side
+owed btr60-front-right o-shut w -1508 11 1525 -1500.5 10.2 1530 -- owed: front right
+owed btr60-rear-left o-shut w -1492 11.5 1535 -1499 10.2 1530 -- owed: rear left
+owed btr60-top o-shut w -1501 18 1533 -1500 10 1530 -- owed: top
+owed btr60-photo-match o-shut w -1496 10.5 1539 -1500.5 10.2 1530 -- owed: the angle of the DD-ST-85-01236 photograph
+owed btr60-open-front-left o-open w -1506 12.5 1536 -1500 10.5 1530 -- owed: open, front left
+owed btr60-open-troop-hatch o-open w -1498.9 12.2 1530.4 -1499.2 10 1530 -- owed: down through a troop hatch
+owed btr60-seat-driver o-shut w -1502.22 10.8 1530.4 -1506 10.6 1530.4 75 0.05 -- owed: the driver's seat
+owed btr60-seat-gunner o-shut w -1500.69 11.16 1530.12 -1505 11 1530.12 75 0.05 -- owed: the gunner's seat
+owed btr60-seat-troop o-shut w -1498.98 10.88 1530.72 -1503 10.8 1530.72 75 0.05 -- owed: a troop seat

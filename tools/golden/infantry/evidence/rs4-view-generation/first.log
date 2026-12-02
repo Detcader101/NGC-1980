@@ -1,0 +1,13 @@
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 6.71s
+     Running tests/view_generation.rs (target/debug/deps/view_generation-b1c327f9eef1e284)
+
+running 3 tests
+test actual_external_body_throw_overlays_and_graph_operations_are_observed ... ok
+test cached_weapon_reparent_and_real_brass_expiry_and_pool_reuse_invalidate ... ok
+2880 actual steady frames preserve graph generation (all4slots,2profiles,60/150/360fps)
+test actual_steady_frames_invalidate_no_topology_across_weapons_and_profiles ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+

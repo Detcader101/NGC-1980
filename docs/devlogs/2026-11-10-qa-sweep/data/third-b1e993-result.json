@@ -1,0 +1,2442 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_third",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "2f9a0bcb84acae76ec2a7272c3557cf69b3628f2b1c8ae9a3c4c9432e88d5d6e",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_third.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs"
+  },
+  "url": "http://127.0.0.1:46669/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "third-fdc-board",
+      "file": "01-third-fdc-board.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.7,
+      "litFraction": 0.8645,
+      "colors": 198
+    },
+    {
+      "name": "third-ready-room",
+      "file": "02-third-ready-room.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 25.3,
+      "litFraction": 0.683,
+      "colors": 181
+    },
+    {
+      "name": "third-ready-room-looking-down",
+      "file": "03-third-ready-room-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.6,
+      "litFraction": 0.5695,
+      "colors": 186
+    },
+    {
+      "name": "third-ready-room-looking-up",
+      "file": "04-third-ready-room-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 25,
+      "litFraction": 0.6444,
+      "colors": 179
+    },
+    {
+      "name": "third-flag-plot",
+      "file": "05-third-flag-plot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 33.5,
+      "litFraction": 0.5732,
+      "colors": 276
+    },
+    {
+      "name": "third-flag-plot-fwd",
+      "file": "06-third-flag-plot-fwd.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 31.2,
+      "litFraction": 0.6552,
+      "colors": 337
+    },
+    {
+      "name": "third-bridge",
+      "file": "07-third-bridge.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.9,
+      "litFraction": 0.6794,
+      "colors": 329
+    },
+    {
+      "name": "third-bridge-band-hidden",
+      "file": "08-third-bridge-band-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 38.3,
+      "litFraction": 0.7106,
+      "colors": 334
+    },
+    {
+      "name": "third-bridge-port",
+      "file": "09-third-bridge-port.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.4,
+      "litFraction": 0.5624,
+      "colors": 246
+    },
+    {
+      "name": "third-bridge-port-model-hidden",
+      "file": "10-third-bridge-port-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.3,
+      "litFraction": 0.5603,
+      "colors": 246
+    },
+    {
+      "name": "third-prifly-status-board",
+      "file": "11-third-prifly-status-board.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 46.5,
+      "litFraction": 0.8801,
+      "colors": 347
+    },
+    {
+      "name": "third-bridge-wing-port",
+      "file": "12-third-bridge-wing-port.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 94.9,
+      "litFraction": 0.9933,
+      "colors": 416
+    },
+    {
+      "name": "third-top-deck",
+      "file": "13-third-top-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 84.2,
+      "litFraction": 0.994,
+      "colors": 387
+    },
+    {
+      "name": "third-catwalk-o7",
+      "file": "14-third-catwalk-o7.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 63.7,
+      "litFraction": 0.9901,
+      "colors": 357
+    },
+    {
+      "name": "third-deck-back-to-the-island",
+      "file": "15-third-deck-back-to-the-island.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 78.3,
+      "litFraction": 0.9891,
+      "colors": 457
+    },
+    {
+      "name": "third-hangar-mid",
+      "file": "16-third-hangar-mid.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23,
+      "litFraction": 0.8915,
+      "colors": 254
+    },
+    {
+      "name": "third-hangar-lift1",
+      "file": "17-third-hangar-lift1.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 25.3,
+      "litFraction": 0.8356,
+      "colors": 274
+    },
+    {
+      "name": "third-hangar-aft",
+      "file": "18-third-hangar-aft.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.4,
+      "litFraction": 0.8848,
+      "colors": 247
+    },
+    {
+      "name": "third-hangar-looking-down",
+      "file": "19-third-hangar-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 21,
+      "litFraction": 0.9279,
+      "colors": 190
+    },
+    {
+      "name": "fp-flag-plot-crouch",
+      "file": "20-fp-flag-plot-crouch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 35.8,
+      "litFraction": 0.6174,
+      "colors": 267
+    },
+    {
+      "name": "fp-flag-plot-prone",
+      "file": "21-fp-flag-plot-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.7,
+      "litFraction": 0.3628,
+      "colors": 262
+    },
+    {
+      "name": "fp-prifly-prone",
+      "file": "22-fp-prifly-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 46.8,
+      "litFraction": 0.8072,
+      "colors": 302
+    },
+    {
+      "name": "fp-bridge-stairs-looking-down",
+      "file": "23-fp-bridge-stairs-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.7,
+      "litFraction": 0.5261,
+      "colors": 245
+    },
+    {
+      "name": "fp-well-o3-o5-foot-looking-up",
+      "file": "24-fp-well-o3-o5-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23,
+      "litFraction": 0.6038,
+      "colors": 210
+    },
+    {
+      "name": "fp-well-o3-o5-foot-looking-up-model-hidden",
+      "file": "25-fp-well-o3-o5-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.9,
+      "litFraction": 0.6008,
+      "colors": 211
+    },
+    {
+      "name": "fp-well-o3-o5-head-looking-down",
+      "file": "26-fp-well-o3-o5-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.8,
+      "litFraction": 0.6074,
+      "colors": 211
+    },
+    {
+      "name": "fp-well-o3-o5-head-looking-down-model-hidden",
+      "file": "27-fp-well-o3-o5-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.7,
+      "litFraction": 0.6061,
+      "colors": 216
+    },
+    {
+      "name": "fp-well-o5-o7-foot-looking-up",
+      "file": "28-fp-well-o5-o7-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.6,
+      "litFraction": 0.7435,
+      "colors": 259
+    },
+    {
+      "name": "fp-well-o5-o7-foot-looking-up-model-hidden",
+      "file": "29-fp-well-o5-o7-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.6,
+      "litFraction": 0.7421,
+      "colors": 261
+    },
+    {
+      "name": "fp-well-o5-o7-head-looking-down",
+      "file": "30-fp-well-o5-o7-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32,
+      "litFraction": 0.6186,
+      "colors": 288
+    },
+    {
+      "name": "fp-well-o5-o7-head-looking-down-model-hidden",
+      "file": "31-fp-well-o5-o7-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.1,
+      "litFraction": 0.6206,
+      "colors": 284
+    },
+    {
+      "name": "fp-well-o7-bridge-foot-looking-up",
+      "file": "32-fp-well-o7-bridge-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 45.3,
+      "litFraction": 0.6522,
+      "colors": 314
+    },
+    {
+      "name": "fp-well-o7-bridge-foot-looking-up-model-hidden",
+      "file": "33-fp-well-o7-bridge-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 46.4,
+      "litFraction": 0.6555,
+      "colors": 330
+    },
+    {
+      "name": "fp-well-o7-bridge-head-looking-down",
+      "file": "34-fp-well-o7-bridge-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.1,
+      "litFraction": 0.6112,
+      "colors": 370
+    },
+    {
+      "name": "fp-well-o7-bridge-head-looking-down-model-hidden",
+      "file": "35-fp-well-o7-bridge-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 29,
+      "litFraction": 0.6156,
+      "colors": 371
+    },
+    {
+      "name": "fp-port-door-open-from-the-deck",
+      "file": "36-fp-port-door-open-from-the-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 49,
+      "litFraction": 0.9718,
+      "colors": 243
+    },
+    {
+      "name": "fp-port-door-open-from-inside",
+      "file": "37-fp-port-door-open-from-inside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 37.2,
+      "litFraction": 0.9281,
+      "colors": 311
+    },
+    {
+      "name": "fp-port-door-shut-from-inside",
+      "file": "38-fp-port-door-shut-from-inside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.6,
+      "litFraction": 0.8869,
+      "colors": 226
+    },
+    {
+      "name": "fp-port-door-shut-from-the-deck",
+      "file": "39-fp-port-door-shut-from-the-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 47,
+      "litFraction": 0.9198,
+      "colors": 229
+    },
+    {
+      "name": "third-hangar-jeep-chase",
+      "file": "40-third-hangar-jeep-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 21.7,
+      "litFraction": 0.8954,
+      "colors": 165
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    // the camera check: the rendering camera and the Marine's feet in the ship frame; inside a wall box?\n    __Q.camCheck = () => { const G = __G, c = G.war.carrier, cam = window.__rc, p = cam.getWorldPosition(new G.THREE.Vector3()), s = G.GR.toShip(c, p.x, p.y, p.z), F = G.foot.W, f = G.GR.toShip(c, F.x, F.y, F.z);\n      const r = v => +v.toFixed(2), B = c.interior.boxes().find(b => s.x > b[0] && s.x < b[1] && s.z > b[2] && s.z < b[3] && s.y > b[4] && s.y < b[5]);\n      return { feet: [r(f.x), r(f.y), r(f.z)], cam: [r(s.x), r(s.y), r(s.z)], dy: r(s.y - f.y), d: r(Math.hypot(s.x - f.x, s.z - f.z)), inBox: B ? B.map(r) : null, persp: !!cam.isPerspectiveCamera, view: G.marine.view }; };\n    // the exterior model inside a room: the nearest 'albatross-hull' hit of five rays from the rendering camera (centre,\n    // up, down, left, right), past the near plane; indoors a hull face within 2.5 m is the model crossing the room.\n    // A level face 2.2 m or more over the Marine's feet (the room's ceiling: the next level's box) or at / under his feet\n    // (its floor) is the room's own and is not counted.\n    // (2026-11-10) A hull face behind the interior's own walls, furniture or door leaves (the visible meshes of the\n    // 'albatross-interior' group, the scene's door-leaf instanced meshes) is not seen and is not counted either: the\n    // bridge-port spot's 2.32 m face was the port bridge wing's top, outside the shut wing door, behind the bridge's wall.\n    __Q.hullRay = (full) => { const T = __G.THREE, cam = window.__rc, sc = window.__sc, c = __G.war.carrier, F = __G.foot.W, fy = __G.GR.toShip(c, F.x, F.y, F.z).y, hull = [], occ = []; cam.updateMatrixWorld(); sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      sc.traverseVisible(o => { if (o.name === 'albatross-interior') o.traverseVisible(m => { if (m.isMesh) occ.push(m); }); });\n      for (const o of sc.children) if (o.isInstancedMesh && o.visible && o.renderOrder === -3 && o.count > 0) occ.push(o);\n      let best = 99, at = null, hidden = null; for (const [nx, ny] of [[0, 0], [0, 0.5], [0, -0.5], [-0.6, 0], [0.6, 0]]) { const rc = new T.Raycaster(); rc.setFromCamera(new T.Vector2(nx, ny), cam); const hits = [], ohits = []; for (const o of hull) o.raycast(rc, hits);\n        for (const o of occ) { try { o.raycast(rc, ohits); } catch (e) { /* skip */ } } let od = 99, on = null; for (const x of ohits) if (x.distance > cam.near && x.distance < od) { od = x.distance; on = x.object.name || x.object.type; }\n        for (const x of hits) { if (x.distance <= cam.near || x.distance >= best) continue; const sp = __G.GR.toShip(c, x.point.x, x.point.y, x.point.z), sy = sp.y, n = x.face.normal.clone().transformDirection(x.object.matrixWorld);\n          if (Math.abs(n.y) > 0.9 && (sy - fy > 2.2 || sy - fy < 0.05)) continue;\n          if (od < x.distance) { if (!hidden || x.distance < hidden.d) hidden = { d: +x.distance.toFixed(2), y: +(sy - fy).toFixed(2), ny: +n.y.toFixed(2), ray: [nx, ny], tower: [+(sp.x - 10.5).toFixed(2), +(sy - 8).toFixed(2), +(sp.z - 6).toFixed(2)], behind: on, at: +od.toFixed(2) }; continue; }\n          best = x.distance; at = { y: +(sy - fy).toFixed(2), ny: +n.y.toFixed(2), ray: [nx, ny] }; } }\n      return full ? { d: +best.toFixed(2), at, hidden } : +best.toFixed(2); };\n    // a stairwell's shaft: a vertical ray (ship frame x, z) from y0 to y1 against the island model; any hit is a face of the\n    // model across the stairwell (the stacked level boxes' tops and bottoms close the hole the interior leaves for the stairs)\n    __Q.well = (x, z, y0, y1) => { const T = __G.THREE, c = __G.war.carrier, hull = []; window.__sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      // up from y0 (faces looking down: a ceiling over the well) and down from y1 (faces looking up: a floor across it)\n      const w0 = __G.GR.toWorld(c, x, z), out = [], hits = [];\n      for (const [y, d, k] of [[y0, 1, 1], [y1, -1, -1]]) { hits.length = 0; const rc = new T.Raycaster(new T.Vector3(w0.x, c.p.y + y, w0.z), new T.Vector3(0, d, 0), 0, y1 - y0); for (const o of hull) o.raycast(rc, hits); for (const h of hits) out.push(+(y + k * h.distance).toFixed(2)); }\n      return out; };\n    // what the rendering camera sees first through screen point (nx, ny) among the carrier's visible meshes: name chain,\n    // distance, ship-frame y of the point and the face normal's y (logged at every indoor spot)\n    __Q.firstHit = (nx = 0, ny = 0) => { const T = __G.THREE, cam = window.__rc, c = __G.war.carrier, ms = []; cam.updateMatrixWorld(); c.mesh.traverseVisible(o => { if (o.isMesh) ms.push(o); });\n      const rc = new T.Raycaster(); rc.setFromCamera(new T.Vector2(nx, ny), cam); const hits = []; for (const o of ms) { try { o.raycast(rc, hits); } catch (e) { /* skip */ } }\n      const x = hits.filter(x => x.distance > cam.near).sort((a, b) => a.distance - b.distance)[0]; if (!x) return null; const chain = []; for (let q = x.object; q && chain.length < 4; q = q.parent) chain.push(q.name || q.type);\n      const s = __G.GR.toShip(c, x.point.x, x.point.y, x.point.z), n = x.face ? x.face.normal.clone().transformDirection(x.object.matrixWorld) : null;\n      return { chain: chain.join('<'), d: +x.distance.toFixed(2), y: +s.y.toFixed(2), ny: n ? +n.y.toFixed(2) : null }; };\n    __Q.hull = (v) => { window.__sc.traverse(o => { if (o.name === 'albatross-hull') o.visible = v; }); return 1; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft !== 'foot'",
+      "value": true
+    },
+    {
+      "expr": "(() => { for (const k of [\"port\", \"trunk\", \"hatch\", \"prifly\"]) { const D = __DOORS.get(\"ALBATROSS#\" + k); if (D) __DOORS.open(D); } return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.2, 8, -1, -1.57, -0.3))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "fdc-board: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "fdc-board: camera check (ship frame)",
+      "value": {
+        "feet": [
+          9.3,
+          8,
+          5
+        ],
+        "cam": [
+          8.63,
+          10.22,
+          5.16
+        ],
+        "dy": 2.22,
+        "d": 0.69,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "fdc-board: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 4.72,
+          "y": 8.38,
+          "ny": 0
+        },
+        "low": {
+          "chain": "flightdeck<ALBATROSS<Scene",
+          "d": 3.72,
+          "y": 8.01,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "fdc-board: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 6.99,
+          "y": -0.5,
+          "ny": 0,
+          "ray": [
+            0,
+            0
+          ],
+          "tower": [
+            4.57,
+            -0.5,
+            -0.84
+          ],
+          "behind": "Mesh",
+          "at": 4.72
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -1, 0, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "ready-room: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "ready-room: camera check (ship frame)",
+      "value": {
+        "feet": [
+          11,
+          11.2,
+          5.33
+        ],
+        "cam": [
+          11.19,
+          13.3,
+          6.15
+        ],
+        "dy": 2.1,
+        "d": 0.85,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "ready-room: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.32,
+          "y": 12.24,
+          "ny": 0
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 2.77,
+          "y": 12.13,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "ready-room: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 17.71,
+          "y": -1.41,
+          "ny": 0,
+          "ray": [
+            0,
+            0
+          ],
+          "tower": [
+            0.69,
+            1.79,
+            -17.2
+          ],
+          "behind": "Mesh",
+          "at": 5.32
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -1, 0, -0.7))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "ready-room-looking-down: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "ready-room-looking-down: camera check (ship frame)",
+      "value": {
+        "feet": [
+          11,
+          11.2,
+          5.33
+        ],
+        "cam": [
+          11.28,
+          14.03,
+          6.26
+        ],
+        "dy": 2.83,
+        "d": 0.98,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "ready-room-looking-down: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 3.92,
+          "y": 11.22,
+          "ny": 1
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 3.27,
+          "y": 11.22,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "ready-room-looking-down: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": null
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -3, 3.14, 0.45))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "ready-room-looking-up: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "ready-room-looking-up: camera check (ship frame)",
+      "value": {
+        "feet": [
+          11,
+          11.2,
+          2.62
+        ],
+        "cam": [
+          10.51,
+          12.37,
+          0.7
+        ],
+        "dy": 1.17,
+        "d": 1.98,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "ready-room-looking-up: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.29,
+          "y": 14.18,
+          "ny": -1
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.84,
+          "y": 13.03,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "ready-room-looking-up: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 5.56,
+          "y": 2.77,
+          "ny": 0,
+          "ray": [
+            0.6,
+            0
+          ],
+          "tower": [
+            -3,
+            5.97,
+            -0.9
+          ],
+          "behind": "Mesh",
+          "at": 3.87
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.6, 14.4, 2, 0.6, -0.2))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "flag-plot: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "flag-plot: camera check (ship frame)",
+      "value": {
+        "feet": [
+          12.12,
+          13.64,
+          8.01
+        ],
+        "cam": [
+          12.64,
+          15.79,
+          8.49
+        ],
+        "dy": 2.15,
+        "d": 0.71,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "flag-plot: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 1.56,
+          "y": 15.33,
+          "ny": 0
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 1.74,
+          "y": 14.9,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "flag-plot: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 5.59,
+          "y": 0.76,
+          "ny": 1,
+          "ray": [
+            -0.6,
+            0
+          ],
+          "tower": [
+            -2.89,
+            6.4,
+            0.48
+          ],
+          "behind": "Mesh",
+          "at": 4.91
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 14.4, -5.5, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "flag-plot-fwd: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "flag-plot-fwd: camera check (ship frame)",
+      "value": {
+        "feet": [
+          10.5,
+          14.4,
+          0.5
+        ],
+        "cam": [
+          10.22,
+          16.56,
+          -0.72
+        ],
+        "dy": 2.16,
+        "d": 1.25,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "flag-plot-fwd: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 10.81,
+          "y": 14.41,
+          "ny": 0
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 2.84,
+          "y": 15.36,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "flag-plot-fwd: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 49.33,
+        "at": {
+          "y": -6.1,
+          "ny": 0,
+          "ray": [
+            0.6,
+            0
+          ]
+        },
+        "hidden": {
+          "d": 11.87,
+          "y": 3.25,
+          "ny": 0.1,
+          "ray": [
+            0,
+            0.5
+          ],
+          "tower": [
+            -0.3,
+            9.65,
+            5.1
+          ],
+          "behind": "Mesh",
+          "at": 4.39
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.2, 17.1, 1, 0, -0.08))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "bridge: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.war.carrier.parts.band.visible = false, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.war.carrier.parts.band.visible = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "bridge: camera check (ship frame)",
+      "value": {
+        "feet": [
+          10.7,
+          17.1,
+          7
+        ],
+        "cam": [
+          11.3,
+          19.43,
+          9.59
+        ],
+        "dy": 2.33,
+        "d": 2.66,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "bridge: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 7.56,
+          "y": 18.07,
+          "ny": 0.94
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.72,
+          "y": 17.11,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "bridge: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 8.68,
+        "at": {
+          "y": 1.02,
+          "ny": 0.71,
+          "ray": [
+            -0.6,
+            0
+          ]
+        },
+        "hidden": {
+          "d": 23.91,
+          "y": -8.54,
+          "ny": 0,
+          "ray": [
+            0,
+            -0.5
+          ],
+          "tower": [
+            0.8,
+            0.56,
+            -17.7
+          ],
+          "behind": "Mesh",
+          "at": 5.09
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.6, 17.1, -1, 0.5, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "bridge-port: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "bridge-port: camera check (ship frame)",
+      "value": {
+        "feet": [
+          8.8,
+          15.45,
+          4.95
+        ],
+        "cam": [
+          9.01,
+          17.46,
+          5.19
+        ],
+        "dy": 2,
+        "d": 0.32,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "bridge-port: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 1.88,
+          "y": 17.18,
+          "ny": 0
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 1.78,
+          "y": 16.79,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "bridge-port: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 2.22,
+          "y": 1.67,
+          "ny": 1,
+          "ray": [
+            0,
+            0
+          ],
+          "tower": [
+            -2.54,
+            9.13,
+            -2.74
+          ],
+          "behind": "Mesh",
+          "at": 1.88
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1, 21.3, 1.2, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "prifly-status-board: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "prifly-status-board: camera check (ship frame)",
+      "value": {
+        "feet": [
+          9.5,
+          21.32,
+          7.19
+        ],
+        "cam": [
+          9.4,
+          23.36,
+          6.75
+        ],
+        "dy": 2.04,
+        "d": 0.45,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "prifly-status-board: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<bridge-gear<albatross-interior<ALBATROSS",
+          "d": 3.98,
+          "y": 22.57,
+          "ny": 0
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 4.44,
+          "y": 21.48,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "prifly-status-board: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 4.94,
+          "y": 1.06,
+          "ny": 0.1,
+          "ray": [
+            0,
+            0
+          ],
+          "tower": [
+            -1.11,
+            14.38,
+            5.6
+          ],
+          "behind": "Mesh",
+          "at": 3.98
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3.2, 17.15, -3.2, 1.57, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "bridge-wing-port: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "bridge-wing-port: camera check (ship frame)",
+      "value": {
+        "feet": [
+          7.3,
+          17.12,
+          2.8
+        ],
+        "cam": [
+          7.74,
+          19.16,
+          2.7
+        ],
+        "dy": 2.04,
+        "d": 0.45,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "bridge-wing-port: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.8, 21.35, -4.5, 3.14, -0.2))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "top-deck: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "top-deck: camera check (ship frame)",
+      "value": {
+        "feet": [
+          11.3,
+          21.33,
+          1.25
+        ],
+        "cam": [
+          10.7,
+          23.97,
+          -1.3
+        ],
+        "dy": 2.64,
+        "d": 2.62,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "top-deck: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3, 14.45, 2, 0, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "catwalk-o7: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "catwalk-o7: camera check (ship frame)",
+      "value": {
+        "feet": [
+          7.5,
+          14.4,
+          8
+        ],
+        "cam": [
+          7.9,
+          16.64,
+          9.74
+        ],
+        "dy": 2.24,
+        "d": 1.78,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "catwalk-o7: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3.4, 8, -1, 1.57, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "deck-back-to-the-island: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "deck-back-to-the-island: camera check (ship frame)",
+      "value": {
+        "feet": [
+          7.1,
+          8,
+          5
+        ],
+        "cam": [
+          7.93,
+          10.1,
+          4.81
+        ],
+        "dy": 2.1,
+        "d": 0.85,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "deck-back-to-the-island: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.at(2, 4.25, 0, 0, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "hangar-mid: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "hangar-mid: camera check (ship frame)",
+      "value": {
+        "feet": [
+          2,
+          4.25,
+          0
+        ],
+        "cam": [
+          2.6,
+          6.5,
+          2.6
+        ],
+        "dy": 2.25,
+        "d": 2.66,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "hangar-mid: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 14.94,
+          "y": 4.26,
+          "ny": 1
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.94,
+          "y": 4.26,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "hangar-mid: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 17.77,
+          "y": 0.01,
+          "ny": 0,
+          "ray": [
+            0.6,
+            0
+          ],
+          "tower": [
+            1.69,
+            -3.74,
+            -18.2
+          ],
+          "behind": "Mesh",
+          "at": 17.75
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.at(9, 4.25, -17, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "hangar-lift1: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "hangar-lift1: camera check (ship frame)",
+      "value": {
+        "feet": [
+          9,
+          4.25,
+          -17
+        ],
+        "cam": [
+          6.4,
+          6.37,
+          -16.4
+        ],
+        "dy": 2.12,
+        "d": 2.67,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "hangar-lift1: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "albatross-hull<ALBATROSS<Scene",
+          "d": 5.82,
+          "y": 5.79,
+          "ny": 0
+        },
+        "low": {
+          "chain": "albatross-hull<ALBATROSS<Scene",
+          "d": 6.13,
+          "y": 4.35,
+          "ny": 0
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "hangar-lift1: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 5.82,
+        "at": {
+          "y": 1.54,
+          "ny": 0,
+          "ray": [
+            0,
+            0
+          ]
+        },
+        "hidden": null
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.at(-3, 4.25, 44, 0, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "hangar-aft: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "hangar-aft: camera check (ship frame)",
+      "value": {
+        "feet": [
+          -3,
+          4.25,
+          44
+        ],
+        "cam": [
+          -2.4,
+          6.5,
+          46.6
+        ],
+        "dy": 2.25,
+        "d": 2.66,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "hangar-aft: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 14.94,
+          "y": 4.26,
+          "ny": 1
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 5.94,
+          "y": 4.26,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "hangar-aft: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 11.72,
+          "y": 3.91,
+          "ny": 0.85,
+          "ray": [
+            0,
+            0.5
+          ],
+          "tower": [
+            -12.9,
+            0.16,
+            29
+          ],
+          "behind": "Mesh",
+          "at": 5.97
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.at(2, 4.25, 0, 0, -0.7))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "hangar-looking-down: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "hangar-looking-down: camera check (ship frame)",
+      "value": {
+        "feet": [
+          2,
+          4.25,
+          0
+        ],
+        "cam": [
+          2.34,
+          7.26,
+          1.13
+        ],
+        "dy": 3.01,
+        "d": 1.18,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ centre: __Q.firstHit(0, 0), low: __Q.firstHit(0, -0.4) })",
+      "label": "hangar-looking-down: first visible carrier mesh through the centre and low in the frame",
+      "value": {
+        "centre": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 4.18,
+          "y": 4.26,
+          "ny": 1
+        },
+        "low": {
+          "chain": "Mesh<albatross-interior<ALBATROSS<Scene",
+          "d": 3.48,
+          "y": 4.26,
+          "ny": 1
+        }
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "hangar-looking-down: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": null
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1, 14.4, -1, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'crouch' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, -0.1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-flag-plot-crouch: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "crouch",
+        "eye": [
+          11.5,
+          15.52,
+          5
+        ],
+        "hull": {
+          "d": 99,
+          "at": null,
+          "hidden": null
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 14.4, 2.8, 0, 0.05))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'prone' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, 0.05), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-flag-plot-prone: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "prone",
+        "eye": [
+          11,
+          14.76,
+          8.79
+        ],
+        "hull": {
+          "d": 99,
+          "at": null,
+          "hidden": {
+            "d": 21.37,
+            "y": -5.72,
+            "ny": 0,
+            "ray": [
+              0,
+              -0.5
+            ],
+            "tower": [
+              0.5,
+              0.68,
+              -17.7
+            ],
+            "behind": "Mesh",
+            "at": 1.2
+          }
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1, 21.3, 2, 1.57, 0.05))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'prone' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 1.57, 0.05), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-prifly-prone: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "prone",
+        "eye": [
+          9.5,
+          21.68,
+          8
+        ],
+        "hull": {
+          "d": 99,
+          "at": null,
+          "hidden": null
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.85, 16.4, 0.2, 0, -0.45))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, -0.45), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-bridge-stairs-looking-down: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "stand",
+        "eye": [
+          8.65,
+          17.92,
+          6.2
+        ],
+        "hull": {
+          "d": 99,
+          "at": null,
+          "hidden": {
+            "d": 34.59,
+            "y": -10.4,
+            "ny": 0,
+            "ray": [
+              -0.6,
+              0
+            ],
+            "tower": [
+              -22.55,
+              -2.1,
+              -24.78
+            ],
+            "behind": "Mesh",
+            "at": 0.89
+          }
+        }
+      }
+    },
+    {
+      "expr": "__Q.well(9.95, 9, 8.3, 11.6)",
+      "label": "well-o3-o5: island-model faces across the shaft (ship-frame y)",
+      "value": []
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 8, 0.4, 3.14, 0.5))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, 0.5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 11.2, 6.4, 0, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.well(12.25, 9.5, 11.6, 14.8)",
+      "label": "well-o5-o7: island-model faces across the shaft (ship-frame y)",
+      "value": []
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.75, 11.2, 6.2, 0, 0.5))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, 0.5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.75, 14.4, 0.4, 3.14, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.well(8.65, 5.4, 14.8, 17.5)",
+      "label": "well-o7-bridge: island-model faces across the shaft (ship-frame y)",
+      "value": []
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.85, 14.4, -3.2, 3.14, 0.45))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, 0.45), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.85, 17.1, 1.9, 0, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-4.6, 8, -1.0, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.4, 8, -1.0, 1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, false); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.4, 8, -1.0, 1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, false); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-4.6, 8, -1.0, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.war.carrier.parts.lift(0, \"down\"), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, V = __G.pool.list.find(V => V.type === 'm151' && V.exists && V.sim && __G.war.shipAt(V.sim.pos[0], V.sim.pos[2]) === c); if (!V) return 0;\n      const w = __G.GR.toWorld(c, 3, 2); V.spawnAt({ x: w.x, y: c.p.y + 4.25 + 0.2, z: w.z, yaw: c.yaw + Math.PI, plat: c }, { running: true }); window.__J = V; return __G.crafts.control(V.id, 0, 'swap'); })()",
+      "label": "the deck M151 in the hangar",
+      "value": true
+    },
+    {
+      "expr": "(__J.view = \"chase\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const G = __G, c = G.war.carrier, p = window.__rc.getWorldPosition(new G.THREE.Vector3()), s = G.GR.toShip(c, p.x, p.y, p.z), v = G.GR.toShip(c, __J.sim.pos[0], __J.sim.pos[1], __J.sim.pos[2]); return { jeep: [v.x, v.y, v.z].map(n => +n.toFixed(2)), cam: [s.x, s.y, s.z].map(n => +n.toFixed(2)) }; })()",
+      "label": "hangar jeep: chase camera (ship frame)",
+      "value": {
+        "jeep": [
+          3,
+          4.45,
+          2
+        ],
+        "cam": [
+          3,
+          7.2,
+          -1.24
+        ]
+      }
+    },
+    {
+      "expr": "(__J.view = \"first\", 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.war.carrier.parts.lift(0, \"up\"), 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "fdc-board: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fdc-board: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":6.99,\"y\":-0.5,\"ny\":0,\"ray\":[0,0],\"tower\":[4.57,-0.5,-0.84],\"behind\":\"Mesh\",\"at\":4.72}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "fdc-board: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.22)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "ready-room: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "ready-room: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":17.71,\"y\":-1.41,\"ny\":0,\"ray\":[0,0],\"tower\":[0.69,1.79,-17.2],\"behind\":\"Mesh\",\"at\":5.32}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "ready-room: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.1)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "ready-room-looking-down: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "ready-room-looking-down: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":null})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "ready-room-looking-down: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.83)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "ready-room-looking-up: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "ready-room-looking-up: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":5.56,\"y\":2.77,\"ny\":0,\"ray\":[0.6,0],\"tower\":[-3,5.97,-0.9],\"behind\":\"Mesh\",\"at\":3.87}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "ready-room-looking-up: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 1.17)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "flag-plot: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "flag-plot: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":5.59,\"y\":0.76,\"ny\":1,\"ray\":[-0.6,0],\"tower\":[-2.89,6.4,0.48],\"behind\":\"Mesh\",\"at\":4.91}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "flag-plot: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.15)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "flag-plot-fwd: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "flag-plot-fwd: no face of the island model within 2.5 m in front of the camera (was {\"d\":49.33,\"at\":{\"y\":-6.1,\"ny\":0,\"ray\":[0.6,0]},\"hidden\":{\"d\":11.87,\"y\":3.25,\"ny\":0.1,\"ray\":[0,0.5],\"tower\":[-0.3,9.65,5.1],\"behind\":\"Mesh\",\"at\":4.39}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "flag-plot-fwd: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.16)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "bridge: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "bridge: no face of the island model within 2.5 m in front of the camera (was {\"d\":8.68,\"at\":{\"y\":1.02,\"ny\":0.71,\"ray\":[-0.6,0]},\"hidden\":{\"d\":23.91,\"y\":-8.54,\"ny\":0,\"ray\":[0,-0.5],\"tower\":[0.8,0.56,-17.7],\"behind\":\"Mesh\",\"at\":5.09}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "bridge: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.33)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "bridge-port: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "bridge-port: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":2.22,\"y\":1.67,\"ny\":1,\"ray\":[0,0],\"tower\":[-2.54,9.13,-2.74],\"behind\":\"Mesh\",\"at\":1.88}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "bridge-port: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "prifly-status-board: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "prifly-status-board: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":4.94,\"y\":1.06,\"ny\":0.1,\"ray\":[0,0],\"tower\":[-1.11,14.38,5.6],\"behind\":\"Mesh\",\"at\":3.98}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "prifly-status-board: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.04)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "bridge-wing-port: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "top-deck: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "catwalk-o7: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "deck-back-to-the-island: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "hangar-mid: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "hangar-mid: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":17.77,\"y\":0.01,\"ny\":0,\"ray\":[0.6,0],\"tower\":[1.69,-3.74,-18.2],\"behind\":\"Mesh\",\"at\":17.75}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "hangar-mid: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.25)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "hangar-lift1: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "hangar-lift1: no face of the island model within 2.5 m in front of the camera (was {\"d\":5.82,\"at\":{\"y\":1.54,\"ny\":0,\"ray\":[0,0]},\"hidden\":null})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "hangar-lift1: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.12)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "hangar-aft: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "hangar-aft: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":11.72,\"y\":3.91,\"ny\":0.85,\"ray\":[0,0.5],\"tower\":[-12.9,0.16,29],\"behind\":\"Mesh\",\"at\":5.97}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "hangar-aft: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.25)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "hangar-looking-down: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "hangar-looking-down: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":null})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "hangar-looking-down: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 3.01)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.S.stance === 'crouch'",
+      "label": "fp-flag-plot-crouch: the Marine is crouch",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-flag-plot-crouch: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.S.stance === 'prone'",
+      "label": "fp-flag-plot-prone: the Marine is prone",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-flag-plot-prone: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.S.stance === 'prone'",
+      "label": "fp-prifly-prone: the Marine is prone",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-prifly-prone: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-bridge-stairs-looking-down: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.well(9.95, 9, 8.3, 11.6).length === 0",
+      "label": "well-o3-o5: no face of the island model across the stairwell ([])",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.well(12.25, 9.5, 11.6, 14.8).length === 0",
+      "label": "well-o5-o7: no face of the island model across the stairwell ([])",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.well(8.65, 5.4, 14.8, 17.5).length === 0",
+      "label": "well-o7-bridge: no face of the island model across the stairwell ([])",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const G = __G, c = G.war.carrier, p = window.__rc.getWorldPosition(new G.THREE.Vector3()), s = G.GR.toShip(c, p.x, p.y, p.z); return s.y > 4.5 && s.y < 7.45; })()",
+      "label": "hangar jeep: the chase camera under the hangar deckhead (was 7.2)",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T19:37:34.510Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "07f1a2ab8863cc1c6a6aa897abd11c799f7d85bb9be6f895dd2aba670e72c207",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/qa-sweep.md\n M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs\n?? docs/ngc1980/evidence/qa-sweep/before-third-bridge-window-band-top.png\n?? docs/ngc1980/evidence/qa-sweep/probe-third-bridge-band-hidden.png\n?? docs/ngc1980/evidence/qa-sweep/probe-third-bridge-port-model-hidden.png\n?? docs/ngc1980/evidence/qa-sweep/probe-third-bridge-port.png\n?? docs/ngc1980/evidence/qa-sweep/question-tomcat-rio-behind.png\n?? docs/ngc1980/evidence/qa-sweep/tomcat-ext-canopy-crew-close.png\n?? docs/ngc1980/evidence/qa-sweep/tomcat-ext-canopy-crew-side.png\n?? docs/ngc1980/evidence/qa-sweep/tomcat-pilot-rio-over-left-shoulder.png\n?? docs/ngc1980/evidence/qa-sweep/tomcat-pilot-rio-over-right-shoulder.png\n?? docs/ngc1980/evidence/qa-sweep/tomcat-rio-pilot-close.png"
+  },
+  "summary": "PASS: 54/54 expects, 0 page errors, 0 console errors",
+  "durationMs": 2236322,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-10_19-37-34-qa_third"
+}

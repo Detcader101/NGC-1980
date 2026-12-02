@@ -1,0 +1,22 @@
+{
+ "image": "../../../docs/ngc1980/reference/lvtp7/brl-tr02083-fig7-top-deskewed.jpg",
+ "out": "trace-top.json",
+ "source": "US Army Ballistic Research Laboratory, ARBRL-TR-02083 (Murray A. Schmoke, Carl Crisco), \"A Combinatorial Geometry Computer Description of the US Marine Corps Landing Vehicle, Tracked, Personnel, LVTP-7\", June 1978, DTIC ADA057756, approved for public release (public domain): fig. 7 top view (page 19, rotated 90 deg, deskewed +0.245 deg)",
+ "threshold": 185,
+ "minArea": 6,
+ "half": 1,
+ "top": {
+  "x0": 20,
+  "x1": 2250,
+  "rows": [
+   20,
+   1020
+  ],
+  "s": 265.21,
+  "sz": 266.08,
+  "xRef": 1128.5,
+  "zRef": -0.461,
+  "centrePx": 513,
+  "note": "across: s 265.21 (the side view scale) puts the driver hatch centre at y 0.9313 m and the troop commander hatch at 1.136 m (BRL solids 523, 518: 930.28, 1135.08 mm); along: sz 266.08 px/m so that the bow and the stern fall on the side view (the page scanned 0.33 % long); z anchored on the bow-section bulkhead line (top px 1128.5 = side z -0.461)"
+ }
+}

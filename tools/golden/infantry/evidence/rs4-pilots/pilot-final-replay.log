@@ -1,0 +1,20 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.41s
+     Running tests/figgeo.rs (native/target/debug/deps/figgeo-a1616e9e8c9a09e9)
+
+running 1 test
+figure geometry buffers: 13 geometries, 99 buffers (99 hash-equal), 110736 attribute values, 110736 bit-identical (100.000 %), worst rel err 0.000e0
+figure material parameters: 800 values, 744 bit-identical (93.000 %), 0 outside rel 1e-9; worst rel err 1.997e-16 at material/erdl/0.lpSkin[2]
+test figure_builder_pose_merge_and_materials ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/huey_pilots.rs (native/target/debug/deps/huey_pilots-3b13b7ddf5604acf)
+
+running 1 test
+Huey source crew buffers: 4 geometries, 28 buffers (28 hash-equal), 637952 attribute values, 637952 bit-identical (100.000 %), worst rel err 0.000e0
+crew pose arithmetic and seat matrices: 1274 values, 1274 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_huey_pilot_meshes_and_seats ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

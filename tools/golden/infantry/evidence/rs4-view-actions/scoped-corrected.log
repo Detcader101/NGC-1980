@@ -1,0 +1,34 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.99s
+     Running tests/viewaction.rs (native/target/debug/deps/viewaction-bdfc9aca2164ab13)
+
+running 1 test
+720 independent action/mechanical/hand steps
+action raw identity/transforms/mechanical restoration: 363106 values, 363106 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+action independent transitions/parts/hand poses: 363118 values, 356553 bit-identical (98.192 %), 6242 outside rel 1e-9; worst rel err 2.000e0 at M72A2/2/false/false/33.arms.L.hand.rotation[2]
+    M16A1/0/false/false/2.arms.L.fo.position[0]: got -0.09522937047127654 want -0.09323820798984404
+    M16A1/0/false/false/2.arms.L.fo.position[1]: got -0.30518048352252863 want -0.30582785754300523
+    M16A1/0/false/false/2.arms.L.fo.position[2]: got -0.14995455164033783 want -0.1521268086435271
+    M16A1/0/false/false/2.arms.L.fo.quaternion[0]: got -0.09140484298984618 want -0.1302366247812745
+    M16A1/0/false/false/2.arms.L.fo.quaternion[1]: got 0.6732025230006992 want 0.6892855347055816
+    M16A1/0/false/false/2.arms.L.fo.quaternion[2]: got 0.7132120324575383 want 0.6999203765107039
+    M16A1/0/false/false/2.arms.L.fo.quaternion[3]: got 0.17254597781832592 want 0.13429571756514266
+    M16A1/0/false/false/2.arms.L.fo.rotation[0]: got -1.4934295384951315 want -1.554947853659238
+    M16A1/0/false/false/2.arms.L.fo.rotation[1]: got 0.10211206663238324 want 0.002825659836508761
+    M16A1/0/false/false/2.arms.L.fo.rotation[2]: got 2.7613725829515023 want 2.765236042336687
+    M16A1/0/false/false/2.arms.L.hand.quaternion[0]: got -0.2588935060765071 want -0.27007519800300117
+    M16A1/0/false/false/2.arms.L.hand.quaternion[1]: got -0.2602259635649369 want -0.28273684917970243
+
+thread 'source_action_identity_mechanical_and_hand_loop_from_every_recorded_state' (53908) panicked at crates/ngc-infantry/tests/viewaction.rs:266:5:
+assertion failed: before.report() & after.report()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_action_identity_mechanical_and_hand_loop_from_every_recorded_state ... FAILED
+
+failures:
+
+failures:
+    source_action_identity_mechanical_and_hand_loop_from_every_recorded_state
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.49s
+
+error: test failed, to rerun pass `-p ngc-infantry --test viewaction`

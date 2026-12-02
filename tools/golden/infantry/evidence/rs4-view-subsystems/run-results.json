@@ -1,0 +1,99 @@
+[
+  {
+    "name": "determinism",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/run.mjs",
+      "--verify"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:50:30.142Z"
+  },
+  {
+    "name": "saved_bytes",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/run.mjs",
+      "--check"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:52:18.971Z"
+  },
+  {
+    "name": "audit",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/audit.mjs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:52:27.249Z"
+  },
+  {
+    "name": "workspace",
+    "command": [
+      "cargo",
+      "test",
+      "-j",
+      "6"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:55:11.156Z"
+  },
+  {
+    "name": "clippy",
+    "command": [
+      "cargo",
+      "clippy",
+      "-p",
+      "ngc-infantry",
+      "--all-targets",
+      "-j",
+      "6",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:55:11.450Z"
+  },
+  {
+    "name": "windows",
+    "command": [
+      "cargo",
+      "check",
+      "-p",
+      "ngc-infantry",
+      "-p",
+      "ngc-radio",
+      "--all-targets",
+      "--target",
+      "x86_64-pc-windows-gnu",
+      "-j",
+      "6"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:55:14.473Z"
+  },
+  {
+    "name": "fmt",
+    "command": [
+      "cargo",
+      "fmt",
+      "-p",
+      "ngc-infantry",
+      "-p",
+      "ngc-radio",
+      "--",
+      "--check"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T12:55:15.057Z"
+  }
+]

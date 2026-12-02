@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "name": "lookfx-all",
+  "query": "?debug&auto&kb&peace&chase&res=0.6&nofog&rk=all",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "a7926705032f3db2abbda6123e539badcee8ba1b84d3375f67a5dc8411f300b9",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/look-fx/tools/snap.mjs",
+    "scenes/lookfx.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-fx",
+    "commit": "d18a6e206eb82f788112719f7ef212e67be16b1f",
+    "branch": "ngc/look-fx",
+    "gameTree": "a8a792c1b64fa21688b34ddffb1257b65781e61f",
+    "gameSha256": "cb54a1bffa7f5e156f46b29c37af78c521d71171548a5f790d3feec75391e62d",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:34453/?debug&auto&kb&peace&chase&res=0.6&nofog&rk=all",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "tank-before-hit",
+      "file": "01-tank-before-hit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.9,
+      "litFraction": 0.9935,
+      "colors": 415
+    },
+    {
+      "name": "tank-hit-flash",
+      "file": "02-tank-hit-flash.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.9,
+      "litFraction": 0.9935,
+      "colors": 431
+    },
+    {
+      "name": "tank-hit-fireball",
+      "file": "03-tank-hit-fireball.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 108.3,
+      "litFraction": 0.9919,
+      "colors": 395
+    },
+    {
+      "name": "tank-hit-smoke",
+      "file": "04-tank-hit-smoke.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.8,
+      "litFraction": 0.9935,
+      "colors": 432
+    },
+    {
+      "name": "sam-flash",
+      "file": "05-sam-flash.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 169.2,
+      "litFraction": 1,
+      "colors": 197
+    },
+    {
+      "name": "sam-cloud",
+      "file": "06-sam-cloud.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 169,
+      "litFraction": 0.9995,
+      "colors": 199
+    },
+    {
+      "name": "sam-hanging",
+      "file": "07-sam-hanging.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 169.4,
+      "litFraction": 1,
+      "colors": 198
+    },
+    {
+      "name": "wreck-huey200",
+      "file": "08-wreck-huey200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.8,
+      "litFraction": 1,
+      "colors": 313
+    },
+    {
+      "name": "wreck-huey200-later",
+      "file": "09-wreck-huey200-later.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.7,
+      "litFraction": 1,
+      "colors": 321
+    },
+    {
+      "name": "lit-puff",
+      "file": "10-lit-puff.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 140.6,
+      "litFraction": 1,
+      "colors": 273
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => {\n    const g = __G, r = g.renderer, orig = r.render.bind(r), T = g.THREE, a = new T.Vector3(), b = new T.Vector3();\n    window.__grab = []; window.__grabReq = 0;   // __grabReq = frames to keep; __box reads the max over them (headless frames are seconds apart)\n    r.render = (sc, cam) => { const C = window.__cam; if (C && cam === g.zCam) { a.set(...C.wp); b.set(...C.wt); cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); } orig(sc, cam);\n      if (window.__grabReq > 0 && r.getRenderTarget() === null) { const gl = r.getContext(), w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, d = new Uint8Array(w * hh * 4);\n        gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, d); window.__grab.push({ w, h: hh, d }); window.__grabReq--; } };\n    clearInterval(window.__hold);\n    // hold the Huey over the camera point (the terrain streams there); the camera itself is set at render time\n    window.__shotAt = (wp, wt) => { window.__cam = { wp, wt }; const H = g.H, y = Math.max(wp[1] + 40, g.groundY(wp[0], wp[2]) + 30); H.reset(new T.Vector3(wp[0], y, wp[2]), 0, false, 1);\n      clearInterval(window.__hold); let prev = -1; window.__hold = setInterval(() => { if (g.war.time === prev) return; prev = g.war.time; H.pos.set(wp[0], y, wp[2]); H.vel.set(0, 0, 0); g.HI.setCollective(.47); }, 16); };\n    window.__sunDir = () => g.sealife.bedMesh.parent.children.find(o => o.isDirectionalLight).position.clone().normalize();\n    // a flat land point 150-500 m from the home base: ground 4 m+ up, level within 1.5 m over 12 m\n    window.__land = (() => { const B = g.HOME_B; for (let r = 150; r < 500; r += 8) for (let k = 0; k < 24; k++) { const an = k * .2618, x = B.x + Math.cos(an) * r, z = B.z + Math.sin(an) * r, gy = g.terrainH(x, z);\n      if (gy > 4 && Math.abs(g.terrainH(x + 12, z) - gy) < 1.5 && Math.abs(g.terrainH(x, z + 12) - gy) < 1.5 && Math.abs(g.terrainH(x - 12, z) - gy) < 1.5) return [x, gy, z]; } return [B.x + 200, g.terrainH(B.x + 200, B.z), B.z]; })();\n    // open water 30 m+ deep\n    window.__open = (() => { const I = g.ISLANDS[0]; for (let r = I.r * 2; r < 3000; r += 60) for (let k = 0; k < 24; k++) { const an = k / 24 * 6.283, x = I.x + Math.cos(an) * r, z = I.z + Math.sin(an) * r;\n      if (g.terrainH(x, z) < -30) return [x, z]; } return [I.x - 1500, I.z - 1500]; })();\n    window.__proj = (p) => { const cam = g.zCam, v = new T.Vector3(...p).project(cam); return { x: (v.x + 1) / 2, y: (1 - v.y) / 2, z: v.z }; };\n    // pixel stats of a box (fractions of the frame): max red / luma, mean luma; the frame is read back flipped (gl rows bottom-up)\n    window.__box = (x0, y0, x1, y1) => { const Gs = window.__grab; if (!Gs.length) return null; let maxR = 0, maxL = 0, mean = 0, n = 0, maxRB = 0;\n      for (const G of Gs) { const { w, h, d } = G; let sum = 0; n = 0;\n        for (let y = Math.max(0, Math.floor(h * y0)); y < Math.min(h, Math.floor(h * y1)); y++) for (let x = Math.max(0, Math.floor(w * x0)); x < Math.min(w, Math.floor(w * x1)); x++) { const i = ((h - 1 - y) * w + x) * 4, l = .299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2];\n          if (d[i] > maxR) maxR = d[i]; if (l > maxL) maxL = l; if (d[i] - d[i + 2] > maxRB) maxRB = d[i] - d[i + 2]; sum += l; n++; }\n        mean = sum / Math.max(1, n); }\n      return { maxR, maxRB, maxL: +maxL.toFixed(1), mean: +mean.toFixed(1), n, frames: Gs.length }; };\n    window.__hit = (kind, x, y, z, o) => { const fx = g.fx; if (fx.hit) return fx.hit(kind, x, y, z, o); const P = { m16: [0.25, {}], shell105: [2.4, { debris: 5, crater: 3 }], mk82: [2.8, { debris: 8, crater: 3.6, fire: 20 }], sam: [2.2, { debris: 3 }], fuel: [2.6, { fire: 120 }], wreck: [1.6, { fire: 70, debris: 10 }] }[kind] || [1, {}];\n      return fx.explode(x, y, z, P[0], { ...P[1], ...(o || {}) }); };\n    // one whole frame's draw calls / triangles (every pass: world, shadows, post) + the live particle counts\n    window.__counts = () => new Promise(res => { const I = r.info; I.autoReset = false; requestAnimationFrame(() => { I.reset(); requestAnimationFrame(() => requestAnimationFrame(() => { const out = { calls: I.render.calls, tris: I.render.triangles, add: g.fx.add.n, mix: g.fx.mix.n, streaks: g.fx.streaks ? g.fx.streaks.n : 0, casings: g.fx.casings ? g.fx.casings.mesh.count : 0, debris: g.fx.debris.mesh.count, emitters: g.fx.emitters.length, gpuFires: g.fx.emitters.filter(e => e.rk).length }; I.autoReset = true; res(out); })); }); });\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "({ land: window.__land, open: window.__open, sun: window.__sunDir().toArray() })",
+      "label": "points",
+      "value": {
+        "land": [
+          -1350,
+          12.70574951171875,
+          1500
+        ],
+        "open": [
+          -3000,
+          0
+        ],
+        "sun": [
+          0.6365382380004695,
+          0.67004025052681,
+          0.3819229428002817
+        ]
+      }
+    },
+    {
+      "expr": "window.__land",
+      "value": [
+        -1350,
+        12.70574951171875,
+        1500
+      ]
+    },
+    {
+      "expr": "window.__sunDir().toArray()",
+      "value": [
+        0.6365382380004695,
+        0.67004025052681,
+        0.3819229428002817
+      ]
+    },
+    {
+      "expr": "(() => { const s = __G.GR.motorPool(__G.HOME_B.isl, 4.6); if (!s) return null; __G.m60C.spawnAt({ ...s, state: 'hot' }); const o = []; __G.m60C.fm.origin(o); return o; })()",
+      "label": "M60 spawned",
+      "value": [
+        -1514.807715581447,
+        9.00025677757476,
+        1525.419436796749
+      ]
+    },
+    {
+      "expr": "__shotAt([-1489.0829278100707, 10.70025677757476, 1482.5447905111218], [-1514.807715581447, 10.50025677757476, 1525.419436796749])",
+      "value": null
+    },
+    {
+      "expr": "__hit('shell105', -1514.807715581447, 10.60025677757476, 1525.419436796749)",
+      "value": null
+    },
+    {
+      "expr": "(window.__grab = [], window.__grabReq = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__proj([-1514.807715581447,9.00025677757476,1525.419436796749])",
+      "value": {
+        "x": 0.49999999999999895,
+        "y": 0.5249607975667887,
+        "z": 0.9813232086101619
+      }
+    },
+    {
+      "expr": "__box(0.37999999999999895, 0.2749607975667887, 0.619999999999999, 0.5749607975667888)",
+      "label": "fireball box",
+      "value": {
+        "maxR": 255,
+        "maxRB": 151,
+        "maxL": 250.2,
+        "mean": 116.4,
+        "n": 24050,
+        "frames": 3
+      }
+    },
+    {
+      "expr": "__counts()",
+      "label": "tank counts",
+      "value": {
+        "calls": 1214,
+        "tris": 2363464,
+        "add": 0,
+        "mix": 440,
+        "streaks": 0,
+        "casings": 0,
+        "debris": 5,
+        "emitters": 13,
+        "gpuFires": 0
+      }
+    },
+    {
+      "expr": "window.__open",
+      "value": [
+        -3000,
+        0
+      ]
+    },
+    {
+      "expr": "__shotAt([-3000,3000,0], [-2800,3010,0])",
+      "value": null
+    },
+    {
+      "expr": "__hit('sam', -2800, 3010, 0)",
+      "value": null
+    },
+    {
+      "expr": "(window.__grab = [], window.__grabReq = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__box(0.35, 0.3, 0.65, 0.7)",
+      "label": "burst box",
+      "value": {
+        "maxR": 255,
+        "maxRB": 168,
+        "maxL": 242.7,
+        "mean": 205.1,
+        "n": 39963,
+        "frames": 3
+      }
+    },
+    {
+      "expr": "__G.terrainH(-1290, 1560)",
+      "value": 13.406222343444824
+    },
+    {
+      "expr": "__hit('wreck', -1290, 14.406222343444824, 1560)",
+      "value": null
+    },
+    {
+      "expr": "__shotAt([-1387.75419353123,73.40622234344482,1722.9236558853834], [-1290, 25.406222343444824, 1560])",
+      "value": null
+    },
+    {
+      "expr": "(window.__grab = [], window.__grabReq = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__proj([-1290,13.406222343444824,1560])",
+      "value": {
+        "x": 0.5,
+        "y": 0.5486731300636117,
+        "z": 0.9961433931129678
+      }
+    },
+    {
+      "expr": "__box(0.46, 0.48867313006361174, 0.54, 0.5786731300636118)",
+      "label": "fire box",
+      "value": {
+        "maxR": 255,
+        "maxRB": 125,
+        "maxL": 239.1,
+        "mean": 69.1,
+        "n": 2318,
+        "frames": 3
+      }
+    },
+    {
+      "expr": "(() => { for (let i = 0; i < 3; i++) __G.fx.mix.spawn(-1367.1743633141289, 87.40622234344482, 1688.6239388568815, 0, 0, 0, 6, 9, 9, .35, .35, .35, 1, 0, 0, 0); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__shotAt([-1387.75419353123,73.40622234344482,1722.9236558853834], [-1367.1743633141289, 87.40622234344482, 1688.6239388568815])",
+      "value": null
+    },
+    {
+      "expr": "(window.__grab = [], window.__grabReq = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__box(0.44, 0.44, 0.49, 0.56)",
+      "label": "puff left (shadow side)",
+      "value": {
+        "maxR": 162,
+        "maxRB": 0,
+        "maxL": 174.9,
+        "mean": 132.9,
+        "n": 1989,
+        "frames": 3
+      }
+    },
+    {
+      "expr": "__box(0.51, 0.44, 0.56, 0.56)",
+      "label": "puff right (sun side)",
+      "value": {
+        "maxR": 172,
+        "maxRB": 0,
+        "maxL": 183.8,
+        "mean": 128.8,
+        "n": 1989,
+        "frames": 3
+      }
+    },
+    {
+      "expr": "(clearInterval(window.__hold), clearInterval(window.__gun), 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "255 >= 231",
+      "label": "tank hit: the fireball's brightest pixel is above the bloom threshold (231 sRGB)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "255 >= 231",
+      "label": "sam burst: the flash is above the bloom threshold",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "255 >= 231",
+      "label": "wreck fire: the hot core is above the bloom threshold",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "128.8 > 132.9 + 8",
+      "label": "lit smoke: the sun side of a puff is brighter than its shadow side (by 8+ luma)",
+      "ok": false,
+      "value": false
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T16:37:22.754Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-fx",
+    "commit": "d18a6e206eb82f788112719f7ef212e67be16b1f",
+    "branch": "ngc/look-fx",
+    "gameTree": "a8a792c1b64fa21688b34ddffb1257b65781e61f",
+    "gameSha256": "cb54a1bffa7f5e156f46b29c37af78c521d71171548a5f790d3feec75391e62d",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-fx",
+    "commit": "d18a6e206eb82f788112719f7ef212e67be16b1f",
+    "branch": "ngc/look-fx",
+    "gameTree": "a8a792c1b64fa21688b34ddffb1257b65781e61f",
+    "gameSha256": "cb54a1bffa7f5e156f46b29c37af78c521d71171548a5f790d3feec75391e62d",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 3/4 expects, 0 page errors, 0 console errors",
+  "durationMs": 504881,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/look-fx/tools/runs/2026-11-02_16-37-22-lookfx-all"
+}

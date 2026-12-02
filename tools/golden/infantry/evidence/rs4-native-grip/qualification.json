@@ -1,0 +1,53 @@
+{
+  "default_workspace": [
+    604,
+    0,
+    2
+  ],
+  "named_profile": "soldiermodel::PoseProfile::NativeStandingM16",
+  "source_profile_default": true,
+  "native_grid_poses": 1620,
+  "additional_continuity_poses": 1143,
+  "worst_palm_contact_metres": 8.14e-15,
+  "wrist_offset_metres": 0.0854751425854381,
+  "upper_fore_links_metres": [
+    0.3,
+    0.27
+  ],
+  "max_elbow_flex_degrees": 141.50993143,
+  "legal_elbow_limit_degrees": 145,
+  "ADS_max_step_metres": {
+    "60": 0.010177504097,
+    "150": 0.004072277062,
+    "360": 0.001696866468
+  },
+  "source_anchors_unchanged": true,
+  "all89_fixtures_unchanged": true,
+  "all89_audited": {
+    "files": 89,
+    "cases": 9238,
+    "steps": 20032,
+    "bytes": 137748891
+  },
+  "contact_metric_request": "CDX050: literal wrist<.01 fore conflicts with anatomical grip frame; actual fitted grip centre<.01 fore passes, wrist85.475mm reported. Pending Claude acknowledgment; not enabled.",
+  "timing_samples": 4096,
+  "warmups": 256,
+  "single_cold_profile_prep_us": 30587.27,
+  "prewarm_at_build_before_display": true,
+  "scope": "Explicit unit-scale standing bare-M16 presentation only. No gameplay/aim-ray change, no rescale, no guarantee of calibrated rear sight or whole-body collision clearance. Full source defaults and unsupported-weapon/pose behavior preserved.",
+  "logs_sha256": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "clippy.log": "1361b9e74fefa66886d99589e9217c2cdba69d362fd8969712f804d0a2f220bf",
+    "costs.log": "fce2c9ec591d936fe197c7388f80fc5bb3053696b8988543c3e850f5d908376b",
+    "default-workspace.log.gz": "6ae7dfe498d4644627e572513fb53b83121233bf659fd16791b72306bf6eae61",
+    "first-check.log": "3a9888796f3750d1480410eeb90dd37e5b86ffd32b2c18f01af187d5528144cd",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-final.log": "35ec8041bd70ab25bb709d1f8e55d7033d1eb55a07896eb67c475d93a351e44a",
+    "isolated-first.log": "8575a584c7b75c36aceba38d1ee102d6d24ad2a3017170cbed9e8d4c0313ab09",
+    "isolated-limits.log": "57000698d7a6968ae5b27620c079bfd904c28e5b39b05b965751f298a6fed07e",
+    "probe-final.log": "b5da26c6684fab2e955330ddc8e2cfc8e6b29d6337e2a4cb327f13aa37514d82",
+    "probe-first.log": "5eefd27c0b60b4634379f4efd0ad8e22eed3e5f32dc8041370d56709b98ae489",
+    "probe-fitted-palm.log": "01f8704ec1df78c9e88e256c664c70f3b82ded3e6c70b30309bd0042d8b0ae62",
+    "windows.log": "048b3550f458a55f2e924bd69917687909df9752146a8b970f9cf800fe01757c"
+  }
+}

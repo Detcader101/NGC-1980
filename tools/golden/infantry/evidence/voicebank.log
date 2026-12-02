@@ -1,0 +1,11 @@
+PASS absent directory resolves to silent descriptor
+PASS tracked static descriptor contains no generated speech
+PASS manifest without matching PCM is absent
+PASS missing bank finishes loading without throwing
+PASS missing bank never requests PCM or retries every frame
+PASS local build becomes available without modifying tracked descriptor
+PASS locally generated manifest and PCM load
+PASS loaded PCM reaches a finite audio buffer
+PASS partial or corrupt local build falls back safely
+PASS legacy host missing descriptor does not reject the load promise
+10/10 optional voice-bank checks passed

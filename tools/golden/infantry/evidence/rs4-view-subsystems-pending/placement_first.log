@@ -1,0 +1,11 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.30s
+     Running tests/viewplacement.rs (native/target/debug/deps/viewplacement-b0bf6aac6d249acc)
+
+running 1 test
+placement raw motion/base pose restoration: 15158 values, 15158 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+placement independent springs/aim/gait/recoil/land/swap: 12985 values, 12954 bit-identical (99.761 %), 0 outside rel 1e-9; worst rel err 5.107e-15 at 1/false/6.motion.motion.sideV
+test source_placement_motion_recoil_landings_from_every_recorded_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

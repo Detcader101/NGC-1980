@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 2,
+  "name": "cockpit",
+  "query": "?debug&kb&peace&cockpit&res=0.45",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "2140c7b87458a2035a7a27d6a6e497380680d777d67f0c3f22fd551cc2a40378",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/cockpit.json",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "a731f23505452f80b1222a83f3484cd33890756a",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "6d0c5cf2edaf106803d35d20098648357971ad91",
+    "gameSha256": "844e07a77a54f3032938534d2a35afd913d7bc99003379d4fb6a1ca19e250849",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:35359/?debug&kb&peace&cockpit&res=0.45",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "01-panel-warnings",
+      "file": "01-01-panel-warnings.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 71,
+      "litFraction": 0.7476,
+      "colors": 439
+    },
+    {
+      "name": "02-pedestal-switches",
+      "file": "02-02-pedestal-switches.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 41.4,
+      "litFraction": 0.7361,
+      "colors": 335
+    },
+    {
+      "name": "03-engine-switched",
+      "file": "03-03-engine-switched.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 42.7,
+      "litFraction": 0.7396,
+      "colors": 368
+    },
+    {
+      "name": "04-landing-light",
+      "file": "04-04-landing-light.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 73.9,
+      "litFraction": 0.7422,
+      "colors": 462
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.H.reset(new __G.THREE.Vector3(__G.PAD.x, __G.HOME_B.h + 1.15, __G.PAD.z), 0.8, true, 1), __G.HI.setCollective(0), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.D.hp.hyd = 0.1, __G.D.hp.fuel = 0.5, __G.D.hp.xmsn = 0.4, __G.D.hp.engine = 0.3, __G.D.fire = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy=[0.35,-0.75], window.__hyI=setInterval(()=>{__G.head.yaw=__hy[0]; __G.head.pitch=__hy[1];},5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(()=>{ const b=__G.cockpit.hitBoxes.find(h=>h.userData.sw==='engine'); const p=new __G.THREE.Vector3(); b.getWorldPosition(p); p.project(__G.zCam); const x=(p.x+1)/2*innerWidth, y=(1-p.y)/2*innerHeight; window.__sw0=__G.D.engineSwitch; dispatchEvent(new MouseEvent('mousemove',{clientX:x,clientY:y})); return [Math.round(x),Math.round(y)]; })()",
+      "value": [
+        446,
+        415
+      ]
+    },
+    {
+      "expr": "document.getElementById('hint').textContent",
+      "value": "MAIN FUEL  [ON]  -  CLICK"
+    },
+    {
+      "expr": "(()=>{ const b=__G.cockpit.hitBoxes.find(h=>h.userData.sw==='engine'); const p=new __G.THREE.Vector3(); b.getWorldPosition(p); p.project(__G.zCam); const x=(p.x+1)/2*innerWidth, y=(1-p.y)/2*innerHeight, el=document.elementFromPoint(x,y); el.dispatchEvent(new MouseEvent('mousedown',{button:0,clientX:x,clientY:y,bubbles:true,cancelable:true})); el.dispatchEvent(new MouseEvent('mouseup',{button:0,clientX:x,clientY:y,bubbles:true})); return {target:el.id||el.tagName, sw:__G.D.engineSwitch, before:__sw0}; })()",
+      "value": {
+        "target": "gl",
+        "sw": false,
+        "before": true
+      }
+    },
+    {
+      "expr": "(__hy=[0.5,-0.15], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.D.fire = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(()=>{ const b=__G.cockpit.hitBoxes.find(h=>h.userData.sw==='fire'); const p=new __G.THREE.Vector3(); b.getWorldPosition(p); p.project(__G.zCam); dispatchEvent(new MouseEvent('mousemove',{clientX:(p.x+1)/2*innerWidth, clientY:(1-p.y)/2*innerHeight})); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(()=>{ __G.D.fire = true; const b=__G.cockpit.hitBoxes.find(h=>h.userData.sw==='fire'); const p=new __G.THREE.Vector3(); b.getWorldPosition(p); p.project(__G.zCam); const x=(p.x+1)/2*innerWidth, y=(1-p.y)/2*innerHeight, el=document.elementFromPoint(x,y); el.dispatchEvent(new MouseEvent('mousedown',{button:0,clientX:x,clientY:y,bubbles:true,cancelable:true})); el.dispatchEvent(new MouseEvent('mouseup',{button:0,clientX:x,clientY:y,bubbles:true})); window.__fireAfter = __G.D.fire; return {target:el.id||el.tagName, fire:__G.D.fire}; })()",
+      "value": {
+        "target": "gl",
+        "fire": false
+      }
+    },
+    {
+      "expr": "(__hy=[0,0], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(clearInterval(__hyI), __G.head.yaw = 1.2, __G.head.pitch = -0.5, 1)",
+      "value": 1
+    },
+    {
+      "expr": "document.getElementById('msg').textContent",
+      "value": ""
+    },
+    {
+      "expr": "document.getElementById('msg').textContent",
+      "value": "FREE LOOK ON  -  MOUSE TO LOOK"
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.D.engineSwitch !== __sw0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.startsWith('FIRE')",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "window.__fireAfter === false",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__G.head.yaw) < 0.02 && Math.abs(__G.head.pitch) < 0.02",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('msg').textContent.startsWith('FREE LOOK ON')",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T16:54:24.049Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "a731f23505452f80b1222a83f3484cd33890756a",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "6d0c5cf2edaf106803d35d20098648357971ad91",
+    "gameSha256": "844e07a77a54f3032938534d2a35afd913d7bc99003379d4fb6a1ca19e250849",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "a731f23505452f80b1222a83f3484cd33890756a",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "6d0c5cf2edaf106803d35d20098648357971ad91",
+    "gameSha256": "844e07a77a54f3032938534d2a35afd913d7bc99003379d4fb6a1ca19e250849",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 5/5 expects, 0 page errors, 0 console errors",
+  "durationMs": 144044,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-06_16-54-24-cockpit"
+}

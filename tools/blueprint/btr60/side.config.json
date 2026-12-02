@@ -1,0 +1,34 @@
+{
+ "image": "../../../docs/ngc1980/reference/btr-60pb/usareur-pam30-60-1-p102-flank-deskewed-mirrored.jpg",
+ "out": "trace-side.json",
+ "source": "HQ US Army Europe and Seventh Army, USAREUR Pamphlet 30-60-1, Identification Guide, Part One, Weapons and Equipment, East European Communist Armies, Volume IV, Armored Vehicles (1 March 1973; information as of October 1972), unclassified, no distribution statement: page 102, BTR-60PB flank (drawing signed Thomas Forbus 71); scan archive.org PAM30-60-1Vol4Pt1 page n102, rotated 0.426 deg clockwise (the four hub centres level), mirrored (bow to the left), cropped at (640, 650), the signature and the page title blanked",
+ "threshold": 150,
+ "minArea": 10,
+ "half": 1,
+ "side": {
+  "x0": 50,
+  "x1": 2530,
+  "rows": [
+   40,
+   1268
+  ],
+  "s": 346.21,
+  "zAtX0": -3.78591,
+  "groundPx": 1249.3,
+  "yGround": 0,
+  "exclude": {
+   "top": [
+    [
+     -2.93,
+     -1.14
+    ],
+    [
+     2.63,
+     3.16
+    ]
+   ],
+   "bottom": []
+  },
+  "note": "s from the four hub centres (circle fits: px 629.33, 1096.67, 1624.88, 2091.99) against the wheelbase 1350 + 1525 + 1350 mm (page 91) by least squares: 346.21 px/m, residuals <= 0.2 px; z 0 at the wheelbase's middle (px 1360.72), z aft; ground = the hub row 1056.74 + the tyre's drawn radius 192.6 px (0.556 m: a 13.00x18 tyre is 1.118 m across). Excluded from the top: the bow's handrail, the stowed bar over the glacis, the searchlight, the two barrels and the antenna (z -2.93..-1.14), the stowage hoops on the engine deck (z 2.63..3.16)"
+ }
+}

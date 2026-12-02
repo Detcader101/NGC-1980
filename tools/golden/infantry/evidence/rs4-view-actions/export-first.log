@@ -1,0 +1,1498 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: M60/1/false/false: restore before step
++ actual - expected
+... Skipped lines
+
+  {
+    game: {
+      allocation: 103,
+      inventory: {
+        extraKg: 0,
+...
+            wrist: [
++             -0.053000000000000005,
+-             -0.044,
+              0.0005000000000000004,
+              0.105
+            ]
+          },
+          up: {
+
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:63:12)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/viewaction.mjs:48:14
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/viewaction.mjs:32:7 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    game: {
+      rifleman: {
+        slot: 1,
+        glMode: false,
+        id: 1,
+        side: 1,
+        kitKg: 4,
+        swap: null,
+        projectiles: [],
+        events: [],
+        shots: 0,
+        mods: {},
+        cls: 'mg'
+      },
+      soldier: {
+        W: 80,
+        load: 20,
+        vo2max: 50,
+        maod: 65,
+        hrRest: 65,
+        hrMax: 194,
+        pos: { x: 0, y: 0, z: 0 },
+        vel: { x: 0, y: 0, z: 0 },
+        yaw: 0,
+        pitch: 0,
+        headYaw: 0,
+        headPitch: 0,
+        dzYaw: 0,
+        dzPitch: 0,
+        wYaw: 0,
+        wPitch: 0,
+        wYawV: 0,
+        wPitchV: 0,
+        swayYaw: 0,
+        swayPitch: 0,
+        recYaw: 0,
+        recPitch: 0,
+        recYawV: 0,
+        recPitchV: 0,
+        aimYaw: 0,
+        aimPitch: 0,
+        camYaw: 0,
+        camPitch: 0,
+        camRoll: 0,
+        eye: { x: 0, y: 1.62, z: 0 },
+        stance: 'prone',
+        stanceFrom: 'stand',
+        stanceTo: 'stand',
+        stanceT: 1,
+        stanceDur: 0,
+        eyeH: 1.62,
+        lean: 0,
+        ads: 0,
+        adsTarget: false,
+        lower: 0,
+        raiseT: 0,
+        sprinting: false,
+        walkMode: false,
+        speed: 0,
+        gait: 'idle',
+        gaitPhase: 0,
+        stepDist: 0,
+        footSide: 0,
+        bob: { x: 0, y: 0 },
+        onGround: true,
+        airborne: false,
+        fallStartY: 0,
+        swimming: false,
+        grade: 0,
+        surface: 'grass',
+        bipod: true,
+        rested: false,
+        holdBreath: false,
+        holdT: 0,
+        holdMax: 8,
+        gaspT: 0,
+        vo2: 8,
+        demand: 8,
+        reserve: 65,
+        fatigue: 0,
+        hr: 65,
+        breathRate: 12,
+        breathPhase: 0,
+        breathDepth: 0.3,
+        pendingYaw: 0,
+        ouY: 0,
+        ouP: 0,
+        tremPhase: 0,
+        pulsePhase: 0,
+        shake: 0,
+        t: 0,
+        mods: {},
+        events: [],
+        canFire: true,
+        deadzone: 0,
+        swayScale: 1,
+        exertion: 0,
+        debt: 0,
+        staminaFrac: 1,
+        transitioning: false
+      },
+      slots: [
+        {
+          key: 'M16A1',
+          mode: 1,
+          mag: {
+            id: 86,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 19,
+            cap: 20,
+            tracerLast: 0
+          },
+          chamber: { round: 'M193', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'semi',
+          rounds: 20,
+          busy: false,
+          mass: 4.807,
+          magLoadedFull: true,
+          act: null,
+          gl: {
+            key: 'M203',
+            mode: 1,
+            mag: null,
+            chamber: [Object],
+            bolt: 'fwd',
+            malf: null,
+            malfKnown: false,
+            barrel: [Object],
+            fouling: 0,
+            roundsFired: 0,
+            sight: 0,
+            zeroClicks: [Array],
+            trig: false,
+            cyc: 0,
+            burst: 0,
+            events: [],
+            dirt: 0,
+            bipod: false,
+            law: null,
+            lastInfo: null,
+            modeName: 'fire',
+            rounds: 1,
+            busy: false,
+            mass: 1.59,
+            magLoadedFull: false,
+            act: null
+          }
+        },
+        {
+          key: 'M60',
+          mode: 1,
+          mag: {
+            id: 98,
+            kind: 'belt',
+            fit: 'M60-belt',
+            name: 'M13-link belt (100)',
+            round: 'M80',
+            rounds: 100,
+            cap: 100,
+            tracerLast: 0
+          },
+          chamber: null,
+          bolt: 'locked',
+          malf: null,
+          malfKnown: false,
+          barrel: {
+            id: 102,
+            kind: 'barrel',
+            fit: 'M60-barrel',
+            name: 'M60 spare barrel',
+            rounds: 0,
+            cap: 0,
+            tracerLast: 0,
+            temp: 21,
+            wear: 0
+          },
+          fouling: 0,
+          roundsFired: 2,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'auto',
+          rounds: 100,
+          busy: true,
+          mass: 13.370000000000001,
+          magLoadedFull: false,
+          act: { name: 'inspect', t: 0, dur: 1, keys: [] }
+        },
+        {
+          key: 'M72A2',
+          mode: 1,
+          mag: null,
+          chamber: { round: 'M72', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: 'closed',
+          lastInfo: null,
+          modeName: 'fire',
+          rounds: 1,
+          busy: false,
+          mass: 3.36,
+          magLoadedFull: false,
+          act: null
+        },
+        {
+          key: 'M1911A1',
+          mode: 1,
+          mag: {
+            id: 100,
+            kind: 'mag',
+            fit: 'M1911-7',
+            name: 'M1911 7-rd magazine',
+            round: 'M1911',
+            rounds: 6,
+            cap: 7,
+            tracerLast: 0
+          },
+          chamber: { round: 'M1911', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'semi',
+          rounds: 7,
+          busy: false,
+          mass: 1.3171000000000002,
+          magLoadedFull: false,
+          act: null
+        }
+      ],
+      inventory: {
+        items: [
+          {
+            id: 87,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 20,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 88,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 20,
+            cap: 20,
+            tracerLast: 0
+          },
+          {
+            id: 89,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 90,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 0
+          },
+          {
+            id: 91,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 93,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 94,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 95,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 96,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 97,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 99,
+            kind: 'barrel',
+            fit: 'M60-barrel',
+            name: 'M60 spare barrel',
+            rounds: 0,
+            cap: 0,
+            tracerLast: 0,
+            temp: 21,
+            wear: 0
+          },
+          {
+            id: 101,
+            kind: 'mag',
+            fit: 'M1911-7',
+            name: 'M1911 7-rd magazine',
+            round: 'M1911',
+            rounds: 7,
+            cap: 7,
+            tracerLast: 0
+          }
+        ],
+        extraKg: 0
+      },
+      rng: 1980,
+      allocation: 103
+    },
+    registry: [
+      [ 33, { name: 'reload', t: 1, dur: 1, keys: [] } ],
+      [ 34, { name: 'reload', t: 1, dur: 1, keys: [] } ],
+      [ 35, { name: 'charge', t: 1, dur: 1, keys: [] } ],
+      [ 36, { name: 'charge', t: 1, dur: 1, keys: [] } ],
+      [ 37, { name: 'ia', t: 1, dur: 1, keys: [] } ],
+      [ 38, { name: 'ia', t: 1, dur: 1, keys: [] } ],
+      [ 39, { name: 'remedialStuck', t: 1, dur: 1, keys: [] } ],
+      [ 40, { name: 'remedialStuck', t: 1, dur: 1, keys: [] } ],
+      [ 41, { name: 'barrel', t: 1, dur: 1, keys: [] } ],
+      [ 42, { name: 'barrel', t: 1, dur: 1, keys: [] } ],
+      [ 43, { name: 'breakBelt', t: 1, dur: 1, keys: [] } ],
+      [ 44, { name: 'breakBelt', t: 1, dur: 1, keys: [] } ],
+      [ 45, { name: 'checkChamber', t: 1, dur: 1, keys: [] } ],
+      [ 46, { name: 'checkChamber', t: 1, dur: 1, keys: [] } ],
+      [ 47, { name: 'inspect', t: 0, dur: 1, keys: [] } ]
+    ],
+    motion: {
+      t: 5.405833333333334,
+      kick: { z: 0, zv: -0, p: 0, pv: -0 },
+      lag: { x: 0, y: 0, vx: 0, vy: 0 },
+      motion: {
+        gait: 0,
+        gaitV: 0,
+        land: 0,
+        landV: -0,
+        side: 0,
+        sideV: 0,
+        forward: 0,
+        forwardV: 0,
+        idle: 0
+      },
+      flashT: -5.405833333333334,
+      boltT: -5.405833333333334,
+      swapY: 0,
+      lastYaw: 0,
+      lastPitch: 0,
+      idleTime: 0,
+      flashPending: false,
+      shots: 0,
+      landings: 0
+    },
+    placement: {
+      values: [ 0.14, -0.16, -0.22, 0.05, 0.06, 0 ],
+      position: [ 0.14, -0.16, -0.22 ],
+      quaternion: [
+        0.024986147930187514,
+        0.02998612709688022,
+        -0.000749809394221618,
+        0.9992376906318201
+      ]
+    },
+    pose: {
+      offset: [ 0, 0, 0, 0, 0, 0 ],
+      last: 47,
+      current: 47,
+      transition: 0.03787878787878788,
+      transitions: 22,
+      action: 'inspect',
+      progress: 0,
+      state: {
+        charge: 0,
+        bolt: 1,
+        locked: true,
+        dustCover: true,
+        fa: 0,
+        selector: 1,
+        trigger: 0,
+        mag: 'in',
+        magOffset: null,
+        glOpen: 0,
+        quad: 0,
+        quadUp: true,
+        cover: 0,
+        leaf: 0,
+        leafSlide: 0,
+        bipod: 1,
+        handle: 1,
+        heat: 21,
+        barrelOff: null,
+        barrelVisible: true,
+        beltRounds: 12,
+        time: 5.405833333333334,
+        beltSwing: 0.3
+      },
+      magOffset: null,
+      barrelOffset: [ 0, 0, 0 ],
+      held: { group: false, magazine: false, round: false },
+      arms: {
+        L: {
+          up: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fo: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          hand: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fromPos: [ 0, -0.09000000000000001, -0.345 ],
+          fromQ: [
+            -0.2958177215629175,
+            -0.2958177215629175,
+            0.6422553040725505,
+            0.6422553040725504
+          ],
+          pose: {
+            open: 0.04,
+            index: 0.04,
+            rail: 0,
+            wrist: [Array],
+            weights: [Array]
+          }
+        },
+        R: {
+          up: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fo: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          hand: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fromPos: [ 0, -0.185, -0.0049999999999999906 ],
+          fromQ: [ -0.14943813247359922, 0, 0, 0.9887710779360422 ],
+          pose: {
+            open: 0.04,
+            index: 0.82,
+            rail: 0,
+            wrist: [Array],
+            weights: [Array]
+          }
+        }
+      },
+      weapon: {
+        group: {
+          position: [ 0.14, -0.16, -0.22 ],
+          quaternion: [
+            0.024986147930187514,
+            0.02998612709688022,
+            -0.000749809394221618,
+            0.9992376906318201
+          ],
+          rotation: [
+            0.05008998464224959,
+            0.05992492568190161,
+            -0.003002344824677724,
+            'XYZ'
+          ],
+          scale: [ 1, 1, 1 ],
+          visible: true
+        },
+        parts: {
+          cover: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          leaf: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          cocking: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          barrel: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          glow: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          handle: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          bipod: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          belt: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/0': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/1': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/2': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/3': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/4': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/5': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/6': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/7': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/8': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/9': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/10': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/11': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          }
+        }
+      }
+    }
+  },
+  expected: {
+    game: {
+      rifleman: {
+        slot: 1,
+        glMode: false,
+        id: 1,
+        side: 1,
+        kitKg: 4,
+        swap: null,
+        projectiles: [],
+        events: [],
+        shots: 0,
+        mods: {},
+        cls: 'mg'
+      },
+      soldier: {
+        W: 80,
+        load: 20,
+        vo2max: 50,
+        maod: 65,
+        hrRest: 65,
+        hrMax: 194,
+        pos: { x: 0, y: 0, z: 0 },
+        vel: { x: 0, y: 0, z: 0 },
+        yaw: 0,
+        pitch: 0,
+        headYaw: 0,
+        headPitch: 0,
+        dzYaw: 0,
+        dzPitch: 0,
+        wYaw: 0,
+        wPitch: 0,
+        wYawV: 0,
+        wPitchV: 0,
+        swayYaw: 0,
+        swayPitch: 0,
+        recYaw: 0,
+        recPitch: 0,
+        recYawV: 0,
+        recPitchV: 0,
+        aimYaw: 0,
+        aimPitch: 0,
+        camYaw: 0,
+        camPitch: 0,
+        camRoll: 0,
+        eye: { x: 0, y: 1.62, z: 0 },
+        stance: 'prone',
+        stanceFrom: 'stand',
+        stanceTo: 'stand',
+        stanceT: 1,
+        stanceDur: 0,
+        eyeH: 1.62,
+        lean: 0,
+        ads: 0,
+        adsTarget: false,
+        lower: 0,
+        raiseT: 0,
+        sprinting: false,
+        walkMode: false,
+        speed: 0,
+        gait: 'idle',
+        gaitPhase: 0,
+        stepDist: 0,
+        footSide: 0,
+        bob: { x: 0, y: 0 },
+        onGround: true,
+        airborne: false,
+        fallStartY: 0,
+        swimming: false,
+        grade: 0,
+        surface: 'grass',
+        bipod: true,
+        rested: false,
+        holdBreath: false,
+        holdT: 0,
+        holdMax: 8,
+        gaspT: 0,
+        vo2: 8,
+        demand: 8,
+        reserve: 65,
+        fatigue: 0,
+        hr: 65,
+        breathRate: 12,
+        breathPhase: 0,
+        breathDepth: 0.3,
+        pendingYaw: 0,
+        ouY: 0,
+        ouP: 0,
+        tremPhase: 0,
+        pulsePhase: 0,
+        shake: 0,
+        t: 0,
+        mods: {},
+        events: [],
+        canFire: true,
+        deadzone: 0,
+        swayScale: 1,
+        exertion: 0,
+        debt: 0,
+        staminaFrac: 1,
+        transitioning: false
+      },
+      slots: [
+        {
+          key: 'M16A1',
+          mode: 1,
+          mag: {
+            id: 86,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 19,
+            cap: 20,
+            tracerLast: 0
+          },
+          chamber: { round: 'M193', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'semi',
+          rounds: 20,
+          busy: false,
+          mass: 4.807,
+          magLoadedFull: true,
+          act: null,
+          gl: {
+            key: 'M203',
+            mode: 1,
+            mag: null,
+            chamber: [Object],
+            bolt: 'fwd',
+            malf: null,
+            malfKnown: false,
+            barrel: [Object],
+            fouling: 0,
+            roundsFired: 0,
+            sight: 0,
+            zeroClicks: [Array],
+            trig: false,
+            cyc: 0,
+            burst: 0,
+            events: [],
+            dirt: 0,
+            bipod: false,
+            law: null,
+            lastInfo: null,
+            modeName: 'fire',
+            rounds: 1,
+            busy: false,
+            mass: 1.59,
+            magLoadedFull: false,
+            act: null
+          }
+        },
+        {
+          key: 'M60',
+          mode: 1,
+          mag: {
+            id: 98,
+            kind: 'belt',
+            fit: 'M60-belt',
+            name: 'M13-link belt (100)',
+            round: 'M80',
+            rounds: 100,
+            cap: 100,
+            tracerLast: 0
+          },
+          chamber: null,
+          bolt: 'locked',
+          malf: null,
+          malfKnown: false,
+          barrel: {
+            id: 102,
+            kind: 'barrel',
+            fit: 'M60-barrel',
+            name: 'M60 spare barrel',
+            rounds: 0,
+            cap: 0,
+            tracerLast: 0,
+            temp: 21,
+            wear: 0
+          },
+          fouling: 0,
+          roundsFired: 2,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'auto',
+          rounds: 100,
+          busy: true,
+          mass: 13.370000000000001,
+          magLoadedFull: false,
+          act: { name: 'inspect', t: 0, dur: 1, keys: [] }
+        },
+        {
+          key: 'M72A2',
+          mode: 1,
+          mag: null,
+          chamber: { round: 'M72', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: 'closed',
+          lastInfo: null,
+          modeName: 'fire',
+          rounds: 1,
+          busy: false,
+          mass: 3.36,
+          magLoadedFull: false,
+          act: null
+        },
+        {
+          key: 'M1911A1',
+          mode: 1,
+          mag: {
+            id: 100,
+            kind: 'mag',
+            fit: 'M1911-7',
+            name: 'M1911 7-rd magazine',
+            round: 'M1911',
+            rounds: 6,
+            cap: 7,
+            tracerLast: 0
+          },
+          chamber: { round: 'M1911', state: 'live' },
+          bolt: 'fwd',
+          malf: null,
+          malfKnown: false,
+          barrel: { temp: 21, wear: 0 },
+          fouling: 0,
+          roundsFired: 0,
+          sight: 0,
+          zeroClicks: [ 0, 0 ],
+          trig: false,
+          cyc: 0,
+          burst: 0,
+          events: [],
+          dirt: 0,
+          bipod: false,
+          law: null,
+          lastInfo: null,
+          modeName: 'semi',
+          rounds: 7,
+          busy: false,
+          mass: 1.3171000000000002,
+          magLoadedFull: false,
+          act: null
+        }
+      ],
+      inventory: {
+        items: [
+          {
+            id: 87,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 20,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 88,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 20,
+            cap: 20,
+            tracerLast: 0
+          },
+          {
+            id: 89,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 90,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 0
+          },
+          {
+            id: 91,
+            kind: 'mag',
+            fit: 'M16-20',
+            name: 'M16 20-rd magazine',
+            round: 'M193',
+            rounds: 18,
+            cap: 20,
+            tracerLast: 2
+          },
+          {
+            id: 93,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 94,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 95,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 96,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 97,
+            kind: 'round',
+            fit: '40mm',
+            name: '40mm grenade',
+            round: 'M433',
+            rounds: 1,
+            cap: 1,
+            tracerLast: 0
+          },
+          {
+            id: 99,
+            kind: 'barrel',
+            fit: 'M60-barrel',
+            name: 'M60 spare barrel',
+            rounds: 0,
+            cap: 0,
+            tracerLast: 0,
+            temp: 21,
+            wear: 0
+          },
+          {
+            id: 101,
+            kind: 'mag',
+            fit: 'M1911-7',
+            name: 'M1911 7-rd magazine',
+            round: 'M1911',
+            rounds: 7,
+            cap: 7,
+            tracerLast: 0
+          }
+        ],
+        extraKg: 0
+      },
+      rng: 1980,
+      allocation: 103
+    },
+    registry: [
+      [ 33, { name: 'reload', t: 1, dur: 1, keys: [] } ],
+      [ 34, { name: 'reload', t: 1, dur: 1, keys: [] } ],
+      [ 35, { name: 'charge', t: 1, dur: 1, keys: [] } ],
+      [ 36, { name: 'charge', t: 1, dur: 1, keys: [] } ],
+      [ 37, { name: 'ia', t: 1, dur: 1, keys: [] } ],
+      [ 38, { name: 'ia', t: 1, dur: 1, keys: [] } ],
+      [ 39, { name: 'remedialStuck', t: 1, dur: 1, keys: [] } ],
+      [ 40, { name: 'remedialStuck', t: 1, dur: 1, keys: [] } ],
+      [ 41, { name: 'barrel', t: 1, dur: 1, keys: [] } ],
+      [ 42, { name: 'barrel', t: 1, dur: 1, keys: [] } ],
+      [ 43, { name: 'breakBelt', t: 1, dur: 1, keys: [] } ],
+      [ 44, { name: 'breakBelt', t: 1, dur: 1, keys: [] } ],
+      [ 45, { name: 'checkChamber', t: 1, dur: 1, keys: [] } ],
+      [ 46, { name: 'checkChamber', t: 1, dur: 1, keys: [] } ],
+      [ 47, { name: 'inspect', t: 0, dur: 1, keys: [] } ]
+    ],
+    motion: {
+      t: 5.405833333333334,
+      kick: { z: 0, zv: -0, p: 0, pv: -0 },
+      lag: { x: 0, y: 0, vx: 0, vy: 0 },
+      motion: {
+        gait: 0,
+        gaitV: 0,
+        land: 0,
+        landV: -0,
+        side: 0,
+        sideV: 0,
+        forward: 0,
+        forwardV: 0,
+        idle: 0
+      },
+      flashT: -5.405833333333334,
+      boltT: -5.405833333333334,
+      swapY: 0,
+      lastYaw: 0,
+      lastPitch: 0,
+      idleTime: 0,
+      flashPending: false,
+      shots: 0,
+      landings: 0
+    },
+    placement: {
+      values: [ 0.14, -0.16, -0.22, 0.05, 0.06, 0 ],
+      position: [ 0.14, -0.16, -0.22 ],
+      quaternion: [
+        0.024986147930187514,
+        0.02998612709688022,
+        -0.000749809394221618,
+        0.9992376906318201
+      ]
+    },
+    pose: {
+      offset: [ 0, 0, 0, 0, 0, 0 ],
+      last: 47,
+      current: 47,
+      transition: 0.03787878787878788,
+      transitions: 22,
+      action: 'inspect',
+      progress: 0,
+      state: {
+        charge: 0,
+        bolt: 1,
+        locked: true,
+        dustCover: true,
+        fa: 0,
+        selector: 1,
+        trigger: 0,
+        mag: 'in',
+        magOffset: null,
+        glOpen: 0,
+        quad: 0,
+        quadUp: true,
+        cover: 0,
+        leaf: 0,
+        leafSlide: 0,
+        bipod: 1,
+        handle: 1,
+        heat: 21,
+        barrelOff: null,
+        barrelVisible: true,
+        beltRounds: 12,
+        time: 5.405833333333334,
+        beltSwing: 0.3
+      },
+      magOffset: null,
+      barrelOffset: [ 0, 0, 0 ],
+      held: { group: false, magazine: false, round: false },
+      arms: {
+        L: {
+          up: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fo: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          hand: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fromPos: [ 0, -0.09000000000000001, -0.345 ],
+          fromQ: [
+            -0.2958177215629175,
+            -0.2958177215629175,
+            0.6422553040725505,
+            0.6422553040725504
+          ],
+          pose: {
+            open: 0.04,
+            index: 0.04,
+            rail: 0,
+            wrist: [Array],
+            weights: [Array]
+          }
+        },
+        R: {
+          up: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fo: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          hand: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          fromPos: [ 0, -0.185, -0.0049999999999999906 ],
+          fromQ: [ -0.14943813247359922, 0, 0, 0.9887710779360422 ],
+          pose: {
+            open: 0.04,
+            index: 0.82,
+            rail: 0,
+            wrist: [Array],
+            weights: [Array]
+          }
+        }
+      },
+      weapon: {
+        group: {
+          position: [ 0.14, -0.16, -0.22 ],
+          quaternion: [
+            0.024986147930187514,
+            0.02998612709688022,
+            -0.000749809394221618,
+            0.9992376906318201
+          ],
+          rotation: [
+            0.05008998464224959,
+            0.05992492568190161,
+            -0.003002344824677724,
+            'XYZ'
+          ],
+          scale: [ 1, 1, 1 ],
+          visible: true
+        },
+        parts: {
+          cover: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          leaf: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          cocking: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          barrel: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          glow: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          handle: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          bipod: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          belt: {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/0': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/1': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/2': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/3': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/4': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/5': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/6': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/7': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/8': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/9': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/10': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          },
+          'links/11': {
+            position: [Array],
+            quaternion: [Array],
+            rotation: [Array],
+            scale: [Array],
+            visible: true
+          }
+        }
+      }
+    }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.3

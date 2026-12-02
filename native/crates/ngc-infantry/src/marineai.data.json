@@ -1,0 +1,62 @@
+{
+  "source_sha256": "deb15ddd6238d881ae421482c1ab77e9230837c95c2298184f5cdf869015aabd",
+  "MAR_T": {
+    "THINK": 0.8,
+    "LOOK": 0.2,
+    "SIGHT": 260,
+    "FOV": 2.4,
+    "REPORT": [
+      1,
+      2.6
+    ],
+    "REACT": [
+      0.6,
+      2.2
+    ],
+    "SPEED": {
+      "crawl": 0.5,
+      "walk": 1.52,
+      "run": 2.74,
+      "rush": 4.5
+    },
+    "RUSH": [
+      3,
+      5
+    ],
+    "SUPP_DECAY": 0.15,
+    "PIN": 0.7,
+    "UNPIN": 0.35,
+    "THREAT": {
+      "strider": 2.2,
+      "hovertank": 6,
+      "mbt": 7,
+      "aa": 0.6,
+      "inf": 1,
+      "air": 1.5
+    },
+    "POWER": {
+      "sl": 1,
+      "tl": 1,
+      "ar": 1.4,
+      "mg": 1.9,
+      "aar": 1,
+      "gren": 1.2,
+      "doc": 0.6
+    },
+    "RANGE": {
+      "rifle": 460,
+      "auto": 460,
+      "mg": 800,
+      "gl": 330,
+      "law": 200,
+      "frag": 30
+    },
+    "FRAG": {
+      "min": 10,
+      "safe": 12,
+      "p": 0.3
+    },
+    "WITHDRAW_RATIO": 0.45,
+    "ASSAULT_RATIO": 2.2
+  }
+}

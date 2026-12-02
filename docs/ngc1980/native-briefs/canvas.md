@@ -1,0 +1,21 @@
+
+## Canvas drawings: what every agent porting 2D drawings works to
+
+The JS draws its instrument faces, panel lettering, markings, decals and deck paint on 2D canvases (`getContext('2d')`, 44 files) and uses them as textures. The model ports left every one of them as a name on a material; in the native program they are dark plates. A drawing port makes them real.
+
+**How it works (read these before writing anything):**
+- `native/crates/ngc-canvas/src/lib.rs`: `Ctx2d` is a `CanvasRenderingContext2D` that records. A ported drawing function takes `&mut Ctx2d` and makes **the JS's calls, with the JS's arguments, in the JS's order**; what it leaves is a `Tape`. Property sets are calls too (`c.fillStyle = v` is `c.set_fill_style(v)`), and setting the same value twice is two entries. Strings are built exactly as the JS builds them: a number interpolated into a font or a colour goes through `ngc_core::jsutil::js_num_str` (and `m::round` first where the JS rounds).
+- The worked example, to imitate in every detail: `game/js/units/air/gaugekit.js` -> `native/crates/ngc-models-air/src/gaugekit.rs`, exporter `tools/golden/models/gaugekit.mjs`, test `native/crates/ngc-models-air/tests/gaugekit.rs` (58 calls, 4,883 values, all identical).
+- The JS side: `tools/golden/canvas/_support/tape.mjs`. `installCanvasTape()` makes `document.createElement('canvas')` give recording canvases (use it **instead of** `models/_support/canvas-stub.mjs` in an exporter that wants the drawings); `tapeOf(canvas)` is what was drawn, in the form `Tape::to_json()` writes; `newCanvas(w, h)` makes one without a document. It throws on a call or a property it does not know: add the call to `tape.mjs` **and** to `ngc_canvas::Op` / `Ctx2d` together, with a line in `tools/golden/canvas/tape.mjs` and `crates/ngc-canvas/tests/tape.rs` (those four files are yours to extend for that purpose; say so in your report).
+- The test: `acc.json(&tape.to_json(), &golden_tape, name)` with `Tol::DEFAULT` (`ngc_golden::Acc::json` compares two JSON trees: numbers at the tolerance, strings and shapes exactly).
+- `measureText` under test is the recorder's on both sides (10 px per UTF-16 code unit: `Ctx2d::new`). Drawing code that lays text out by measured width therefore matches under test; in the program the real font's measure is passed in (`Ctx2d::with_measure`). So a drawing function that needs a context takes it from its caller: never construct a `Ctx2d` deep inside one.
+- Pixels are not your concern and are never compared: `native/crates/ngc-raster` (the orchestrator's) turns a tape into a texture, checked against Chrome with `tools/canvas-ab.mjs`.
+
+**The contract for a model that carries canvases.** Its struct (the cockpit, the aircraft, the ship) gets:
+- `pub fn canvas_names(&self) -> Vec<String>`: every canvas texture its materials name, in creation order (most ports already keep a list with sizes: keep it).
+- `pub fn draw_canvas(&self, name: &str, measure: &ngc_canvas::Measure) -> Option<ngc_canvas::Tape>`: the named canvas as the JS would have it **now** (a static face always the same; an instrument with the needle where the model's state puts it). `None` for a name it does not know. A canvas the JS builds by drawing a cached background and then the moving parts (`drawImage(G.bg, 0, 0)`) does the same here: the background is its own tape, drawn with `draw_image`.
+- If the model's `update()` redraws canvases, it already says which (`redraws` or the like): after an update the program calls `draw_canvas` for exactly those names.
+
+**What a canvas drawing port must not do:** change a geometry, a material or a name (the model goldens must stay as they are: run the model's existing tests); "tidy" the drawing (merge two fills, drop a redundant state set, reorder); guess at a browser's text metrics.
+
+**Things to carry and list, not fix:** `getImageData` reads its own drawing back (hueygeo.js's stencil lettering samples rasterised text: that path needs pixels and stays behind its hook; list each such place); a drawing that depends on `Math.random` or the wall clock (seed or record it, as the model exporters do); `shadowBlur` and `filter` (recorded on the tape, not drawn by the rasteriser yet: list the canvases that use them).

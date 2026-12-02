@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-integration-cabin-rkall",
+  "query": "dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=all",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "cec50dff612b4129faa03d1d2c99a7549432a424c646108fa54988b7cdb923ce",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "/tmp/infantry-figure-quality-base/tools/scenes/infantry-integration.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-cabin"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:39677/dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=all",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "cabin-production-troops-door",
+      "file": "01-cabin-production-troops-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.2,
+      "litFraction": 0.8829,
+      "colors": 141
+    },
+    {
+      "name": "cabin-production-troops-side",
+      "file": "02-cabin-production-troops-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 64.4,
+      "litFraction": 0.905,
+      "colors": 158
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(async()=>{\n        const {TROOP_SEATS,DOOR_PLACES}=await import('../js/hueycabin.js');\n        const seats=[...TROOP_SEATS,...DOOR_PLACES],troops=__H.huey.group.children.filter(o=>o.name==='troop');\n        window.__cabinInfo=()=>{\n          __H.render(0);let finite=true,visible=0,inFrame=0;const p=new __H.THREE.Vector3();\n          for(const m of troops){\n            finite&&=m.matrixWorld.elements.every(Number.isFinite)&&Array.from(m.geometry.attributes.position.array).every(Number.isFinite);\n            if(m.visible){visible++;p.set(0,.45,0);m.localToWorld(p);p.project(__H.camera);if(Math.abs(p.x)<1&&Math.abs(p.y)<1&&p.z>-1&&p.z<1)inFrame++;}\n          }\n          return {expected:seats.length,count:troops.length,visible,inFrame,finite,\n            anchors:troops.every((m,i)=>m.position.x===seats[i].x&&m.position.z===seats[i].z&&m.rotation.y===seats[i].yaw+Math.PI),\n            geometryShared:troops.every(m=>m.geometry===troops[0].geometry),\n            hullLOD:__H.huey.parts.lod?Object.fromEntries(Object.entries(__H.huey.parts.lod).map(([k,v])=>[k,v.visible])):null};\n        };return __cabinInfo();\n      })()",
+      "value": {
+        "expected": 11,
+        "count": 11,
+        "visible": 11,
+        "inFrame": 11,
+        "finite": true,
+        "anchors": true,
+        "geometryShared": true,
+        "hullLOD": {
+          "near": true,
+          "mid": false,
+          "far": false
+        }
+      }
+    },
+    {
+      "expr": "(__H.cam.yaw=1.920796,__H.cam.pitch=.12,__H.cam.dist=6.5,__H.cam.t.set(0,-.7,-.4),__H.camera.fov=35,__H.camera.updateProjectionMatrix(),__H.render(0))",
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo()",
+      "label": "Cabin preview scope: production geometry and seat placement; no embark/disembark simulation",
+      "value": {
+        "expected": 11,
+        "count": 11,
+        "visible": 11,
+        "inFrame": 11,
+        "finite": true,
+        "anchors": true,
+        "geometryShared": true,
+        "hullLOD": {
+          "near": true,
+          "mid": false,
+          "far": false
+        }
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "(()=>{const s=__cabinInfo();return s.count===s.expected && s.count>0 && s.visible===s.count && s.finite && s.anchors && s.geometryShared;})()",
+      "label": "Huey preview populates every actual cabin/door anchor with shared production seated Marine geometry",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo().inFrame>0",
+      "label": "At least one seated Marine projects inside the cabin inspection view",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo().finite && __cabinInfo().inFrame>0",
+      "label": "Opposite cabin view retains finite seated Marines within the frame",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(cabin-production-troops-side)",
+      "ok": true,
+      "value": 0.905
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T07:55:03.066Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 4/4 expects, 0 page errors, 0 console errors",
+  "durationMs": 73336,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-cabin"
+}

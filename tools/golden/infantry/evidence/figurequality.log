@@ -1,0 +1,29 @@
+seated {"hands":2,"weapons":1,"skinMeshes":1,"minY":-0.0027990577695887774,"maxY":1.3490086822527292,"children":2}
+LOD hero 32938
+LOD near 15974
+LOD crew 13568
+LOD crowd 4464
+LOD far 2900
+LOD mid 7764
+PASS cabin rig visibility, reuse and per-tier triangle census
+PASS asynchronous finite lid cycle and bounded shared build variants {"minimum":0.12,"maximum":0.985333333333536,"different":37}
+PASS seated support grasp {"side":"L","lod":"hero","nearest":0.00001887101800960439,"contacts":104,"inside":0}
+PASS seated support grasp {"side":"L","lod":"near","nearest":0.000012458536774999363,"contacts":56,"inside":0}
+PASS seated support grasp {"side":"L","lod":"mid","nearest":0.00026596920855872716,"contacts":10,"inside":0}
+PASS seated support grasp {"side":"R","lod":"hero","nearest":0.000017974518281723556,"contacts":102,"inside":0}
+PASS seated support grasp {"side":"R","lod":"near","nearest":0.00005641732132573643,"contacts":57,"inside":0}
+PASS seated support grasp {"side":"R","lod":"mid","nearest":6.362782099568476e-7,"contacts":13,"inside":0}
+PASS near squad bounded stature and fixed links [1.7349641523361206,1.7649641523361206,1.7939916429519653,1.8249764308929444,1.8568197641372681]
+PASS all five stature variants preserve crouch/prone split-step contacts at three yaws (30 cases)
+PASS production deck reflective bands {"lod":"mid","triangles":6536,"bands":[90,90,87,93],"maxGap":0.001500015241543781}
+PASS production deck reflective bands {"lod":"crowd","triangles":3414,"bands":[96,81,66,57],"maxGap":0.0015000084776883812}
+PASS production deck reflective bands {"lod":"far","triangles":1870,"bands":[48,48,39,39],"maxGap":0.0014999694428685741}
+PASS baked float-coat fit {"lod":"mid","pose":"stand","gaps":[0.001500015241543781,0.0015000122528565718]}
+PASS baked float-coat fit {"lod":"mid","pose":"seated","gaps":[0.0018579817823333698,0.001829920854603078]}
+PASS baked float-coat fit {"lod":"mid","pose":"kneel","gaps":[0.0015000209239297859,0.0015000186098403203]}
+PASS baked float-coat fit {"lod":"crowd","pose":"stand","gaps":[0.0015000084776883812,0.0015000220859835657]}
+PASS baked float-coat fit {"lod":"crowd","pose":"seated","gaps":[0.0022128148279497687,0.0023035302663188925]}
+PASS baked float-coat fit {"lod":"crowd","pose":"kneel","gaps":[0.0015000068826761359,0.0015000216897322466]}
+PASS baked float-coat fit {"lod":"far","pose":"stand","gaps":[0.0014999694428685741,0.0015000278654704543]}
+PASS baked float-coat fit {"lod":"far","pose":"seated","gaps":[0.0024600934717680474,0.0024268051731277675]}
+PASS baked float-coat fit {"lod":"far","pose":"kneel","gaps":[0.0014992106814483582,0.00150001230590774]}

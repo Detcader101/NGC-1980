@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "implementation_commit": "691f85811a9910ce22639701e6516fc678e02e3e",
+  "parent_qualified": "4ef8ffc8e034ad6188a3b8c5c06cfe7ec0886cd5",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "scope": "General stepped pose, terrain feet and bounded low contacts, stance routes and supporting palm, fitted M16/empty-hand/care loop, hitbox ray and armour rules; original terrain195/transition264/hitbox5 predicates",
+  "workspace": {
+    "passed": 527,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 59,
+    "cases": 5416,
+    "steps": 15398,
+    "bytes": 104257271,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 59,
+    "previous_57": "unchanged, hashes checked against prior committed manifest",
+    "audit": "pass"
+  },
+  "modules": {
+    "skeleton": {
+      "cases": 70,
+      "steps": 937,
+      "restore_values": 858765,
+      "restore_exact": 858765,
+      "next_values": 872712,
+      "next_exact": 869439,
+      "outside": 0,
+      "tol": "DEFAULT"
+    },
+    "stancepath": {
+      "cases": 536,
+      "values": 1886,
+      "exact": 1886,
+      "outside": 0,
+      "tol": "EXACT"
+    },
+    "hitboxes": {
+      "cases": 289,
+      "values": 3107,
+      "exact": 3107,
+      "outside": 0,
+      "tol": "DEFAULT"
+    }
+  },
+  "original_assertions": {
+    "infantryterrainbench": 195,
+    "infantrytransitionbench": 264,
+    "infantrybench_hitboxes": 5,
+    "thresholds": "unchanged",
+    "source_terrain": "195/195",
+    "source_transitions": "264/264"
+  },
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "bf9030fb47b8cb918d06c402ca2c9cac51e68618f1d4fd3064fc0db25553e591",
+    "game/js/units/infantry/lowcontact.js": "a294955ba466c3b62683bb0d647917522ea4315a5294d8313d26e7dc2f3f4e66",
+    "game/js/units/infantry/soldiermodel.js": "3567339f44beba0c8bc11f40629f772b2e6ac0bd35f7cea51a6e5d3e5d2e1cc9",
+    "game/js/units/infantry/stancepath.js": "81515a704f4b5c7663df7635529746fe06a5484ac072f3f830e2169389c26194",
+    "game/js/units/infantry/weaponclearance.js": "d1fba0c7cec0d64997e883b4db4f6c82072f15b69b7aa193b8749823dd62f805",
+    "native/crates/ngc-infantry/src/lib.rs": "fbe8824a30811630c8f44b07995da9d8203c54db286f82e0103cf744478d5eeb",
+    "native/crates/ngc-infantry/src/lowcontact.rs": "d59af5a032be29f6535c24bdf689051f22982264dc9cb9efc5759968b7f5b7f6",
+    "native/crates/ngc-infantry/src/soldiermodel.rs": "978c414820c0c4fc0eb2bc4c2441fb58438af8229173f7b66f2c4153e81a8208",
+    "native/crates/ngc-infantry/src/soldiermodel/feet.rs": "8d7d7c4dcaa81d4b8ac06baeacf64d487fd638534f1662c488ebf26cdec728c9",
+    "native/crates/ngc-infantry/src/soldiermodel/grips.rs": "0533281fca80a6aa51905281a1f8b0608810b256220c9148c2bc70b9275470a9",
+    "native/crates/ngc-infantry/src/soldiermodel/hitboxes.rs": "b324da2706c53724a17217600785494f5a198ba711935f7d3a879b46b8c378b6",
+    "native/crates/ngc-infantry/src/soldiermodel/math.rs": "89a1ec33ef991c2d289c6a8782eda125b2edbf55972b1b1baf75110d079be13a",
+    "native/crates/ngc-infantry/src/soldiermodel/pose.rs": "25980d36e1c27192ffed716ff930e20dfc67b9d0402c13043f8edea6c86784ab",
+    "native/crates/ngc-infantry/src/stancepath.rs": "5d69ad1c2876d07a959e2b48f9e46840658cae7b4c691552246ea23403703d30",
+    "native/crates/ngc-infantry/src/weaponclearance.rs": "84b39ed6afeddc255cddf36f2fae926d30d740812e27d7978db8903276057609",
+    "native/crates/ngc-infantry/tests/hitboxes.rs": "3204ff24058f00518aa9aa3d1d22bb9674ae0385fc0f2f37de5821f35402095b",
+    "native/crates/ngc-infantry/tests/pose_support/contact.rs": "ef6456656381dbdc48f48e29d7ebd2eacdc6c5530187b126ab63b4b905fedd35",
+    "native/crates/ngc-infantry/tests/pose_support/mod.rs": "547d273a06799957eeb7159767619aee3b9e10a5d589c72e8494bc2284578ac6",
+    "native/crates/ngc-infantry/tests/skeleton.rs": "25d9566a88cb75c39e4a26162b0e88c6e549f182ec9396be3d09d773256c2c5e",
+    "native/crates/ngc-infantry/tests/stancepath.rs": "000d91635f1c2e929e2ab7d5999c975c73a6cd12a2e228c7ca91869c05aefb54",
+    "native/crates/ngc-infantry/tests/terrain_pose.rs": "5c3470a2d67dc859ca7f7901dc364c4f7405d22615c99bab5281df8943da5ce4",
+    "native/crates/ngc-infantry/tests/transition_pose.rs": "883f7e12131596fa35284a4d499f9eea43b5a95aaf2faf5301c4a2dc1600c183",
+    "native/golden/infantry/hitboxes.reference.json.gz": "bb94fb193e989088a01dd9728faf0ffa59b45a5208a4742ff8682efa603e5b60",
+    "native/golden/infantry/stancepath.reference.json": "87f0d93341f9850a2f4e3f7efc5f74f9139e7d5c7bb0ef9500599cefbd6004fa",
+    "tools/golden/infantry/_support/run.mjs": "b86165a15c4a70729a984329f090c617ee140ab076196af7bc99f78a099941e8",
+    "tools/golden/infantry/golden-manifest.json": "1d868b885ebd3299c6da35bbfb6c4e49ecc3bcae4d2f47f72fd651568e9125b3",
+    "tools/golden/infantry/hitboxes.mjs": "8021279f9ef12b455da8671c0f5150c27bd7ebf55f6eef5c07922717b026feaf",
+    "tools/golden/infantry/stancepath.mjs": "607b9a26bb71643151935ed2dedc3794b01cdb4e9f9dda311a9e909233f087dc",
+    "tools/infantrymeasure.mjs": "6becb7dd5ad2e269ba7d0b05230f94966ebb4827e8b2ee2e32f5b417b3f599a1",
+    "tools/infantryterrainbench.mjs": "1f123bb84229c6917cf8cc1fa795a911c7262240f9d56d513b6800b72f31c089",
+    "tools/infantryterrainmeasure.mjs": "43cd8cb94fddf66ae9d2c6ed7afa627943534fce24600151270ee9dd676f49fa",
+    "tools/infantrytransitionbench.mjs": "4b59b76e92dcc51b53722f2e2bbe9820a15ba6a324c6fd1bb910ab19b0a53a6b"
+  },
+  "evidence": {
+    "workspace": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/workspace.log.gz",
+      "bytes": 381944,
+      "sha256": "9ab0525d6d816b37cea9a1c3f55d65c438d1487401138e1d95023c7f6bc7cbc7",
+      "raw_bytes": 13776001,
+      "raw_sha256": "b857a4e0c76ed6d4cc38f8f9f8b5b2d5442e71f4023fac54c003d0212a168c6f"
+    },
+    "clippy": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/clippy.log",
+      "bytes": 177,
+      "sha256": "36ba7a48c2c3c2b40f34ac5238e8ce85a647177db2070edfd5228fd4a1168d90"
+    },
+    "fmt": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "windows": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/windows.log",
+      "bytes": 177,
+      "sha256": "f6b89bd10a054e32ee39ebc86a7a0ad7edd1f634bf913f3cd775087e2cf296b7"
+    },
+    "goldens": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/goldens.log",
+      "bytes": 17908,
+      "sha256": "c943a959ba6dca633dfa0ea7f311efb4eca95ba05b9d98acaf1c34b7f454d4fa"
+    },
+    "golden-check": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/golden-check.log",
+      "bytes": 8934,
+      "sha256": "11ebd8367f9b1d4e01b8ad86a847c6108e9f54c352105d9c4757c91773c6480f"
+    },
+    "audit": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/audit.log",
+      "bytes": 136,
+      "sha256": "93866451085bdd4a7bf97a41f9e2b803029c936cd0ecbb3ff1a6574a281f8298"
+    },
+    "scoped": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/scoped.log",
+      "bytes": 1642,
+      "sha256": "1273b3f7b08e8fa0b0ee006ff1242a07165379a03b49d2f6edd7f3cf4e6bc5ec"
+    },
+    "original-terrain": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/original-terrain.log",
+      "bytes": 7442,
+      "sha256": "3ca9c0a283eba752eed323e91e54af08b9c2988db037a72e6a7f39c16e780cf5"
+    },
+    "original-transition": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/original-transition.log",
+      "bytes": 10910,
+      "sha256": "577906dfd38ac35211532c62e28bcd8c622cbbe19f440784b163bf9115edf1fc"
+    },
+    "source-terrain": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/source-terrain.log",
+      "bytes": 32445,
+      "sha256": "85f302c6fb63ff3dcda4dc6d2a2c6132f2d3c154ed357294b626c1514985af46"
+    },
+    "source-transition": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/source-transition.log",
+      "bytes": 37584,
+      "sha256": "ba2e5154c8fd59af63e651f271f72f43aadd17161e387131b1ce40e11338e926"
+    },
+    "first-panic": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/first-panic.log",
+      "bytes": 917,
+      "sha256": "03ea122050eac438efa1a9caec65ee3d521036773b8941ba5f3b6fbcd8c74da5"
+    },
+    "backtrace": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/backtrace.log",
+      "bytes": 2491,
+      "sha256": "59923c831b363ba2441d0cd40328366e76b702a24f67f1d4d1c6c68f2dcbdb07"
+    },
+    "first-corrected": {
+      "file": "tools/golden/infantry/evidence/rs4-pose/first-corrected.log",
+      "bytes": 1160,
+      "sha256": "7709224f9db9a8ead7413f4f70ad45db2b014d8ef5b66c4158d77166a88ae4b5"
+    }
+  },
+  "notes": [
+    "CDX033 first optional JSON indexing panic retained; corrected as CDX034. No outside-tolerance value.",
+    "Source kneeY increment overwritten on next iteration carried unchanged.",
+    "Stancepath checker tightened from DEFAULT to EXACT after the default workspace run; focused exact replay and final fmt/clippy pass cover that test-only change.",
+    "No dependency, authored core/workspace/war/app edit, JS fix, tolerance waiver, merge/rebase/push.",
+    "Other weapon/item assemblies, switching/projection and raw FP/articulated/fitted-hand paths still follow; no renderer/device claim."
+  ]
+}

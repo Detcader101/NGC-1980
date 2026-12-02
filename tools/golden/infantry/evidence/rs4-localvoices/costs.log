@@ -1,0 +1,9 @@
+   Compiling ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `release` profile [optimized + debuginfo] target(s) in 2.18s
+     Running `target/release/examples/local_voice_costs`
+local::prepare/cold-idle-request-and-fetch-effect: samples=4096 min_us=0.280000 mean_us=0.322815 worst_us=14.781000
+local::prepare/two-active-new-priority-queue-entry: samples=4096 min_us=0.240000 mean_us=0.270593 worst_us=22.011000
+local::cancel/actual-active-ticket-and-abort-effect: samples=4096 min_us=0.020000 mean_us=0.023529 worst_us=0.100000
+local::decoded/ready-PCM-Arc-cache-and-ticket: samples=4096 min_us=0.040000 mean_us=0.047710 worst_us=0.300000
+local::prepare/cached-ready-PCM-Arc-ticket: samples=4096 min_us=0.280000 mean_us=0.340776 worst_us=71.641000

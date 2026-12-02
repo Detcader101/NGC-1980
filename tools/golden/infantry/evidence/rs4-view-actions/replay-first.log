@@ -1,0 +1,18 @@
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.05s
+     Running tests/viewaction.rs (native/target/debug/deps/viewaction-bdfc9aca2164ab13)
+
+running 1 test
+
+thread 'source_action_identity_mechanical_and_hand_loop_from_every_recorded_state' (53454) panicked at crates/ngc-infantry/src/viewmodel/actions.rs:141:37:
+called `Option::unwrap()` on a `None` value
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_action_identity_mechanical_and_hand_loop_from_every_recorded_state ... FAILED
+
+failures:
+
+failures:
+    source_action_identity_mechanical_and_hand_loop_from_every_recorded_state
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+error: test failed, to rerun pass `-p ngc-infantry --test viewaction`

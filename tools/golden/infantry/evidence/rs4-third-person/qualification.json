@@ -1,0 +1,31 @@
+{
+  "library_qualified_head": "8e2bbc805b6869ef891d2b8bcfc51a50f703efb4",
+  "library_and_all_frozen_goldens_unchanged": true,
+  "source_nan_pose_equivalences_exact": 108,
+  "actual_source_lod_levels": {
+    "low": [
+      0,
+      26
+    ],
+    "high": [
+      0,
+      7,
+      28
+    ]
+  },
+  "release_calls": 4096,
+  "warmups": 256,
+  "checks": [
+    "source retained-state assertions",
+    "release presentation_costs",
+    "workspace fmt",
+    "example clippy -D warnings"
+  ],
+  "logs": {
+    "clippy.log": "fa2d89ade9cb6de9356209c9ae7c7b7d5f62ccdc8a1e63ad13d50e64d0860125",
+    "costs.log": "f5b9b94f02ebcc4f5514ac03ad57aaa7c59d0a1b81e2e1994ee0386a5c5f8e1d",
+    "fmt-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fmt.log": "549e29cbd99273155d965e42c6f60b6f1a0e6b7787535f206cec13e9a11c2412",
+    "source-checks.log": "7b993b724be42bf586f387ef741ef63983a7c492a173a734a5fe0e807e817799"
+  }
+}

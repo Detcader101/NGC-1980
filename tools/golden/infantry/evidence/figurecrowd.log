@@ -1,0 +1,2 @@
+PASS cache/material isolation; snapshot only (no pre-edit comparison requested).
+{"fingerprint":"63061713d96dc670fed0c65ec8d3186284744e4f52cfa1e0a5e5d6e66b8839e9","geometries":16,"materials":3,"out":"/home/jayjay/thrust-zarch-native-infantry/tools/golden/infantry/evidence/figurecrowd.json"}

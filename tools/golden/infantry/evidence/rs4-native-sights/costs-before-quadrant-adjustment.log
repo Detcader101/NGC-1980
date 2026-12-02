@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.50s
+     Running `target/release/examples/native_sight_costs`
+retained-ADS/Source/M16: samples=4096 min_us=4.570000 mean_us=5.013778 worst_us=40.011000
+retained-ADS/Source/M203: samples=4096 min_us=4.730000 mean_us=5.125835 worst_us=59.611000
+retained-ADS/Source/M60: samples=4096 min_us=5.530000 mean_us=5.848349 worst_us=40.981000
+retained-ADS/Source/LAW: samples=4096 min_us=4.350000 mean_us=4.646913 worst_us=34.220000
+retained-ADS/Source/M1911: samples=4096 min_us=4.100000 mean_us=4.365677 worst_us=39.730000
+retained-ADS/NativeAligned/M16: samples=4096 min_us=4.670000 mean_us=4.937423 worst_us=37.711000
+retained-ADS/NativeAligned/M203: samples=4096 min_us=4.951000 mean_us=5.233634 worst_us=36.900000
+retained-ADS/NativeAligned/M60: samples=4096 min_us=5.580000 mean_us=5.901136 worst_us=38.361000
+retained-ADS/NativeAligned/LAW: samples=4096 min_us=4.390000 mean_us=4.684226 worst_us=50.991000
+retained-ADS/NativeAligned/M1911: samples=4096 min_us=4.140000 mean_us=4.402169 worst_us=39.071000

@@ -1,0 +1,722 @@
+{
+ "file": "native/assets/arms/m21.glb",
+ "bytes": 3223164,
+ "generator": "Khronos glTF Blender I/O v5.0.21",
+ "triangles": {
+  "near": 39376,
+  "lod1": 4499,
+  "lod2": 1050
+ },
+ "materials": [
+  "steel_parkerized",
+  "steel_bright",
+  "alu_anodized",
+  "glass_objective",
+  "lens_ocular",
+  "web_od",
+  "walnut",
+  "marking"
+ ],
+ "images": [
+  {
+   "name": "park_n",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 191841
+  },
+  {
+   "name": "park_orm",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 231331
+  },
+  {
+   "name": "park_c",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 321883
+  },
+  {
+   "name": "anod_n",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 42459
+  },
+  {
+   "name": "anod_orm",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 47863
+  },
+  {
+   "name": "anod_c",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 6510
+  },
+  {
+   "name": "web_n",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 2988
+  },
+  {
+   "name": "web_orm",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 47603
+  },
+  {
+   "name": "web_c",
+   "mime": "image/png",
+   "w": 256,
+   "h": 256,
+   "bytes": 85153
+  },
+  {
+   "name": "walnut_n",
+   "mime": "image/png",
+   "w": 2048,
+   "h": 512,
+   "bytes": 167163
+  },
+  {
+   "name": "walnut_orm",
+   "mime": "image/png",
+   "w": 2048,
+   "h": 512,
+   "bytes": 141356
+  },
+  {
+   "name": "walnut_c",
+   "mime": "image/png",
+   "w": 2048,
+   "h": 512,
+   "bytes": 274229
+  }
+ ],
+ "bounds_local": {
+  "min": [
+   -0.03150000050663948,
+   -0.2307894229888916,
+   -1.1251531839370728
+  ],
+  "max": [
+   0.03621264547109604,
+   0.09871270507574081,
+   0.21400001645088196
+  ]
+ },
+ "scenes": [
+  [
+   "m21",
+   "m21_lod1",
+   "m21_lod2"
+  ]
+ ],
+ "nodes": [
+  {
+   "name": "lod0_bolt",
+   "mesh": "lod0_bolt",
+   "t": [
+    0,
+    0,
+    -0.5059999823570251
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_mag_release",
+   "mesh": "lod0_mag_release",
+   "t": [
+    0,
+    -0.057999998331069946,
+    -0.4099999964237213
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_magazine",
+   "mesh": "lod0_magazine",
+   "t": [
+    0,
+    -0.03999999910593033,
+    -0.44699999690055847
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_mount",
+   "mesh": "lod0_mount",
+   "children": []
+  },
+  {
+   "name": "lod0_op_rod",
+   "mesh": "lod0_op_rod",
+   "t": [
+    0,
+    0,
+    -0.5059999823570251
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_rear_aperture",
+   "mesh": "lod0_rear_aperture",
+   "t": [
+    0,
+    0.020500000566244125,
+    -0.37700000405311584
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_rear_elev_knob",
+   "mesh": "lod0_rear_elev_knob",
+   "t": [
+    -0.017000000923871994,
+    0.017500000074505806,
+    -0.3799999952316284
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_rear_wind_knob",
+   "mesh": "lod0_rear_wind_knob",
+   "t": [
+    0.01600000075995922,
+    0.017500000074505806,
+    -0.3799999952316284
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_safety",
+   "mesh": "lod0_safety",
+   "t": [
+    0,
+    -0.05999999865889549,
+    -0.3919999897480011
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_cam",
+   "mesh": "lod0_cam",
+   "t": [
+    -0.014000000432133675,
+    -0.031000003218650818,
+    0.16200000047683716
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_cap_elev",
+   "mesh": "lod0_cap_elev",
+   "t": [
+    0,
+    0.022499993443489075,
+    0.05100002884864807
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_cap_front",
+   "mesh": "lod0_cap_front",
+   "t": [
+    0,
+    0.026499994099140167,
+    -0.1119999885559082
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_cap_rear",
+   "mesh": "lod0_cap_rear",
+   "t": [
+    0,
+    0.02149999886751175,
+    0.21800002455711365
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_cap_wind",
+   "mesh": "lod0_cap_wind",
+   "t": [
+    0.02250000089406967,
+    0,
+    0.05100002884864807
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_lens_objective",
+   "mesh": "lod0_lens_objective",
+   "t": [
+    0,
+    -0.06400000303983688,
+    0.5220000147819519
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_lens_ocular",
+   "mesh": "lod0_lens_ocular",
+   "t": [
+    0,
+    -0.06400000303983688,
+    0.5220000147819519
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_power_ring",
+   "mesh": "lod0_power_ring",
+   "t": [
+    0,
+    0,
+    0.16300001740455627
+   ],
+   "children": []
+  },
+  {
+   "name": "lod0_scope",
+   "mesh": "lod0_scope",
+   "t": [
+    0,
+    0.06400000303983688,
+    -0.5220000147819519
+   ],
+   "children": [
+    "lod0_cam",
+    "lod0_cap_elev",
+    "lod0_cap_front",
+    "lod0_cap_rear",
+    "lod0_cap_wind",
+    "lod0_lens_objective",
+    "lod0_lens_ocular",
+    "lod0_power_ring"
+   ]
+  },
+  {
+   "name": "lod0_selector",
+   "mesh": "lod0_selector",
+   "children": []
+  },
+  {
+   "name": "lod0_sling",
+   "mesh": "lod0_sling",
+   "children": []
+  },
+  {
+   "name": "lod0_static",
+   "mesh": "lod0_static",
+   "children": []
+  },
+  {
+   "name": "lod0_trigger",
+   "mesh": "lod0_trigger",
+   "t": [
+    0,
+    -0.0560000017285347,
+    -0.3580000102519989
+   ],
+   "children": []
+  },
+  {
+   "name": "m21",
+   "mesh": null,
+   "children": [
+    "lod0_bolt",
+    "lod0_mag_release",
+    "lod0_magazine",
+    "lod0_mount",
+    "lod0_op_rod",
+    "lod0_rear_aperture",
+    "lod0_rear_elev_knob",
+    "lod0_rear_wind_knob",
+    "lod0_safety",
+    "lod0_scope",
+    "lod0_selector",
+    "lod0_sling",
+    "lod0_static",
+    "lod0_trigger"
+   ]
+  },
+  {
+   "name": "m21_lod1",
+   "mesh": "m21_lod1",
+   "children": []
+  },
+  {
+   "name": "m21_lod2",
+   "mesh": "m21_lod2",
+   "children": []
+  }
+ ],
+ "meshes": [
+  {
+   "name": "lod0_bolt",
+   "triangles": 296,
+   "primitives": 2,
+   "materials": [
+    "steel_parkerized",
+    "steel_bright"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_mag_release",
+   "triangles": 44,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_magazine",
+   "triangles": 480,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_mount",
+   "triangles": 5084,
+   "primitives": 2,
+   "materials": [
+    "alu_anodized",
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_op_rod",
+   "triangles": 276,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_rear_aperture",
+   "triangles": 40,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_rear_elev_knob",
+   "triangles": 188,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_rear_wind_knob",
+   "triangles": 156,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_safety",
+   "triangles": 108,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_cam",
+   "triangles": 44,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_cap_elev",
+   "triangles": 220,
+   "primitives": 1,
+   "materials": [
+    "alu_anodized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_cap_front",
+   "triangles": 252,
+   "primitives": 1,
+   "materials": [
+    "alu_anodized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_cap_rear",
+   "triangles": 252,
+   "primitives": 1,
+   "materials": [
+    "alu_anodized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_cap_wind",
+   "triangles": 220,
+   "primitives": 1,
+   "materials": [
+    "alu_anodized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_lens_objective",
+   "triangles": 80,
+   "primitives": 1,
+   "materials": [
+    "glass_objective"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_lens_ocular",
+   "triangles": 80,
+   "primitives": 1,
+   "materials": [
+    "lens_ocular"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_power_ring",
+   "triangles": 1388,
+   "primitives": 1,
+   "materials": [
+    "alu_anodized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_scope",
+   "triangles": 2376,
+   "primitives": 2,
+   "materials": [
+    "alu_anodized",
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_selector",
+   "triangles": 156,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_sling",
+   "triangles": 320,
+   "primitives": 1,
+   "materials": [
+    "web_od"
+   ],
+   "morphs": 1,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_static",
+   "triangles": 27208,
+   "primitives": 3,
+   "materials": [
+    "walnut",
+    "steel_parkerized",
+    "marking"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "lod0_trigger",
+   "triangles": 108,
+   "primitives": 1,
+   "materials": [
+    "steel_parkerized"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "m21_lod1",
+   "triangles": 4499,
+   "primitives": 8,
+   "materials": [
+    "steel_parkerized",
+    "steel_bright",
+    "alu_anodized",
+    "glass_objective",
+    "lens_ocular",
+    "web_od",
+    "walnut",
+    "marking"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  },
+  {
+   "name": "m21_lod2",
+   "triangles": 1050,
+   "primitives": 7,
+   "materials": [
+    "steel_parkerized",
+    "alu_anodized",
+    "glass_objective",
+    "lens_ocular",
+    "web_od",
+    "walnut",
+    "marking"
+   ],
+   "morphs": 0,
+   "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+   ]
+  }
+ ]
+}

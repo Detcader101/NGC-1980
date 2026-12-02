@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-reach",
+  "query": "?debug&auto&kb&peace&res=0.45",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "08acf1a0877860db6412b9a0e669fcbee605906d98d088809c6a670bc324ef3c",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/infantry-reach.mjs",
+    "--out",
+    "tools/runs/infantry-reach-after"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json"
+  },
+  "url": "http://127.0.0.1:44875/?debug&auto&kb&peace&res=0.45",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "self-aid-connected-wrists",
+      "file": "01-self-aid-connected-wrists.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.9,
+      "litFraction": 0.6619,
+      "colors": 485
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n    const m=__G.marine; m.M.hit({part:'legL',dmg:26,pen:99,kind:'bullet',bleed:1.6,source:'TEST'},[]);\n    m.aim(m.S.yaw,-.75); m.key('KeyK');\n  })()",
+      "value": null
+    }
+  ],
+  "expects": [
+    {
+      "expr": "Object.values(__G.marine.vm.arms).every(a => {\n    const T=__G.THREE, tip=new T.Vector3(0,-.28,0).applyQuaternion(a.fo.quaternion).add(a.fo.position);\n    const wrist=a.hand.userData.wrist.clone().applyQuaternion(a.hand.quaternion).add(a.hand.position);\n    return tip.distanceTo(wrist)<1e-5;\n  })",
+      "label": "Production rifle wrists connect to the forearms without changing grip anchors",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Object.values(__G.marine.vm.arms).every(a => {\n    const T=__G.THREE, tip=new T.Vector3(0,-.28,0).applyQuaternion(a.fo.quaternion).add(a.fo.position);\n    const wrist=a.hand.userData.wrist.clone().applyQuaternion(a.hand.quaternion).add(a.hand.position);\n    return tip.distanceTo(wrist)<1e-5;\n  })",
+      "label": "Self-aid keeps both wrists connected at an otherwise unreachable target",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.action?.by.self",
+      "label": "Reach correction preserves the production medical action",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:03:14.148Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "2d4cdf41ced3af78639772a9a0b48385f2a2fc2a",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "6e5833ab90a8326b8b298e8c5512e3bb1040e6b7",
+    "gameSha256": "fddced239e4c005a9d49ba573727d4a9d750318e7e3e026dfb09d0bb0209f91c",
+    "dirty": true,
+    "status": "M MODLOG.md\n M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json"
+  },
+  "summary": "PASS: 3/3 expects, 0 page errors, 0 console errors",
+  "durationMs": 30422,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-reach-after"
+}

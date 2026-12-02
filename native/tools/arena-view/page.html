@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena Feed</title>
+<style>
+  :root {
+    --bg: #0d1013; --panel: #151a1f; --ink: #e8eaed; --dim: #5d6670; --key: #8fb3d9; --val: #f1f3f4;
+    --lit: #ffb000; --lit-ink: #111; --ok: #5bd17a; --bad: #ff5a5a; --rule: #262d35;
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f7f8; --panel: #ffffff; --ink: #15191d; --dim: #9aa3ad; --key: #2a5d8f; --val: #111;
+    --lit: #ffb000; --lit-ink: #111; --ok: #1d8a3c; --bad: #c62828; --rule: #dde1e5;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); }
+  body {
+    font: 500 min(2.15vh, 1.32vw)/1.28 ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
+    display: grid; grid-template-columns: 58fr 42fr; gap: 0.8em; padding: 0.8em; overflow: hidden;
+  }
+  section { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 0.6em 0.8em; min-width: 0; }
+  #frame { overflow: hidden; }
+  #right { display: grid; grid-template-rows: auto auto auto 1fr; gap: 0.8em; min-height: 0; }
+  #right section { overflow: hidden; }
+  h2 { font-size: 0.78em; letter-spacing: 0.12em; color: var(--dim); margin: 0 0 0.4em; font-weight: 600; }
+  .head { color: var(--dim); margin-bottom: 0.3em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head b { color: var(--ink); font-weight: 600; }
+  pre { margin: 0; font: inherit; white-space: pre; overflow: hidden; }
+  #yaml { column-count: 2; column-gap: 1.2em; column-fill: auto; height: calc(100% - 3.2em); overflow: hidden; }
+  #yaml > div { break-inside: avoid; white-space: pre; }
+  #yaml > div.wide { column-span: all; }
+  .k { color: var(--key); }
+  .v { color: var(--val); border-radius: 3px; padding: 0 0.15em; margin: 0 -0.15em; }
+  .absent, .absent .k, .absent .v { color: var(--dim); }
+  .lit { background: rgba(255, 176, 0, var(--a, 1)); color: var(--lit-ink); }
+  .big { font-size: 1.25em; }
+  .ok { color: var(--ok); font-weight: 700; } .bad { color: var(--bad); font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; }
+  td { padding: 0 0.6em 0 0; white-space: nowrap; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .stat { display: grid; grid-template-columns: auto 1fr; column-gap: 1em; }
+  .stat span:nth-child(odd) { color: var(--dim); }
+  #conn { color: var(--dim); }
+  @media (max-width: 700px) { body { grid-template-columns: 1fr; overflow: auto; font-size: 15px; } }
+</style>
+</head>
+<body>
+<section id="frame">
+  <h2>THE FRAME AN AGENT IN THIS SEAT HOLDS (FOLDED, AS SENT)</h2>
+  <div class="head" id="fhead">waiting</div>
+  <pre id="yaml"></pre>
+</section>
+<div id="right">
+  <section>
+    <h2 id="atitle">THE ACTION</h2>
+    <pre id="action"></pre>
+    <div class="head" id="ahead"></div>
+  </section>
+  <section>
+    <h2>THE FEED</h2>
+    <div class="stat" id="stats"></div>
+  </section>
+  <section>
+    <h2>THE MATCH</h2>
+    <div id="status"></div>
+  </section>
+  <section>
+    <h2 id="rtitle">RESULT</h2>
+    <div id="result"></div>
+    <div id="conn"></div>
+  </section>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// a status value without the quotes the YAML needed
+const unq = (s) => esc(String(s === undefined ? '' : s).replace(/^"(.*)"$/, '$1'));
+const isMap = (x) => x && typeof x === 'object' && !Array.isArray(x);
+const flow = (x) => typeof x === 'string' ? x : Array.isArray(x) ? '[' + x.map(flow).join(', ') + ']'
+  : '{' + Object.entries(x).map(([k, y]) => k + ': ' + flow(y)).join(', ') + '}';
+let V = null;
+function litSpan(path, text) {
+  const age = V.lit[path];
+  if (age === undefined) return '<span class="v">' + esc(text) + '</span>';
+  const a = Math.max(0.25, 1 - age / V.litMs).toFixed(2);
+  return '<span class="v lit" style="--a:' + a + '">' + esc(text) + '</span>';
+}
+// the folded frame in block form: every key keeps its line (a key not in this frame is shown dimmed, `~`); the
+// things in view sorted by id, so a thing keeps its line
+function renderFrame() {
+  const s = V.state, L = V.layout;
+  if (!s) { $('yaml').innerHTML = ''; return; }
+  const blocks = [];
+  let out = null;
+  for (const k of L.top) {
+    out = [];
+    blocks.push([k, out]);
+    const x = s[k];
+    if (k === 'view') {
+      out.push('<span class="k">view:</span>');
+      const items = Object.fromEntries((Array.isArray(x) ? x : []).map((it) => [it.id, it]));
+      for (const id of L.ids) {
+        const it = items[id];
+        if (!it) { out.push('<span class="absent">  - {id: ' + esc(id) + '}  ~</span>'); continue; }
+        const parts = Object.entries(it).map(([kk, y]) =>
+          '<span class="k">' + esc(kk) + ':</span> ' + (kk === 'id' ? '<span class="v">' + esc(y) + '</span>' : litSpan('view.' + id + '.' + kk, flow(y))));
+        out.push('  - {' + parts.join(', ') + '}');
+      }
+      continue;
+    }
+    if (L.sub[k]) {
+      if (x === undefined) { out.push('<span class="absent"><span class="k">' + esc(k) + ':</span> ~</span>'); }
+      else out.push('<span class="k">' + esc(k) + ':</span>');
+      for (const sk of L.sub[k]) {
+        const y = isMap(x) ? x[sk] : undefined;
+        if (y === undefined) out.push('<span class="absent">  <span class="k">' + esc(sk) + ':</span> ~</span>');
+        else out.push('  <span class="k">' + esc(sk) + ':</span> ' + litSpan(k + '.' + sk, flow(y)));
+      }
+      continue;
+    }
+    out.push(x === undefined ? '<span class="absent"><span class="k">' + esc(k) + ':</span> ~</span>'
+      : '<span class="k">' + esc(k) + ':</span> ' + litSpan(k, flow(x)));
+  }
+  $('yaml').innerHTML = blocks.map(([k, l]) => '<div' + (k === 'view' ? ' class="wide"' : '') + '>' + l.join('\n') + '</div>').join('');
+  // the type shrinks (never below 62 %) rather than lose lines when much is in view at once
+  const y = $('yaml');
+  let k = 1;
+  y.style.fontSize = '1em';
+  while ((y.scrollHeight > y.clientHeight + 2 || y.scrollWidth > y.clientWidth + 2) && k > 0.62) {
+    k -= 0.04;
+    y.style.fontSize = k + 'em';
+  }
+  const f = V.frame;
+  $('fhead').innerHTML = f ? 'seq <b>' + esc(f.seq) + '</b>  t <b>' + esc(f.t) + '</b>  ' + esc(f.kind)
+    + (f.base ? ' on ' + esc(f.base) : '') + '  ' + f.bytes + ' B' + (f.ack ? '  ack ' + esc(f.ack) : '') : 'no frame yet';
+}
+// his controls as the actions have left them (axes and the head hold until set again), each field lit for half a
+// second after an action set it; the newest action itself below
+function renderAction() {
+  const a = V.action, h = V.held || {};
+  const live = V.notes.status && V.notes.status.mode === 'live';
+  $('atitle').textContent = live ? 'HIS INPUTS, AS THE ACTION AN AGENT WOULD SEND' : "THE ENTRANT'S ACTIONS (AS RECORDED)";
+  if (!a) { $('action').textContent = '(none yet)'; $('ahead').textContent = ''; return; }
+  const rows = ['<span class="k">seq:</span> <span class="v">' + esc(a.seq === null ? '~' : a.seq) + '</span>'];
+  const fld = (path, label, ind) => {
+    if (h[path] === undefined) return;
+    rows.push(ind + '<span class="k">' + label + ':</span> ' + litSpan('action.' + path, h[path]));
+  };
+  rows.push('<span class="k">set:</span>');
+  for (const k of ['cyclic', 'collective', 'pedal']) fld('set.' + k, k, '  ');
+  fld('press', 'press', '');
+  fld('head', 'head', '');
+  $('action').innerHTML = rows.join('\n');
+  if (V.agentDelay !== null && V.agentDelay !== undefined) rows.push('<span class="k">its last answer:</span> ' + V.agentDelay.toFixed(0) + ' ms after its frame');
+  if (V.note) rows.push('<span class="k">its note:</span> ' + esc(V.note));
+  const r = V.receipt;
+  $('ahead').innerHTML = 'newest: tick <b>' + a.tick + '</b> ' + esc(a.line.length > 70 ? a.line.slice(0, 70) + '...' : a.line)
+    + (a.seq !== null ? '<br>answering frame <b>' + a.seq + '</b>, <b>' + ((a.tick - a.seq) * 1000 / 360).toFixed(1) + ' ms</b> after it' : '')
+    + (r && r.tick !== a.tick ? '<br>newest document: tick ' + r.tick + ' ' + esc(r.line.slice(0, 50)) : '');
+}
+function renderStats() {
+  const s = V.stats, n = (x, d) => x === null || x === undefined ? '-' : x.toFixed(d);
+  const rows = [
+    ['frames a second', s.fps + (s.fullPerS ? '  (' + s.fullPerS + ' full)' : '')],
+    ['bytes a second', (s.bytesPerS / 1000).toFixed(1) + ' kB'],
+    ['frame -> action', n(s.delayMs, 1) + ' ms (median, 5 s)'],
+    ['stamp -> viewer', s.stampLagMs === null || Math.abs(s.stampLagMs) > 2000 ? '-' : n(s.stampLagMs, 1) + ' ms (two clocks)'],
+    ['folded / refused', s.folds.ok + ' / ' + s.folds.refused],
+  ];
+  $('stats').innerHTML = rows.map(([a, b]) => '<span>' + a + '</span><span>' + esc(b) + '</span>').join('');
+}
+function renderStatus() {
+  const st = V.notes.status, rows = [];
+  if (st) {
+    rows.push('<div class="big">' + unq(st.mode === 'replay' ? 'REPLAY' : 'LIVE') + '  ' + unq(st.event || '') + '  seed ' + unq(st.seed || '') + '</div>');
+    if (st.entrant) rows.push('entrant <b>' + unq(st.entrant) + '</b> (' + unq(st.kind) + ')   ' + unq(st.view || ''));
+    if (st.record) rows.push('record ' + esc(String(st.record).replace(/^"(.*)"$/, '$1').split(/[\\/]/).pop()));
+    rows.push('goal ' + unq(st.dest || ''));
+    rows.push('<span class="big">t ' + unq(st.t) + ' / ' + unq(st.of_s) + ' s</span>   tick ' + unq(st.tick) + '   score <b>' + unq(st.score) + '</b>   ' + unq(st.state));
+    if (st.mode === 'replay') {
+      rows.push('speed x' + unq(st.speed) + (st.paused === 'true' ? '   <b>PAUSED</b>' : '') + '   camera ' + unq(st.camera));
+      const ok = st.check === 'same';
+      rows.push('re-run digest ' + unq(st.rerun) + ' vs recorded ' + unq(st.digest) + ': <span class="' + (ok ? 'ok' : 'bad') + '">' + (ok ? 'THE SAME' : 'DIFFERENT (made on another platform?)') + '</span>');
+    }
+  } else if (V.brief) rows.push('brief: ' + unq(V.brief.event || ''));
+  $('status').innerHTML = rows.join('<br>');
+  const r = V.notes.result;
+  if (r && Array.isArray(r.parts)) {
+    $('rtitle').textContent = 'RESULT: ' + r.outcome + ', ' + r.score;
+    $('result').innerHTML = '<table>' + r.parts.map((p) => '<tr><td>' + esc(p.part) + '</td><td>' + esc(String(p.what).replace(/^"|"$/g, ''))
+      + '</td><td class="n">' + esc(p.points) + '</td></tr>').join('') + '</table>';
+  } else { $('rtitle').textContent = 'RESULT'; $('result').textContent = '(at the end)'; }
+  $('conn').textContent = (V.connected ? 'feed connected' : 'feed: ' + V.why) + (V.shot ? '   picture at t ' + V.shot.t : '');
+}
+function render(x) { V = x; renderFrame(); renderAction(); renderStats(); renderStatus(); }
+const q = new URLSearchParams(location.search);
+if (q.get('theme')) document.documentElement.dataset.theme = q.get('theme');
+if (q.get('state')) fetch(q.get('state')).then((r) => r.json()).then(render);
+else { const es = new EventSource('/events'); es.onmessage = (e) => render(JSON.parse(e.data)); }
+</script>
+</body>
+</html>

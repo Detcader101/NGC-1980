@@ -1,0 +1,1455 @@
+{
+  "schemaVersion": 2,
+  "name": "wheeledgame",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "2663144a95f98b8681dc5bf6d2ac2d34871a29710f072b7cb94df1cf45ad394c",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/snap.mjs",
+    "scenes/wheeledgame.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:35849/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "2 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "walk-up-to-the-m151",
+      "file": "01-walk-up-to-the-m151.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.4,
+      "litFraction": 0.9656,
+      "colors": 352
+    },
+    {
+      "name": "driver-seat-gauges",
+      "file": "02-driver-seat-gauges.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 68.7,
+      "litFraction": 0.9771,
+      "colors": 361
+    },
+    {
+      "name": "village-street-chase",
+      "file": "03-village-street-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 72,
+      "litFraction": 0.9705,
+      "colors": 259
+    },
+    {
+      "name": "over-the-bridge-chase",
+      "file": "04-over-the-bridge-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76.2,
+      "litFraction": 0.9974,
+      "colors": 236
+    },
+    {
+      "name": "over-the-bridge-driver",
+      "file": "05-over-the-bridge-driver.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 49.1,
+      "litFraction": 0.9437,
+      "colors": 217
+    },
+    {
+      "name": "off-road-chase",
+      "file": "06-off-road-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 100.2,
+      "litFraction": 0.9997,
+      "colors": 320
+    },
+    {
+      "name": "fording-chase",
+      "file": "07-fording-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 137.5,
+      "litFraction": 1,
+      "colors": 338
+    },
+    {
+      "name": "m60-gunner-sight",
+      "file": "08-m60-gunner-sight.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 72.2,
+      "litFraction": 0.9667,
+      "colors": 350
+    },
+    {
+      "name": "m60-firing-tracers",
+      "file": "09-m60-firing-tracers.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 72.1,
+      "litFraction": 0.9661,
+      "colors": 363
+    },
+    {
+      "name": "m60-gunner-chase",
+      "file": "10-m60-gunner-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 50.3,
+      "litFraction": 0.9772,
+      "colors": 333
+    },
+    {
+      "name": "hit-gunner-view",
+      "file": "11-hit-gunner-view.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 66,
+      "litFraction": 0.9602,
+      "colors": 410
+    },
+    {
+      "name": "by-a-parked-car",
+      "file": "12-by-a-parked-car.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 41.7,
+      "litFraction": 0.9379,
+      "colors": 267
+    },
+    {
+      "name": "civilian-car-driver",
+      "file": "13-civilian-car-driver.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 46.6,
+      "litFraction": 0.9212,
+      "colors": 230
+    },
+    {
+      "name": "civilian-car-chase",
+      "file": "14-civilian-car-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 56.7,
+      "litFraction": 0.9878,
+      "colors": 273
+    },
+    {
+      "name": "deck-under-way-chase",
+      "file": "15-deck-under-way-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 91.1,
+      "litFraction": 0.9944,
+      "colors": 376
+    },
+    {
+      "name": "m35-troops-chase",
+      "file": "16-m35-troops-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 98.6,
+      "litFraction": 0.9924,
+      "colors": 417
+    },
+    {
+      "name": "m35-bench-seat",
+      "file": "17-m35-bench-seat.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 68.5,
+      "litFraction": 0.9353,
+      "colors": 337
+    },
+    {
+      "name": "m35-ring-mount-m2",
+      "file": "18-m35-ring-mount-m2.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110,
+      "litFraction": 0.978,
+      "colors": 402
+    },
+    {
+      "name": "commander-spawned",
+      "file": "19-commander-spawned.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.9,
+      "litFraction": 0.9921,
+      "colors": 428
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__WG = {\n    P: () => __G.pool,\n    st: V => { const S = V.sim; return { id: V.id, seat: V.seats[V.seat].label, x: +S.pos[0].toFixed(1), y: +S.pos[1].toFixed(2), z: +S.pos[2].toFixed(1), kmh: +S.kmh.toFixed(1), gear: S.gear, rpm: Math.round(S.eng.rpm), run: S.eng.running, surf: ['tarmac','wet','dirt','grass','sand','mud','deck','rock','snow'][S.wheels[0].surf], depth: +S.depth.toFixed(2), bridge: V.onBridge !== null, plat: V.P.plat ? V.P.plat.type : null, pitch: +S.pitch.toFixed(3), roll: +S.roll.toFixed(3), up: +S.up[1].toFixed(3), fuel: +S.fuelL.toFixed(1), wreck: V.wrecked }; },\n    hud: () => ({ line: document.getElementById('alt').textContent, hint: document.getElementById('hint').textContent, weap: document.getElementById('weap').textContent }),\n    near: (V, local) => { const d = __G.crafts.toWorld(V, local); return __G.foot.spawnAt({ x: d.x, y: V.sim.pos[1] + 0.4, z: d.z, yaw: d.yaw - Math.PI / 2 }); },\n    face: (x, z) => { const W = __G.foot.W; return __G.marine.aim(Math.atan2(-(x - W.x), -(z - W.z)), -0.1); },\n    put: (V, x, z, yaw) => V.spawnAt({ x, z, yaw }, { running: true }),\n    road: (x, z) => __WORLD.roadAt(x, z),\n    trk: [], track: V => { __WG.trk = []; clearInterval(__WG.tI); __WG.tI = setInterval(() => __WG.trk.push(__WG.st(V)), 400); },\n    loc: V => { const c = __G.war.carrier, S = V.sim, s = __G.GR.toShip(c, S.pos[0], S.pos[1], S.pos[2]); return { x: +s.x.toFixed(3), y: +s.y.toFixed(3), z: +s.z.toFixed(3) }; },\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__WG.P().list.map(V => __WG.st(V))",
+      "label": "vehicles at the start",
+      "value": [
+        {
+          "id": "m151-7",
+          "seat": "DRIVER",
+          "x": -1496.6,
+          "y": 9,
+          "z": 1545.1,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "tarmac",
+          "depth": 0,
+          "bridge": false,
+          "plat": null,
+          "pitch": 0,
+          "roll": 0,
+          "up": 1,
+          "fuel": 64.4,
+          "wreck": false
+        },
+        {
+          "id": "m35-8",
+          "seat": "DRIVER",
+          "x": -1504.6,
+          "y": 9,
+          "z": 1544.8,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "tarmac",
+          "depth": 0,
+          "bridge": false,
+          "plat": null,
+          "pitch": 0.002,
+          "roll": -0.003,
+          "up": 1,
+          "fuel": 189.3,
+          "wreck": false
+        },
+        {
+          "id": "m151-9",
+          "seat": "DRIVER",
+          "x": -549.5,
+          "y": 5,
+          "z": 1651.4,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "tarmac",
+          "depth": 0,
+          "bridge": false,
+          "plat": null,
+          "pitch": 0,
+          "roll": 0,
+          "up": 1,
+          "fuel": 64.4,
+          "wreck": false
+        },
+        {
+          "id": "m35-10",
+          "seat": "DRIVER",
+          "x": -556.6,
+          "y": 5,
+          "z": 1655.1,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "tarmac",
+          "depth": 0,
+          "bridge": false,
+          "plat": null,
+          "pitch": 0,
+          "roll": 0,
+          "up": 1,
+          "fuel": 189.3,
+          "wreck": false
+        },
+        {
+          "id": "m151-11",
+          "seat": "DRIVER",
+          "x": -1121,
+          "y": 8,
+          "z": 2229.2,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "deck",
+          "depth": 0,
+          "bridge": false,
+          "plat": "carrier",
+          "pitch": -0.001,
+          "roll": -0.001,
+          "up": 1,
+          "fuel": 64.4,
+          "wreck": false
+        },
+        {
+          "id": "m35-12",
+          "seat": "DRIVER",
+          "x": -1100,
+          "y": 7.98,
+          "z": 2229,
+          "kmh": 0,
+          "gear": 0,
+          "rpm": 0,
+          "run": false,
+          "surf": "deck",
+          "depth": 0,
+          "bridge": false,
+          "plat": "carrier",
+          "pitch": -0.001,
+          "roll": -0.001,
+          "up": 1,
+          "fuel": 189.3,
+          "wreck": false
+        }
+      ]
+    },
+    {
+      "expr": "(() => { const V = __WG.P().list.find(V => V.type === 'm151' && V.home && V.home.name === 'HOME ISLAND'); window.__M = V; const door = __G.crafts.toWorld(V, V.seats[0].door), pad = V.home.pad, L = Math.hypot(pad.x - door.x, pad.z - door.z), x = door.x + (pad.x - door.x) / L * 9, z = door.z + (pad.z - door.z) / L * 9; window.__door = door; __G.foot.spawnAt({ x, y: __G.terrainH(x, z) + 0.5, z, yaw: 0 }); return __WG.face(door.x, door.z); })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.foot.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__WG.hud().hint",
+      "value": "Y: GET IN THE M151A2 MUTT  (DRIVER)"
+    },
+    {
+      "expr": "(__M.click('ign'), [__M.cabin.labelOf('ign'), __M.inp.ignition])",
+      "label": "ignition switch ON",
+      "value": [
+        "IGNITION  (ON  -  CLICK AGAIN: START)",
+        true
+      ]
+    },
+    {
+      "expr": "(__M.click('ign'), __M.cabin.labelOf('ign'))",
+      "label": "ignition switch to START",
+      "value": "IGNITION  (ON  -  CLICK AGAIN: START)"
+    },
+    {
+      "expr": "(__M.click('lights'), __M.click('lights'), __M.click('wiper'), [__M.cabin.labelOf('lights'), __M.cabin.labelOf('wiper')])",
+      "label": "blackout drive lights, wipers",
+      "value": [
+        "MAIN LIGHT SWITCH  (BO DRIVE)",
+        "WIPERS  (ON)"
+      ]
+    },
+    {
+      "expr": "__WG.hud()",
+      "value": {
+        "line": "M151A2 MUTT  ·  DRIVER  ·  0 km/h  ·  N  307 RPM  ·  4x2  ·  TARMAC  ·  20°C  16 PSI",
+        "hint": "W / S DRIVE (HOLD S STOPPED: REVERSE)  ·  A / D STEER  ·  SPACE HANDBRAKE  ·  U 4x4  ·  G FORDING KIT  ·  I ENGINE  ·  H HORN  ·  N GEARBOX  ·  V VIEW  ·  [ ] SEAT  ·  Y GET OUT",
+        "weap": "M60  100 / 100  ·  5 BOXES"
+      }
+    },
+    {
+      "expr": "(window.__p0 = [...__M.sim.pos], 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ st: __WG.st(__M), steer: __M.inp.steer, kmh: __M.sim.kmh })",
+      "label": "steer at speed (keyboard)",
+      "value": {
+        "st": {
+          "id": "m151-7",
+          "seat": "DRIVER",
+          "x": -1495.8,
+          "y": 9.01,
+          "z": 1534.4,
+          "kmh": 22.2,
+          "gear": 2,
+          "rpm": 4404,
+          "run": true,
+          "surf": "tarmac",
+          "depth": 0,
+          "bridge": false,
+          "plat": null,
+          "pitch": -0.006,
+          "roll": 0.051,
+          "up": 0.999,
+          "fuel": 64.3,
+          "wreck": false
+        },
+        "steer": 0.490654637345161,
+        "kmh": 22.20144518973847
+      }
+    },
+    {
+      "expr": "__WG.st(__M)",
+      "value": {
+        "id": "m151-7",
+        "seat": "DRIVER",
+        "x": -1493,
+        "y": 9.01,
+        "z": 1530.9,
+        "kmh": -0.6,
+        "gear": 1,
+        "rpm": 639,
+        "run": true,
+        "surf": "tarmac",
+        "depth": 0,
+        "bridge": false,
+        "plat": null,
+        "pitch": -0.033,
+        "roll": 0.043,
+        "up": 0.999,
+        "fuel": 64.3,
+        "wreck": false
+      }
+    },
+    {
+      "expr": "(() => { const S = __WORLD.net.settlementsNear(6200, 1300, 3200).filter(s => s.size !== 'hamlet' && Math.max(Math.abs(s.x), Math.abs(s.z)) > 4900).sort((a, b) => Math.hypot(a.x - 6200, a.z - 1300) - Math.hypot(b.x - 6200, b.z - 1300)), T = S[0];\n    for (let r = 0; r < 3200; r += 400) for (let k = 0; k < 8; k++) __WORLD.roadAt(T.x + Math.cos(k / 8 * 6.283) * r, T.z + Math.sin(k / 8 * 6.283) * r);   // (generates the road cells round the town)\n    let br = null, bd = 1e9; for (const R of __WORLD.net.netState.roads) { if (!R.br || !R.s) continue; for (let i = 0; i < R.br.length; i++) if (R.br[i] && R.s[i] > 130 && R.s[i] < R.len - 160) { const d = Math.hypot(R.xs[i] - T.x, R.zs[i] - T.z); if (d < bd && d < 5000) { bd = d; br = [R.xs[i], R.zs[i]]; } } }\n    const fd = []; for (let r = 100; r < 4000 && fd.length < 6; r += 25) for (let k = 0; k < 48 && fd.length < 6; k++) { const x = T.x + Math.cos(k / 48 * 6.283) * r, z = T.z + Math.sin(k / 48 * 6.283) * r, y = __G.terrainH(x, z); if (y < -0.3 && y > -0.42 && fd.every(c => Math.hypot(c[0] - x, c[1] - z) > 40)) fd.push([Math.round(x), Math.round(z)]); }\n    window.__FIX = { town: [T.x, T.z], br, ford: fd }; return __FIX; })()",
+      "value": {
+        "town": [
+          5605.793012052774,
+          268.9555604606867
+        ],
+        "br": [
+          5726.1474609375,
+          231.7662353515625
+        ],
+        "ford": [
+          [
+            4004,
+            1194
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const q = __WORLD.net.nearestRoad(__FIX.town[0], __FIX.town[1], 80); const R = q.R; window.__VR = { id: R.id, s: q.s }; const p = __WORLD.roadPoint(R, Math.max(5, q.s - 90), 1.4), yaw = Math.atan2(-p.dx, -p.dz); __WG.put(__M, p.x, p.z, yaw); return { road: R.id, type: R.type, kind: R.kind, s: q.s, len: R.len }; })()",
+      "value": {
+        "road": 73,
+        "type": "tarmac",
+        "kind": "link",
+        "s": 0.000042817550988117884,
+        "len": 1748.5975341796875
+      }
+    },
+    {
+      "expr": "(() => { const pts = __WG.P().roadPath(__VR.id, Math.max(5, __VR.s - 85), Math.min(__WORLD.roadById(__VR.id).len - 5, __VR.s + 110), 1.4); __WG.P().autopilot(__M, pts, 9); __WG.track(__M); return pts.length; })()",
+      "value": 18
+    },
+    {
+      "expr": "({ traffic: __WG.P().list.filter(V => V.traffic).map(V => [V.type, Math.round(V.sim.kmh)]), parked: __WG.P().parked.size, near: __WG.P().list.filter(V => V.owner === \"civ\").length })",
+      "label": "town cars and traffic on the sim",
+      "value": {
+        "traffic": [
+          [
+            "beetle",
+            32
+          ]
+        ],
+        "parked": 12,
+        "near": 12
+      }
+    },
+    {
+      "expr": "__WG.trk.filter((t, i) => i % 4 === 0).map(t => [t.x, t.z, t.kmh, t.surf])",
+      "value": [
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611,
+          268.6,
+          0,
+          "tarmac"
+        ],
+        [
+          5611.1,
+          268.6,
+          3.5,
+          "tarmac"
+        ],
+        [
+          5611.4,
+          268.5,
+          7.4,
+          "tarmac"
+        ],
+        [
+          5612.3,
+          268.2,
+          12.5,
+          "tarmac"
+        ],
+        [
+          5612.3,
+          268.2,
+          12.5,
+          "tarmac"
+        ],
+        [
+          5613.4,
+          267.8,
+          16.4,
+          "tarmac"
+        ],
+        [
+          5613.9,
+          267.6,
+          18.4,
+          "tarmac"
+        ],
+        [
+          5614.4,
+          267.4,
+          20,
+          "tarmac"
+        ],
+        [
+          5615.5,
+          267,
+          21.6,
+          "tarmac"
+        ],
+        [
+          5616.6,
+          266.6,
+          21.9,
+          "tarmac"
+        ],
+        [
+          5616.6,
+          266.6,
+          21.9,
+          "tarmac"
+        ],
+        [
+          5617.1,
+          266.4,
+          22.1,
+          "tarmac"
+        ],
+        [
+          5617.9,
+          266.1,
+          22.5,
+          "tarmac"
+        ],
+        [
+          5619.1,
+          265.7,
+          23.6,
+          "tarmac"
+        ]
+      ]
+    },
+    {
+      "expr": "(() => { const q = __WORLD.roadAt(__FIX.br[0], __FIX.br[1]), R = __WORLD.roadById(q.road); window.__BR = { id: R.id, s: q.s }; const p = __WORLD.roadPoint(R, q.s - 120, 1.4), yaw = Math.atan2(-p.dx, -p.dz); __WG.put(__M, p.x, p.z, yaw); return q; })()",
+      "value": {
+        "surface": "tarmac",
+        "type": "tarmac",
+        "kind": "link",
+        "bridge": true,
+        "y": 44.77888107299805,
+        "road": 73,
+        "s": 135.8640113924306,
+        "heading": 0.22694195192587738,
+        "dist": 0,
+        "hw": 3.3
+      }
+    },
+    {
+      "expr": "(() => { const pts = __WG.P().roadPath(__BR.id, __BR.s - 115, __BR.s + 150, 1.4); __WG.P().autopilot(__M, pts, 13); __WG.track(__M); return pts.length; })()",
+      "value": 45
+    },
+    {
+      "expr": "(() => { const b = __WG.trk.filter(t => t.bridge); return { n: b.length, minY: Math.min(...b.map(t => t.y)), maxY: Math.max(...b.map(t => t.y)), ground: b.map(t => +__G.terrainH(t.x, t.z).toFixed(1)).slice(0, 6), kmh: b.map(t => t.kmh).slice(0, 6) }; })()",
+      "label": "on the bridge deck",
+      "value": {
+        "n": 180,
+        "minY": 40.32,
+        "maxY": 45.48,
+        "ground": [
+          45.5,
+          45.5,
+          45.5,
+          45.5,
+          45.5,
+          45.5
+        ],
+        "kmh": [
+          46.1,
+          46.1,
+          46.1,
+          45.9,
+          45.9,
+          46
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const T = __G.terrainH, WO = __WG.P().WO; let best = null; for (const f of __WORLD.net.netState.farms.values()) { if (!f || Math.hypot(f.x - __FIX.town[0], f.z - __FIX.town[1]) > 2500) continue; for (const F of f.fields || []) for (let k = 0; k < 16; k++) { const a = k / 16 * 6.283, ux = Math.sin(a), uz = Math.cos(a), sx = F.x - ux * 35, sz = F.z - uz * 35; let worst = 0, ok = true, h0 = T(sx, sz); for (let d = 3; d <= 70 && ok; d += 3) { const x = sx + ux * d, z = sz + uz * d, hh = T(x, z); if (hh < 1 || WO.near(x, z, 3).boxes.length || __WORLD.roadAt(x, z)) ok = false; worst = Math.max(worst, Math.abs(hh - h0) / 3, Math.hypot(T(x + 2, z) - T(x - 2, z), T(x, z + 2) - T(x, z - 2)) / 4); h0 = hh; } if (ok && (!best || worst < best.worst)) best = { sx, sz, ux, uz, worst, crop: F.crop }; } } if (!best) return null; const pts = []; for (let d = 8; d <= 70; d += 6) pts.push({ x: best.sx + best.ux * d, z: best.sz + best.uz * d }); window.__OP = pts; __WG.put(__M, best.sx, best.sz, Math.atan2(-best.ux, -best.uz)); return { at: [Math.round(best.sx), Math.round(best.sz)], worstSlope: +best.worst.toFixed(3), crop: best.crop }; })()",
+      "label": "a way across a farm field",
+      "value": {
+        "at": [
+          4417,
+          -1868
+        ],
+        "worstSlope": 0.074,
+        "crop": "pasture"
+      }
+    },
+    {
+      "expr": "(__WG.P().autopilot(__M, __OP, 7), __WG.track(__M), __M.inp.fwd)",
+      "label": "4x4 engaged",
+      "value": true
+    },
+    {
+      "expr": "__WG.trk.filter((t, i) => i % 3 === 0).map(t => [t.surf, t.kmh, t.pitch, t.roll])",
+      "label": "off road",
+      "value": [
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0,
+          -0.003,
+          0.017
+        ],
+        [
+          "grass",
+          0.2,
+          -0.002,
+          0.017
+        ],
+        [
+          "grass",
+          1.1,
+          0.006,
+          0.017
+        ],
+        [
+          "grass",
+          4.7,
+          0.035,
+          0.015
+        ],
+        [
+          "grass",
+          6.3,
+          0.031,
+          0.014
+        ],
+        [
+          "grass",
+          6.3,
+          0.031,
+          0.014
+        ],
+        [
+          "grass",
+          8,
+          0.022,
+          0.014
+        ],
+        [
+          "grass",
+          11.7,
+          0.016,
+          0.012
+        ],
+        [
+          "grass",
+          13.2,
+          0.011,
+          0.007
+        ],
+        [
+          "grass",
+          14.8,
+          0.004,
+          0.012
+        ],
+        [
+          "grass",
+          16.4,
+          -0.001,
+          0.017
+        ],
+        [
+          "grass",
+          18,
+          -0.005,
+          0.012
+        ],
+        [
+          "grass",
+          19.5,
+          -0.036,
+          0.008
+        ]
+      ]
+    },
+    {
+      "expr": "(() => { const T = __G.terrainH; for (const C of __FIX.ford) for (let k = 0; k < 48; k++) { const a = k / 48 * 6.283, ux = Math.sin(a), uz = Math.cos(a); let P = null, dP = 0; for (let d = 0; d < 70; d += 1.5) { const hh = T(C[0] + ux * d, C[1] + uz * d); if (hh < -0.44) break; if (hh <= -0.27) { P = [C[0] + ux * d, C[1] + uz * d]; dP = d; break; } } const S0 = [C[0] - ux * 14, C[1] - uz * 14]; if (!P || T(S0[0], S0[1]) < 0.3) continue;   /* (ngc/bugsweep-2) the start 14 m back must be dry land: it tested the shallows point C itself (under water by construction), so no ford was ever found and the leg never ran */ for (const s of [1, -1]) { const tx = -uz * s, tz = ux * s; let ok = true; for (let q = 0; q <= 16 && ok; q += 2) { const hh = T(P[0] + tx * q, P[1] + tz * q); if (hh < -0.45 || hh > 0.1) ok = false; } if (!ok) continue; const Q = [P[0] + tx * 16, P[1] + tz * 16]; let R = null; for (let d = 0; d < 60; d += 2) { const x = Q[0] - ux * d, z = Q[1] - uz * d, hh = T(x, z); if (hh < -0.45) { R = null; break; } if (hh > 0.4) { R = [x - ux * 8, z - uz * 8]; break; } } if (!R) continue; const pts = [], seg = (A, B, n) => { for (let i = 1; i <= n; i++) pts.push({ x: A[0] + (B[0] - A[0]) * i / n, z: A[1] + (B[1] - A[1]) * i / n }); }; seg(S0, P, Math.ceil((dP + 14) / 4)); seg(P, Q, 4); seg(Q, R, 8); window.__FP = pts; __WG.put(__M, S0[0] - ux * 4, S0[1] - uz * 4, Math.atan2(-ux, -uz)); return { from: C, P: P.map(Math.round), Q: Q.map(Math.round), R: R.map(Math.round), depthP: +T(P[0], P[1]).toFixed(2), depthQ: +T(Q[0], Q[1]).toFixed(2) }; } } return null; })()",
+      "label": "a ford (into the shallows and out)",
+      "value": {
+        "from": [
+          4004,
+          1194
+        ],
+        "P": [
+          4004,
+          1194
+        ],
+        "Q": [
+          4004,
+          1178
+        ],
+        "R": [
+          4016,
+          1178
+        ],
+        "depthP": -0.36,
+        "depthQ": -0.01
+      }
+    },
+    {
+      "expr": "(__WG.P().autopilot(__M, __FP, 5), __WG.track(__M), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ maxDepth: Math.max(...__WG.trk.map(t => t.depth)), run: __M.sim.eng.running, st: __WG.st(__M), hud: __WG.hud().line })",
+      "label": "through the ford",
+      "value": {
+        "maxDepth": 0.69,
+        "run": true,
+        "st": {
+          "id": "m151-7",
+          "seat": "DRIVER",
+          "x": 4002.3,
+          "y": -0.32,
+          "z": 1182.5,
+          "kmh": 4.3,
+          "gear": 1,
+          "rpm": 947,
+          "run": true,
+          "surf": "dirt",
+          "depth": 0.46,
+          "bridge": false,
+          "plat": null,
+          "pitch": 0.069,
+          "roll": 0.115,
+          "up": 0.991,
+          "fuel": 64.3,
+          "wreck": false
+        },
+        "hud": "M151A2 MUTT  ·  DRIVER  ·  4 km/h  ·  1  947 RPM  ·  4x4  ·  DIRT  ·  WADING 0.46 / 0.53 m  ·  77°C  29 PSI"
+      }
+    },
+    {
+      "expr": "(() => { const T = __G.terrainH; for (const I of __G.ISLANDS) { if (I.owner !== 2 || !I.structs) continue; for (const s of I.structs) { if (s.dead || s.kind === 'aa') continue; for (let a = 0; a < 6.283; a += 0.2) for (const d of [55, 70, 85]) { const x = s.x + Math.cos(a) * d, z = s.z + Math.sin(a) * d, y = T(x, z); if (y < 1.5) continue; let ok = Math.abs(T(x + 2, z) - T(x - 2, z)) < 0.6 && Math.abs(T(x, z + 2) - T(x, z - 2)) < 0.6 && !__G.BASES.some(b => Math.hypot(b.x - x, b.z - z) < 14); for (let k = 0.1; k < 0.95 && ok; k += 0.05) { const px = x + (s.x - x) * k, pz = z + (s.z - z) * k, ly = y + 2 + (s.y + s.h * 0.6 - y - 2) * k; if (T(px, pz) > ly - 0.3) ok = false; } if (ok && __G.GR.clearAt(x, z, 3)) { window.__TGT = s; __WG.put(__M, x, z, Math.atan2(-(s.x - x), -(s.z - z)) + 0.6); return { island: I.name, kind: s.kind, hp: s.hp, d, y: +y.toFixed(1) }; } } } } return null; })()",
+      "label": "an enemy building to shoot at",
+      "value": {
+        "island": "IRONHOLD",
+        "kind": "hq",
+        "hp": 30,
+        "d": 70,
+        "y": 10.6
+      }
+    },
+    {
+      "expr": "(__M.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ seat: __M.seats[__M.seat].label, idx: __G.crafts.seat })",
+      "value": {
+        "seat": "M60 GUNNER (PEDESTAL)",
+        "idx": 2
+      }
+    },
+    {
+      "expr": "(__M.aimAt(__TGT.x, __TGT.y + __TGT.h * 0.6, __TGT.z), window.__hp0 = __TGT.hp, window.__f0 = __WG.P().guns.fired, [__M.aim.yaw, __M.aim.pitch])",
+      "value": [
+        -0.5973018631494248,
+        0.03394920602476535
+      ]
+    },
+    {
+      "expr": "({ fired: __WG.P().guns.fired - __f0, hits: __WG.P().guns.hits, hp0: __hp0, hp: __TGT.hp, belt: __M.gun.belt, weap: __WG.hud().weap })",
+      "label": "M60 burst",
+      "value": {
+        "fired": 39,
+        "hits": 39,
+        "hp0": 30,
+        "hp": 23.920000000000016,
+        "belt": 61,
+        "weap": "M60  61 / 100  ·  5 BOXES"
+      }
+    },
+    {
+      "expr": "(() => { window.__fh0 = __G.foot.hurt; __G.foot.hurt = (...a) => { __G.marine.hurt(...a); __G.marine.MS.M.restore(); __G.marine.MS.dead = false; }; setTimeout(() => { __G.foot.hurt = __fh0; }, 1200); return 1; })()",
+      "label": "the volley: the Marine is patched up after each wound (the next check is about him)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const S = __M.sim, out = []; const T = __G.THREE; for (let k = 0; k < 10; k++) { const at = new T.Vector3(S.pos[0] + (Math.random() - 0.5) * 1.5, S.pos[1] + 0.5 + Math.random() * 0.8, S.pos[2] + (Math.random() - 0.5) * 2.5); __G.hurtPlayer(0.2, 'HIT', at, new T.Vector3(1, -0.2, 0.3).multiplyScalar(300), 'b'); } const d = __M.dmg.state; return { tyres: d.tyres.map(t => +t.pressure.toFixed(2)), engine: +d.engine.toFixed(2), fuelLeak: d.fuelLeak, fire: d.fire, health: __G.marine.MS.M.summary ? Object.keys(__G.marine.MS.M.summary()).length : null, bleeds: __G.marine.MS.M.bleeds.length, dead: __G.marine.MS.dead }; })()",
+      "label": "hit by ten rounds",
+      "value": {
+        "tyres": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "engine": 1,
+        "fuelLeak": 0.1422309979877333,
+        "fire": 0.12,
+        "health": 7,
+        "bleeds": 0,
+        "dead": false
+      }
+    },
+    {
+      "expr": "({ hud: __WG.hud(), bleeds: __G.marine.MS.M.bleeds.length, vol: Math.round(__G.marine.MS.M.vol) })",
+      "value": {
+        "hud": {
+          "line": "M151A2 MUTT  ·  M60 GUNNER (PEDESTAL)  ·  0 km/h  ·  N  633 RPM  ·  4x4  ·  GRASS  ·  82°C  22 PSI  ·  FIRE  FUEL LEAK  RL LEAKING",
+          "hint": "MOUSE / ARROWS AIM  ·  CLICK / F FIRE  ·  R RELOAD  ·  V VIEW  ·  [ ] SEAT  ·  Y GET OUT",
+          "weap": "M60  61 / 100  ·  5 BOXES"
+        },
+        "bleeds": 0,
+        "vol": 5250
+      }
+    },
+    {
+      "expr": "(() => { __M.dmg.repair('all'); const MS = __G.marine.MS, M = MS.M; M.restore(); window.__hp = () => Object.values(M.regions).reduce((s, r) => s + r.hp, 0); window.__wound = { before: Math.round(__hp()), shots: 0, calls: 0 };\n    window.__fh = __G.foot.hurt; __G.foot.hurt = (...a) => { __wound.calls++; __G.marine.hurt(...a); __wound.after = Math.round(__hp()); __wound.dead = MS.dead || M.dead; __wound.region = a[1]; M.restore(); MS.dead = false; };\n    const T = __G.THREE, S = __M.sim, q = new T.Quaternion(S.q[0], S.q[1], S.q[2], S.q[3]), s = __M.seats[__M.seat]; const at = new T.Vector3(s.at[0], s.at[1] + 0.45, s.at[2]).applyQuaternion(q).add(new T.Vector3(S.pos[0], S.pos[1], S.pos[2])), dir = new T.Vector3(1, -0.1, 0).applyQuaternion(q); __G.hurtPlayer(0.2, 'HIT', at, dir.multiplyScalar(300), 'b'); __wound.shots++; return __wound; })()",
+      "label": "a round through the gunner",
+      "value": {
+        "before": 440,
+        "shots": 1,
+        "calls": 0
+      }
+    },
+    {
+      "expr": "(__G.foot.hurt = __fh, __wound)",
+      "value": {
+        "before": 440,
+        "shots": 1,
+        "calls": 1,
+        "after": 355,
+        "dead": true,
+        "region": "HEAVY MG FIRE"
+      }
+    },
+    {
+      "expr": "(__G.marine.MS.dead ? 0 : (__G.marine.MS.M.restore(), 1))",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const q = __WORLD.net.nearestRoad(__FIX.town[0], __FIX.town[1], 80); __WG.put(__M, q.x + 3, q.z + 3, 0); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__WG.P().list.filter(V => V.owner === 'civ').map(V => [V.id, Math.round(V.sim.pos[0]), Math.round(V.sim.pos[2])])",
+      "label": "parked town cars",
+      "value": [
+        [
+          "hilux-33",
+          5528,
+          182
+        ],
+        [
+          "landrover-34",
+          5549,
+          238
+        ],
+        [
+          "hilux-35",
+          5561,
+          247
+        ],
+        [
+          "landrover-36",
+          5575,
+          254
+        ],
+        [
+          "landrover-37",
+          5590,
+          259
+        ],
+        [
+          "lada-38",
+          5712,
+          224
+        ],
+        [
+          "landrover-39",
+          5710,
+          232
+        ],
+        [
+          "lada-40",
+          5639,
+          333
+        ],
+        [
+          "hilux-41",
+          5637,
+          350
+        ],
+        [
+          "hilux-42",
+          5630,
+          347
+        ],
+        [
+          "lada-43",
+          5525,
+          243
+        ],
+        [
+          "beetle-44",
+          5649,
+          292
+        ]
+      ]
+    },
+    {
+      "expr": "(() => { const S = __M.sim; let best = null, bd = 1e9; for (const V of __WG.P().list) if (V.owner === 'civ') { const d = Math.hypot(V.sim.pos[0] - S.pos[0], V.sim.pos[2] - S.pos[2]); if (d < bd) { bd = d; best = V; } } window.__C = best; __WG.near(best, best.seats[0].door.map((v, i) => i === 0 ? v * 1.6 : v)); return { car: best.id, label: best.label, d: Math.round(bd), drv: best.seats[0].label }; })()",
+      "value": {
+        "car": "landrover-37",
+        "label": "LAND ROVER 109",
+        "d": 23,
+        "drv": "DRIVER"
+      }
+    },
+    {
+      "expr": "(__G.foot.view = 'third', __WG.face(__C.sim.pos[0], __C.sim.pos[2]), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__WG.hud().hint",
+      "value": "Y: GET IN THE LAND ROVER 109  (DRIVER)"
+    },
+    {
+      "expr": "(window.__cst = __WG.st(__C), __cst)",
+      "label": "the commandeered car under way",
+      "value": {
+        "id": "landrover-37",
+        "seat": "DRIVER",
+        "x": 5589.3,
+        "y": 49.81,
+        "z": 258.8,
+        "kmh": 8,
+        "gear": 1,
+        "rpm": 4252,
+        "run": true,
+        "surf": "grass",
+        "depth": 0,
+        "bridge": false,
+        "plat": null,
+        "pitch": -0.078,
+        "roll": -0.043,
+        "up": 0.996,
+        "fuel": 72.7,
+        "wreck": false
+      }
+    },
+    {
+      "expr": "(() => { const V = __WG.P().list.find(V => V.type === 'm151' && V.home === 'deck'); window.__D = V; return __WG.near(V, [-1.6, 0, 0.05]); })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw + 0.6) * 700, c.p.z - Math.cos(c.yaw + 0.6) * 700); window.__d0 = __WG.loc(__D); return __d0; })()",
+      "value": {
+        "x": 9.2,
+        "y": 8,
+        "z": -19
+      }
+    },
+    {
+      "expr": "({ from: __d0, to: __WG.loc(__D), st: __WG.st(__D), ship: { spd: +Math.hypot(__G.war.carrier.v?.x || 0, __G.war.carrier.v?.z || 0).toFixed(2), yaw: +__G.war.carrier.yaw.toFixed(3) } })",
+      "label": "drove along the deck",
+      "value": {
+        "from": {
+          "x": 9.2,
+          "y": 8,
+          "z": -19
+        },
+        "to": {
+          "x": 9.262,
+          "y": 7.998,
+          "z": -30.893
+        },
+        "st": {
+          "id": "m151-11",
+          "seat": "DRIVER",
+          "x": -1104.4,
+          "y": 7.89,
+          "z": 2225.2,
+          "kmh": -0.7,
+          "gear": 1,
+          "rpm": 634,
+          "run": true,
+          "surf": "deck",
+          "depth": 0,
+          "bridge": false,
+          "plat": "carrier",
+          "pitch": 0.019,
+          "roll": -0.008,
+          "up": 1,
+          "fuel": 64.3,
+          "wreck": false
+        },
+        "ship": {
+          "spd": 1.61,
+          "yaw": -1.449
+        }
+      }
+    },
+    {
+      "expr": "(window.__d1 = __WG.loc(__D), window.__y1 = __G.war.carrier.yaw, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ parked: __d1, now: __WG.loc(__D), turned: +(__G.war.carrier.yaw - __y1).toFixed(3), carrierMoved: true })",
+      "label": "parked on the deck for 5 s",
+      "value": {
+        "parked": {
+          "x": 9.264,
+          "y": 7.985,
+          "z": -30.872
+        },
+        "now": {
+          "x": 9.263,
+          "y": 7.992,
+          "z": -30.871
+        },
+        "turned": 0.105,
+        "carrierMoved": true
+      }
+    },
+    {
+      "expr": "(window.__d2 = __WG.loc(__D), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ asleep: __D.asleep, from: __d2, now: __WG.loc(__D) })",
+      "label": "parked and asleep on the deck",
+      "value": {
+        "asleep": true,
+        "from": {
+          "x": 9.263,
+          "y": 7.995,
+          "z": -30.871
+        },
+        "now": {
+          "x": 9.263,
+          "y": 7.996,
+          "z": -30.871
+        }
+      }
+    },
+    {
+      "expr": "(() => { const V = __WG.P().list.find(V => V.type === 'm35' && V.home && V.home.name === 'HOME ISLAND'); window.__T = V; return __WG.near(V, V.seats[0].door.map((v, i) => i === 0 ? v * 1.4 : v)); })()",
+      "value": true
+    },
+    {
+      "expr": "__WG.hud().hint",
+      "value": "Y: GET IN THE M35A2  (DRIVER)"
+    },
+    {
+      "expr": "(__T.click('ign'), __T.click('start'), [__T.cabin.labelOf('ign'), Math.round(__T.sim.airPsi)])",
+      "label": "M35: ENGINE switch, START button",
+      "value": [
+        "ENGINE SWITCH  (ON)",
+        120
+      ]
+    },
+    {
+      "expr": "(window.__m0 = __T.sim.massNow, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ troops: __T.troops, mass0: Math.round(__m0), mass: Math.round(__T.sim.massNow), msg: document.getElementById(\"msg\").textContent, cap: __G.PL.capTime })",
+      "label": "troops aboard",
+      "value": {
+        "troops": 6,
+        "mass0": 5910,
+        "mass": 6540,
+        "msg": "6 MARINES ABOARD  -  HOME ISLAND",
+        "cap": 4
+      }
+    },
+    {
+      "expr": "__WG.st(__T)",
+      "value": {
+        "id": "m35-8",
+        "seat": "DRIVER",
+        "x": -1500.8,
+        "y": 8.98,
+        "z": 1532.7,
+        "kmh": 0.5,
+        "gear": 2,
+        "rpm": 480,
+        "run": true,
+        "surf": "tarmac",
+        "depth": 0,
+        "bridge": false,
+        "plat": null,
+        "pitch": -0.024,
+        "roll": 0,
+        "up": 1,
+        "fuel": 189.3,
+        "wreck": false
+      }
+    },
+    {
+      "expr": "({ seat: __T.seats[__T.seat].label })",
+      "value": {
+        "seat": "BENCH LEFT FRONT"
+      }
+    },
+    {
+      "expr": "({ seat: __T.seats[__T.seat].label })",
+      "value": {
+        "seat": "M2 GUNNER (RING MOUNT)"
+      }
+    },
+    {
+      "expr": "(() => { const P = __WG.P(), I = __G.ISLANDS.find(I => I.owner === 1 && I.pad), n0 = P.list.length, mat0 = __G.G.mat; const S = __T.sim;\n    const a = P.spawnM151(I), b = P.spawnM35({ x: S.pos[0] + 12, z: S.pos[2] + 6, yaw: 1 }, { running: true }), c = P.spawnBeetle({ x: S.pos[0] - 12, z: S.pos[2] + 6 }), d = P.spawners.hilux({ x: S.pos[0] - 12, z: S.pos[2] - 10 });\n    window.__SP = [a, b, c, d]; return { added: P.list.length - n0, types: [a, b, c, d].map(V => V && V.type), owners: [a, b, c, d].map(V => V && V.owner), runningM35: b && b.sim.eng.running, mat: __G.G.mat - mat0, fns: Object.keys(P.spawners) }; })()",
+      "label": "commander spawners",
+      "value": {
+        "added": 4,
+        "types": [
+          "m151",
+          "m35",
+          "beetle",
+          "hilux"
+        ],
+        "owners": [
+          "mil",
+          "mil",
+          "civ",
+          "civ"
+        ],
+        "runningM35": true,
+        "mat": 0,
+        "fns": [
+          "m151",
+          "m35",
+          "landrover",
+          "hilux",
+          "beetle",
+          "lada"
+        ]
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__WG.P().list.filter(V => V.type === 'm151').length >= 2 && __WG.P().list.filter(V => V.type === 'm35').length >= 2 && __WG.P().list.some(V => V.P.plat === __G.war.carrier)",
+      "label": "M151s and M35s at the motor pools and on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.startsWith('Y: GET IN THE M151A2 MUTT  (DRIVER)')",
+      "label": "at the driver door",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __M.id && __G.crafts.seat === 0 && !__G.foot.exists",
+      "label": "in the driver seat",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__M.sim.eng.running && __M.cabin.hitBoxes.length >= 6",
+      "label": "a cold jeep; the cab has its switches",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__M.inp.steer < 0.75 && __M.inp.steer > 0.1",
+      "label": "the keyboard steering is narrowed at speed",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__M.sim.pos[0] - __p0[0], __M.sim.pos[2] - __p0[2]) > 7 && !__M.wrecked && __M.sim.up[1] > 0.9",
+      "label": "drove on the island and stopped upright",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__WG.trk.filter(t => t.surf === 'tarmac').length > __WG.trk.length * 0.7 && __WG.trk.some(t => t.kmh > 20)",
+      "label": "on the village street (tarmac)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__WG.trk.filter(t => t.bridge).length >= 4 && __WG.trk.filter(t => t.bridge).every(t => { const r = __WORLD.roadAt(t.x, t.z); return r && Math.abs(t.y - r.y - 0.14) < 0.35 && t.kmh > 25; }) && __WG.trk.some(t => t.bridge && t.y > __G.terrainH(t.x, t.z) + 4) && __WG.trk.every(t => t.up > 0.9)",
+      "label": "over the bridge on its deck (high over the ground), upright",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__WG.trk.filter(t => t.surf !== 'tarmac').length > 5 && __WG.trk.some(t => t.kmh > 15) && __WG.trk.every(t => t.up > 0.85)",
+      "label": "off the road (grass / dirt / rock), upright",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.max(...__WG.trk.map(t => t.depth)) > 0.15 && __M.sim.eng.running && !__M.sim.eng.hydrolock && __M.sim.depth < 0.05",
+      "label": "forded (in and out again) and the engine ran on",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "__M.seats[__M.seat].sid === 'gunner'",
+      "label": "in the M60 pedestal seat",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__WG.P().guns.fired - __f0 >= 15 && __TGT.hp < __hp0",
+      "label": "the M60 fired through war.js and hit the building",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__M.dmg.state.tyres.some(t => t.leak > 0 || t.pressure < 1) || __M.dmg.state.engine < 1 || __M.dmg.state.fuelLeak > 0",
+      "label": "enemy rounds damaged the jeep (vehicledamage.js)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__wound.calls > 0 && (__wound.after < __wound.before || __wound.dead) && __G.foot.alive",
+      "label": "the crew hit wounded the Marine riding in the jeep",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot'",
+      "label": "out of the jeep",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __C.id && __C.owner === 'player'",
+      "label": "commandeered the civilian car",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cst.kmh > 8 || __WG.st(__C).kmh > 8",
+      "label": "the commandeered car drives",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __D.id",
+      "label": "in the deck M151",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__D.P.plat === __G.war.carrier && Math.abs(__WG.loc(__D).x - __d0.x) < 1.5 && __d0.z - __WG.loc(__D).z > 8",
+      "label": "drove 8 m along the deck, straight, still on the ship",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__WG.loc(__D).x - __d1.x, __WG.loc(__D).z - __d1.z) < 0.25",
+      "label": "it rides the deck (stays on its spot)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.W.plat === __G.war.carrier",
+      "label": "out on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__WG.loc(__D).x - __d2.x, __WG.loc(__D).z - __d2.z) < 0.25",
+      "label": "a parked vehicle rides the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __T.id && __G.crafts.seat === 0",
+      "label": "in the M35 cab",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__T.troops === 6 && __T.sim.massNow > __m0 + 500 && __G.PL.capTime === 4",
+      "label": "six Marines aboard (load, capture time)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__T.seats[__T.seat].sid === 'ring'",
+      "label": "the ring mount seat",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__SP.every(V => V && V.exists && V.sim.up[1] > 0.9) && __SP[1].sim.eng.running && __SP[2].owner === 'civ' && __SP[0].owner === 'mil'",
+      "label": "pool.spawnM151 / spawnM35 / spawnBeetle / spawners.hilux: upright, the M35 running",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T10:43:50.958Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 26/27 expects, 0 page errors, 0 console errors",
+  "durationMs": 1858621,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/runs/2026-11-06_10-43-50-wheeledgame"
+}

@@ -1,0 +1,18 @@
+[package]
+name = "ngc-audio"
+description = "NGC-1980 native: the game's sound. A WebAudio-shaped graph that records the calls the JS makes (goldens compare the calls) and renders them to samples as the Web Audio specification describes (checked against Chrome's OfflineAudioContext with tools/audio-ab.mjs), and the game's sound modules ported onto it. Engine-free: the program pulls blocks of samples from the renderer on its audio thread."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+ngc-air.workspace = true
+
+[lints]
+workspace = true

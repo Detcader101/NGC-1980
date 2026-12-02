@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-integration-all-rkall",
+  "query": "dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=all",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "44b611c34eebf1d50c6f89f38583ae9f0b5f430f16ea19ccc9ca3d86d0984556",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-baseline-511c05f/tools/snap.mjs",
+    "/home/jayjay/thrust-zarch/tools/scenes/infantry-integration.mjs",
+    "--out",
+    "/home/jayjay/thrust-zarch/tools/runs/infantry-merge-integration-baseline-diagnostic"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:33581/dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=all",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 70%",
+  "shots": [
+    {
+      "name": "fp-ready",
+      "file": "01-fp-ready.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.3,
+      "litFraction": 0.9979,
+      "colors": 117
+    },
+    {
+      "name": "fp-ads",
+      "file": "02-fp-ads.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 116.9,
+      "litFraction": 0.9936,
+      "colors": 105
+    },
+    {
+      "name": "fp-support-fit",
+      "file": "03-fp-support-fit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.2,
+      "litFraction": 0.934,
+      "colors": 100
+    },
+    {
+      "name": "tp-stand",
+      "file": "04-tp-stand.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 115.7,
+      "litFraction": 0.9968,
+      "colors": 108
+    },
+    {
+      "name": "tp-kneel",
+      "file": "05-tp-kneel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.6,
+      "litFraction": 0.9947,
+      "colors": 116
+    },
+    {
+      "name": "tp-prone",
+      "file": "06-tp-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.2,
+      "litFraction": 0.9993,
+      "colors": 98
+    },
+    {
+      "name": "tp-fit-m203-rifle",
+      "file": "07-tp-fit-m203-rifle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.7,
+      "litFraction": 0.9722,
+      "colors": 116
+    },
+    {
+      "name": "tp-fit-m203-launch",
+      "file": "08-tp-fit-m203-launch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 65.8,
+      "litFraction": 0.9918,
+      "colors": 127
+    },
+    {
+      "name": "tp-fit-m60",
+      "file": "09-tp-fit-m60.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.6,
+      "litFraction": 0.9503,
+      "colors": 176
+    },
+    {
+      "name": "tp-fit-law",
+      "file": "10-tp-fit-law.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.3,
+      "litFraction": 0.9992,
+      "colors": 149
+    },
+    {
+      "name": "tp-lod-near",
+      "file": "11-tp-lod-near.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.9,
+      "litFraction": 0.9991,
+      "colors": 106
+    },
+    {
+      "name": "tp-lod-mid",
+      "file": "12-tp-lod-mid.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.2,
+      "litFraction": 0.9989,
+      "colors": 90
+    },
+    {
+      "name": "cabin-production-troops-door",
+      "file": "13-cabin-production-troops-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.5,
+      "litFraction": 0.8764,
+      "colors": 134
+    },
+    {
+      "name": "cabin-production-troops-side",
+      "file": "14-cabin-production-troops-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 64.4,
+      "litFraction": 0.9047,
+      "colors": 155
+    },
+    {
+      "name": "deck-live-near",
+      "file": "15-deck-live-near.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.4,
+      "litFraction": 1,
+      "colors": 294
+    },
+    {
+      "name": "deck-live-far",
+      "file": "16-deck-live-far.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 88.5,
+      "litFraction": 1,
+      "colors": 308
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n        __I.scope=false; __I.aimTarget(100); __I.advance(.8);\n        window.__finiteRoot = root => {\n          root.updateMatrixWorld(true); let ok=true;\n          root.traverse(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))ok=false;}); return ok;\n        }; return true;\n      })()",
+      "value": true
+    },
+    {
+      "expr": "__I.advance(.6,{ads:true})",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(.6,{ads:false}),__I.vm.inspect={pos:[-.48,-.28,-.23],look:[.02,-.22,-.27]},__I.render())",
+      "value": true
+    },
+    {
+      "expr": "(() => {window.__figureFinite=()=>{\n        const root=__H.active().root;root.updateMatrixWorld(true);let ok=true;\n        root.traverse(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))ok=false;});return ok;\n      };return true;})()",
+      "value": true
+    },
+    {
+      "expr": "__H.set(\"stand\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 73849,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "stand",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set(\"kneel\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 73849,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "kneel",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set(\"prone\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 73849,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "prone",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M16A1/M203\",cls:\"rifle\",inspect:{\"pos\":[-0.5,-0.07,-0.23],\"look\":[0,-0.07,-0.3]}})",
+      "value": {
+        "triangles": 76589,
+        "meshes": 17,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1/M203",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M16A1/M203\",cls:\"gl\",inspect:{\"pos\":[0.42,-0.08,0.02],\"look\":[0.01,-0.18,-0.08]}})",
+      "value": {
+        "triangles": 76589,
+        "meshes": 17,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1/M203",
+        "cls": "gl"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M60\",cls:\"mg\",inspect:{\"pos\":[-0.5,-0.02,-0.1],\"look\":[0,-0.1,-0.13]}})",
+      "value": {
+        "triangles": 83489,
+        "meshes": 25,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M60",
+        "cls": "mg"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M72A2\",cls:\"law\",inspect:{\"pos\":[-0.5,-0.02,-0.22],\"look\":[0,-0.06,-0.26]}})",
+      "value": {
+        "triangles": 71009,
+        "meshes": 8,
+        "skinned": 1,
+        "lod": "hero",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M72A2",
+        "cls": "law"
+      }
+    },
+    {
+      "expr": "(__H.camera.fov=18,__H.camera.updateProjectionMatrix(),__H.set('aim',{time:.15,play:false,detail:0,distance:10,weapon:'M16A1'}))",
+      "value": {
+        "triangles": 31365,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "near",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.counts()",
+      "label": "near body geometry",
+      "value": {
+        "triangles": 31365,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "near",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "(__H.camera.fov=5.67,__H.camera.updateProjectionMatrix(),__H.set('aim',{time:.15,play:false,detail:0,distance:32,weapon:'M16A1'}))",
+      "value": {
+        "triangles": 16436,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "mid",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.counts()",
+      "label": "mid body geometry",
+      "value": {
+        "triangles": 16436,
+        "meshes": 12,
+        "skinned": 1,
+        "lod": "mid",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "(async()=>{\n        const {TROOP_SEATS,DOOR_PLACES}=await import('../js/hueycabin.js');\n        const seats=[...TROOP_SEATS,...DOOR_PLACES],troops=__H.huey.group.children.filter(o=>o.name==='troop');\n        window.__cabinInfo=()=>{\n          __H.render(0);let finite=true,visible=0,inFrame=0;const p=new __H.THREE.Vector3();\n          for(const m of troops){\n            finite&&=m.matrixWorld.elements.every(Number.isFinite)&&Array.from(m.geometry.attributes.position.array).every(Number.isFinite);\n            if(m.visible){visible++;p.set(0,.45,0);m.localToWorld(p);p.project(__H.camera);if(Math.abs(p.x)<1&&Math.abs(p.y)<1&&p.z>-1&&p.z<1)inFrame++;}\n          }\n          return {expected:seats.length,count:troops.length,visible,inFrame,finite,\n            anchors:troops.every((m,i)=>m.position.x===seats[i].x&&m.position.z===seats[i].z&&m.rotation.y===seats[i].yaw+Math.PI),\n            geometryShared:troops.every(m=>m.geometry===troops[0].geometry),\n            hullLOD:__H.huey.parts.lod?Object.fromEntries(Object.entries(__H.huey.parts.lod).map(([k,v])=>[k,v.visible])):null};\n        };return __cabinInfo();\n      })()",
+      "value": {
+        "expected": 11,
+        "count": 11,
+        "visible": 11,
+        "inFrame": 11,
+        "finite": true,
+        "anchors": true,
+        "geometryShared": true,
+        "hullLOD": {
+          "near": true,
+          "mid": false,
+          "far": false
+        }
+      }
+    },
+    {
+      "expr": "(__H.cam.yaw=1.920796,__H.cam.pitch=.12,__H.cam.dist=6.5,__H.cam.t.set(0,-.7,-.4),__H.camera.fov=35,__H.camera.updateProjectionMatrix(),__H.render(0))",
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo()",
+      "label": "Cabin preview scope: production geometry and seat placement; no embark/disembark simulation",
+      "value": {
+        "expected": 11,
+        "count": 11,
+        "visible": 11,
+        "inFrame": 11,
+        "finite": true,
+        "anchors": true,
+        "geometryShared": true,
+        "hullLOD": {
+          "near": true,
+          "mid": false,
+          "far": false
+        }
+      }
+    },
+    {
+      "expr": "(async()=>{\n        const G=__G,T=G.THREE,carrier=G.war.carrier,crew=carrier.parts.crew,members=crew.members;\n        const {RK}=await import('./js/renderkit/adopt.js');\n        G.G.bench=true;G.G.state='paused';G.cockpitCam=false;G.say('');G.G.msgT=0;\n        const style=document.createElement('style');style.textContent='body > :not(#gl):not(script):not(style){visibility:hidden!important}';document.head.appendChild(style);\n        const camera=new T.PerspectiveCamera(40,innerWidth/innerHeight,.05,2500),render=G.renderer.render.bind(G.renderer);\n        const selected=members.find(p=>p.jersey==='yellow')||members[0],at=new T.Vector3(),look=new T.Vector3();\n        const state=window.__deck={crew,members,camera,figures:RK.on('figures'),mode:'near'};\n        state.view=mode=>{\n          state.mode=mode;const w=G.GR.toWorld(carrier,selected.x,selected.z),d=mode==='near'?2.8:180;\n          const p=G.GR.toWorld(carrier,selected.x+d*.7,selected.z-d*.7),y=carrier.p.y+(selected.y??8);\n          camera.position.set(p.x,y+(mode==='near'?1.4:70),p.z);camera.lookAt(w.x,y+1,w.z);\n          camera.fov=mode==='near'?40:18;camera.updateProjectionMatrix();camera.updateMatrixWorld(true);\n        };\n        G.renderer.render=(scene,c)=>{if(c!==G.zCam)return render(scene,c);const r=render(scene,camera);crew.update(0,G.war.time);return r;};\n        state.info=()=>{\n          crew.group.updateWorldMatrix(true,true);let finite=true,draws=0,inFrame=0;\n          crew.group.traverseVisible(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))finite=false;if(o.isInstancedMesh){draws+=o.count>0?1:0;for(let i=0;i<o.count*16;i++)if(!Number.isFinite(o.instanceMatrix.array[i]))finite=false;}});\n          for(const m of members){at.set(m.x,(m.y??8)+1,m.z);crew.group.localToWorld(at);at.project(camera);if(Math.abs(at.x)<1&&Math.abs(at.y)<1&&at.z>-1&&at.z<1)inFrame++;}\n          return {mode:state.mode,members:members.length,identity:crew.members===members,finite,draws,inFrame,visible:crew.group.visible,\n            near:crew.people?.count??crew.J.count,far:crew.peopleFar?.count??0,hasLOD:!!crew.peopleFar,\n            compiled:G.renderer.info.programs.every(p=>!p.diagnostics||p.diagnostics.runnable!==false)};\n        };state.view('near');return {members:members.length,figures:state.figures};\n      })()",
+      "value": {
+        "members": 36,
+        "figures": true
+      }
+    },
+    {
+      "expr": "__deck.view(\"near\")",
+      "value": null
+    },
+    {
+      "expr": "__deck.info()",
+      "label": "Actual paused carrier crew, inspection camera",
+      "value": {
+        "mode": "near",
+        "members": 36,
+        "identity": true,
+        "finite": true,
+        "draws": 0,
+        "inFrame": 2,
+        "visible": false,
+        "near": 0,
+        "far": 36,
+        "hasLOD": true,
+        "compiled": true
+      }
+    },
+    {
+      "expr": "__deck.view(\"far\")",
+      "value": null
+    },
+    {
+      "expr": "__deck.info()",
+      "label": "Actual paused carrier crew, inspection camera",
+      "value": {
+        "mode": "far",
+        "members": 36,
+        "identity": true,
+        "finite": true,
+        "draws": 0,
+        "inFrame": 36,
+        "visible": false,
+        "near": 0,
+        "far": 36,
+        "hasLOD": true,
+        "compiled": true
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__I.vm.model.group.visible && __finiteRoot(__I.vm.root)",
+      "label": "Fixed first-person rifle and hands are visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.ads>.99",
+      "label": "Production first-person ADS reaches the sight line",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "stand: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "kneel: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "prone: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m203-rifle: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m203-launch: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m60: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "law: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && (__H.active().person ? (__H.counts().skinned===1 && __H.counts().lod===\"near\") : __H.counts().skinned===0)",
+      "label": "near: production body selects one intended skin LOD or the classic parts path",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && (__H.active().person ? (__H.counts().skinned===1 && __H.counts().lod===\"mid\") : __H.counts().skinned===0)",
+      "label": "mid: production body selects one intended skin LOD or the classic parts path",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const s=__cabinInfo();return s.count===s.expected && s.count>0 && s.visible===s.count && s.finite && s.anchors && s.geometryShared;})()",
+      "label": "Huey preview populates every actual cabin/door anchor with shared production seated Marine geometry",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo().inFrame>0",
+      "label": "At least one seated Marine projects inside the cabin inspection view",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cabinInfo().finite && __cabinInfo().inFrame>0",
+      "label": "Opposite cabin view retains finite seated Marines within the frame",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return s.identity&&s.members>0&&s.finite&&s.visible&&s.draws>0&&s.inFrame>0&&s.compiled;})()",
+      "label": "near: actual carrier deck crew are finite, visible, instanced and compile",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return !__deck.figures || (s.hasLOD&&s.near+s.far===s.members&&s.near>0);})()",
+      "label": "near: active RenderKit deck LOD retains every persistent crew member",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return s.identity&&s.members>0&&s.finite&&s.visible&&s.draws>0&&s.inFrame>0&&s.compiled;})()",
+      "label": "far: actual carrier deck crew are finite, visible, instanced and compile",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "(()=>{const s=__deck.info();return !__deck.figures || (s.hasLOD&&s.near+s.far===s.members&&s.far>0);})()",
+      "label": "far: active RenderKit deck LOD retains every persistent crew member",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(deck-live-far)",
+      "ok": true,
+      "value": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T18:48:29.387Z",
+  "servedSource": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "paused"
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-baseline-511c05f",
+    "commit": "511c05f63ba169578ea06f0536b1b3685ed6a6ed",
+    "branch": "",
+    "gameTree": "b8488d3b7e76338b346cef1630222708c40362b0",
+    "gameSha256": "4afd59e44333145519f57a38d2886869043d7a9dda8a4da8d186b4b3988c73da",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 16/19 expects, 0 page errors, 0 console errors",
+  "durationMs": 161544,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-merge-integration-baseline-diagnostic"
+}

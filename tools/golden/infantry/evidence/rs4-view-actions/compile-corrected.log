@@ -1,0 +1,3 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 6.77s
+  Executable tests/viewaction.rs (native/target/debug/deps/viewaction-bdfc9aca2164ab13)

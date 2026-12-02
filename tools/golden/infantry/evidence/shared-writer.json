@@ -1,0 +1,7 @@
+{
+  "upstream_commit": "c4ab517d5c3256fad6d356a7ab41e7f7686015ba",
+  "upstream_path": "tools/golden/lib.mjs",
+  "upstream_sha256": "1fc86c02b551a20d75d2cb9dca785f2de18a556ac18e4f74ea7787ac9d365bc2",
+  "only_change": "ROOT relocated to ../../../../",
+  "canonical_preferred": true
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "implementation_commit": "5c869fce047bd04dce0669f27e7f7f9c13ba9ceb",
+  "other_implementations": [
+    "60bd5cef",
+    "31ff8126"
+  ],
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "e7dbd8653ec723304496a3768be130204f8796f2",
+  "scope": "Command net transactions and callbacks, radio resource operations and live retained-object watchers, field/carrier station factories, grammar priority/cap, original radio assertions",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "190d071437d267caf8f8d58da3d599ab32192eb14ed2d8ba3e1514043a8cd515",
+    "game/js/voice/commandnet.js": "c03997ee4c780a5c4cecbb9d2ba32828da9a184b16573f0c2655756179b82208",
+    "game/js/voice/fieldstations.js": "58ad289dbe4fe7ff77b9fef304af77a6403a30f577517e670fbbd7a9a186ae38",
+    "game/js/voice/localrecognition.js": "d2fe021bb99dc5cdef144b08fa3abcc159343252f3faee94ed453daf16ced1e7",
+    "game/js/voice/operations.js": "84ac563faef6322453b4b726a0f31e1f0bb81521682be324c2cf67f75d1b8c54",
+    "native/crates/ngc-core/src/three/object3d.rs": "0cb22ce809325321f2347defa73388c857c068911bb658fb02403a3ccd7afb14",
+    "native/crates/ngc-core/tests/object3d.rs": "4f7e1d676ee56c46092a3c5a0ca402f5f6313e1b89d9192da4b6c6bc4c6531d0",
+    "native/crates/ngc-radio/src/carrier_station.rs": "8519b6570ddb9e9d9d12cbc81a2c185bd1e53f169ff9dd4b44714c16c4f47b33",
+    "native/crates/ngc-radio/src/commandnet.rs": "d4e1167eb30e5751dfd922fbf65b97c36145eb5320fa3666b14ff359d8401917",
+    "native/crates/ngc-radio/src/commands.rs": "55d2f81bba271b84cf30ffb646f1094dc9e0daa13fdbd89510bde37f2444e151",
+    "native/crates/ngc-radio/src/fieldstations.rs": "8abacd6990a01053c5f510a5966c6797e86d9dd23a17e6bbc34be926066c3162",
+    "native/crates/ngc-radio/src/lib.rs": "2c0a247a51bdc55bd8b18b8c0d497f8a8b3a0ffcc1a83e7ce1526a2ac185f1e4",
+    "native/crates/ngc-radio/src/operations.rs": "2da6f7f25f4a7978ad1970da0cf15494b1648e3e62552d4d2b42b04f0237f8d0",
+    "native/crates/ngc-radio/tests/carrier_station.rs": "aaf4a8041df8d570e0c024d9ead41f8a74c9bceacd3ce19512667bc088c86ef9",
+    "native/crates/ngc-radio/tests/commandnet.rs": "846d27c4dda8f94edee77144e304a903aba6d1652180435bcf6e2c0ea8134598",
+    "native/crates/ngc-radio/tests/fieldstations.rs": "d15b3b2b2911a54a1f4e0a48dea8f644fa6d4ed28bd619878b93632535c9ac9b",
+    "native/crates/ngc-radio/tests/grammar.rs": "e488c369815fe94e4d2b20ab2e2cb5b3b2f5157250b4e415c531d6b4c54f64bc",
+    "native/golden/radio/carrier-station.reference.json": "d67881e20cae225ec1959a9a9459a423adeb33f21bf1ba62a0614767e601d91c",
+    "native/golden/radio/fieldstations.reference.json": "18ca06dc9d21a71f609a46891d5c39e195bd172ac9d71acd5266291fb4401b5f",
+    "native/golden/radio/grammar.reference.json": "50aac4ef9da81bdf6c263104ca802bf7d7eb707e648c08ea42dac92b737aab09",
+    "tools/golden/infantry/_support/run.mjs": "c6301ba421bc4c3a120f3e9c6766536640867cab4ea2618116efaca3ca67c166",
+    "tools/golden/infantry/golden-manifest.json": "5d5482dd282798cb7f4fdf2f99ea8308473ef0355ad12bc6290390140466546e",
+    "tools/golden/radio/_support/carrier-fixture.mjs": "bded50c1c02cb7fd00147dd40a622184e42fc767ebe789d9cb9a8e1d8f26bc9a",
+    "tools/golden/radio/_support/field-fixture.mjs": "d1d04e6da8c803a9ed8969a74b31583563259eaea77d0e35ff21bf7ba3455d9e",
+    "tools/golden/radio/_support/radiobench/assertions.rs": "3f7a36d9a0502c861d5849c2f4349b5bce3a405772f0cb5b3d1c107f738faf92",
+    "tools/golden/radio/_support/radiobench/host.rs": "859515e88a22e17edde71be78b51c5dc35b1414dd28180df6d308c93167f8a98",
+    "tools/golden/radio/_support/radiobench/lib.rs": "43b758ec64ba3034c0637d756aa98797745ac10c32a4958947903ed8222a57f1",
+    "tools/golden/radio/_support/radiobench/operations.rs": "9b2259a56fe4aeb9ae8d1e83ada6eca73194eff6537414901708d9f21044aeec",
+    "tools/golden/radio/_support/radiobench/run.mjs": "c510dcccda78badf6c1e5d851d5800a013147ea11fe0e9cb01df075f3eeb45c1",
+    "tools/golden/radio/carrier-station.mjs": "2b3bcf178565e2a638cf01b42e0563074e4f7e282411782f56e8eeb1953bbd87",
+    "tools/golden/radio/fieldstations.mjs": "9593f92940e751bd1dedaedb216e0fd9a5a05ac030b39b2e1536698ee4ff3e6f",
+    "tools/golden/radio/grammar.mjs": "f4b7555fdb0ff69e2de7fdec15e083756b73a67454229da445ab6d58a8f42fce",
+    "tools/radionetbench.mjs": "0b486c526a5dfb3729ed4eab47979903fa654f5c3e1b987ddd3746e00c725ce6",
+    "tools/radiooperationsbench.mjs": "11e9d3ce45cd1ac527879d1098db3ae9f33637813a634280b6e6506486b52dfe"
+  },
+  "workspace": {
+    "passed": 518,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_radio_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 57,
+    "cases": 4591,
+    "steps": 15398,
+    "bytes": 104119817,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 57,
+    "audit": "pass",
+    "previous_54": "unchanged"
+  },
+  "modules": {
+    "commandnet": {
+      "steps": 33,
+      "restore_values": 3775,
+      "exact_restores": 3775,
+      "next_values": 4536,
+      "exact_next": 4536
+    },
+    "operations": {
+      "steps": 28,
+      "restore_values": 3873,
+      "exact_restores": 3873,
+      "next_values": 6040,
+      "exact_next": 6040,
+      "real_native_Fleet_and_Tech": true
+    },
+    "fieldstations": {
+      "cases": 67,
+      "steps": 32,
+      "restore_values": 8037,
+      "exact_restores": 8037,
+      "next_values": 11438,
+      "exact_next": 11438
+    },
+    "carrier": {
+      "cases": 8,
+      "steps": 17,
+      "restore_values": 855,
+      "exact_restores": 855,
+      "next_values": 1143,
+      "exact_next": 1143
+    },
+    "grammar": {
+      "cases": 4,
+      "values": 2019,
+      "exact": 2019,
+      "original_cap": 2000
+    }
+  },
+  "original_benches": {
+    "radiooperations": 46,
+    "radionet": 56,
+    "radionet_existing_real_AI": 7,
+    "threshold_changes": false,
+    "source_node_results": "46/46 and56/56 unchanged",
+    "external_native_operations_harness_tests": 5
+  },
+  "core_api": {
+    "owner_commit": "dee6b593f229a18e5e4f10f7e1fa875ea3f01f42",
+    "adopted_via_cherry_pick_x": "1a9bc0e4f29b42b2b55cf2fe68d9cb23db817e6f",
+    "method": "Object3D::restore_rotation_pair",
+    "owner_test": "pass",
+    "authored_core_changes": false
+  },
+  "first_failure": {
+    "entry": "CDX030",
+    "resolved_entry": "CDX031",
+    "reason": "Rust JSON integer/f64 equality in original bench and owner/side comparisons; use JS f64 semantics at the original constants",
+    "retained": "operations-bench-pre-fix.log",
+    "golden_numeric_values_outside": 0
+  },
+  "new_production_dependencies": false,
+  "workspace_war_app_edits": false,
+  "js_edits": false,
+  "tolerance_exceptions": [],
+  "remaining": "General stepped skeleton/terrain/contact/grips and other weapon/FP paths plus remaining assertions; canvas last; phase2/motionstep4 parked"
+}

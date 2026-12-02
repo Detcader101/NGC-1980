@@ -1,0 +1,39 @@
+PASS accepted ground call: check
+PASS accepted ground call: status
+PASS accepted ground call: hold
+PASS accepted ground call: move
+PASS accepted ground call: defend
+PASS STT digits match spoken callsign; return to mother
+PASS reject: hold position
+PASS reject: Hotel one hold position over
+PASS reject: Hotel one this is Enemy hold position over
+PASS reject: Hotel one this is Command hold position out
+PASS reject: Hotel one this is Command hold position over and out
+PASS reject: Hotel one this is Command do not hold position over
+PASS reject: Hotel one this is Command hold position and move to Sandbar over
+PASS reject: Hotel one this is Command move to Unknown over
+PASS reject: All stations this is Command hold position over
+PASS reject: Hotel one this is Command fire over
+PASS reject: Falcon one one this is Command hold position over
+PASS uncertain recognition rejects command
+PASS different valid recognition alternatives reject command
+PASS cannot salvage valid words from an invalid primary transcript
+PASS PTT starts after explicit call
+PASS final result never executes while PTT held
+PASS release submits completed transmission once
+PASS repeated end and release cannot double-submit
+PASS release stops listening but waits for end
+PASS end after release submits once
+PASS cancel drops a final but unsent transcript
+PASS pause cancels pending recognition and ignores old sessions
+PASS permission denial is handled without exception
+PASS network failure is handled without exception
+PASS unsupported browser has no recognition calls
+PASS interim text cannot execute
+PASS multiple final segments cannot execute a partial order
+PASS valid command reaches existing squad order API
+PASS unit acknowledges once using its existing voice identity
+PASS SAY AGAIN repeats the reply without repeating an order
+PASS bad procedure cannot mutate a unit
+PASS unit dying before transcript arrives cannot receive order
+38/38 passed

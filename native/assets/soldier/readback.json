@@ -1,0 +1,474 @@
+{
+ "file": "native/assets/soldier/soldier.glb",
+ "bytes": 6575200,
+ "generator": "Khronos glTF Blender I/O v5.0.21",
+ "meshes": 20,
+ "triangles": {
+  "lod0": 59956,
+  "lod1": 7938,
+  "lod2": 1897
+ },
+ "skins": [
+  {
+   "name": "soldier",
+   "joints": 63
+  }
+ ],
+ "materials": 18,
+ "material_maps": [
+  {
+   "name": "webbing_od",
+   "base": "web_c",
+   "normal": "web_n",
+   "metal_rough": "web_orm",
+   "occlusion": "web_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "black_fittings",
+   "roughness": 0.4000000059604645,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "belt_web",
+   "base": "belt_c",
+   "normal": "belt_n",
+   "metal_rough": "belt_orm",
+   "occlusion": "belt_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "skin",
+   "base": "skin_c",
+   "normal": "skin_pores_n",
+   "metal_rough": "skin_orm",
+   "roughness": 1,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "boots_leather",
+   "base": "boots_c",
+   "normal": "boots_n",
+   "metal_rough": "boots_orm",
+   "occlusion": "boots_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "boot_sole",
+   "roughness": 0.8199999928474426,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "boot_eyelet",
+   "roughness": 0.41999998688697815,
+   "metallic": 0.75,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "boot_lace",
+   "roughness": 0.800000011920929,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "eyebrow",
+   "base": "eyebrow_c",
+   "roughness": 0.699999988079071,
+   "metallic": 0,
+   "alpha": "BLEND"
+  },
+  {
+   "name": "eyelash",
+   "base": "eyelashes01",
+   "roughness": 0.699999988079071,
+   "metallic": 0,
+   "alpha": "BLEND"
+  },
+  {
+   "name": "eye",
+   "base": "brown_eye",
+   "roughness": 0.07999999821186066,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "mitchell_cover",
+   "base": "mitchell_c",
+   "normal": "twill_n",
+   "roughness": 0.8999999761581421,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "helmet_liner",
+   "roughness": 0.699999988079071,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "blackened_steel",
+   "roughness": 0.44999998807907104,
+   "metallic": 0.800000011920929,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "utilities",
+   "base": "erdl_c",
+   "normal": "utilities_n",
+   "metal_rough": "utilities_orm",
+   "occlusion": "utilities_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "utilities_pockets",
+   "base": "erdl_c",
+   "roughness": 0.8799999952316284,
+   "metallic": 0,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "vest_nylon",
+   "base": "vest_c",
+   "normal": "vest_n",
+   "metal_rough": "vest_orm",
+   "occlusion": "vest_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  },
+  {
+   "name": "vest_nylon_plain",
+   "normal": "web_n",
+   "metal_rough": "web_orm",
+   "occlusion": "web_orm",
+   "roughness": 1,
+   "metallic": 1,
+   "alpha": "OPAQUE"
+  }
+ ],
+ "images": [
+  {
+   "name": "web_n",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 342079
+  },
+  {
+   "name": "web_orm",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 195443
+  },
+  {
+   "name": "web_c",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 35989
+  },
+  {
+   "name": "belt_n",
+   "mime": "image/jpeg",
+   "w": 256,
+   "h": 288,
+   "bytes": 32843
+  },
+  {
+   "name": "belt_orm",
+   "mime": "image/jpeg",
+   "w": 256,
+   "h": 288,
+   "bytes": 3638
+  },
+  {
+   "name": "belt_c",
+   "mime": "image/jpeg",
+   "w": 256,
+   "h": 288,
+   "bytes": 3114
+  },
+  {
+   "name": "skin_pores_n",
+   "mime": "image/jpeg",
+   "w": 512,
+   "h": 512,
+   "bytes": 45160
+  },
+  {
+   "name": "skin_c",
+   "mime": "image/jpeg",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 424323
+  },
+  {
+   "name": "skin_orm",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 117890
+  },
+  {
+   "name": "boots_n",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 81142
+  },
+  {
+   "name": "boots_orm",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 187716
+  },
+  {
+   "name": "boots_c",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 47312
+  },
+  {
+   "name": "eyebrow_c",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 57806
+  },
+  {
+   "name": "eyelashes01",
+   "mime": "image/png",
+   "w": 512,
+   "h": 512,
+   "bytes": 91600
+  },
+  {
+   "name": "brown_eye",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 65009
+  },
+  {
+   "name": "twill_n",
+   "mime": "image/jpeg",
+   "w": 512,
+   "h": 512,
+   "bytes": 111089
+  },
+  {
+   "name": "mitchell_c",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 223517
+  },
+  {
+   "name": "utilities_n",
+   "mime": "image/jpeg",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 494713
+  },
+  {
+   "name": "utilities_orm",
+   "mime": "image/jpeg",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 197516
+  },
+  {
+   "name": "erdl_c",
+   "mime": "image/jpeg",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 505462
+  },
+  {
+   "name": "vest_n",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 144660
+  },
+  {
+   "name": "vest_orm",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 149305
+  },
+  {
+   "name": "vest_c",
+   "mime": "image/jpeg",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 61651
+  }
+ ],
+ "animations": [
+  {
+   "name": "rest",
+   "channels": 189,
+   "frames": 1
+  },
+  {
+   "name": "stand",
+   "channels": 189,
+   "frames": 1
+  },
+  {
+   "name": "stress_arms_overhead",
+   "channels": 189,
+   "frames": 1
+  },
+  {
+   "name": "stress_deep_crouch",
+   "channels": 189,
+   "frames": 1
+  },
+  {
+   "name": "stress_prone_elbows",
+   "channels": 189,
+   "frames": 1
+  },
+  {
+   "name": "stress_rifle_shouldered",
+   "channels": 189,
+   "frames": 1
+  }
+ ],
+ "bounds_m": {
+  "min": [
+   -0.6156139969825745,
+   0,
+   -0.3801639974117279
+  ],
+  "max": [
+   0.6156560182571411,
+   1.8185700178146362,
+   0.20366856455802917
+  ]
+ },
+ "height_m": 1.8186,
+ "nodes_with_scale": [
+  "thigh_l",
+  "thigh_r"
+ ],
+ "per_mesh": [
+  {
+   "name": "lod0_ammo_case_l",
+   "triangles": 1236,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_ammo_case_r",
+   "triangles": 1236,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_belt",
+   "triangles": 1144,
+   "materials": "belt_web,black_fittings"
+  },
+  {
+   "name": "lod0_body",
+   "triangles": 15492,
+   "materials": "skin"
+  },
+  {
+   "name": "lod0_boots",
+   "triangles": 9492,
+   "materials": "boots_leather,boot_sole,boot_eyelet,boot_lace"
+  },
+  {
+   "name": "lod0_canteen_l",
+   "triangles": 760,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_canteen_r",
+   "triangles": 760,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_etool_carrier",
+   "triangles": 464,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_eyebrows",
+   "triangles": 192,
+   "materials": "eyebrow"
+  },
+  {
+   "name": "lod0_eyelashes",
+   "triangles": 368,
+   "materials": "eyelash"
+  },
+  {
+   "name": "lod0_eyes",
+   "triangles": 2040,
+   "materials": "eye"
+  },
+  {
+   "name": "lod0_first_aid_case",
+   "triangles": 276,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_helmet",
+   "triangles": 3904,
+   "materials": "mitchell_cover,helmet_liner,black_fittings,webbing_od,blackened_steel"
+  },
+  {
+   "name": "lod0_suspenders",
+   "triangles": 2408,
+   "materials": "webbing_od,black_fittings"
+  },
+  {
+   "name": "lod0_utilities",
+   "triangles": 9716,
+   "materials": "utilities"
+  },
+  {
+   "name": "lod0_utilities_chest_pockets",
+   "triangles": 600,
+   "materials": "utilities_pockets"
+  },
+  {
+   "name": "lod0_utilities_pockets",
+   "triangles": 1200,
+   "materials": "utilities_pockets"
+  },
+  {
+   "name": "lod0_vest",
+   "triangles": 8668,
+   "materials": "vest_nylon,vest_nylon_plain,black_fittings"
+  },
+  {
+   "name": "soldier_lod1",
+   "triangles": 7938,
+   "materials": "webbing_od,black_fittings,belt_web,skin,boots_leather,boot_sole,boot_eyelet,boot_lace,mitchell_cover,helmet_liner,blackened_steel,utilities,utilities_pockets,vest_nylon,vest_nylon_plain"
+  },
+  {
+   "name": "soldier_lod2",
+   "triangles": 1897,
+   "materials": "webbing_od,black_fittings,belt_web,skin,boots_leather,boot_sole,boot_eyelet,boot_lace,mitchell_cover,helmet_liner,blackened_steel,utilities,vest_nylon,vest_nylon_plain"
+  }
+ ]
+}

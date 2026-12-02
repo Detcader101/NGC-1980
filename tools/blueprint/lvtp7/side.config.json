@@ -1,0 +1,25 @@
+{
+ "image": "../../../docs/ngc1980/reference/lvtp7/brl-tr02083-fig6-side-deskewed.jpg",
+ "out": "trace-side.json",
+ "source": "US Army Ballistic Research Laboratory, ARBRL-TR-02083 (Murray A. Schmoke, Carl Crisco), \"A Combinatorial Geometry Computer Description of the US Marine Corps Landing Vehicle, Tracked, Personnel, LVTP-7\", June 1978, DTIC ADA057756, approved for public release (public domain): fig. 6 left side view (page 18, scanned 300 dpi, page rotated 90 deg and deskewed -0.443 deg)",
+ "threshold": 185,
+ "minArea": 6,
+ "half": 1,
+ "side": {
+  "x0": 80,
+  "x1": 2230,
+  "rows": [
+   40,
+   945
+  ],
+  "s": 265.21,
+  "zAtX0": -4.44273,
+  "groundPx": 925.65,
+  "yGround": 0,
+  "exclude": {
+   "top": [],
+   "bottom": []
+  },
+  "note": "s from the six left road-wheel hub centres (BRL solids 802..857: x -710.36, -1472.36, -2234.37, -3047.17, -3859.97, -4647.38 mm) by least squares: 265.21 px/m, residuals <= 1.5 px; sprocket x 0 at px 542.19; ground = wheel centre row 819.5 + z 400.26 mm"
+ }
+}

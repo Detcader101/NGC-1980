@@ -1,0 +1,36 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.73s
+     Running tests/bodyvm.rs (native/target/debug/deps/bodyvm-c51f8d406c44f110)
+
+running 3 tests
+PASS original stationary scull<.003, two overlay exits<.004 and dressing hidden; scull 0.0021239217586057377
+test original_body_scull_exit_and_dressing_assertions ... ok
+body dressing buffers: 1 geometries, 4 buffers (4 hash-equal), 192 attribute values, 192 bit-identical (100.000 %), worst rel err 0.000e0
+body dressing display Model: 28 values, 28 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_dressing_display_model ... ok
+body overlay raw state/rig restoration: 27072 values, 27072 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+body overlay independent step/IK/morph: 27063 values, 26395 bit-identical (97.532 %), 0 outside rel 1e-9; worst rel err 2.000e0 at swim/-1.2/7.arms.L.hand.rotation[1]
+test source_body_overlay_from_every_recorded_state ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.35s
+
+     Running tests/fp_arm_bench.rs (native/target/debug/deps/fp_arm_bench-631f58534573eff1)
+
+running 1 test
+PASS original anchored/free-hand 48 reach fixtures and connected fixed-length sleeve checks
+test original_anchored_and_free_hand_reach_assertions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/throwvm.rs (native/target/debug/deps/throwvm-47961ede25523c98)
+
+running 2 tests
+throw display source buffers: 10 geometries, 40 buffers (40 hash-equal), 5104 attribute values, 5104 bit-identical (100.000 %), worst rel err 0.000e0
+throw display Model transforms/materials: 370 values, 370 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_grenade_drill_display_models ... ok
+throw overlay raw state/rig restoration: 70004 values, 70004 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+throw overlay independent drill/spoon/release step: 70008 values, 69070 bit-identical (98.660 %), 0 outside rel 1e-9; worst rel err 1.715e-14 at frag/true/27.arms.R.forearm.quaternion[1]
+test source_grenade_drill_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.99s
+

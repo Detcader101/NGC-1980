@@ -1,0 +1,26 @@
+# What is wrong in each picture of the F-14A's sheet (edge1, 2026-11-23)
+turn/side: the fuselage and the canopy read low and long; the spine behind the canopy is lumpy in silhouette
+turn/top: good planform at 20 deg; the Phoenix pallets and the glove vanes read as flat plates
+close/nose: the radome and the pitot read well; the canopy glass is near-invisible: the frame alone reads
+close/canopy: both cockpits seen from outside are empty black and grey boxes: no ejection seats, no crew, no panel faces
+close/intake: a black box stands proud of the spine behind the canopy (a crew stand-in drawn outside the glass)
+close/maingear: the main wheel's tyre is an octagon with a flat white hub: 8 sides at 3 m
+close/nosegear: the nose tyres as the mains: octagons
+close/stores: the stores under the tunnel are flat boards: no Phoenix or Sparrow shapes
+close/markings: the upper fuselage's shading is crumpled: ripples along the spine where the surface should be smooth
+close/exhaust: the nozzles are plain cylinders: no petals, no inner cone
+move/canopy: the open canopy's frame reads as a thin black wire outline; the glass is almost invisible
+move/canopy2: the cockpit tub from above: black slabs where the seats and consoles are
+move/oversweep: at 75 deg the wings lie over the stabilators as the real oversweep does: right
+move/gearup: (taken before `lift`: the camera was under the pad) to retake
+move/surfup: the stabilators' and rudders' deflection is hard to read at this distance (0.42 / 0.52 rad)
+move/launch2: the afterburner plume is an opaque orange cone with faceted pink discs: plastic in daylight
+move/steer: the view missed the nose wheel (framing); the radome's surface is rippled
+move/burnt: the char barely darkens the grey
+seat/pilot: the cockpit reads (HUD frame, panel, canopy bow); every dial and display is a black disc here: the faces are drawn blank until the cockpit is updated with a flight state (the showcase does not)
+seat/rio: the pilot's seat back (a plain box with the striped handle) fills the RIO's forward view, as it does in the real jet; the seat is a box
+seat/panel: consoles are flat plates with labels; the gloves on the stick and throttle read well; the seats are boxes
+seat/riopanel: the TID is a black disc (blank: see pilot); the RIO's consoles are flat
+lod/l1: level 1 (what is drawn at 190 m) is level 0 less small details: gear, fins and canopy stay: no pop at 150 m
+lod/l2: level 2 drops the gear and turns the canopy into a black blob: at 700 m she sits on the pad's surface (the pop to watch)
+lod/at300: from 300 m at 9 deg she reads as a pale jet with black fins

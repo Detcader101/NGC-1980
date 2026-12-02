@@ -1,0 +1,3977 @@
+{
+  "schema": 1,
+  "source": "game/js, 57 assigned files",
+  "note": "Construction sites are exact grep matches. Per-class methods are a conservative intersection of source call names with the vendored class prototype, not receiver type inference.",
+  "math": [
+    {
+      "name": "Vector2",
+      "construction_sites": [
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 105
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 128
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 235
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 236
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 238
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 298
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 15
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 27
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 366
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 366
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 366
+        }
+      ],
+      "methods": {
+        "add": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invui.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/ptt.js",
+          "voice/radio.js"
+        ],
+        "addScaledVector": [
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "applyMatrix3": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js"
+        ],
+        "ceil": [
+          "units/infantry/ballistics.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/medui.js",
+          "units/infantry/sdfmesh.js",
+          "voice/commandnet.js",
+          "voice/operations.js"
+        ],
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "distanceTo": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "dot": [
+          "units/infantry/handkit.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "floor": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldier.js",
+          "voice/commandpanel.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/operations.js",
+          "voice/voice.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "fromBufferAttribute": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "getComponent": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js"
+        ],
+        "length": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lengthSq": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lerp": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lerpVectors": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "max": [
+          "units/air/rotary/figures.js",
+          "units/infantry/animation.js",
+          "units/infantry/ballistics.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/handrig.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/locomotion.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldier.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandpanel.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/occlusion.js",
+          "voice/phrases.js",
+          "voice/radio.js",
+          "voice/voice.js"
+        ],
+        "min": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/animation.js",
+          "units/infantry/ballistics.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/locomotion.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/soldier.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandpanel.js",
+          "voice/microphone.js",
+          "voice/occlusion.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiplyScalar": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "normalize": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "random": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/viewmodel.js",
+          "voice/hooks.js",
+          "voice/radio.js",
+          "voice/voice.js"
+        ],
+        "round": [
+          "units/infantry/figurematerials.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invui.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/delivery.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/operations.js",
+          "voice/phrases.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "setLength": [
+          "units/infantry/lowcontact.js"
+        ],
+        "setScalar": [
+          "units/air/rotary/figures.js"
+        ],
+        "setX": [
+          "units/infantry/handkit.js",
+          "units/infantry/humanfig.js"
+        ],
+        "setY": [
+          "units/infantry/humanfig.js"
+        ],
+        "sub": [
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "subVectors": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ]
+      }
+    },
+    {
+      "name": "Vector3",
+      "construction_sites": [
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 29
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 29
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 30
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 30
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 79
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 79
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 79
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 89
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 89
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 89
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 89
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 98
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 142
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 61
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 61
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 61
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 86
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 86
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 87
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/handrig.js",
+          "line": 17
+        },
+        {
+          "file": "units/infantry/handrig.js",
+          "line": 81
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 45
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 48
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 53
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 134
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 694
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 694
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 695
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 957
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 961
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 8
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 27
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 102
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 102
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 12
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 12
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 13
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 13
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 13
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 54
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 54
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 54
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 121
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 121
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 123
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 230
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 233
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 233
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 44
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 467
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 470
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 470
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 470
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 473
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 476
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 488
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 525
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 525
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 526
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 526
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 526
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 526
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 526
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 528
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 528
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 528
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 530
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 668
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 668
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 5
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 8
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 8
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 8
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 8
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 10
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 10
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 16
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 40
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 40
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 42
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 43
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 43
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 44
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 79
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 79
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 95
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 750
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 750
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 750
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 751
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 751
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 751
+        },
+        {
+          "file": "units/infantry/weaponmodels.js",
+          "line": 782
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 158
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 158
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 158
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 43
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 43
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 95
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 96
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 96
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 96
+        }
+      ],
+      "methods": {
+        "add": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invui.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/ptt.js",
+          "voice/radio.js"
+        ],
+        "addScaledVector": [
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "applyAxisAngle": [
+          "units/infantry/bodyvm.js"
+        ],
+        "applyMatrix3": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js"
+        ],
+        "applyMatrix4": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "applyQuaternion": [
+          "units/air/rotary/figures.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "ceil": [
+          "units/infantry/ballistics.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/medui.js",
+          "units/infantry/sdfmesh.js",
+          "voice/commandnet.js",
+          "voice/operations.js"
+        ],
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "crossVectors": [
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "distanceTo": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "dot": [
+          "units/infantry/handkit.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "floor": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldier.js",
+          "voice/commandpanel.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/operations.js",
+          "voice/voice.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "fromBufferAttribute": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "getComponent": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js"
+        ],
+        "length": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lengthSq": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lerp": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lerpVectors": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "max": [
+          "units/air/rotary/figures.js",
+          "units/infantry/animation.js",
+          "units/infantry/ballistics.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/handrig.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/locomotion.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldier.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandpanel.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/occlusion.js",
+          "voice/phrases.js",
+          "voice/radio.js",
+          "voice/voice.js"
+        ],
+        "min": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/animation.js",
+          "units/infantry/ballistics.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/carepose.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/inventory.js",
+          "units/infantry/invui.js",
+          "units/infantry/locomotion.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/sdfmesh.js",
+          "units/infantry/soldier.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandpanel.js",
+          "voice/microphone.js",
+          "voice/occlusion.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiplyScalar": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "normalize": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "random": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/viewmodel.js",
+          "voice/hooks.js",
+          "voice/radio.js",
+          "voice/voice.js"
+        ],
+        "round": [
+          "units/infantry/figurematerials.js",
+          "units/infantry/headcodec.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invui.js",
+          "units/infantry/medical.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/rifleman.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/delivery.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/microphone.js",
+          "voice/operations.js",
+          "voice/phrases.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "setFromEuler": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/handposes.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "setFromMatrixPosition": [
+          "units/infantry/viewmodel.js"
+        ],
+        "setLength": [
+          "units/infantry/lowcontact.js"
+        ],
+        "setScalar": [
+          "units/air/rotary/figures.js"
+        ],
+        "setX": [
+          "units/infantry/handkit.js",
+          "units/infantry/humanfig.js"
+        ],
+        "setY": [
+          "units/infantry/humanfig.js"
+        ],
+        "setZ": [
+          "units/infantry/handkit.js"
+        ],
+        "sub": [
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "subVectors": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ],
+        "transformDirection": [
+          "units/infantry/humanfig.js",
+          "units/infantry/soldiermodel.js"
+        ]
+      }
+    },
+    {
+      "name": "Quaternion",
+      "construction_sites": [
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 30
+        },
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 30
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 19
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 11
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 45
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 695
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 957
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 9
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 13
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 63
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 12
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 123
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 242
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 336
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 470
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 473
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 488
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 527
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 527
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 527
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 529
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 529
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 529
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 668
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 668
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 4
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 4
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 4
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 4
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 6
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 10
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 49
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 50
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 40
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 96
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 96
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 341
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 402
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 515
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 515
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 750
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 750
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 751
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 751
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 158
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 43
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 95
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 95
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 95
+        }
+      ],
+      "methods": {
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "dot": [
+          "units/infantry/handkit.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "fromBufferAttribute": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "identity": [
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "invert": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "length": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lengthSq": [
+          "units/infantry/lowcontact.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "normalize": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "premultiply": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js"
+        ],
+        "random": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/infantryaudio.js",
+          "units/infantry/viewmodel.js",
+          "voice/hooks.js",
+          "voice/radio.js",
+          "voice/voice.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "setFromAxisAngle": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/soldiermodel.js"
+        ],
+        "setFromEuler": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/handposes.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "setFromRotationMatrix": [
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "setFromUnitVectors": [
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "slerp": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "slerpQuaternions": [
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ]
+      }
+    },
+    {
+      "name": "Euler",
+      "construction_sites": [
+        {
+          "file": "units/infantry/bodyvm.js",
+          "line": 28
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 11
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 45
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 58
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 679
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 957
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 109
+        },
+        {
+          "file": "units/infantry/lowcontact.js",
+          "line": 111
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 12
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/stancepath.js",
+          "line": 4
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 49
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 96
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 95
+        }
+      ],
+      "methods": {
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "setFromQuaternion": [
+          "units/air/rotary/figures.js"
+        ],
+        "setFromRotationMatrix": [
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ]
+      }
+    },
+    {
+      "name": "Matrix3",
+      "construction_sites": [
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 87
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 54
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        }
+      ],
+      "methods": {
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "getNormalMatrix": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js"
+        ],
+        "identity": [
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "invert": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "makeTranslation": [
+          "units/infantry/humanfig.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiplyMatrices": [
+          "units/infantry/figgeo.js",
+          "units/infantry/throwvm.js"
+        ],
+        "multiplyScalar": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "premultiply": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js"
+        ],
+        "scale": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ],
+        "translate": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/handkit.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/weaponmodels.js"
+        ]
+      }
+    },
+    {
+      "name": "Matrix4",
+      "construction_sites": [
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 71
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 71
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 86
+        },
+        {
+          "file": "units/infantry/handkit.js",
+          "line": 14
+        },
+        {
+          "file": "units/infantry/handposes.js",
+          "line": 7
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 48
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 53
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 58
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 679
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 680
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 917
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 961
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 1004
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 12
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 111
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 112
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 64
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 335
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 470
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 50
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 50
+        },
+        {
+          "file": "units/infantry/throwvm.js",
+          "line": 50
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 40
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 96
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 274
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 35
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 37
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 158
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 170
+        }
+      ],
+      "methods": {
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "compose": [
+          "interiors/crewfig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "decompose": [
+          "units/infantry/throwvm.js"
+        ],
+        "extractRotation": [
+          "units/infantry/humanfig.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "identity": [
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "invert": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "lookAt": [
+          "units/infantry/viewmodel.js"
+        ],
+        "makeBasis": [
+          "units/infantry/handkit.js",
+          "units/infantry/handposes.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "makeRotationFromEuler": [
+          "units/infantry/humanfig.js"
+        ],
+        "makeRotationFromQuaternion": [
+          "units/infantry/humanfig.js"
+        ],
+        "makeTranslation": [
+          "units/infantry/humanfig.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiplyMatrices": [
+          "units/infantry/figgeo.js",
+          "units/infantry/throwvm.js"
+        ],
+        "multiplyScalar": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "premultiply": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js"
+        ],
+        "scale": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ]
+      }
+    },
+    {
+      "name": "Box3",
+      "construction_sites": [
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 79
+        }
+      ],
+      "methods": {
+        "applyMatrix4": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "translate": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/handkit.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/weaponmodels.js"
+        ]
+      }
+    },
+    {
+      "name": "Sphere",
+      "construction_sites": [
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 79
+        }
+      ],
+      "methods": {
+        "applyMatrix4": [
+          "interiors/crewfig.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "translate": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/handkit.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/weaponmodels.js"
+        ]
+      }
+    },
+    {
+      "name": "Color",
+      "construction_sites": [
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 19
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 141
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 141
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 144
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 144
+        },
+        {
+          "file": "units/infantry/figgeo.js",
+          "line": 144
+        },
+        {
+          "file": "units/infantry/figurematerials.js",
+          "line": 33
+        },
+        {
+          "file": "units/infantry/figurematerials.js",
+          "line": 83
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 84
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 84
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 476
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 485
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 485
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 491
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 494
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 771
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 1044
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 1044
+        },
+        {
+          "file": "units/infantry/humanfig.js",
+          "line": 1044
+        },
+        {
+          "file": "units/infantry/meshkit.js",
+          "line": 13
+        },
+        {
+          "file": "units/infantry/soldiermodel.js",
+          "line": 232
+        },
+        {
+          "file": "units/infantry/viewmodel.js",
+          "line": 259
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 33
+        },
+        {
+          "file": "interiors/crewfig.js",
+          "line": 78
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 21
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 110
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 110
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 111
+        },
+        {
+          "file": "units/air/rotary/figures.js",
+          "line": 111
+        }
+      ],
+      "methods": {
+        "add": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invui.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/ptt.js",
+          "voice/radio.js"
+        ],
+        "applyMatrix3": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js"
+        ],
+        "clone": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "copy": [
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js"
+        ],
+        "fromArray": [
+          "units/infantry/handrig.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "fromBufferAttribute": [
+          "units/infantry/figgeo.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "getHex": [
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js"
+        ],
+        "lerp": [
+          "units/infantry/bodyvm.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiply": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "multiplyScalar": [
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "set": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/bodyvm.js",
+          "units/infantry/figgeo.js",
+          "units/infantry/figinst.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/grenademodel.js",
+          "units/infantry/handkit.js",
+          "units/infantry/handrig.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/invbridge.js",
+          "units/infantry/inventory.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/medui.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/sdfsimplify.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/throwvm.js",
+          "units/infantry/viewmodel.js",
+          "units/infantry/weaponmodels.js",
+          "units/infantry/weapons.js",
+          "voice/commandnet.js",
+          "voice/commandpanel.js",
+          "voice/fieldstations.js",
+          "voice/hooks.js",
+          "voice/localvoices.js",
+          "voice/microphone.js",
+          "voice/ptt.js",
+          "voice/radio.js",
+          "voice/samples.js",
+          "voice/voice.js"
+        ],
+        "setHSL": [
+          "units/infantry/weaponmodels.js"
+        ],
+        "setHex": [
+          "interiors/crewfig.js",
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/meshkit.js"
+        ],
+        "setRGB": [
+          "units/infantry/throwvm.js"
+        ],
+        "setScalar": [
+          "units/air/rotary/figures.js"
+        ],
+        "sub": [
+          "units/air/rotary/figures.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/lowcontact.js",
+          "units/infantry/meshkit.js",
+          "units/infantry/soldiermodel.js",
+          "units/infantry/stancepath.js",
+          "units/infantry/viewmodel.js"
+        ],
+        "toArray": [
+          "units/air/rotary/figures.js",
+          "units/infantry/figurematerials.js",
+          "units/infantry/humanfig.js",
+          "units/infantry/stancepath.js"
+        ]
+      }
+    }
+  ],
+  "render_or_graph": {
+    "Bone": [
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 42
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 44
+      }
+    ],
+    "BoxGeometry": [
+      {
+        "file": "units/infantry/bodyvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 91
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 122
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 216
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 42
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 40
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 34
+      }
+    ],
+    "BufferAttribute": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 209
+      },
+      {
+        "file": "units/infantry/figinst.js",
+        "line": 23
+      },
+      {
+        "file": "units/infantry/figurematerials.js",
+        "line": 39
+      },
+      {
+        "file": "units/infantry/figurematerials.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 75
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 75
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 76
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 76
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 76
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 62
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 62
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 63
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 63
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 63
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 261
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 261
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 119
+      }
+    ],
+    "BufferGeometry": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 55
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 204
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 66
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 702
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 146
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 61
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 52
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 176
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 30
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 52
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 107
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 119
+      }
+    ],
+    "CylinderGeometry": [
+      {
+        "file": "units/infantry/handkit.js",
+        "line": 102
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 94
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 122
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 300
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 37
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 39
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 41
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 268
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 370
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 491
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 42
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 36
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 59
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 71
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 79
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 116
+      }
+    ],
+    "DataTexture": [
+      {
+        "file": "units/infantry/figurematerials.js",
+        "line": 75
+      }
+    ],
+    "DirectionalLight": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 335
+      }
+    ],
+    "ExtrudeGeometry": [
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 107
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 17
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 27
+      }
+    ],
+    "Float32BufferAttribute": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 56
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 57
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 58
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 59
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 60
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 61
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 63
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 702
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 147
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 148
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 151
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 153
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 52
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 52
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 52
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 176
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 176
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 176
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 31
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 31
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 31
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 53
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 53
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 53
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 107
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 107
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 107
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 108
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 108
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 118
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 118
+      }
+    ],
+    "Group": [
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 42
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 34
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 38
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 44
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 189
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 210
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 262
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 264
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 270
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 336
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 343
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 345
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 19
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 127
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 176
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 237
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 274
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 278
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 292
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 307
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 311
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 315
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 333
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 402
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 502
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 512
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 583
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 605
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 627
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 633
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 639
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 649
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 171
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 172
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 174
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 175
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 176
+      }
+    ],
+    "HemisphereLight": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 334
+      }
+    ],
+    "LOD": [
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 929
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 164
+      }
+    ],
+    "LatheGeometry": [
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 128
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 239
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 298
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 366
+      }
+    ],
+    "Mesh": [
+      {
+        "file": "units/infantry/bodyvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/grenademodel.js",
+        "line": 48
+      },
+      {
+        "file": "units/infantry/grenademodel.js",
+        "line": 49
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 157
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 698
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 35
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 36
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 37
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 39
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 41
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 42
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 43
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 221
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 221
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 262
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 345
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 345
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 178
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 225
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 257
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 268
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 309
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 466
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 491
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 574
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 629
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 160
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 164
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 164
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 177
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 173
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 174
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 175
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 176
+      }
+    ],
+    "MeshBasicMaterial": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 344
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 22
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 267
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 325
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 490
+      }
+    ],
+    "MeshLambertMaterial": [
+      {
+        "file": "units/infantry/bodyvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/grenademodel.js",
+        "line": 46
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 260
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 262
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 32
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 39
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 40
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 209
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 270
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 180
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 20
+      }
+    ],
+    "MeshPhongMaterial": [
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 78
+      }
+    ],
+    "MeshStandardMaterial": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 137
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 256
+      }
+    ],
+    "Path": [
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 16
+      }
+    ],
+    "PerspectiveCamera": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 333
+      }
+    ],
+    "PlaneGeometry": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 345
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 345
+      }
+    ],
+    "Scene": [
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 333
+      }
+    ],
+    "Shape": [
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 105
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 15
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 27
+      }
+    ],
+    "Skeleton": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 75
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 80
+      }
+    ],
+    "SkinnedMesh": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 76
+      },
+      {
+        "file": "units/infantry/handrig.js",
+        "line": 79
+      }
+    ],
+    "SphereGeometry": [
+      {
+        "file": "units/infantry/handkit.js",
+        "line": 21
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 483
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 486
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 566
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 99
+      },
+      {
+        "file": "units/infantry/meshkit.js",
+        "line": 142
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 35
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 41
+      },
+      {
+        "file": "interiors/crewfig.js",
+        "line": 41
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 35
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 58
+      },
+      {
+        "file": "units/air/rotary/figures.js",
+        "line": 70
+      }
+    ],
+    "TorusGeometry": [
+      {
+        "file": "units/infantry/grenademodel.js",
+        "line": 21
+      },
+      {
+        "file": "units/infantry/humanfig.js",
+        "line": 762
+      },
+      {
+        "file": "units/infantry/soldiermodel.js",
+        "line": 266
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 36
+      },
+      {
+        "file": "units/infantry/throwvm.js",
+        "line": 43
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 244
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 251
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 445
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 487
+      },
+      {
+        "file": "units/infantry/weaponmodels.js",
+        "line": 659
+      }
+    ],
+    "Uint16BufferAttribute": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 62
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 64
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 212
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 64
+      }
+    ],
+    "Uint32BufferAttribute": [
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 64
+      },
+      {
+        "file": "units/infantry/figgeo.js",
+        "line": 212
+      },
+      {
+        "file": "units/infantry/viewmodel.js",
+        "line": 64
+      }
+    ]
+  }
+}

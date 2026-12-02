@@ -1,0 +1,148 @@
+{
+ "image": "../../../docs/ngc1980/reference/m60a3/ms52223-sheet1-traceable-side.png",
+ "out": "trace-side.json",
+ "source": "MS52223(AT) sheet 1 (Military Standard, US Army Tank-Automotive Command, 'Tank, Combat, Full Tracked: 105 mm Gun, M60A3 Passive', engineering drawing 8736945, approved 26 Aug 1985 revised; Distribution Statement A, public domain), side view. Native scan 2496 x 3261 extracted from the PDF (stored flipped top-bottom; flipped back). Traceable copy (traceable.py): crop x 780-2150, y 1550-2300 resampled vertically by 4.192/4.227 (scan anisotropy); gun-elevation lines, the gun tube forward of the shield (drawn at half length: muzzle extension line 13 in ahead of the hull front against the 98 in label), the M85 barrel, the antenna and the reversed-gun outline whitened. Scale 4.192 px/in = 165.04 px/m from the 273-1/2 in hull length (1146.5 px); checks: 261-5/8 track 1096.7 px (+0.0 %), 166-11/16 first-to-last roadwheel 699 px (0.0 %). Turret centre line drawn at x 1360 (113-1/2 in label reads 1351.8: drawing 2 in aft of the label; drawing kept)",
+ "frame": "M60A3 hull frame (trackfm): x right, y up, z aft; origin on the ground midway between roadwheels 1 and 6 (native x 1444.2 = crop x 664.2); hull front native x 876 (crop 96) = z -3.4428; ground native y 2253.5 (crop 697.7) = y 0",
+ "threshold": 140,
+ "eraseLen": 420,
+ "dilate": 2,
+ "side": {
+  "x0": 96,
+  "x1": 1243,
+  "rows": [
+   40,
+   697
+  ],
+  "s": 165.04,
+  "zAtX0": -3.4428,
+  "groundPx": 697.7,
+  "yGround": 0,
+  "centre": [
+   [
+    -3.45,
+    1.55
+   ],
+   [
+    -3.2,
+    1
+   ],
+   [
+    3.25,
+    1
+   ],
+   [
+    3.51,
+    1.5
+   ]
+  ],
+  "exclude": {
+   "top": [],
+   "bottom": []
+  }
+ },
+ "draw": [
+  [
+   187,
+   240,
+   298,
+   240
+  ],
+  [
+   298,
+   240,
+   298,
+   302
+  ],
+  [
+   298,
+   302,
+   187,
+   302
+  ],
+  [
+   187,
+   302,
+   187,
+   240
+  ],
+  [
+   298,
+   250,
+   350,
+   262
+  ],
+  [
+   350,
+   262,
+   372,
+   284
+  ],
+  [
+   298,
+   300,
+   350,
+   304
+  ],
+  [
+   178,
+   320,
+   350,
+   320
+  ],
+  [
+   350,
+   320,
+   350,
+   375
+  ],
+  [
+   350,
+   375,
+   178,
+   375
+  ],
+  [
+   178,
+   375,
+   178,
+   320
+  ],
+  [
+   350,
+   300,
+   350,
+   320
+  ],
+  [
+   350,
+   375,
+   382,
+   396
+  ],
+  [
+   382,
+   396,
+   404,
+   402
+  ],
+  [
+   402,
+   300,
+   402,
+   402
+  ],
+  [
+   758,
+   346,
+   758,
+   400
+  ],
+  [
+   236,
+   695,
+   1062,
+   695
+  ]
+ ],
+ "draw_note": "seals (crop px): the searchlight housing, its mount, the gun-shield cover, the shield foot, and the turret ring front/rear (the drawing leaves the turret base region between the turret lower edge and the hull roof open; in side view it is the solid casting on the ring). Without them the flood leaks into the turret base and the shield; the track ground run (crop y 695, 1.6 cm above the ground line, which the eraser removes with the ground line): the shoes are drawn as two thin lines with white between"
+}

@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "title": "Infantry: hands, weapon handling and grounded strides",
+  "createdAt": "2026-11-02T12:38:36.280Z",
+  "artifacts": [
+    {
+      "file": "data/before-6db7d8-result.json",
+      "bytes": 108014,
+      "sha256": "bf367ab29856e4eedb4a812944d14ab7435e0e3e85a46f26012277aabf5b8a8e"
+    },
+    {
+      "file": "data/before-6db7d8-benchmark.json",
+      "bytes": 99027,
+      "sha256": "e37fca093208e6fb33ad5b43d00267dd0e99887d765a94fb42b8fbc8704a011a"
+    },
+    {
+      "file": "data/shared-load-media-timings-invalid-192e37-result.json",
+      "bytes": 110143,
+      "sha256": "3f4c274a982fa76bd34823840a85485ae4cb5b7c18c1f897b5e88017355df5c0"
+    },
+    {
+      "file": "data/shared-load-media-timings-invalid-192e37-benchmark.json",
+      "bytes": 101127,
+      "sha256": "49c42409fba5412215d7b15c789cb4686daeb4297bbeb0207b05cb9890aa6774"
+    },
+    {
+      "file": "data/lab-a51146-result.json",
+      "bytes": 7100,
+      "sha256": "3f317172652a19e9d10102780f96c71af29d965d842a35de6237b63db8a5cf6d"
+    },
+    {
+      "file": "data/weapons-167a79-result.json",
+      "bytes": 20196,
+      "sha256": "2ba56840dc737b8419fbb01eb5a179b6578d912c2a8524b858ed1398046de155"
+    },
+    {
+      "file": "data/marine-8fe26e-result.json",
+      "bytes": 15710,
+      "sha256": "cd253cfa02d651ceec0af2b0ea4d1d5fadb3d4fd48ddcb85b8874dee53089131"
+    },
+    {
+      "file": "data/sights-visual-only-fede41-result.json",
+      "bytes": 15390,
+      "sha256": "08fa58e019b4cf1cbc82ebd8fed3bbda7b644b850678e5c90edd367eb46b7f61"
+    },
+    {
+      "file": "data/body-earlier-visual-defect-ca4ec9-result.json",
+      "bytes": 12163,
+      "sha256": "5659a9f2cacd97ba5a1e69049c237c58842f8b11b9690ca764328bc4c78268db"
+    },
+    {
+      "file": "data/reach-ed4561-result.json",
+      "bytes": 4475,
+      "sha256": "2d0822a41f77881edc7acee9262a7132d03e888845318144e7ddf6596391dd43"
+    },
+    {
+      "file": "data/media-721c95-result.json",
+      "bytes": 30132,
+      "sha256": "0f7663149ed8396eb4b46ba7390105ba7c00cb8e6cae441f81e04b6f18133bcd"
+    },
+    {
+      "file": "data/initial-media-fixture-210e66-result.json",
+      "bytes": 27843,
+      "sha256": "c40da339a2f94b3a10077f02023ad8eff4f96624b651471a0346c4bc6d0e675c"
+    },
+    {
+      "file": "data/transitions-d1d99c-result.json",
+      "bytes": 12384,
+      "sha256": "1e7ea4e324204f95acfa81e926147dd12bca06f3d3d9baf5d5b4d77092d29903"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 20570,
+      "sha256": "eff302f9ee2f35d326939e005d8143518781bf911eb931fd22539dbd12fadedb"
+    },
+    {
+      "file": "assets/860fd3e6d753-07-rifle-inspect.png",
+      "bytes": 140562,
+      "sha256": "860fd3e6d7534a3fa5aeb1075bee87cfdec92d1715045dd4dd980a0ad0616b63"
+    },
+    {
+      "file": "assets/c4036ae6ec9c-07-rifle-inspect.png",
+      "bytes": 149185,
+      "sha256": "c4036ae6ec9c88c6706fbe0822841c90befa35c7bc75cb218d84cce617a981f4"
+    },
+    {
+      "file": "assets/03366b2f81e9-19-m1911_inspect.png",
+      "bytes": 236934,
+      "sha256": "03366b2f81e953be9d2ca5453ca189dad3d2bf91c39a7ec5aa0c21903c762e07"
+    },
+    {
+      "file": "assets/d96b00b5a57d-11-machine-gun-idle.png",
+      "bytes": 134879,
+      "sha256": "d96b00b5a57daee5ea08dc2083d92ff852d2332f163cc5c1506c1a6db6aab0fc"
+    },
+    {
+      "file": "assets/34df3d297e37-02-tactical-reload.mp4",
+      "bytes": 105702,
+      "sha256": "34df3d297e372e46dd153650445686bb3ec7e25e4c1115afe6fb3c9975ef1420"
+    },
+    {
+      "file": "assets/f2efefb6f1f4-02-tactical-reload-poster.png",
+      "bytes": 68946,
+      "sha256": "f2efefb6f1f44c96545b1c959b132b16fe8abc459b25f5146a3a8b1b1f5889df"
+    },
+    {
+      "file": "assets/3b89959fc900-02-tactical-reload-contact.png",
+      "bytes": 200069,
+      "sha256": "3b89959fc90042d30152c2f49acc8538b87fb68e6363145e2374963420cdb7f9"
+    },
+    {
+      "file": "assets/79c1ccb23517-02-tactical-reload.mp4",
+      "bytes": 82572,
+      "sha256": "79c1ccb23517746a75601c26d8acca75d8cfaa77282292f301d8917400dea816"
+    },
+    {
+      "file": "assets/ed991e9396a8-02-tactical-reload-poster.png",
+      "bytes": 69559,
+      "sha256": "ed991e9396a85cd06a9aee7f4f8695e34e567851ea3802a5d483db6bf334c045"
+    },
+    {
+      "file": "assets/0c3856721026-02-tactical-reload-contact.png",
+      "bytes": 147396,
+      "sha256": "0c3856721026250a2729bf7c049d8ffac72eb03647cd549d2cd5e304b7cd40ba"
+    },
+    {
+      "file": "assets/0ae07f7eb1c4-01-idle-breathing.mp4",
+      "bytes": 36186,
+      "sha256": "0ae07f7eb1c421d78868ec37b80ff1b58f893d7e6d7614119fc362a6225f7cff"
+    },
+    {
+      "file": "assets/f3f747b5b935-01-idle-breathing-poster.png",
+      "bytes": 63678,
+      "sha256": "f3f747b5b9351c2a76c674adfd08e1ec8a63fc5bf4e4696258ee965bb362d50f"
+    },
+    {
+      "file": "assets/fea77bf30564-01-idle-breathing-contact.png",
+      "bytes": 195979,
+      "sha256": "fea77bf30564a2796fa873de92b5c0183cc586dd9fd567ddca42777b5968ee0a"
+    },
+    {
+      "file": "assets/f0bfc579a962-03-weapon-inspection.mp4",
+      "bytes": 74116,
+      "sha256": "f0bfc579a962c98cb5265fd5db6f89fc88c82caf094124aa3edc8a8757b6e675"
+    },
+    {
+      "file": "assets/e1b789d4e991-03-weapon-inspection-poster.png",
+      "bytes": 73299,
+      "sha256": "e1b789d4e99113b1cf3841a363f858ef55398bb75286a9b4ce13f08bf1252b3b"
+    },
+    {
+      "file": "assets/4ca6b7e246d8-03-weapon-inspection-contact.png",
+      "bytes": 198844,
+      "sha256": "4ca6b7e246d8e9df58bdf193bcd6c6cd4b3f1932f18d79cb10464b44138246b2"
+    },
+    {
+      "file": "assets/a3869eed205d-01-third-walk.mp4",
+      "bytes": 95666,
+      "sha256": "a3869eed205d1a105785c1cc604981b32991273c0f35027507c581d1f4215db3"
+    },
+    {
+      "file": "assets/08688a6964f8-01-third-walk-poster.png",
+      "bytes": 69759,
+      "sha256": "08688a6964f84a3ca90d1fea32aef5ee6ecc62c9e6f9ba0e9a3362cddfd9ea0a"
+    },
+    {
+      "file": "assets/652218fc8d1b-01-third-walk-contact.png",
+      "bytes": 221057,
+      "sha256": "652218fc8d1b460d801eb25066bc6b5ae9726250f2e25c8e7be71694bbf74e33"
+    },
+    {
+      "file": "assets/d7207eb176c0-02-third-run.mp4",
+      "bytes": 94662,
+      "sha256": "d7207eb176c0cb6f6b687a8ffdd286d31e1f03d636362155add3a215480d4863"
+    },
+    {
+      "file": "assets/6758cba0edeb-02-third-run-poster.png",
+      "bytes": 71948,
+      "sha256": "6758cba0edeb861b5a3c5f5b2f82f8d409a5c531f85f2b0fdc3b65fcddd4e2d7"
+    },
+    {
+      "file": "assets/fcbc541fa14a-02-third-run-contact.png",
+      "bytes": 222253,
+      "sha256": "fcbc541fa14a9d1fde4e1524680c54f895c465d6d807cc2994c74268ec2afad6"
+    },
+    {
+      "file": "assets/e2d1381596e6-03-third-strafe.mp4",
+      "bytes": 101062,
+      "sha256": "e2d1381596e6d360664b9be06c2c8fd33326167135aa5122262486c4f16ea0c6"
+    },
+    {
+      "file": "assets/0425b79bce86-03-third-strafe-poster.png",
+      "bytes": 75914,
+      "sha256": "0425b79bce8699cd590e8c4d03df66d73c7fe9592f405ecc7ed1630600316632"
+    },
+    {
+      "file": "assets/510e7734e15a-03-third-strafe-contact.png",
+      "bytes": 239285,
+      "sha256": "510e7734e15ac17a578b8dac14f0826a799bf4a395d33befb311a34444e59c8a"
+    },
+    {
+      "file": "assets/4c03ce2b7eea-04-self-aid-first-person.png",
+      "bytes": 378095,
+      "sha256": "4c03ce2b7eeab5b401e91cef05018a30e89097325cc67e4f435dc48cbada51b7"
+    },
+    {
+      "file": "assets/03064ffbffe0-01-self-aid-connected-wrists.png",
+      "bytes": 358456,
+      "sha256": "03064ffbffe00899f7fc00f8e1c3bfca20a2dd5a72bec0010e6f4b3923f3c915"
+    },
+    {
+      "file": "assets/f5d1ad98432a-06-ladder-first-person.png",
+      "bytes": 241823,
+      "sha256": "f5d1ad98432a0fdf1127ffa7c8c5da1896264dd1f9fd96d4348c490376d918ba"
+    },
+    {
+      "file": "assets/b8d27fadd617-08-swim-first-person.png",
+      "bytes": 346664,
+      "sha256": "b8d27fadd6174fc129253c81e479b23d9a6f4e27525518e62a932b50ade22f6b"
+    },
+    {
+      "file": "assets/9e29e733c0fb-01-self-aid-return-to-rifle.mp4",
+      "bytes": 30688,
+      "sha256": "9e29e733c0fbd2827ff291053f9075b257191d723106d5b242a394109c91e44e"
+    },
+    {
+      "file": "assets/23fa415724b4-01-self-aid-return-to-rifle-poster.png",
+      "bytes": 110919,
+      "sha256": "23fa415724b407857a4b150cc5a656df7eb2c23853d9604a8b72e133a52deddc"
+    },
+    {
+      "file": "assets/64e06e7779fd-01-self-aid-return-to-rifle-contact.png",
+      "bytes": 246056,
+      "sha256": "64e06e7779fd35b4f355b2f4136c5256be3bd8429965f09c887109102ee1b413"
+    },
+    {
+      "file": "assets/3e303c8a4536-02-self-aid-returned-to-rifle.png",
+      "bytes": 290674,
+      "sha256": "3e303c8a4536020494090a5741e8c691c6015a3ddf7bb1eb4911790846e0324c"
+    },
+    {
+      "file": "assets/3ae79c3688c0-04-pistol-handling.mp4",
+      "bytes": 33018,
+      "sha256": "3ae79c3688c08bf9bbf4ae3de60b26fa7077c0ec58e4572aff823840b50406c2"
+    },
+    {
+      "file": "assets/665b5a606ab6-04-pistol-handling-poster.png",
+      "bytes": 66651,
+      "sha256": "665b5a606ab6a7b84cdb11a67d54d5adc4eae47a35ade3dcc970662a36b90945"
+    },
+    {
+      "file": "assets/f554c9636035-04-pistol-handling-contact.png",
+      "bytes": 195856,
+      "sha256": "f554c96360354dff5e053443b59695b56787e7093e5e5622312f2ca38f75b39c"
+    },
+    {
+      "file": "assets/8ea4cd749a4d-05-machine-gun-handling.mp4",
+      "bytes": 195236,
+      "sha256": "8ea4cd749a4d46bacd1e5a84890d7994a0a7a1e74929a6a6e815c758dced2131"
+    },
+    {
+      "file": "assets/eaeb9245cda8-05-machine-gun-handling-poster.png",
+      "bytes": 71393,
+      "sha256": "eaeb9245cda875ac5da31b2aa245db8abff4a7c7e3cd2667c371a0937033655f"
+    },
+    {
+      "file": "assets/97e1afb2bca1-05-machine-gun-handling-contact.png",
+      "bytes": 201636,
+      "sha256": "97e1afb2bca1ac09425ce012b3e4db94c6389c60eb4fcbc474144237ab355590"
+    },
+    {
+      "file": "assets/7d68bd031470-06-launcher-handling.mp4",
+      "bytes": 63899,
+      "sha256": "7d68bd031470a1cd80401e5b423c3729f10eefb8ca262d84c7674a54a76067b2"
+    },
+    {
+      "file": "assets/c07507dcbe60-06-launcher-handling-poster.png",
+      "bytes": 71770,
+      "sha256": "c07507dcbe60e6dda237c1abc95b2f895b4813eff182c9010c3178c0c3acc39f"
+    },
+    {
+      "file": "assets/94d3978a6d32-06-launcher-handling-contact.png",
+      "bytes": 213853,
+      "sha256": "94d3978a6d32adb711d6c978d51d3e32b98b96e63afc80753d99957fcf25bd9b"
+    },
+    {
+      "file": "assets/303ab7171cfc-07-law-handling.mp4",
+      "bytes": 49030,
+      "sha256": "303ab7171cfc898990bc6a611765c932001e6e824ce421b5a4487a0d3192650a"
+    },
+    {
+      "file": "assets/8afe2aee950c-07-law-handling-poster.png",
+      "bytes": 69957,
+      "sha256": "8afe2aee950ce95c72707ff75fa2621844b6477c9827f26a701cca0c1bd33449"
+    },
+    {
+      "file": "assets/ced5f4af17f6-07-law-handling-contact.png",
+      "bytes": 231486,
+      "sha256": "ced5f4af17f6fbe6db4d7ebb3cb5be3c9f2ad5d8198d17135406b879468469a0"
+    },
+    {
+      "file": "assets/9fc866d62bdd-04-pistol-mag-in-slide-locked.png",
+      "bytes": 129279,
+      "sha256": "9fc866d62bdde239d0f56e049f22f71b01df4ff6f11787804749acdadca89d7b"
+    },
+    {
+      "file": "assets/7444be7f89df-05-pistol-slide-released.png",
+      "bytes": 127328,
+      "sha256": "7444be7f89df1ca32e4b1d976e6854b8a6b0e8b8a93a3e4f5aee87e226e74986"
+    },
+    {
+      "file": "assets/0f1fc299a7e4-02-pistol-empty-reload.mp4",
+      "bytes": 31114,
+      "sha256": "0f1fc299a7e49f59a88976cb12530a4b4b35d7ddc8db9875371676633fa8621a"
+    },
+    {
+      "file": "assets/faf75fe658d3-02-pistol-empty-reload-poster.png",
+      "bytes": 63456,
+      "sha256": "faf75fe658d3f677cf1680ee911d6ad7da486237d10e2b023cc907b7e5c1f2b6"
+    },
+    {
+      "file": "assets/5704d06c369a-02-pistol-empty-reload-contact.png",
+      "bytes": 197322,
+      "sha256": "5704d06c369a092bb204c7307eeea419a3febf224f979a40c612ccb49ebd7626"
+    },
+    {
+      "file": "assets/26c6e10bef47-01-animation-review-desk.png",
+      "bytes": 161707,
+      "sha256": "26c6e10bef47e286d8c69888b049bd93abbe91fb83b829740118b94b703d3647"
+    },
+    {
+      "file": "assets/47b1b341fdb5-02-animation-review-narrow.png",
+      "bytes": 69935,
+      "sha256": "47b1b341fdb5a2020799db5f61d05a95edce0ca45f8371d8cedd1c288b1a5ec8"
+    },
+    {
+      "file": "assets/d65ca66ab4c5-01-walking-the-deck-in-a-seaway.png",
+      "bytes": 529823,
+      "sha256": "d65ca66ab4c59e5ff69973e24a74a7b7195b838d97296436f874c3dbb4d8d418"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 78703,
+      "sha256": "c2d1d75e82ed3d5c8878def36b459c32b3720aacdd44c66a17e61e8927c0e6ef"
+    }
+  ]
+}

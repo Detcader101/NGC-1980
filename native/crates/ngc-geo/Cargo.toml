@@ -1,0 +1,15 @@
+[package]
+name = "ngc-geo"
+description = "NGC-1980 native: the geometry kit. three.js r170's geometry layer (BufferGeometry, the primitives, curves, shapes, Earcut, extrusion) in Rust, engine-free, at parity with three itself."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

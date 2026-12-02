@@ -1,0 +1,81 @@
+{
+  "sourceComparison": {
+    "rows": 29,
+    "values": 667,
+    "exact": 667,
+    "outsideDefault": 0,
+    "worstAbs": 0
+  },
+  "weapons": [
+    {
+      "key": "M16A1",
+      "settings": 2,
+      "nominalEyeRelief": 0.075,
+      "sourceMaxRearOffAxis": 0,
+      "sourceMaxFrontOffAxis": 0,
+      "sourceRearDistanceRange": [
+        0.07500000000000001,
+        0.07500000000000001
+      ],
+      "nativeMaxRearOffAxis": 0,
+      "nativeMaxMeshFrontOffAxis": 1.3411044497146918e-10,
+      "nativeMaxEyeReliefError": 1.3877787807814457e-17
+    },
+    {
+      "key": "M203",
+      "settings": 15,
+      "nominalEyeRelief": 0.075,
+      "sourceMaxRearOffAxis": 0.013453974713642186,
+      "sourceMaxFrontOffAxis": 0.019453974713642186,
+      "sourceRearDistanceRange": [
+        0.10791465049343955,
+        0.10948563958640103
+      ],
+      "nativeMaxRearOffAxis": 6.938893903907228e-18,
+      "nativeMaxMeshFrontOffAxis": 1.336472130880617e-10,
+      "nativeMaxEyeReliefError": 2.7755575615628914e-17
+    },
+    {
+      "key": "M60",
+      "settings": 10,
+      "nominalEyeRelief": 0.09,
+      "sourceMaxRearOffAxis": 0.01660065714199518,
+      "sourceMaxFrontOffAxis": 0.0020000000000000018,
+      "sourceRearDistanceRange": [
+        0.09999999999999999,
+        0.1208545622044681
+      ],
+      "nativeMaxRearOffAxis": 3.0357660829594124e-18,
+      "nativeMaxMeshFrontOffAxis": 1.0764018149034271e-9,
+      "nativeMaxEyeReliefError": 1.3877787807814457e-17
+    },
+    {
+      "key": "M72A2",
+      "settings": 1,
+      "nominalEyeRelief": 0.06,
+      "sourceMaxRearOffAxis": 1.0408340855860843e-17,
+      "sourceMaxFrontOffAxis": 0,
+      "sourceRearDistanceRange": [
+        0.06,
+        0.06
+      ],
+      "nativeMaxRearOffAxis": 1.0408340855860843e-17,
+      "nativeMaxMeshFrontOffAxis": 0,
+      "nativeMaxEyeReliefError": 0
+    },
+    {
+      "key": "M1911A1",
+      "settings": 1,
+      "nominalEyeRelief": 0.55,
+      "sourceMaxRearOffAxis": 0,
+      "sourceMaxFrontOffAxis": 0,
+      "sourceRearDistanceRange": [
+        0.547,
+        0.547
+      ],
+      "nativeMaxRearOffAxis": 0,
+      "nativeMaxMeshFrontOffAxis": 0,
+      "nativeMaxEyeReliefError": 0
+    }
+  ]
+}

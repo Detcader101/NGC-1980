@@ -1,0 +1,527 @@
+{
+ "generator": "native/tools/soldier/motion.py",
+ "fps": 60,
+ "joints": 63,
+ "skel_fnv64": "0a54577837867095",
+ "clips_fnv64": "b2ba0bec24332feb",
+ "skel_sha256": "0ec7e518687e53bd29f09d6d4d553fced5f55384db5bbfd9bd33c3e08847866a",
+ "clips_sha256": "df91199993ca111553072ab0ec057085441f6a59d106ee1c933dbcb27497faa4",
+ "clips": [
+  {
+   "source": "100style/Neutral_FW.bvh frames 1167-1248 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 1.35,
+   "leg_scale": 1.0103,
+   "direction_deg": 0,
+   "src_speed": 0.869,
+   "src_steps_min": 88.9,
+   "stride_scale": 1.296,
+   "steps_min": 120.0,
+   "pendulum": {
+    "raised_mm": [
+     -23.9,
+     12.5
+    ]
+   },
+   "rocker": {
+    "heel_rise_max_deg": 1.0,
+    "toe_up_max_deg": 15.0,
+    "pelvis_drop_mm": [
+     0.0,
+     21.1
+    ]
+   },
+   "frames": 60,
+   "cycle_s": 1.0,
+   "speed": 1.52,
+   "contact_share": [
+    0.617,
+    0.583
+   ],
+   "knee_heel_strike_deg": 3.0,
+   "knee_mid_stance_deg": 4.2,
+   "knee_swing_peak_deg": 60.4,
+   "pelvis_rise_fall_mm": 55.6,
+   "pelvis_sway_mm": 45.0,
+   "name": "walk",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_FR.bvh frames 499-546 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 0.7833,
+   "leg_scale": 1.0103,
+   "direction_deg": 0,
+   "src_speed": 1.891,
+   "src_steps_min": 153.2,
+   "stride_scale": 1.233,
+   "steps_min": 180.0,
+   "rocker": {
+    "heel_rise_max_deg": 2.2,
+    "toe_up_max_deg": 12.9,
+    "pelvis_drop_mm": [
+     0.0,
+     15.2
+    ]
+   },
+   "frames": 40,
+   "cycle_s": 0.6667,
+   "speed": 2.74,
+   "contact_share": [
+    0.325,
+    0.325
+   ],
+   "knee_heel_strike_deg": 15.0,
+   "knee_mid_stance_deg": 39.2,
+   "knee_swing_peak_deg": 71.9,
+   "pelvis_rise_fall_mm": 79.1,
+   "pelvis_sway_mm": 25.1,
+   "name": "run",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_BW.bvh frames 6121-6192 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 1.1833,
+   "leg_scale": 1.0103,
+   "direction_deg": 180,
+   "src_speed": 0.674,
+   "src_steps_min": 101.4,
+   "stride_scale": 1.143,
+   "steps_min": 120.0,
+   "pendulum": {
+    "raised_mm": [
+     -3.1,
+     7.3
+    ]
+   },
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": 14.3,
+    "pelvis_drop_mm": [
+     0.0,
+     5.9
+    ]
+   },
+   "frames": 60,
+   "cycle_s": 1.0,
+   "speed": 0.912,
+   "contact_share": [
+    0.617,
+    0.633
+   ],
+   "knee_heel_strike_deg": 31.5,
+   "knee_mid_stance_deg": 11.0,
+   "knee_swing_peak_deg": 50.5,
+   "pelvis_rise_fall_mm": 26.8,
+   "pelvis_sway_mm": 44.9,
+   "name": "back_walk",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_BR.bvh frames 2476-2516 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 0.6667,
+   "leg_scale": 1.0103,
+   "direction_deg": 180,
+   "src_speed": 1.144,
+   "src_steps_min": 180.0,
+   "stride_scale": 1.437,
+   "steps_min": 180.0,
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": 10.2,
+    "pelvis_drop_mm": [
+     0.0,
+     5.2
+    ]
+   },
+   "frames": 40,
+   "cycle_s": 0.6667,
+   "speed": 1.644,
+   "contact_share": [
+    0.475,
+    0.425
+   ],
+   "knee_heel_strike_deg": 36.6,
+   "knee_mid_stance_deg": 31.4,
+   "knee_swing_peak_deg": 66.0,
+   "pelvis_rise_fall_mm": 53.1,
+   "pelvis_sway_mm": 30.7,
+   "name": "back_run",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_SW.bvh frames 1510-1582 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 1.2,
+   "leg_scale": 1.0103,
+   "direction_deg": 90,
+   "src_speed": 0.603,
+   "src_steps_min": 100.0,
+   "stride_scale": 1.401,
+   "steps_min": 180.0,
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": -0.0,
+    "pelvis_drop_mm": [
+     27.7,
+     48.3
+    ]
+   },
+   "frames": 40,
+   "cycle_s": 0.6667,
+   "speed": 1.52,
+   "contact_share": [
+    0.7,
+    0.6
+   ],
+   "knee_heel_strike_deg": 28.4,
+   "knee_mid_stance_deg": 34.5,
+   "knee_swing_peak_deg": 48.8,
+   "pelvis_rise_fall_mm": 66.2,
+   "pelvis_sway_mm": 44.9,
+   "name": "side_walk_r",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_SW.bvh frames 609-679 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 1.1667,
+   "leg_scale": 1.0103,
+   "direction_deg": -90,
+   "src_speed": 0.663,
+   "src_steps_min": 102.9,
+   "stride_scale": 1.31,
+   "steps_min": 180.0,
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": -0.0,
+    "pelvis_drop_mm": [
+     11.8,
+     22.4
+    ]
+   },
+   "frames": 40,
+   "cycle_s": 0.6667,
+   "speed": 1.52,
+   "contact_share": [
+    0.625,
+    0.65
+   ],
+   "knee_heel_strike_deg": 20.5,
+   "knee_mid_stance_deg": 25.8,
+   "knee_swing_peak_deg": 44.4,
+   "pelvis_rise_fall_mm": 57.7,
+   "pelvis_sway_mm": 31.2,
+   "name": "side_walk_l",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_SR.bvh frames 1961-1999 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 0.6333,
+   "leg_scale": 1.0103,
+   "direction_deg": 90,
+   "src_speed": 1.241,
+   "src_steps_min": 189.5,
+   "stride_scale": 1.534,
+   "steps_min": 218.2,
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": -0.0,
+    "pelvis_drop_mm": [
+     18.3,
+     31.5
+    ]
+   },
+   "frames": 33,
+   "cycle_s": 0.55,
+   "speed": 2.192,
+   "contact_share": [
+    0.364,
+    0.455
+   ],
+   "knee_heel_strike_deg": 30.7,
+   "knee_mid_stance_deg": null,
+   "knee_swing_peak_deg": 50.1,
+   "pelvis_rise_fall_mm": 97.3,
+   "pelvis_sway_mm": 35.0,
+   "name": "side_run_r",
+   "loop": true
+  },
+  {
+   "source": "100style/Neutral_SR.bvh frames 1526-1566 (100STYLE, CC BY 4.0)",
+   "src_cycle_s": 0.6667,
+   "leg_scale": 1.0103,
+   "direction_deg": -90,
+   "src_speed": 1.288,
+   "src_steps_min": 180.0,
+   "stride_scale": 1.404,
+   "steps_min": 218.2,
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": -0.0,
+    "pelvis_drop_mm": [
+     28.1,
+     52.8
+    ]
+   },
+   "frames": 33,
+   "cycle_s": 0.55,
+   "speed": 2.192,
+   "contact_share": [
+    0.424,
+    0.212
+   ],
+   "knee_heel_strike_deg": 37.1,
+   "knee_mid_stance_deg": null,
+   "knee_swing_peak_deg": 51.8,
+   "pelvis_rise_fall_mm": 108.9,
+   "pelvis_sway_mm": 32.8,
+   "name": "side_run_l",
+   "loop": true
+  },
+  {
+   "source": "ual/AnimationLibrary_Godot_Standard.glb clip Sprint_Loop (Quaternius UAL, CC0)",
+   "src_cycle_s": 0.6667,
+   "leg_scale": 1.0588,
+   "direction_deg": 0,
+   "rolled_to_left_strike": 2,
+   "src_speed": 9.045,
+   "src_steps_min": 180.0,
+   "stride_scale": 0.547,
+   "steps_min": 200.0,
+   "pendulum": {
+    "raised_mm": [
+     92.9,
+     92.9
+    ]
+   },
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": 5.4,
+    "pelvis_drop_mm": [
+     3.6,
+     44.7
+    ]
+   },
+   "frames": 36,
+   "cycle_s": 0.6,
+   "speed": 5.5,
+   "contact_share": [
+    0.083,
+    0.111
+   ],
+   "knee_heel_strike_deg": 52.2,
+   "knee_mid_stance_deg": 52.3,
+   "knee_swing_peak_deg": 117.9,
+   "pelvis_rise_fall_mm": 95.9,
+   "pelvis_sway_mm": 29.9,
+   "phase_rolled_to_match": [
+    "run",
+    34,
+    0.792
+   ],
+   "name": "sprint",
+   "loop": true
+  },
+  {
+   "source": "ual/AnimationLibrary_Godot_Standard.glb clip Crouch_Fwd_Loop (Quaternius UAL, CC0)",
+   "src_cycle_s": 2.0,
+   "leg_scale": 1.0588,
+   "direction_deg": 0,
+   "rolled_to_left_strike": 6,
+   "src_speed": 0.736,
+   "src_steps_min": 60.0,
+   "stride_scale": 1.047,
+   "steps_min": 109.1,
+   "pendulum": {
+    "raised_mm": [
+     209.0,
+     209.0
+    ]
+   },
+   "rocker": {
+    "heel_rise_max_deg": 0.0,
+    "toe_up_max_deg": -0.0,
+    "pelvis_drop_mm": [
+     0.0,
+     0.0
+    ]
+   },
+   "frames": 66,
+   "cycle_s": 1.1,
+   "speed": 1.4,
+   "contact_share": [
+    0.53,
+    0.621
+   ],
+   "knee_heel_strike_deg": 59.0,
+   "knee_mid_stance_deg": 93.1,
+   "knee_swing_peak_deg": 103.5,
+   "pelvis_rise_fall_mm": 49.8,
+   "pelvis_sway_mm": 44.9,
+   "phase_rolled_to_match": [
+    "walk",
+    63,
+    0.939
+   ],
+   "name": "crouch_walk",
+   "loop": true
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "name": "stand",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "stock_in_face_mm": -1000.0,
+   "eye_m": 1.645,
+   "head_pitch": -6.9,
+   "head_roll": 0.7,
+   "trunk_fwd": 4.8,
+   "trunk_side": 0.2,
+   "shoulders_deg": 7.1,
+   "right_shoulder_up_mm": 3.0,
+   "left_elbow_off_bore_mm": -241.0,
+   "elbows_up_mm": [
+    1170.0,
+    1153.0
+   ],
+   "name": "stand_ready",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "butt_to_pocket_mm": 40.6,
+   "stock_in_face_mm": 10.2,
+   "brim_above_sight_deg": 3.1,
+   "eye_m": 1.568,
+   "head_pitch": -25.2,
+   "head_roll": 12.6,
+   "trunk_fwd": 9.4,
+   "trunk_side": 6.4,
+   "shoulders_deg": 45.8,
+   "right_shoulder_up_mm": 53.0,
+   "left_elbow_off_bore_mm": -185.0,
+   "elbows_up_mm": [
+    1212.0,
+    1222.0
+   ],
+   "name": "stand_aim",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "name": "kneel",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "stock_in_face_mm": -1000.0,
+   "eye_m": 1.152,
+   "head_pitch": -9.8,
+   "head_roll": 1.9,
+   "trunk_fwd": 10.1,
+   "trunk_side": 1.4,
+   "shoulders_deg": 4.1,
+   "right_shoulder_up_mm": -7.0,
+   "left_elbow_off_bore_mm": -227.0,
+   "elbows_up_mm": [
+    717.0,
+    660.0
+   ],
+   "name": "kneel_ready",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "butt_to_pocket_mm": 38.7,
+   "stock_in_face_mm": 10.8,
+   "brim_above_sight_deg": 5.4,
+   "eye_m": 1.096,
+   "head_pitch": -22.8,
+   "head_roll": 13.1,
+   "trunk_fwd": 14.3,
+   "trunk_side": 4.1,
+   "shoulders_deg": 47.1,
+   "right_shoulder_up_mm": 83.0,
+   "left_elbow_off_bore_mm": -150.0,
+   "elbows_up_mm": [
+    720.0,
+    766.0
+   ],
+   "name": "kneel_aim",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "stock_in_face_mm": -1000.0,
+   "eye_m": 0.833,
+   "head_pitch": -23.9,
+   "head_roll": 3.2,
+   "trunk_fwd": 51.2,
+   "trunk_side": 3.8,
+   "shoulders_deg": 0.1,
+   "right_shoulder_up_mm": -28.0,
+   "left_elbow_off_bore_mm": -212.0,
+   "elbows_up_mm": [
+    494.0,
+    465.0
+   ],
+   "name": "kneel_low",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "stock_in_face_mm": -1000.0,
+   "eye_m": 1.658,
+   "head_pitch": -2.0,
+   "head_roll": 0.0,
+   "trunk_fwd": 5.5,
+   "trunk_side": -0.0,
+   "shoulders_deg": -1.0,
+   "right_shoulder_up_mm": 6.0,
+   "left_elbow_off_bore_mm": -221.0,
+   "elbows_up_mm": [
+    1178.0,
+    1163.0
+   ],
+   "name": "sprint_low",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  },
+  {
+   "source": "poses.py RIFLEMAN (ours)",
+   "butt_to_pocket_mm": 22.5,
+   "stock_in_face_mm": 8.2,
+   "brim_above_sight_deg": 1.7,
+   "eye_m": 0.366,
+   "head_pitch": -25.4,
+   "head_roll": 15.8,
+   "trunk_fwd": 67.9,
+   "trunk_side": 23.6,
+   "shoulders_deg": 31.8,
+   "right_shoulder_up_mm": 47.0,
+   "left_elbow_off_bore_mm": -153.0,
+   "elbows_up_mm": [
+    78.0,
+    39.0
+   ],
+   "name": "prone_aim",
+   "loop": false,
+   "speed": 0.0,
+   "frames": 1
+  }
+ ]
+}

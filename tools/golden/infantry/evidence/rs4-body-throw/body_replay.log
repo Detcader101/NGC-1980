@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.57s
+     Running tests/bodyvm.rs (native/target/debug/deps/bodyvm-c51f8d406c44f110)
+
+running 2 tests
+PASS original stationary scull<.003, two overlay exits<.004 and dressing hidden; scull 0.0021239217586057377
+test original_body_scull_exit_and_dressing_assertions ... ok
+body overlay raw state/rig restoration: 27072 values, 27072 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+body overlay independent step/IK/morph: 27063 values, 26395 bit-identical (97.532 %), 0 outside rel 1e-9; worst rel err 2.000e0 at swim/-1.2/7.arms.L.hand.rotation[1]
+test source_body_overlay_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.62s
+

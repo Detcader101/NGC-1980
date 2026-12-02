@@ -1,0 +1,20 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.63s
+     Running tests/viewevents.rs (native/target/debug/deps/viewevents-262c1a7dc86e5826)
+
+running 2 tests
+test queue_keeps_identity_while_live_and_releases_consumed_event_bodies ... ok
+viewmodel queue raw identity/counter restoration: 2323 values, 2323 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+viewmodel queue independent source steps: 2578 values, 2578 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_viewmodel_event_identity_overflow_and_clear ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/viewtracks.rs (native/target/debug/deps/viewtracks-2ec305a02eb2a968)
+
+running 1 test
+all35authored FP action tracks/channel samples: 11755 values, 11755 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_all_authored_action_tracks_and_channel_samples ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

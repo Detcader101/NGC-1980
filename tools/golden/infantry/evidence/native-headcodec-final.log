@@ -1,0 +1,23 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.48s
+     Running tests/golden.rs (target/debug/deps/golden-d85cbb1e24d672f4)
+
+running 1 test
+sphere/pack: 5 values, 5 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+sphere/unpack: 3625 values, 3625 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+capsule/pack: 5 values, 5 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+capsule/unpack: 2475 values, 2475 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+mixed/pack: 5 values, 5 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+mixed/unpack: 3717 values, 3717 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/[]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/[""]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/["abc","xyz"]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/["head","Ω","😀"]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/["ab","c"]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+key/["a","bc"]: 0 values, 0 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+headcodec: 9832 values, 9832 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+headcodec: 9832 values, 9832 bit-identical (100.000 %), 0 outside rel 0e0 / abs 0e0; worst rel err 0.000e0 at [0] (got 0.0, want 0.0)
+test headcodec_packed_bytes_and_decoded_values_are_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+

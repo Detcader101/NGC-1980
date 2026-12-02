@@ -1,0 +1,14 @@
+[package]
+name = "ngc-golden"
+description = "NGC-1980 native: reads the golden traces exported from the JS game (native/golden) and compares against them. A dev-dependency of the ported crates."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+flate2.workspace = true
+sha2.workspace = true
+
+[lints]
+workspace = true

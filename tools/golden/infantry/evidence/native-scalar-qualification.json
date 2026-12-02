@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "implementation_commit": "2a4dfc5d59ccea7999a1bbd87e80d804e19fc3cc",
+  "branch": "ngc/native-infantry-rs",
+  "base": "9e0f8827469907666797ea9979e86e936ad5019e",
+  "scope": [
+    "infantry/ballistics",
+    "infantry/animation",
+    "infantry/locomotion",
+    "infantry/carepose",
+    "infantry/headcodec",
+    "radio/delivery",
+    "radio/commands",
+    "radio/phrases"
+  ],
+  "golden_cases": 1124,
+  "isolated_steps": 71,
+  "workspace": {
+    "passed": 34,
+    "failed": 0,
+    "ignored": 1,
+    "ignored_reason": "Pre-existing ngc-golden documentation example marked ignore."
+  },
+  "new_crate_test_functions": 17,
+  "fmt": "pass",
+  "clippy": "pass with warnings denied",
+  "windows_check": "pass x86_64-pc-windows-gnu; no runtime claim",
+  "numeric": {
+    "ballistics arithmetic": {
+      "values": 1689,
+      "exact": 1689,
+      "worst_relative": 0
+    },
+    "ballistics transcendental": {
+      "values": 4165,
+      "exact": 4165,
+      "worst_relative": 0
+    },
+    "animation arithmetic": {
+      "values": 165,
+      "exact": 165,
+      "worst_relative": 0
+    },
+    "animation isolated steps": {
+      "values": 72,
+      "exact": 71,
+      "worst_relative": 2.688e-16
+    },
+    "carepose": {
+      "values": 2142,
+      "exact": 2142,
+      "worst_relative": 0
+    },
+    "locomotion stride": {
+      "values": 24,
+      "exact": 24,
+      "worst_relative": 0
+    },
+    "locomotion gait": {
+      "values": 1008,
+      "exact": 1008,
+      "worst_relative": 0
+    },
+    "headcodec": {
+      "values": 9832,
+      "exact": 9832,
+      "worst_relative": 0
+    },
+    "delivery": {
+      "values": 192,
+      "exact": 192,
+      "worst_relative": 0
+    }
+  },
+  "source_sha256": {
+    "native/crates/ngc-infantry/Cargo.toml": "f90548a8d8580faf3b75193c0aef47b9b91a1732e742c8f73fcc409638fcab88",
+    "native/crates/ngc-infantry/src/animation.rs": "5dbb1c43982dbac44d56b08e611289e71eee08ec0615617a8ab5d716f61bb2e1",
+    "native/crates/ngc-infantry/src/ballistics.rs": "682c6e231897e9c84d3599ed85ba205f3b830f978f05add83fb15d12bbf60531",
+    "native/crates/ngc-infantry/src/ballistics_data.rs": "d553ad14866c0b10d554ac06e0cc7bcc5e5ab89daaf5b40f3f24d5b61512bcc8",
+    "native/crates/ngc-infantry/src/carepose.rs": "c5b0e6d7212a5d6a32b08b13c3642827ef4c30b1adf7e43e12f02a77e103717b",
+    "native/crates/ngc-infantry/src/headcodec.rs": "35cffb44e4fc98c183e3c99cf10734e7022af03263f12bd9b2a172dc44bafd56",
+    "native/crates/ngc-infantry/src/lib.rs": "4df726487642ed550da4137e6f556ef799d57723c5125387b53713443cd8e18f",
+    "native/crates/ngc-infantry/src/locomotion.rs": "4caafa1613592b9c3751053676a62967eec53942b2fbbd389a7b9cd535554438",
+    "native/crates/ngc-infantry/tests/ballistics.rs": "864413d1c672c1105a8b68e516af8aacb4bc503d90eae5e2ecfb899eef8f9d3d",
+    "native/crates/ngc-infantry/tests/bench.rs": "919a5efc6458bfd7f8399efa096bf8e8650a04d520f46226beba933086db05f9",
+    "native/crates/ngc-infantry/tests/golden.rs": "d70bcefa14e4aa689538c3cdd2b5d040c4af6c0d65e2342faa001b10785b11cf",
+    "native/crates/ngc-radio/Cargo.toml": "4339f46f71b8ccd29706f48a831a46b0d8243e230b834a0783d9661dcd6028ec",
+    "native/crates/ngc-radio/src/commands.rs": "ae78c115cf3c7d2f4136db798dd9daccd50355a7414463b4db3a24aceb554dd8",
+    "native/crates/ngc-radio/src/data/phrases.json": "a8ef2cb1ae54892aa3a59bba0438f6a08da3b01288bfb4b8c0d1c7df3397e699",
+    "native/crates/ngc-radio/src/data/rw-signals.json": "0bd9821038da2bcb0b1e5f31bab06fe6323c74af5a7ea83b71fbb4fecc2ee2d7",
+    "native/crates/ngc-radio/src/data/source.json": "e11bc6d763e2065ba358b97d75d9d4e725a023cfbc0129aed20e48ff31f82b1e",
+    "native/crates/ngc-radio/src/delivery.rs": "b1ed2cdc08eea6e0c10392bd87b87889f8d521d2ef5fdc471393e93ae9129869",
+    "native/crates/ngc-radio/src/lib.rs": "a58d8e4eb683b26f345cce51edc8d61e2b0401d4560d4847b44032011de296e4",
+    "native/crates/ngc-radio/src/phrases.rs": "228d66eb5819c2dda4c25e1d8929a3c0be443a7eef469ce19046f41ff998bdfd",
+    "native/crates/ngc-radio/tests/corners.rs": "a86836fbc65841353b36bbae746d8d8c70c6eaadac7f91cbb1686d3445488759",
+    "native/crates/ngc-radio/tests/golden.rs": "876653cf2f5d17c9ce08209eac217a85401b63231e3ed13c5a9cdb28c1741a3f"
+  },
+  "full_task_b_complete": false
+}

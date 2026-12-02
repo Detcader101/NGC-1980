@@ -1,0 +1,18 @@
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error: field assignment outside of initializer for an instance created with Default::default()
+   --> crates/ngc-infantry/tests/foot_craft_support/marine.rs:111:13
+    |
+111 |             f.state = st["craft"].clone();
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: consider initializing the variable with `ngc_infantry::foot::FootCraft { state: st["craft"].clone(), intent: st["scratch"]["intent"].clone(), jump_was: st["scratch"]["jumpWas"].as_bool().unwrap(), fire_was: st["scratch"]["fireWas"].as_bool().unwrap(), bob: num(&st["scratch"]["bob"]) }` and removing relevant reassignments
+   --> crates/ngc-infantry/tests/foot_craft_support/marine.rs:110:13
+    |
+110 |             let mut f = FootCraft::default();
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#field_reassign_with_default
+    = note: `-D clippy::field-reassign-with-default` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::field_reassign_with_default)]`
+
+error: could not compile `ngc-infantry` (test "foot") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...

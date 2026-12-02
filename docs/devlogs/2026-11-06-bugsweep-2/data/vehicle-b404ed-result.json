@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 2,
+  "name": "vehicle",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "b80b1a6c0cbb678b8f3aeacf58e79a9fcc2f8273ea28d73c5d9e710bfceadeea",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/vehicle.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "38d0a2fc37fe0242beb6a6a26dc1090ecdc0b3c7",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/bugsweep-2.md\n M tools/scenes/bugsweep-war.mjs\n M tools/simbench.mjs\n M tools/visibilitybench.mjs\n?? tools/scenes/bugsweep-respawn.mjs"
+  },
+  "url": "http://127.0.0.1:35725/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "walk-up-to-the-jeep",
+      "file": "01-walk-up-to-the-jeep.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86,
+      "litFraction": 0.9673,
+      "colors": 455
+    },
+    {
+      "name": "driver-seat",
+      "file": "02-driver-seat.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 69.4,
+      "litFraction": 0.9768,
+      "colors": 352
+    },
+    {
+      "name": "driving-driver-view",
+      "file": "03-driving-driver-view.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 66.7,
+      "litFraction": 0.9642,
+      "colors": 359
+    },
+    {
+      "name": "driving-chase-view",
+      "file": "04-driving-chase-view.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 96.3,
+      "litFraction": 0.9786,
+      "colors": 346
+    },
+    {
+      "name": "passenger-seat",
+      "file": "05-passenger-seat.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.7,
+      "litFraction": 0.9834,
+      "colors": 296
+    },
+    {
+      "name": "got-out",
+      "file": "06-got-out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 108.8,
+      "litFraction": 0.9825,
+      "colors": 373
+    },
+    {
+      "name": "on-deck-under-way-chase",
+      "file": "07-on-deck-under-way-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 60.3,
+      "litFraction": 0.9509,
+      "colors": 289
+    },
+    {
+      "name": "drowned-in-the-surf",
+      "file": "08-drowned-in-the-surf.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 126.2,
+      "litFraction": 0.9781,
+      "colors": 297
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__V = {\n    C: () => window.__CAR || __G.carC,\n    S: () => __V.C().sim,\n    st: () => { const C = __V.C(), S = C.sim; return { craft: __G.G.craft, seat: __G.crafts.seat, x: +S.pos[0].toFixed(1), y: +S.pos[1].toFixed(2), z: +S.pos[2].toFixed(1), heading: +S.heading.toFixed(2), v: +S.speed.toFixed(2), kmh: +Math.abs(S.kmh).toFixed(1), engine: S.eng.running, gear: S.gear, rpm: Math.round(S.eng.rpm), depth: +S.depth.toFixed(2), hydrolock: S.eng.hydrolock, wet: +S.eng.wet.toFixed(2), plat: C.P.plat ? C.P.plat.type : null, onGround: S.onGround, pitch: +S.pitch.toFixed(3), roll: +S.roll.toFixed(3) }; },\n    toDoor: () => { const C = __V.C(), d = __G.crafts.toWorld(C, [-1.9, 0, 0.05]); return __G.foot.spawnAt({ x: d.x, y: C.sim.pos[1] + 0.5, z: d.z, yaw: d.yaw - Math.PI / 2 }); },\n    loc: () => { const c = __G.war.carrier, S = __V.S(); const s = __G.GR.toShip(c, S.pos[0], S.pos[1], S.pos[2]); return { x: +s.x.toFixed(2), z: +s.z.toFixed(2) }; },\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "heli",
+        "seat": 0,
+        "x": -1496.6,
+        "y": 9,
+        "z": 1545.1,
+        "heading": -0.22,
+        "v": 0,
+        "kmh": 0,
+        "engine": false,
+        "gear": 0,
+        "rpm": 0,
+        "depth": 0,
+        "hydrolock": false,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": 0,
+        "roll": 0
+      }
+    },
+    {
+      "expr": "(window.__CAR = __G.carC, __V.toDoor())",
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent",
+      "value": "Y: GET IN THE M151A2 MUTT  (DRIVER)"
+    },
+    {
+      "expr": "(__G.foot.view = 'third', __G.foot.W.yaw += Math.PI / 2 + 0.6, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__p0 = [__V.S().pos[0], __V.S().pos[2], __V.S().heading], 1)",
+      "value": 1
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "m151-7",
+        "seat": 0,
+        "x": -1498.9,
+        "y": 9,
+        "z": 1534.6,
+        "heading": -0.22,
+        "v": 7.36,
+        "kmh": 26.5,
+        "engine": true,
+        "gear": 2,
+        "rpm": 3487,
+        "depth": 0,
+        "hydrolock": false,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": 0.037,
+        "roll": 0.001
+      }
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "m151-7",
+        "seat": 0,
+        "x": -1497.2,
+        "y": 9,
+        "z": 1519.7,
+        "heading": 0.4,
+        "v": 9.79,
+        "kmh": 35.3,
+        "engine": true,
+        "gear": 3,
+        "rpm": 3827,
+        "depth": 0,
+        "hydrolock": false,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": 0.001,
+        "roll": 0.048
+      }
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "m151-7",
+        "seat": 0,
+        "x": -1487,
+        "y": 8.99,
+        "z": 1497.4,
+        "heading": 0.43,
+        "v": -0.25,
+        "kmh": 0.9,
+        "engine": true,
+        "gear": -1,
+        "rpm": 633,
+        "depth": 0,
+        "hydrolock": false,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": 0.005,
+        "roll": 0
+      }
+    },
+    {
+      "expr": "({ msg: document.getElementById('msg').textContent, st: __V.st() })",
+      "value": {
+        "msg": "OUT OF THE M151A2 MUTT  -  Y BY A DOOR TO GET BACK IN",
+        "st": {
+          "craft": "foot",
+          "seat": 0,
+          "x": -1487,
+          "y": 8.98,
+          "z": 1497.4,
+          "heading": 0.43,
+          "v": 0,
+          "kmh": 0,
+          "engine": false,
+          "gear": -1,
+          "rpm": 66,
+          "depth": 0,
+          "hydrolock": false,
+          "wet": 0,
+          "plat": null,
+          "onGround": true,
+          "pitch": 0.001,
+          "roll": 0
+        }
+      }
+    },
+    {
+      "expr": "(__G.foot.view = 'third', __G.foot.W.yaw += 2.4, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__CAR = __G.pool.list.find(V => V.type === 'm151' && V.home === 'deck'), __CAR.P.plat ? __CAR.P.plat.type : null)",
+      "value": "carrier"
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw + 0.5) * 600, c.p.z - Math.cos(c.yaw + 0.5) * 600); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__V.toDoor()",
+      "value": true
+    },
+    {
+      "expr": "(window.__d0 = __V.loc(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ from: __d0, to: __V.loc(), st: __V.st() })",
+      "value": {
+        "from": {
+          "x": 9.2,
+          "z": -19
+        },
+        "to": {
+          "x": 9.31,
+          "z": -30.99
+        },
+        "st": {
+          "craft": "m151-11",
+          "seat": 0,
+          "x": -1101.3,
+          "y": 7.82,
+          "z": 2222.4,
+          "heading": 1.38,
+          "v": -0.17,
+          "kmh": 0.6,
+          "engine": true,
+          "gear": 1,
+          "rpm": 634,
+          "depth": 0,
+          "hydrolock": false,
+          "wet": 0,
+          "plat": "carrier",
+          "onGround": true,
+          "pitch": 0.022,
+          "roll": -0.019
+        }
+      }
+    },
+    {
+      "expr": "(window.__d1 = __V.loc(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ parked: __d1, now: __V.loc(), ship: [__G.war.carrier.p.x, __G.war.carrier.p.z, __G.war.carrier.yaw] })",
+      "value": {
+        "parked": {
+          "x": 9.31,
+          "z": -30.98
+        },
+        "now": {
+          "x": 9.31,
+          "z": -30.98
+        },
+        "ship": [
+          -1111.5195068702124,
+          2210.735996162243,
+          -1.158529205964232
+        ]
+      }
+    },
+    {
+      "expr": "(() => { const T = __G.terrainH; for (const I of __G.ISLANDS) for (let a = 0; a < 6.283; a += 0.04) { const cx = Math.cos(a), sz = Math.sin(a); for (let r = 30; r < 160; r += 2) { const x = I.x + cx * r, z = I.z + sz * r, t = T(x, z); if (t < 0.5 && t > 0.1 && Math.abs(T(x - sz * 2, z + cx * 2) - T(x + sz * 2, z - cx * 2)) < 0.2 && T(x - cx * 3, z - sz * 3) - T(x + cx * 3, z + sz * 3) < 0.6 && T(x - cx * 3, z - sz * 3) > T(x + cx * 3, z + sz * 3) && T(x + cx * 8, z + sz * 8) > -0.8 && T(x + cx * 30, z + sz * 30) < -1.5 && !__G.ISLANDS.some(J => J.structs && J.structs.some(s => Math.hypot(s.x - x, s.z - z) < 12))) { __CAR.spawnAt({ x, z, yaw: Math.atan2(-cx, -sz) }); return [+x.toFixed(1), +z.toFixed(1), +a.toFixed(2), +t.toFixed(2)]; } } } return null; })()",
+      "value": [
+        -530.3,
+        1778.9,
+        1.36,
+        0.44
+      ]
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "foot",
+        "seat": 0,
+        "x": -530.3,
+        "y": 0.43,
+        "z": 1778.9,
+        "heading": 2.93,
+        "v": -0.01,
+        "kmh": 0.1,
+        "engine": false,
+        "gear": 0,
+        "rpm": 0,
+        "depth": 0,
+        "hydrolock": false,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": -0.099,
+        "roll": 0.031
+      }
+    },
+    {
+      "expr": "__V.toDoor()",
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent",
+      "value": "Y: GET IN THE M151A2 MUTT  (DRIVER)"
+    },
+    {
+      "expr": "__V.st()",
+      "value": {
+        "craft": "m151-11",
+        "seat": 0,
+        "x": -527.4,
+        "y": -0.89,
+        "z": 1790.4,
+        "heading": 2.87,
+        "v": 3.27,
+        "kmh": 11.8,
+        "engine": false,
+        "gear": 2,
+        "rpm": 0,
+        "depth": 1.09,
+        "hydrolock": true,
+        "wet": 0,
+        "plat": null,
+        "onGround": true,
+        "pitch": -0.117,
+        "roll": 0.054
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.carC && __G.carC.exists && __G.carC.type === \"m151\"",
+      "label": "an M151A2 at the home motor pool",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.startsWith('Y: GET IN THE M151A2 MUTT  (DRIVER)')",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __CAR.id && __G.crafts.seat === 0 && !__G.foot.exists",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__V.S().onGround && !__CAR.wrecked && Math.hypot(__V.S().pos[0] - __p0[0], __V.S().pos[2] - __p0[1]) > 12 && __V.S().yawRate !== 0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.crafts.seat === 1",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.exists && Math.hypot(__G.foot.W.x - __V.S().pos[0], __G.foot.W.z - __V.S().pos[2]) < 3.5",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__V.C().P.plat === __G.war.carrier",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __CAR.id",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__V.C().P.plat === __G.war.carrier && Math.abs(__V.loc().x - __d0.x) < 1.5 && __d0.z - __V.loc().z > 8",
+      "label": "drove 8 m along the deck, straight, still on the ship",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__V.loc().x - __d1.x, __V.loc().z - __d1.z) < 0.2",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === __CAR.id",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__V.S().eng.running && (__V.S().eng.hydrolock || __V.S().eng.wet > 0.9 || __V.S().depth > 0.5)",
+      "label": "the engine drowned in the surf",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T08:39:43.327Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "38d0a2fc37fe0242beb6a6a26dc1090ecdc0b3c7",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/bugsweep-2.md\n M tools/scenes/bugsweep-war.mjs\n M tools/simbench.mjs\n M tools/visibilitybench.mjs\n?? tools/scenes/bugsweep-respawn.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "53eeb7e4f3984ae5b24bb80f7eee4c0e43bd8a05",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 14/14 expects, 0 page errors, 0 console errors",
+  "durationMs": 751317,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-06_08-39-43-vehicle"
+}

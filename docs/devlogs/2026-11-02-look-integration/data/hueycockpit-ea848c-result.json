@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 2,
+  "name": "hueycockpit",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "50dd1a53abf089b34d17be61a3447131fd61175d56fe2f87bf058c7e56cdb0ea",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/snap.mjs",
+    "scenes/hueycockpit.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:45305/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "ahead",
+      "file": "01-ahead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 73.6,
+      "litFraction": 0.7339,
+      "colors": 440
+    },
+    {
+      "name": "engine-instruments",
+      "file": "02-engine-instruments.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 48.2,
+      "litFraction": 0.676,
+      "colors": 372
+    },
+    {
+      "name": "sheet-pad",
+      "file": "03-sheet-pad.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.8,
+      "litFraction": 0.6028,
+      "colors": 339
+    },
+    {
+      "name": "pilot-and-centre",
+      "file": "04-pilot-and-centre.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 60.3,
+      "litFraction": 0.7159,
+      "colors": 438
+    },
+    {
+      "name": "pedestal-cautions",
+      "file": "05-pedestal-cautions.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 35.5,
+      "litFraction": 0.7592,
+      "colors": 341
+    },
+    {
+      "name": "pedestal-radios",
+      "file": "06-pedestal-radios.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 35.3,
+      "litFraction": 0.7511,
+      "colors": 372
+    },
+    {
+      "name": "overhead",
+      "file": "07-overhead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 42.6,
+      "litFraction": 0.5765,
+      "colors": 334
+    },
+    {
+      "name": "collective",
+      "file": "08-collective.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 36.5,
+      "litFraction": 0.7858,
+      "colors": 365
+    },
+    {
+      "name": "right-door",
+      "file": "09-right-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 48.5,
+      "litFraction": 0.6185,
+      "colors": 330
+    },
+    {
+      "name": "left-door",
+      "file": "10-left-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.6,
+      "litFraction": 0.771,
+      "colors": 298
+    },
+    {
+      "name": "chin-bubble",
+      "file": "11-chin-bubble.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.8,
+      "litFraction": 0.8493,
+      "colors": 293
+    },
+    {
+      "name": "cargo",
+      "file": "12-cargo.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 39.6,
+      "litFraction": 0.9166,
+      "colors": 274
+    },
+    {
+      "name": "cargo-right",
+      "file": "13-cargo-right.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 39.9,
+      "litFraction": 0.7813,
+      "colors": 260
+    },
+    {
+      "name": "hover-battery",
+      "file": "14-hover-battery.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 42,
+      "litFraction": 0.576,
+      "colors": 331
+    },
+    {
+      "name": "battery-off",
+      "file": "15-battery-off.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 42.5,
+      "litFraction": 0.576,
+      "colors": 365
+    },
+    {
+      "name": "inverter-off",
+      "file": "16-inverter-off.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 56.9,
+      "litFraction": 0.6856,
+      "colors": 386
+    },
+    {
+      "name": "sheet-no-ac",
+      "file": "17-sheet-no-ac.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 41.9,
+      "litFraction": 0.6101,
+      "colors": 410
+    },
+    {
+      "name": "turn-ahead",
+      "file": "18-turn-ahead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77.4,
+      "litFraction": 0.8101,
+      "colors": 420
+    },
+    {
+      "name": "turn-instruments",
+      "file": "19-turn-instruments.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 52.6,
+      "litFraction": 0.7731,
+      "colors": 400
+    },
+    {
+      "name": "sheet-turn",
+      "file": "20-sheet-turn.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.3,
+      "litFraction": 0.6028,
+      "colors": 346
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.H.reset(new __G.THREE.Vector3(__G.PAD.x, __G.HOME_B.h + 2, __G.PAD.z), 0.8, true, 1), __G.HI.setCollective(0), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__hy = null, window.__hyI = setInterval(() => { if (__hy) { __G.head.yaw = __hy[0]; __G.head.pitch = __hy[1]; } }, 5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [0, 0], __G.head.yaw = 0, __G.head.pitch = 0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ nr: __G.H.rpm, n1: __G.H.n1, tq: __G.H.torque, egt: __G.H.egt, ac: __G.SY.ac, volts: __G.SY.volts, cautions: __G.SY.cautions })",
+      "value": {
+        "nr": 0.9967602523345639,
+        "n1": 0.793568028629215,
+        "tq": 11.470375736189297,
+        "egt": 444.6543609803903,
+        "ac": true,
+        "volts": 28,
+        "cautions": []
+      }
+    },
+    {
+      "expr": "(__hy = [0.18, -0.42], __G.head.yaw = 0.18, __G.head.pitch = -0.42, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const d = document.createElement('canvas'); d.id = '__sheet'; d.width = 1280; d.height = 720; Object.assign(d.style, { position: 'fixed', left: 0, top: 0, zIndex: 99, background: '#333' }); const c = d.getContext('2d'); c.fillStyle = '#333'; c.fillRect(0, 0, 1280, 720); let x = 0, y = 0; for (const cv of __G.cockpit.canvases().slice(0, -4)) { const s = 158; if (x + s > 1280) { x = 0; y += s; } c.drawImage(cv, x, y, s, s); x += s; } const cs = __G.cockpit.canvases(); c.drawImage(cs[cs.length - 4], 0, 480, 360, 240); c.drawImage(cs[cs.length - 3], 380, 474, 230, 246); c.drawImage(cs[cs.length - 2], 620, 474, 230, 246); c.drawImage(cs[cs.length - 1], 860, 560, 420, 94); document.body.appendChild(d); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(document.getElementById('__sheet').remove(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [-0.45, -0.3], __G.head.yaw = -0.45, __G.head.pitch = -0.3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.SY.gov = \"EMER\", __G.D.hp.xmsn = 0.3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ cautions: __G.SY.cautions, mc: __G.SY.masterCaution })",
+      "value": {
+        "cautions": [
+          "GOV EMER"
+        ],
+        "mc": true
+      }
+    },
+    {
+      "expr": "(__hy = [0.72, -0.95], __G.head.yaw = 0.72, __G.head.pitch = -0.95, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [1.05, -0.75], __G.head.yaw = 1.05, __G.head.pitch = -0.75, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.SY.gov = \"AUTO\", __G.D.hp.xmsn = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [1.45, 0.55], __G.head.yaw = 1.45, __G.head.pitch = 0.55, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [1.5, -0.95], __G.head.yaw = 1.5, __G.head.pitch = -0.95, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [-1.4, -0.1], __G.head.yaw = -1.4, __G.head.pitch = -0.1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [1.9, -0.05], __G.head.yaw = 1.9, __G.head.pitch = -0.05, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [0.05, -1.1], __G.head.yaw = 0.05, __G.head.pitch = -1.1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [2.5, -0.2], __G.head.yaw = 2.5, __G.head.pitch = -0.2, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [-2.5, -0.2], __G.head.yaw = -2.5, __G.head.pitch = -0.2, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [1.45, 0.55], __G.head.yaw = 1.45, __G.head.pitch = 0.55, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__at = id => { const b = __G.cockpit.hitBoxes.find(o => o.userData.sw === id); const p = new __G.THREE.Vector3(); b.getWorldPosition(p); p.project(__G.zCam); dispatchEvent(new MouseEvent('mousemove', { clientX: (p.x + 1) / 2 * innerWidth, clientY: (1 - p.y) / 2 * innerHeight })); return true; }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__b0 = __G.SY.bat, __at(\"bat\"), __G.renderer.domElement.dispatchEvent(new MouseEvent(\"mousedown\", { button: 0, bubbles: true })), __G.renderer.domElement.dispatchEvent(new MouseEvent(\"mouseup\", { button: 0, bubbles: true })), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ bat: __G.SY.bat, volts: __G.SY.volts, ac: __G.SY.ac })",
+      "value": {
+        "bat": false,
+        "volts": 28,
+        "ac": true
+      }
+    },
+    {
+      "expr": "(__G.SY.toggle(\"bat\"), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.SY.inv = false, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [0.15, -0.3], __G.head.yaw = 0.15, __G.head.pitch = -0.3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const d = document.createElement('canvas'); d.id = '__sheet'; d.width = 1280; d.height = 720; Object.assign(d.style, { position: 'fixed', left: 0, top: 0, zIndex: 99, background: '#333' }); const c = d.getContext('2d'); c.fillStyle = '#333'; c.fillRect(0, 0, 1280, 720); let x = 0, y = 0; for (const cv of __G.cockpit.canvases().slice(0, -4)) { const s = 158; if (x + s > 1280) { x = 0; y += s; } c.drawImage(cv, x, y, s, s); x += s; } const cs = __G.cockpit.canvases(); c.drawImage(cs[cs.length - 4], 0, 480, 360, 240); c.drawImage(cs[cs.length - 3], 380, 474, 230, 246); c.drawImage(cs[cs.length - 2], 620, 474, 230, 246); c.drawImage(cs[cs.length - 1], 860, 560, 420, 94); document.body.appendChild(d); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(document.getElementById('__sheet').remove(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.SY.inv = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.H.reset(new __G.THREE.Vector3(__G.PAD.x, 80, __G.PAD.z), 0.8, false, 1), __G.HI.setCollective(0.62), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__hy = [0, 0], __G.head.yaw = 0, __G.head.pitch = 0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ ias: __G.H.ias, vsi: __G.H.vel.y * 196.85, roll: __G.H.attitude().roll, pitch: __G.H.attitude().pitch, y: __G.H.pos.y, tq: __G.H.torque })",
+      "value": {
+        "ias": 40.426882583945165,
+        "vsi": 617.3902105888623,
+        "roll": -0.4552598205018295,
+        "pitch": -0.19277333612433342,
+        "y": 90.88899849625304,
+        "tq": 78.45739372571903
+      }
+    },
+    {
+      "expr": "(__hy = [0.12, -0.35], __G.head.yaw = 0.12, __G.head.pitch = -0.35, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const d = document.createElement('canvas'); d.id = '__sheet'; d.width = 1280; d.height = 720; Object.assign(d.style, { position: 'fixed', left: 0, top: 0, zIndex: 99, background: '#333' }); const c = d.getContext('2d'); c.fillStyle = '#333'; c.fillRect(0, 0, 1280, 720); let x = 0, y = 0; for (const cv of __G.cockpit.canvases().slice(0, -4)) { const s = 158; if (x + s > 1280) { x = 0; y += s; } c.drawImage(cv, x, y, s, s); x += s; } const cs = __G.cockpit.canvases(); c.drawImage(cs[cs.length - 4], 0, 480, 360, 240); c.drawImage(cs[cs.length - 3], 380, 474, 230, 246); c.drawImage(cs[cs.length - 2], 620, 474, 230, 246); c.drawImage(cs[cs.length - 1], 860, 560, 420, 94); document.body.appendChild(d); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(document.getElementById('__sheet').remove(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(clearInterval(__hyI), 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.cockpit.group.visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "['bat','gen','inv','engine','gov','hyd','trim','light','sas','radio','fire','mc','lowrpm','starter'].every(id => { const b = __G.cockpit.hitBoxes.find(o => o.userData.sw === id); if (!b) return false; const p = new __G.THREE.Vector3(); b.getWorldPosition(p); return p.distanceTo(__G.zCam.position) < 1.5; })",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(ahead)",
+      "ok": true,
+      "value": 0.7339
+    },
+    {
+      "expr": "__G.SY.cautions.includes(\"GOV EMER\") && __G.SY.masterCaution",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.SY.bat !== __b0",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__G.SY.ac",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.Z.alive",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:22:28.901Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 7/7 expects, 0 page errors, 0 console errors",
+  "durationMs": 689439,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/runs/2026-11-02_12-22-28-hueycockpit"
+}

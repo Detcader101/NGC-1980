@@ -1,0 +1,227 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: guards/UTF16 and exact request/cache key independent step
++ actual - expected
+... Skipped lines
+
+  {
+    calls: [
+      {
+        context: 1,
+        fn: 'POST',
+...
+    },
++   next: 2,
+-   next: 1,
+    nextBuffer: 1,
++   tickets: [
++     {
++       aborted: false,
++       buffer: null,
++       cached: false,
++       context: 1,
++       id: 1,
++       key: '{"text":"Ready","who":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\ud83d","role":"marine","urgent":false}',
++       pri: 1,
++       request: {
++         role: 'marine',
++         text: 'Ready',
++         urgent: false,
++         whoUnits: [
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           120,
++           55357
++         ]
++       },
++       state: 'pending',
++       voice: null
++     }
++   ]
+-   tickets: []
+  }
+
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/localvoices-state.mjs:50:270)
+    at async file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/localvoices.mjs:6:13
+    at async exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:23)
+    at async file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/localvoices.mjs:4:1 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    local: {
+      available: true,
+      voices: [ 'Local David', 'Local Zira' ],
+      bytes: 0,
+      active: 1,
+      queue: [],
+      jobs: [ 1 ],
+      cache: []
+    },
+    next: 2,
+    nextBuffer: 1,
+    tickets: [
+      {
+        id: 1,
+        cached: false,
+        state: 'pending',
+        buffer: null,
+        voice: null,
+        key: '{"text":"Ready","who":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\ud83d","role":"marine","urgent":false}',
+        request: {
+          text: 'Ready',
+          role: 'marine',
+          urgent: false,
+          whoUnits: [
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120,   120, 120, 120, 120, 120,
+            120, 120, 120, 120, 120, 55357
+          ]
+        },
+        context: 1,
+        pri: 1,
+        aborted: false
+      }
+    ],
+    calls: [
+      {
+        fn: 'POST',
+        id: 1,
+        key: '{"text":"Ready","who":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\ud83d","role":"marine","urgent":false}',
+        context: 1,
+        timeout: 5000,
+        headers: { 'X-NGC-Voice': '1', 'Content-Type': 'application/json' }
+      }
+    ],
+    last: 1
+  },
+  expected: {
+    local: {
+      available: true,
+      voices: [ 'Local David', 'Local Zira' ],
+      bytes: 0,
+      active: 1,
+      queue: [],
+      jobs: [ 1 ],
+      cache: []
+    },
+    next: 1,
+    nextBuffer: 1,
+    tickets: [],
+    calls: [
+      {
+        fn: 'POST',
+        id: 1,
+        key: '{"text":"Ready","who":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\ud83d","role":"marine","urgent":false}',
+        context: 1,
+        timeout: 5000,
+        headers: { 'X-NGC-Voice': '1', 'Content-Type': 'application/json' }
+      }
+    ],
+    last: 1
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.3

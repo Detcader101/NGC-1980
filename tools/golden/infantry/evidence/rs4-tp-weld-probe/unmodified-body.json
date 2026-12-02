@@ -1,0 +1,6629 @@
+{
+  "rows": [
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08540116608991907,
+      "currentRearOffAxis": 0.06295707733105217,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438915,
+      "currentRearOffAxis": 0.09153118203767355,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529481,
+      "currentRearOffAxis": 0.08641965820365659,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468428,
+      "currentRearOffAxis": 0.10413275868096425,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475453,
+        0.05993841156701783,
+        -0.0394217851226577
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026408396604616757,
+      "candidateShoulderWrist": [
+        0.5289829744199959,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14437965020868637,
+      "currentLongitudinalEyeRelief": 0.09947093970195565,
+      "currentRearOffAxis": 0.039108739750253065,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868637,
+          0.16644177922829867
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923891,
+      "currentRearOffAxis": 0.06725681785411318,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865753,
+      "currentRearOffAxis": 0.06512288360764683,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10739298776122588,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0031743846396967822,
+        0.054136660048559104,
+        0.00025633604786323705
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03661247592574132,
+      "candidateShoulderWrist": [
+        0.46131133500494836,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.10268594434730001,
+      "currentLongitudinalEyeRelief": 0.09132871097089895,
+      "currentRearOffAxis": 0.014300259367072915,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434730001,
+          0.19554005649491946
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03473352704957512,
+        0.06342257572980614,
+        -0.011453153807681082
+      ],
+      "candidateCheekAnchorHeadSdf": -0.025327912623282205,
+      "candidateShoulderWrist": [
+        0.4818778731530762,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.12380419888182789,
+      "currentLongitudinalEyeRelief": 0.10145965454301586,
+      "currentRearOffAxis": 0.043561884834083735,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12380419888182789,
+          0.19644388712199784
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00006499712625834819,
+        0.060722245923874096,
+        -0.023150391281847593
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03447313973578295,
+      "candidateShoulderWrist": [
+        0.48596778599274576,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12844891767890482,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12844891767890482,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374968,
+        0.06857347647036782,
+        -0.031212512214933263
+      ],
+      "candidateCheekAnchorHeadSdf": -0.022918597659846277,
+      "candidateShoulderWrist": [
+        0.5050398153817177,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14587620362630535,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630535,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00009346849369318289,
+        0.06394578332891743,
+        -0.04516339912511946
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023655621144086657,
+      "candidateShoulderWrist": [
+        0.5123743511862766,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.15243406965626366,
+      "currentLongitudinalEyeRelief": 0.09755888153873947,
+      "currentRearOffAxis": 0.04315667998904982,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626366,
+          0.19185542986617443
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716537,
+        0.071034871180234,
+        -0.04885217172049994
+      ],
+      "candidateCheekAnchorHeadSdf": -0.016260829058408904,
+      "candidateShoulderWrist": [
+        0.5298185751239552,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.16560236212717833,
+      "currentLongitudinalEyeRelief": 0.10349133410388975,
+      "currentRearOffAxis": 0.06450651870989166,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717833,
+          0.18716616092169813
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.19363812241066536,
+      "currentRearOffAxis": 0.10014124991412335,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129243,
+      "currentRearOffAxis": 0.10998878938615014,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.09326299727784033,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500016,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.02416754451057237,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.0543409609513951,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926926,
+        0.05138131051827366,
+        0.02752804693675094
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03251079175203258,
+      "candidateShoulderWrist": [
+        0.47698461048894003,
+        0.1951651655275025
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0683529411794773,
+          0.1517374352569557
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177866,
+        0.060751741998382514,
+        0.01780198846246625
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03210751897320667,
+      "candidateShoulderWrist": [
+        0.49654971268346304,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.0941282275648461,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0941282275648461,
+          0.15128722610334228
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.06000000000000005,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04250000000000005,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000006,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029567682668480887,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653565958,
+        0.06706506742535434,
+        0.0008179139656315781
+      ],
+      "candidateCheekAnchorHeadSdf": -0.0462901930842026,
+      "candidateShoulderWrist": [
+        0.47874067429660294,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10608903980627957,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.01637858363930501,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627957,
+          0.18149957713901077
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584331,
+        0.07389150832868796,
+        -0.006167328644659548
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02758388110187129,
+      "candidateShoulderWrist": [
+        0.49598097819204534,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12246935928058282,
+      "currentLongitudinalEyeRelief": 0.10181425551568554,
+      "currentRearOffAxis": 0.042696343930702124,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058282,
+          0.18082111815898755
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090155,
+      "currentRearOffAxis": 0.09673761273822362,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845665,
+      "currentRearOffAxis": 0.10940673826884786,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580408,
+      "currentRearOffAxis": 0.09324902435833685,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624818,
+      "currentRearOffAxis": 0.11323581495827406,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812487,
+      "currentRearOffAxis": 0.0987376821123117,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2436493194197646,
+      "currentRearOffAxis": 0.12416985556860187,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690408,
+      "currentRearOffAxis": 0.09179251177519646,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23349744395028055,
+      "currentRearOffAxis": 0.09928787852607691,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162108,
+      "currentRearOffAxis": 0.09019374754864377,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162108,
+      "currentRearOffAxis": 0.10644658207736535,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961163,
+        0.06075672119843854,
+        0.005239881403452217
+      ],
+      "candidateCheekAnchorHeadSdf": -0.041812931740566446,
+      "candidateShoulderWrist": [
+        0.546940265924468,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.0992424177710437,
+      "currentLongitudinalEyeRelief": 0.09107883287701285,
+      "currentRearOffAxis": 0.011927580833470274,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0992424177710437,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835134,
+      "currentRearOffAxis": 0.03910862745354202,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.02059176310910693,
+        0.0520085938454542,
+        0.02606870921282156
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02713603075435698,
+      "candidateShoulderWrist": [
+        0.5270962534786604,
+        0.21399585543258148
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.152448122690996e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.04086033421259856,
+          0.09893231328135033
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893165,
+        0.060008593845454206,
+        0.03542150921282161
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029538173925332235,
+      "candidateShoulderWrist": [
+        0.5307574663823788,
+        0.19124131815118592
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216429,
+      "currentRearOffAxis": 0.03432124549881068,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07345801476899093,
+          0.09543568520661838
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960725,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.031975356197610626,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371307
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629094,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.025679633804186322,
+        0.06714322172092069,
+        0.027343432324559158
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02629639287319862,
+      "candidateShoulderWrist": [
+        0.5147651315460776,
+        0.18999999999999992
+      ],
+      "chosenEyeRelief": 0.0865796002446039,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0865796002446039,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0056774104165977935,
+        0.06767362778696673,
+        0.03146857362509714
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03292237975591743,
+      "candidateShoulderWrist": [
+        0.47601324318016175,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000004,
+      "currentRearOffAxis": 6.807546495384211e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394069,
+          0.15359749530345546
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284212,
+        0.07452706088400207,
+        0.022041507416753814
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02232972625234578,
+      "candidateShoulderWrist": [
+        0.49384959081872437,
+        0.19000000000000009
+      ],
+      "chosenEyeRelief": 0.09382976625201904,
+      "currentLongitudinalEyeRelief": 0.08610520263629795,
+      "currentRearOffAxis": 0.032831529697026934,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201904,
+          0.15466220609005266
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08540116608991907,
+      "currentRearOffAxis": 0.06295707733105217,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438915,
+      "currentRearOffAxis": 0.09153118203767355,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529481,
+      "currentRearOffAxis": 0.08641965820365659,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468428,
+      "currentRearOffAxis": 0.10413275868096425,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475453,
+        0.05993841156701783,
+        -0.0394217851226577
+      ],
+      "candidateCheekAnchorHeadSdf": -0.025764162899869287,
+      "candidateShoulderWrist": [
+        0.5289829744199959,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14437965020868637,
+      "currentLongitudinalEyeRelief": 0.09947093970195565,
+      "currentRearOffAxis": 0.039108739750253065,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868637,
+          0.16644177922829867
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923891,
+      "currentRearOffAxis": 0.06725681785411318,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865753,
+      "currentRearOffAxis": 0.06512288360764683,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10739298776122588,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0031743846396967822,
+        0.054136660048559104,
+        0.00025633604786323705
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03661247592574132,
+      "candidateShoulderWrist": [
+        0.46131133500494836,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.10268594434730001,
+      "currentLongitudinalEyeRelief": 0.09132871097089895,
+      "currentRearOffAxis": 0.014300259367072915,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434730001,
+          0.19554005649491946
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03473352704957512,
+        0.06342257572980614,
+        -0.011453153807681082
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02412885021772622,
+      "candidateShoulderWrist": [
+        0.4818778731530762,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.12380419888182789,
+      "currentLongitudinalEyeRelief": 0.10145965454301586,
+      "currentRearOffAxis": 0.043561884834083735,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12380419888182789,
+          0.19644388712199784
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00006499712625834819,
+        0.060722245923874096,
+        -0.023150391281847593
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03363647371895122,
+      "candidateShoulderWrist": [
+        0.48596778599274576,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12844891767890482,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12844891767890482,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374968,
+        0.06857347647036782,
+        -0.031212512214933263
+      ],
+      "candidateCheekAnchorHeadSdf": -0.022075552358808734,
+      "candidateShoulderWrist": [
+        0.5050398153817177,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14587620362630535,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630535,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00009346849369318289,
+        0.06394578332891743,
+        -0.04516339912511946
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023076124554784777,
+      "candidateShoulderWrist": [
+        0.5123743511862766,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.15243406965626366,
+      "currentLongitudinalEyeRelief": 0.09755888153873947,
+      "currentRearOffAxis": 0.04315667998904982,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626366,
+          0.19185542986617443
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716537,
+        0.071034871180234,
+        -0.04885217172049994
+      ],
+      "candidateCheekAnchorHeadSdf": -0.015620730196024377,
+      "candidateShoulderWrist": [
+        0.5298185751239552,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.16560236212717833,
+      "currentLongitudinalEyeRelief": 0.10349133410388975,
+      "currentRearOffAxis": 0.06450651870989166,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717833,
+          0.18716616092169813
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.19363812241066536,
+      "currentRearOffAxis": 0.10014124991412335,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129243,
+      "currentRearOffAxis": 0.10998878938615014,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.09326299727784033,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500016,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.02416754451057237,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.0543409609513951,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926926,
+        0.05138131051827366,
+        0.02752804693675094
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032506544284205234,
+      "candidateShoulderWrist": [
+        0.47698461048894003,
+        0.1951651655275025
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0683529411794773,
+          0.1517374352569557
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177866,
+        0.060751741998382514,
+        0.01780198846246625
+      ],
+      "candidateCheekAnchorHeadSdf": -0.030751744791500828,
+      "candidateShoulderWrist": [
+        0.49654971268346304,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.0941282275648461,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0941282275648461,
+          0.15128722610334228
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.06000000000000005,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04250000000000005,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000006,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02853517035267971,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653565958,
+        0.06706506742535434,
+        0.0008179139656315781
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04561800226485338,
+      "candidateShoulderWrist": [
+        0.47874067429660294,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10608903980627957,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.01637858363930501,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627957,
+          0.18149957713901077
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584331,
+        0.07389150832868796,
+        -0.006167328644659548
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02688683612761844,
+      "candidateShoulderWrist": [
+        0.49598097819204534,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12246935928058282,
+      "currentLongitudinalEyeRelief": 0.10181425551568554,
+      "currentRearOffAxis": 0.042696343930702124,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058282,
+          0.18082111815898755
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090155,
+      "currentRearOffAxis": 0.09673761273822362,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845665,
+      "currentRearOffAxis": 0.10940673826884786,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580408,
+      "currentRearOffAxis": 0.09324902435833685,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624818,
+      "currentRearOffAxis": 0.11323581495827406,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812487,
+      "currentRearOffAxis": 0.0987376821123117,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2436493194197646,
+      "currentRearOffAxis": 0.12416985556860187,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690408,
+      "currentRearOffAxis": 0.09179251177519646,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23349744395028055,
+      "currentRearOffAxis": 0.09928787852607691,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162108,
+      "currentRearOffAxis": 0.09019374754864377,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162108,
+      "currentRearOffAxis": 0.10644658207736535,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961163,
+        0.06075672119843854,
+        0.005239881403452217
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04124831056794971,
+      "candidateShoulderWrist": [
+        0.546940265924468,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.0992424177710437,
+      "currentLongitudinalEyeRelief": 0.09107883287701285,
+      "currentRearOffAxis": 0.011927580833470274,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0992424177710437,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835134,
+      "currentRearOffAxis": 0.03910862745354202,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.02059176310910693,
+        0.0520085938454542,
+        0.02606870921282156
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026950598628011403,
+      "candidateShoulderWrist": [
+        0.5270962534786604,
+        0.21399585543258148
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.152448122690996e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.04086033421259856,
+          0.09893231328135033
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893165,
+        0.060008593845454206,
+        0.03542150921282161
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029377061730366694,
+      "candidateShoulderWrist": [
+        0.5307574663823788,
+        0.19124131815118592
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216429,
+      "currentRearOffAxis": 0.03432124549881068,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07345801476899093,
+          0.09543568520661838
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960725,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.031874750574150464,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371307
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629094,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.025679633804186322,
+        0.06714322172092069,
+        0.027343432324559158
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02575928109700502,
+      "candidateShoulderWrist": [
+        0.5147651315460776,
+        0.18999999999999992
+      ],
+      "chosenEyeRelief": 0.0865796002446039,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0865796002446039,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0056774104165977935,
+        0.06767362778696673,
+        0.03146857362509714
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03250065546382588,
+      "candidateShoulderWrist": [
+        0.47601324318016175,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000004,
+      "currentRearOffAxis": 6.807546495384211e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394069,
+          0.15359749530345546
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284212,
+        0.07452706088400207,
+        0.022041507416753814
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02174099659890812,
+      "candidateShoulderWrist": [
+        0.49384959081872437,
+        0.19000000000000009
+      ],
+      "chosenEyeRelief": 0.09382976625201904,
+      "currentLongitudinalEyeRelief": 0.08610520263629795,
+      "currentRearOffAxis": 0.032831529697026934,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201904,
+          0.15466220609005266
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08540116608991907,
+      "currentRearOffAxis": 0.06295707733105217,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438915,
+      "currentRearOffAxis": 0.09153118203767355,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529481,
+      "currentRearOffAxis": 0.08641965820365659,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468428,
+      "currentRearOffAxis": 0.10413275868096425,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475453,
+        0.05993841156701783,
+        -0.0394217851226577
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026618022090706493,
+      "candidateShoulderWrist": [
+        0.5289829744199959,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14437965020868637,
+      "currentLongitudinalEyeRelief": 0.09947093970195565,
+      "currentRearOffAxis": 0.039108739750253065,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868637,
+          0.16644177922829867
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923891,
+      "currentRearOffAxis": 0.06725681785411318,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865753,
+      "currentRearOffAxis": 0.06512288360764683,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10739298776122588,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0031743846396967822,
+        0.054136660048559104,
+        0.00025633604786323705
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03661247592574132,
+      "candidateShoulderWrist": [
+        0.46131133500494836,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.10268594434730001,
+      "currentLongitudinalEyeRelief": 0.09132871097089895,
+      "currentRearOffAxis": 0.014300259367072915,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434730001,
+          0.19554005649491946
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03473352704957512,
+        0.06342257572980614,
+        -0.011453153807681082
+      ],
+      "candidateCheekAnchorHeadSdf": -0.0257256055122542,
+      "candidateShoulderWrist": [
+        0.4818778731530762,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.12380419888182789,
+      "currentLongitudinalEyeRelief": 0.10145965454301586,
+      "currentRearOffAxis": 0.043561884834083735,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12380419888182789,
+          0.19644388712199784
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00006499712625834819,
+        0.060722245923874096,
+        -0.023150391281847593
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03471955900768842,
+      "candidateShoulderWrist": [
+        0.48596778599274576,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12844891767890482,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12844891767890482,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374968,
+        0.06857347647036782,
+        -0.031212512214933263
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023337041528441,
+      "candidateShoulderWrist": [
+        0.5050398153817177,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14587620362630535,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630535,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00009346849369318289,
+        0.06394578332891743,
+        -0.04516339912511946
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02406426863548012,
+      "candidateShoulderWrist": [
+        0.5123743511862766,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.15243406965626366,
+      "currentLongitudinalEyeRelief": 0.09755888153873947,
+      "currentRearOffAxis": 0.04315667998904982,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626366,
+          0.19185542986617443
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716537,
+        0.071034871180234,
+        -0.04885217172049994
+      ],
+      "candidateCheekAnchorHeadSdf": -0.016591780315136424,
+      "candidateShoulderWrist": [
+        0.5298185751239552,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.16560236212717833,
+      "currentLongitudinalEyeRelief": 0.10349133410388975,
+      "currentRearOffAxis": 0.06450651870989166,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717833,
+          0.18716616092169813
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.19363812241066536,
+      "currentRearOffAxis": 0.10014124991412335,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129243,
+      "currentRearOffAxis": 0.10998878938615014,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.09326299727784033,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500016,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.02416754451057237,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.0543409609513951,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926926,
+        0.05138131051827366,
+        0.02752804693675094
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032511353396827036,
+      "candidateShoulderWrist": [
+        0.47698461048894003,
+        0.1951651655275025
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0683529411794773,
+          0.1517374352569557
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177866,
+        0.060751741998382514,
+        0.01780198846246625
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032444805896823324,
+      "candidateShoulderWrist": [
+        0.49654971268346304,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.0941282275648461,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0941282275648461,
+          0.15128722610334228
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.06000000000000005,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04250000000000005,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000006,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.030087392641038328,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653565958,
+        0.06706506742535434,
+        0.0008179139656315781
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04646658606664626,
+      "candidateShoulderWrist": [
+        0.47874067429660294,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10608903980627957,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.01637858363930501,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627957,
+          0.18149957713901077
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584331,
+        0.07389150832868796,
+        -0.006167328644659548
+      ],
+      "candidateCheekAnchorHeadSdf": -0.028225015889198523,
+      "candidateShoulderWrist": [
+        0.49598097819204534,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12246935928058282,
+      "currentLongitudinalEyeRelief": 0.10181425551568554,
+      "currentRearOffAxis": 0.042696343930702124,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058282,
+          0.18082111815898755
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090155,
+      "currentRearOffAxis": 0.09673761273822362,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845665,
+      "currentRearOffAxis": 0.10940673826884786,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580408,
+      "currentRearOffAxis": 0.09324902435833685,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624818,
+      "currentRearOffAxis": 0.11323581495827406,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812487,
+      "currentRearOffAxis": 0.0987376821123117,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2436493194197646,
+      "currentRearOffAxis": 0.12416985556860187,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690408,
+      "currentRearOffAxis": 0.09179251177519646,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23349744395028055,
+      "currentRearOffAxis": 0.09928787852607691,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162108,
+      "currentRearOffAxis": 0.09019374754864377,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162108,
+      "currentRearOffAxis": 0.10644658207736535,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961163,
+        0.06075672119843854,
+        0.005239881403452217
+      ],
+      "candidateCheekAnchorHeadSdf": -0.041934959299407513,
+      "candidateShoulderWrist": [
+        0.546940265924468,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.0992424177710437,
+      "currentLongitudinalEyeRelief": 0.09107883287701285,
+      "currentRearOffAxis": 0.011927580833470274,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0992424177710437,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835134,
+      "currentRearOffAxis": 0.03910862745354202,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.02059176310910693,
+        0.0520085938454542,
+        0.02606870921282156
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02716411487924461,
+      "candidateShoulderWrist": [
+        0.5270962534786604,
+        0.21399585543258148
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.152448122690996e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.04086033421259856,
+          0.09893231328135033
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893165,
+        0.060008593845454206,
+        0.03542150921282161
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029889274729684213,
+      "candidateShoulderWrist": [
+        0.5307574663823788,
+        0.19124131815118592
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216429,
+      "currentRearOffAxis": 0.03432124549881068,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07345801476899093,
+          0.09543568520661838
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960725,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032227316479068166,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371307
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629094,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.025679633804186322,
+        0.06714322172092069,
+        0.027343432324559158
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02714507243573317,
+      "candidateShoulderWrist": [
+        0.5147651315460776,
+        0.18999999999999992
+      ],
+      "chosenEyeRelief": 0.0865796002446039,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0865796002446039,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0056774104165977935,
+        0.06767362778696673,
+        0.03146857362509714
+      ],
+      "candidateCheekAnchorHeadSdf": -0.033878694295074105,
+      "candidateShoulderWrist": [
+        0.47601324318016175,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000004,
+      "currentRearOffAxis": 6.807546495384211e-17,
+      "detail": "high",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394069,
+          0.15359749530345546
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284212,
+        0.07452706088400207,
+        0.022041507416753814
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02341097183056574,
+      "candidateShoulderWrist": [
+        0.49384959081872437,
+        0.19000000000000009
+      ],
+      "chosenEyeRelief": 0.09382976625201904,
+      "currentLongitudinalEyeRelief": 0.08610520263629795,
+      "currentRearOffAxis": 0.032831529697026934,
+      "detail": "high",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201904,
+          0.15466220609005266
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08540116608991907,
+      "currentRearOffAxis": 0.06295707733105217,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438915,
+      "currentRearOffAxis": 0.09153118203767355,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529481,
+      "currentRearOffAxis": 0.08641965820365659,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468428,
+      "currentRearOffAxis": 0.10413275868096425,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475175,
+        0.059938411567018055,
+        -0.039421785122657475
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026408396604616868,
+      "candidateShoulderWrist": [
+        0.5289829744199955,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.14437965020868607,
+      "currentLongitudinalEyeRelief": 0.09947093970195561,
+      "currentRearOffAxis": 0.03910873975025304,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868607,
+          0.16644177922829867
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923888,
+      "currentRearOffAxis": 0.06725681785411317,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865753,
+      "currentRearOffAxis": 0.06512288360764683,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10739298776122588,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.003174384639696831,
+        0.054136660048559326,
+        0.0002563360478634591
+      ],
+      "candidateCheekAnchorHeadSdf": -0.036612475925741544,
+      "candidateShoulderWrist": [
+        0.4613113350049483,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10268594434729986,
+      "currentLongitudinalEyeRelief": 0.0913287109708989,
+      "currentRearOffAxis": 0.014300259367072899,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434729986,
+          0.19554005649491935
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03473352704957519,
+        0.06342257572980636,
+        -0.01145315380768075
+      ],
+      "candidateCheekAnchorHeadSdf": -0.025327912623282232,
+      "candidateShoulderWrist": [
+        0.4818778731530762,
+        0.19
+      ],
+      "chosenEyeRelief": 0.1238041988818278,
+      "currentLongitudinalEyeRelief": 0.10145965454301582,
+      "currentRearOffAxis": 0.04356188483408376,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.1238041988818278,
+          0.19644388712199778
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00006499712625834819,
+        0.060722245923873874,
+        -0.023150391281847815
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03447313973578283,
+      "candidateShoulderWrist": [
+        0.485967785992746,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.128448917678905,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.128448917678905,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374971,
+        0.06857347647036782,
+        -0.031212512214933597
+      ],
+      "candidateCheekAnchorHeadSdf": -0.022918597659846152,
+      "candidateShoulderWrist": [
+        0.5050398153817178,
+        0.19
+      ],
+      "chosenEyeRelief": 0.14587620362630555,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630555,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00009346849369321064,
+        0.06394578332891743,
+        -0.04516339912511946
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023655621144086657,
+      "candidateShoulderWrist": [
+        0.5123743511862766,
+        0.19
+      ],
+      "chosenEyeRelief": 0.15243406965626374,
+      "currentLongitudinalEyeRelief": 0.09755888153873947,
+      "currentRearOffAxis": 0.04315667998904982,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626374,
+          0.19185542986617443
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716529,
+        0.07103487118023377,
+        -0.04885217172050005
+      ],
+      "candidateCheekAnchorHeadSdf": -0.016260829058408886,
+      "candidateShoulderWrist": [
+        0.5298185751239552,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.16560236212717838,
+      "currentLongitudinalEyeRelief": 0.10349133410388973,
+      "currentRearOffAxis": 0.06450651870989166,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717838,
+          0.18716616092169808
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.19363812241066536,
+      "currentRearOffAxis": 0.10014124991412335,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129246,
+      "currentRearOffAxis": 0.10998878938615014,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.09326299727784033,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500018,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.024167544510572382,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.054340960951395116,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926898,
+        0.05138131051827344,
+        0.027528046936750955
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03251079175203252,
+      "candidateShoulderWrist": [
+        0.4769846104889399,
+        0.19516516552750254
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06835294117947725,
+          0.15173743525695588
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177866,
+        0.06075174199838229,
+        0.01780198846246632
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032107518973206635,
+      "candidateShoulderWrist": [
+        0.4965497126834628,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09412822756484604,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09412822756484604,
+          0.15128722610334244
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.060000000000000275,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.042500000000000274,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000028,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029567682668480946,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653565958,
+        0.06706506742535434,
+        0.0008179139656311618
+      ],
+      "candidateCheekAnchorHeadSdf": -0.046290193084202465,
+      "candidateShoulderWrist": [
+        0.4787406742966034,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10608903980627998,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.016378583639305017,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627998,
+          0.18149957713901066
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584328,
+        0.07389150832868796,
+        -0.006167328644659895
+      ],
+      "candidateCheekAnchorHeadSdf": -0.027583881101871273,
+      "candidateShoulderWrist": [
+        0.49598097819204573,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.12246935928058318,
+      "currentLongitudinalEyeRelief": 0.10181425551568556,
+      "currentRearOffAxis": 0.04269634393070214,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058318,
+          0.18082111815898738
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090155,
+      "currentRearOffAxis": 0.09673761273822362,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845665,
+      "currentRearOffAxis": 0.10940673826884785,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580397,
+      "currentRearOffAxis": 0.09324902435833667,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624807,
+      "currentRearOffAxis": 0.1132358149582739,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812487,
+      "currentRearOffAxis": 0.0987376821123117,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2436493194197646,
+      "currentRearOffAxis": 0.12416985556860188,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690408,
+      "currentRearOffAxis": 0.09179251177519646,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23349744395028055,
+      "currentRearOffAxis": 0.09928787852607691,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162094,
+      "currentRearOffAxis": 0.09019374754864361,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162095,
+      "currentRearOffAxis": 0.10644658207736518,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961218,
+        0.060756721198438765,
+        0.005239881403451995
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04181293174056656,
+      "candidateShoulderWrist": [
+        0.546940265924468,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.0992424177710437,
+      "currentLongitudinalEyeRelief": 0.09107883287701285,
+      "currentRearOffAxis": 0.011927580833470274,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0992424177710437,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835134,
+      "currentRearOffAxis": 0.03910862745354202,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.020591763109106848,
+        0.052008593845453976,
+        0.026068709212821672
+      ],
+      "candidateCheekAnchorHeadSdf": -0.027136030754357034,
+      "candidateShoulderWrist": [
+        0.5270962534786604,
+        0.2139958554325816
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000002,
+      "currentRearOffAxis": 6.869154506741516e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.040860334212598395,
+          0.09893231328135038
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893192,
+        0.060008593845453984,
+        0.03542150921282172
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02953817392533224,
+      "candidateShoulderWrist": [
+        0.5307574663823786,
+        0.19124131815118603
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216429,
+      "currentRearOffAxis": 0.03432124549881068,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07345801476899078,
+          0.09543568520661849
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960725,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.031975356197610626,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371302
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629102,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.02567963380418635,
+        0.06714322172092069,
+        0.027343432324559047
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026296392873198623,
+      "candidateShoulderWrist": [
+        0.5147651315460777,
+        0.19000000000000006
+      ],
+      "chosenEyeRelief": 0.08657960024460398,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.08657960024460398,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.005677410416597738,
+        0.06767362778696717,
+        0.03146857362509714
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032922379755917615,
+      "candidateShoulderWrist": [
+        0.4760132431801617,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000002,
+      "currentRearOffAxis": 6.869154506741516e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394067,
+          0.15359749530345557
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284206,
+        0.07452706088400207,
+        0.022041507416753592
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02232972625234584,
+      "candidateShoulderWrist": [
+        0.4938495908187243,
+        0.19000000000000009
+      ],
+      "chosenEyeRelief": 0.09382976625201903,
+      "currentLongitudinalEyeRelief": 0.08610520263629795,
+      "currentRearOffAxis": 0.032831529697026914,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 0,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 1,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201903,
+          0.1546622060900527
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08540116608991907,
+      "currentRearOffAxis": 0.06295707733105217,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438915,
+      "currentRearOffAxis": 0.09153118203767355,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529481,
+      "currentRearOffAxis": 0.08641965820365659,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468428,
+      "currentRearOffAxis": 0.10413275868096425,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475453,
+        0.05993841156701783,
+        -0.0394217851226577
+      ],
+      "candidateCheekAnchorHeadSdf": -0.025764162899869287,
+      "candidateShoulderWrist": [
+        0.5289829744199959,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14437965020868637,
+      "currentLongitudinalEyeRelief": 0.09947093970195565,
+      "currentRearOffAxis": 0.039108739750253065,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868637,
+          0.16644177922829867
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923891,
+      "currentRearOffAxis": 0.06725681785411318,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865753,
+      "currentRearOffAxis": 0.06512288360764683,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10739298776122588,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0031743846396967822,
+        0.054136660048559104,
+        0.00025633604786323705
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03661247592574132,
+      "candidateShoulderWrist": [
+        0.46131133500494836,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.10268594434730001,
+      "currentLongitudinalEyeRelief": 0.09132871097089895,
+      "currentRearOffAxis": 0.014300259367072915,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434730001,
+          0.19554005649491946
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03473352704957512,
+        0.06342257572980614,
+        -0.011453153807681082
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02412885021772622,
+      "candidateShoulderWrist": [
+        0.4818778731530762,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.12380419888182789,
+      "currentLongitudinalEyeRelief": 0.10145965454301586,
+      "currentRearOffAxis": 0.043561884834083735,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12380419888182789,
+          0.19644388712199784
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00006499712625834819,
+        0.060722245923874096,
+        -0.023150391281847593
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03363647371895122,
+      "candidateShoulderWrist": [
+        0.48596778599274576,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12844891767890482,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12844891767890482,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374968,
+        0.06857347647036782,
+        -0.031212512214933263
+      ],
+      "candidateCheekAnchorHeadSdf": -0.022075552358808734,
+      "candidateShoulderWrist": [
+        0.5050398153817177,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14587620362630535,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630535,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.00009346849369318289,
+        0.06394578332891743,
+        -0.04516339912511946
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023076124554784777,
+      "candidateShoulderWrist": [
+        0.5123743511862766,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.15243406965626366,
+      "currentLongitudinalEyeRelief": 0.09755888153873947,
+      "currentRearOffAxis": 0.04315667998904982,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626366,
+          0.19185542986617443
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716537,
+        0.071034871180234,
+        -0.04885217172049994
+      ],
+      "candidateCheekAnchorHeadSdf": -0.015620730196024377,
+      "candidateShoulderWrist": [
+        0.5298185751239552,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.16560236212717833,
+      "currentLongitudinalEyeRelief": 0.10349133410388975,
+      "currentRearOffAxis": 0.06450651870989166,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717833,
+          0.18716616092169813
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.19363812241066536,
+      "currentRearOffAxis": 0.10014124991412335,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129243,
+      "currentRearOffAxis": 0.10998878938615014,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.09326299727784033,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500016,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.02416754451057237,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.0543409609513951,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926926,
+        0.05138131051827366,
+        0.02752804693675094
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032506544284205234,
+      "candidateShoulderWrist": [
+        0.47698461048894003,
+        0.1951651655275025
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0683529411794773,
+          0.1517374352569557
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177866,
+        0.060751741998382514,
+        0.01780198846246625
+      ],
+      "candidateCheekAnchorHeadSdf": -0.030751744791500828,
+      "candidateShoulderWrist": [
+        0.49654971268346304,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.0941282275648461,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0941282275648461,
+          0.15128722610334228
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.06000000000000005,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04250000000000005,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000006,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02853517035267971,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653565958,
+        0.06706506742535434,
+        0.0008179139656315781
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04561800226485338,
+      "candidateShoulderWrist": [
+        0.47874067429660294,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10608903980627957,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.01637858363930501,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627957,
+          0.18149957713901077
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584331,
+        0.07389150832868796,
+        -0.006167328644659548
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02688683612761844,
+      "candidateShoulderWrist": [
+        0.49598097819204534,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12246935928058282,
+      "currentLongitudinalEyeRelief": 0.10181425551568554,
+      "currentRearOffAxis": 0.042696343930702124,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058282,
+          0.18082111815898755
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090155,
+      "currentRearOffAxis": 0.09673761273822362,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845665,
+      "currentRearOffAxis": 0.10940673826884786,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580408,
+      "currentRearOffAxis": 0.09324902435833685,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624818,
+      "currentRearOffAxis": 0.11323581495827406,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812487,
+      "currentRearOffAxis": 0.0987376821123117,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2436493194197646,
+      "currentRearOffAxis": 0.12416985556860187,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690408,
+      "currentRearOffAxis": 0.09179251177519646,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23349744395028055,
+      "currentRearOffAxis": 0.09928787852607691,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162108,
+      "currentRearOffAxis": 0.09019374754864377,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162108,
+      "currentRearOffAxis": 0.10644658207736535,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961163,
+        0.06075672119843854,
+        0.005239881403452217
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04124831056794971,
+      "candidateShoulderWrist": [
+        0.546940265924468,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.0992424177710437,
+      "currentLongitudinalEyeRelief": 0.09107883287701285,
+      "currentRearOffAxis": 0.011927580833470274,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0992424177710437,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835134,
+      "currentRearOffAxis": 0.03910862745354202,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.02059176310910693,
+        0.0520085938454542,
+        0.02606870921282156
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026950598628011403,
+      "candidateShoulderWrist": [
+        0.5270962534786604,
+        0.21399585543258148
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.152448122690996e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.04086033421259856,
+          0.09893231328135033
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893165,
+        0.060008593845454206,
+        0.03542150921282161
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029377061730366694,
+      "candidateShoulderWrist": [
+        0.5307574663823788,
+        0.19124131815118592
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216429,
+      "currentRearOffAxis": 0.03432124549881068,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07345801476899093,
+          0.09543568520661838
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960725,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.031874750574150464,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371307
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629094,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.025679633804186322,
+        0.06714322172092069,
+        0.027343432324559158
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02575928109700502,
+      "candidateShoulderWrist": [
+        0.5147651315460776,
+        0.18999999999999992
+      ],
+      "chosenEyeRelief": 0.0865796002446039,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0865796002446039,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0056774104165977935,
+        0.06767362778696673,
+        0.03146857362509714
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03250065546382588,
+      "candidateShoulderWrist": [
+        0.47601324318016175,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000004,
+      "currentRearOffAxis": 6.807546495384211e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394069,
+          0.15359749530345546
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284212,
+        0.07452706088400207,
+        0.022041507416753814
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02174099659890812,
+      "candidateShoulderWrist": [
+        0.49384959081872437,
+        0.19000000000000009
+      ],
+      "chosenEyeRelief": 0.09382976625201904,
+      "currentLongitudinalEyeRelief": 0.08610520263629795,
+      "currentRearOffAxis": 0.032831529697026934,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 2,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 2,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201904,
+          0.15466220609005266
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.0854011660899191,
+      "currentRearOffAxis": 0.06295707733105221,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09910110210438919,
+      "currentRearOffAxis": 0.09153118203767358,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.08774593769093561,
+      "currentRearOffAxis": 0.07615949279009172,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09834893308063566,
+      "currentRearOffAxis": 0.10397326342806829,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1927324581529482,
+      "currentRearOffAxis": 0.08641965820365641,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18518163178468441,
+      "currentRearOffAxis": 0.10413275868096408,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0009930975994475453,
+        0.05993841156701761,
+        -0.039421785122657586
+      ],
+      "candidateCheekAnchorHeadSdf": -0.026618022090706545,
+      "candidateShoulderWrist": [
+        0.5289829744199959,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14437965020868612,
+      "currentLongitudinalEyeRelief": 0.09947093970195561,
+      "currentRearOffAxis": 0.03910873975025305,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14437965020868612,
+          0.1664417792282984
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11148227671923899,
+      "currentRearOffAxis": 0.06725681785411318,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10291613106722597,
+      "currentRearOffAxis": 0.0540094342061569,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11226893106722596,
+      "currentRearOffAxis": 0.0802657667636733,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10084941750865763,
+      "currentRearOffAxis": 0.06512288360764693,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1073929877612261,
+      "currentRearOffAxis": 0.08824040475380035,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0031743846396967744,
+        0.054136660048559104,
+        0.0002563360478634591
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03661247592574132,
+      "candidateShoulderWrist": [
+        0.46131133500494836,
+        0.19
+      ],
+      "chosenEyeRelief": 0.10268594434729983,
+      "currentLongitudinalEyeRelief": 0.09132871097089895,
+      "currentRearOffAxis": 0.014300259367072915,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10268594434729983,
+          0.19554005649491923
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.034733527049575094,
+        0.06342257572980636,
+        -0.011453153807680971
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02572560551225428,
+      "candidateShoulderWrist": [
+        0.48187787315307623,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.12380419888182775,
+      "currentLongitudinalEyeRelief": 0.10145965454301586,
+      "currentRearOffAxis": 0.043561884834083735,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12380419888182775,
+          0.19644388712199762
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.0000649971262584037,
+        0.060722245923874096,
+        -0.02315039128184737
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03471955900768853,
+      "candidateShoulderWrist": [
+        0.48596778599274576,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.12844891767890482,
+      "currentLongitudinalEyeRelief": 0.09943209339114684,
+      "currentRearOffAxis": 0.029726776773066857,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12844891767890482,
+          0.1954739992876513
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03297429313374964,
+        0.06857347647036782,
+        -0.031212512214933263
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02333704152844102,
+      "candidateShoulderWrist": [
+        0.5050398153817177,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.14587620362630535,
+      "currentLongitudinalEyeRelief": 0.10765801130742078,
+      "currentRearOffAxis": 0.055009297352944374,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.14587620362630535,
+          0.1938363178344205
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.0000934684936932384,
+        0.06394578332891765,
+        -0.04516339912511913
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02406426863548033,
+      "candidateShoulderWrist": [
+        0.5123743511862763,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.15243406965626358,
+      "currentLongitudinalEyeRelief": 0.09755888153873955,
+      "currentRearOffAxis": 0.04315667998904989,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.15243406965626358,
+          0.19185542986617465
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03388499591716532,
+        0.071034871180234,
+        -0.048852171720499826
+      ],
+      "candidateCheekAnchorHeadSdf": -0.016591780315136497,
+      "candidateShoulderWrist": [
+        0.529818575123955,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.16560236212717822,
+      "currentLongitudinalEyeRelief": 0.1034913341038898,
+      "currentRearOffAxis": 0.0645065187098917,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": -0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.16560236212717822,
+          0.18716616092169824
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.1936381224106654,
+      "currentRearOffAxis": 0.10014124991412313,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.18358323515129246,
+      "currentRearOffAxis": 0.10998878938615016,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21036153826004092,
+      "currentRearOffAxis": 0.09430513699980693,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2010087382600409,
+      "currentRearOffAxis": 0.1102524102869945,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22659457269927968,
+      "currentRearOffAxis": 0.0932629972778403,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21768599675429334,
+      "currentRearOffAxis": 0.11484295786500015,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.09152657329135791,
+      "currentRearOffAxis": 0.024167544510572396,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.1008793732913579,
+      "currentRearOffAxis": 0.05434096095139513,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10061209997276402,
+      "currentRearOffAxis": 0.033072166559976926,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10996489997276401,
+      "currentRearOffAxis": 0.060297668380342236,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10450463502728405,
+      "currentRearOffAxis": 0.03610500791082441,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.11385743502728404,
+      "currentRearOffAxis": 0.05910499076117454,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.004524879730926967,
+        0.05138131051827366,
+        0.02752804693675094
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03251135339682703,
+      "candidateShoulderWrist": [
+        0.4769846104889398,
+        0.19516516552750254
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 6.938893903907228e-18,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06835294117947725,
+          0.15173743525695593
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.027965489783177838,
+        0.060751741998382514,
+        0.017801988462466292
+      ],
+      "candidateCheekAnchorHeadSdf": -0.032444805896823345,
+      "candidateShoulderWrist": [
+        0.4965497126834627,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09412822756484604,
+      "currentLongitudinalEyeRelief": 0.08360243443270367,
+      "currentRearOffAxis": 0.033574290605626105,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09412822756484604,
+          0.15128722610334255
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -6.071532165918825e-18,
+        0.060000000000000275,
+        0.014551183947573511
+      ],
+      "candidateCheekAnchorHeadSdf": -0.042500000000000274,
+      "candidateShoulderWrist": [
+        0.4766158262198706,
+        0.19
+      ],
+      "chosenEyeRelief": 0.09044881605242652,
+      "currentLongitudinalEyeRelief": 0.08446689923587894,
+      "currentRearOffAxis": 0.007726623641199225,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09044881605242652,
+          0.1677801243271933
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.032400000000000005,
+        0.06800000000000028,
+        0.0033326367426775617
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03008739264103839,
+      "candidateShoulderWrist": [
+        0.49743064668696196,
+        0.19
+      ],
+      "chosenEyeRelief": 0.11102016325732245,
+      "currentLongitudinalEyeRelief": 0.09381969923587893,
+      "currentRearOffAxis": 0.03866395280942331,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.11102016325732245,
+          0.16745123891929647
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.0034906554653566235,
+        0.06706506742535434,
+        0.0008179139656312034
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04646658606664614,
+      "candidateShoulderWrist": [
+        0.47874067429660333,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.10608903980627998,
+      "currentLongitudinalEyeRelief": 0.09206550976859532,
+      "currentRearOffAxis": 0.01637858363930501,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.10608903980627998,
+          0.18149957713901071
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03596804274584331,
+        0.07389150832868796,
+        -0.006167328644659728
+      ],
+      "candidateCheekAnchorHeadSdf": -0.028225015889198502,
+      "candidateShoulderWrist": [
+        0.4959809781920455,
+        0.18999999999999997
+      ],
+      "chosenEyeRelief": 0.12246935928058304,
+      "currentLongitudinalEyeRelief": 0.10181425551568554,
+      "currentRearOffAxis": 0.04269634393070207,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.0,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.12246935928058304,
+          0.1808211181589875
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.22748710663090144,
+      "currentRearOffAxis": 0.09673761273822346,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.21896202119845654,
+      "currentRearOffAxis": 0.10940673826884768,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24353745684580408,
+      "currentRearOffAxis": 0.09324902435833685,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23307104676624818,
+      "currentRearOffAxis": 0.11323581495827406,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2562424608812485,
+      "currentRearOffAxis": 0.09873768211231156,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24364931941976448,
+      "currentRearOffAxis": 0.12416985556860177,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": -0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24012474055690397,
+      "currentRearOffAxis": 0.09179251177519629,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.2334974439502804,
+      "currentRearOffAxis": 0.09928787852607673,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.24175917056162108,
+      "currentRearOffAxis": 0.09019374754864377,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": -0.23240637056162108,
+      "currentRearOffAxis": 0.10644658207736535,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.012201934181961135,
+        0.060756721198438765,
+        0.005239881403451773
+      ],
+      "candidateCheekAnchorHeadSdf": -0.04193495929940764,
+      "candidateShoulderWrist": [
+        0.5469402659244683,
+        0.19000000000000003
+      ],
+      "chosenEyeRelief": 0.09924241777104409,
+      "currentLongitudinalEyeRelief": 0.09107883287701304,
+      "currentRearOffAxis": 0.01192758083347043,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09924241777104409,
+          0.10247222900860942
+        ]
+      ],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": null,
+      "candidateCheekAnchorHeadSdf": null,
+      "candidateShoulderWrist": null,
+      "chosenEyeRelief": null,
+      "currentLongitudinalEyeRelief": 0.10317389624835153,
+      "currentRearOffAxis": 0.039108627453542114,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [],
+      "yaw": 0.0
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.020591763109106875,
+        0.0520085938454542,
+        0.02606870921282156
+      ],
+      "candidateCheekAnchorHeadSdf": -0.027164114879244645,
+      "candidateShoulderWrist": [
+        0.5270962534786605,
+        0.21399585543258154
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.152448122690996e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.04086033421259848,
+          0.09893231328135033
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.011808236890893165,
+        0.060008593845454206,
+        0.03542150921282161
+      ],
+      "candidateCheekAnchorHeadSdf": -0.029889274729684213,
+      "candidateShoulderWrist": [
+        0.5307574663823789,
+        0.19124131815118603
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07982565801216428,
+      "currentRearOffAxis": 0.03432124549881066,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": -0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0734580147689908,
+          0.09543568520661838
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        -0.007145144079960655,
+        0.05904437151524844,
+        0.029562016606951902
+      ],
+      "candidateCheekAnchorHeadSdf": -0.03222731647906817,
+      "candidateShoulderWrist": [
+        0.5019596174962824,
+        0.20037350276371307
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000001,
+      "currentRearOffAxis": 7.144028522217822e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.06203853424629094,
+          0.12557044538597983
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.025679633804186336,
+        0.06714322172092069,
+        0.027343432324559158
+      ],
+      "candidateCheekAnchorHeadSdf": -0.02714507243573317,
+      "candidateShoulderWrist": [
+        0.5147651315460776,
+        0.18999999999999992
+      ],
+      "chosenEyeRelief": 0.0865796002446039,
+      "currentLongitudinalEyeRelief": 0.08308933260612983,
+      "currentRearOffAxis": 0.033701595894369794,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.0,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.0865796002446039,
+          0.12434184164368955
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.005677410416597836,
+        0.06767362778696695,
+        0.03146857362509703
+      ],
+      "candidateCheekAnchorHeadSdf": -0.033878694295074264,
+      "candidateShoulderWrist": [
+        0.47601324318016175,
+        0.19086900384633987
+      ],
+      "chosenEyeRelief": 0.075,
+      "currentLongitudinalEyeRelief": 0.07500000000000002,
+      "currentRearOffAxis": 6.869154506741516e-17,
+      "detail": "low",
+      "eyeReference": "sourceSocket",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.07397113970394067,
+          0.15359749530345546
+        ]
+      ],
+      "yaw": 0.5
+    },
+    {
+      "candidateCheekAnchorHeadLocal": [
+        0.03732767270284219,
+        0.07452706088400163,
+        0.022041507416753703
+      ],
+      "candidateCheekAnchorHeadSdf": -0.023410971830565508,
+      "candidateShoulderWrist": [
+        0.4938495908187243,
+        0.18999999999999995
+      ],
+      "chosenEyeRelief": 0.09382976625201933,
+      "currentLongitudinalEyeRelief": 0.08610520263629809,
+      "currentRearOffAxis": 0.0328315296970269,
+      "detail": "low",
+      "eyeReference": "rightPupilPole",
+      "face": 1,
+      "lean": 0.5,
+      "pitch": 0.6,
+      "seed": 4,
+      "validLongitudinalEyeReliefIntervals": [
+        [
+          0.09382976625201933,
+          0.15466220609005288
+        ]
+      ],
+      "yaw": 0.5
+    }
+  ],
+  "scope": "Diagnostic only: longitudinal rigid fit on a fixed current body; authored links preserved, search40..250mm not an authentic calibration. Cheek-anchor SDF is one reference point, not stock surface clearance or proof of cheek weld."
+}

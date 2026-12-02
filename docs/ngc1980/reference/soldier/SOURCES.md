@@ -1,0 +1,55 @@
+# The soldier from the ground up: sources (soldier0, 2026-11-23)
+
+Every request: User-Agent `texture-tools/1.0`, nothing naming the project or its user. Downloads that may not be
+committed are under `native/tools/blueprint/src/soldier/` (gitignored); nothing from any game's files. A document's
+cover (and title page) was read before it was stored or measured; what it says is in the "Cover" column.
+
+## Period documents (form and dimensions of the kit, the body)
+
+| File (gitignored path) | Source URL | Licence / cover | What it shows, what was read |
+|---|---|---|---|
+| `refs/fm21-15-1977.pdf` (61.7 MB scan, 118 images, no text layer) | https://ciehub.info/ref/FM/21-15_1977.pdf (index https://ciehub.info/ref/FM/21-15.html) | US Army field manual, 15 Feb 1977, public domain; cover and title page read (images 0 and 1): no distribution restriction printed | FM 21-15 *Care and Use of Individual Clothing and Equipment*. Read: cover (an M1-helmeted soldier in ALICE LC-1 suspenders, belt, two ammunition cases, canteen, first-aid case, M16A1); contents (img 2: armor vest p.42, helmet / liner / camouflage cover p.47, boots p.18, ALICE fighting load p.89-91, M1956 section); p.42-43 (img 22: Army ballistic-nylon armor vest, two bellows pockets, grenade hangers, three-quarter collar, sizes by chest 36½ / 37-40½ / 41-44½ / 45 in); p.90-91 (img 46: ALICE fighting-load figure: belt, suspenders, two small-arms ammunition cases, canteen and cover, first-aid / compass case, intrenching-tool carrier; belt medium < 30 in waist, large ≥ 30 in). Page p is in image ⌊p/2⌋+1 |
+| `refs/fm30-40-1975.pdf` (10.2 MB, text layer + JPX plates) | https://archive.org/download/FM30-40_1975/FM30-40_text.pdf | US Army FM 30-40 *Handbook on Soviet Ground Forces*, 30 June 1975: "on an unclassified basis"; GPO sale copy (Stock 008-020-00600-9); Google-scan wrapper page (asks non-commercial use of the scan file; the work is a US government work) | Read as text: issue field equipment of the Soviet infantryman (steel helmet, poncho / shelter half, entrenching tool on the belt, field dressings, gas mask / cape / gloves / decontamination packet in a bag on the belt, field pack, rolled overcoat); AKM with 30-round magazine; Appendix B plates (fig. B-7 "Enlisted field and work dress uniforms", p. B-8 = PDF p. 266) are JPEG 2000 images not viewable here: **to be read by the build job** (Python/Pillow or the browser) |
+| `refs/nasa-rp1024-v2.pdf` (7.0 MB, 434 pp.) | https://everyspec.com/NASA/NASA-General/download.php?spec=NRP-1024_VOL-2_JUL1978.052357.pdf | NASA Reference Publication 1024 Vol. II (1978), US government work, no restriction on the cover | *Anthropometric Source Book* vol. II: 61 surveys incl. **#33 Marine Enlisted 1966** (n = 2008, the survey nearest our 1980 Marines). The data pages are scanned tables whose text layer is unreadable OCR: **the build job renders the pages for survey 33 and transcribes stature, segment lengths, breadths** (vol. I on NTRS is 485 MB: not fetched) |
+| `refs/ansurMen.csv` (956 kB, n = 1774) | https://tools.openlab.psu.edu/publicData/ansurMen.csv (SHA-256 `bd7b4bc2…2e9004e`, the same file Sol measured) | ANSUR 1988 (Gordon et al. 1989, US Army, public domain); per-subject data, men | Percentiles computed with `tools/ansur.mjs` (scratch): see findings part 3, "The body" |
+
+Located, not stored: FM 100-2-3 *The Soviet Army: Troops, Organization and Equipment* (1991, supersedes 16 July 1984),
+https://irp.fas.org/doddir/army/fm100-2-3.pdf (the host answered 202 with no body to an automated request);
+FMFM 6-5 *Marine Rifle Squad* (1978 reprint) and FMFM 6-4 (1978), already cited in `findings/infantry-doctrine-sources.md`;
+TM 9-1005-249-10 (M16A1), FM 23-9 (1974), FM 23-31 (M203, 1972), FM 23-67 (M60): cited in the infantry's weapon
+data and `reference/people/SOURCES.md`; NPS-FM-09-118 (M1955 vest shoulder rope ridge) and MIL-C-43742B (LC-2
+canteen cover) in `reference/infantry-figure-quality/SOURCES.md`.
+
+Dating of the utilities (secondary sources, to be settled by a dated 1980 photograph): ERDL camouflage utilities
+general issue to the Marine Corps from 1976-77 (https://en.wikipedia.org/wiki/ERDL_pattern, CC BY-SA, the 1976 claim
+tagged "citation needed"; https://en.wikipedia.org/wiki/Battle_Dress_Uniform: "introduced to the USMC in 1977 as they
+phased out the olive green OG-107"); the camouflage utility uniform (woodland) adopted 1982 (Marine Corps training
+command uniform history, https://www.trngcmd.marines.mil/Portals/207/Docs/FMTBE/Student%20Materials/FMSO%20Manual/uniform.doc,
+read by search only); ALICE reaching Marine reserve units "around 1980" (veterans' history, by search only).
+
+## Targets for feel and look (published by the studios or measured)
+
+| Source | Licence | What was taken |
+|---|---|---|
+| A. Hogge (Activision Central Tech), *Controller to display latency in Call of Duty*, https://www.activision.com/cdn/research/Hogge_Akimitsu_Controller_to_display.pdf (130 pp., read as text) | © Activision: numbers and URL only | in-engine latency (input sample → scan-out) 20.3 ms vs 57.3 ms in two Black Ops 4 configurations; ground truth 64.7 / 101.4 ms; the constant 44 ms outside the game (controller, OS, display); 60 Hz as "a cornerstone of the franchise"; late input sampling and camera reprojection as the means |
+| M. Grigsby (Infinity Ward animation director), "Modern Warfare Initial Intel: Detailing Advancements in Animation and Authenticity", Activision blog, July 2019, https://blog.activision.com/call-of-duty/2019-07/Modern-Warfare-Initial-Intel-Detailing-Advancements-in-Animation-and-Authenticity | © Activision: quoted features only | "Active Idle" (quick muscular corrections instead of a ship's-deck sway); the weapon not bolted to the camera (moves on stairs); "leading with the head, and then the gun travels behind"; weight per weapon class (an LMG stiffer); separate tactical and empty reloads, every magazine change physical; reload in ADS stays on target; slight magnification of scopes at the hip |
+| G. Smith, J. Cecot, "Modern Warfare Multiplayer First Look: New Gameplay Mechanics", Activision blog, Aug 2019, https://blog.activision.com/call-of-duty/2019-08/Modern-Warfare-Multiplayer-First-Look-New-Gameplay-Mechanics | © Activision: features only | doors (use, sprint through, ADS-use opens a crack silently, push); **mounting** on vertical and horizontal edges in ADS (a pivot, recoil dissipated, released by moving); tactical sprint (weapon positioned differently, a burst); stance set: prone shuffle, crouch, creep, walk, run, sprint |
+| Ubisoft, "Behind the Wall series: Cover and Lean" (Rainbow Six Siege, pre-release), https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4MERFPCTtVYWfVgtrZX6iu/behind-the-wall-series-cover-and-lean | © Ubisoft: rules quoted | the 3C "Golden Rules" (input driven, no contextual locks, always able to aim and shoot, two-handed actions cancellable at once, no camera motion throwing the player off); free lean in any stance, in ADS, while moving, from prone; exposure of the head when leaning |
+| Ubisoft, "Weapon recoil overhaul" (2017), https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1k3EGuOGxKxe6mhOlFBhbj/weapon-recoil-overhaul | © Ubisoft: rules and numbers | multi-stage deterministic recoil (first shot exact, per-shot data sets, no RNG, families of patterns); the parallax fault of a viewmodel at a fixed 50° FOV against a 60-90° world, fixed by removing the sight offset |
+| Ubisoft, Y9S1 Designer's Notes, https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes | © Ubisoft: numbers | ADS times from idle / walk per class (AR 520 ms, LMG 560, marksman 520, handgun 240, shotgun 340, MP 380, SMG 460), from sprint in the same proportion; ADS curves fast / medium / slow by class; iron sights +10 % ADS speed; LMG movement −10 % |
+| Ubisoft, Y4S4.3 Designer's Notes, https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/71EW9FjKU1MKEcLmoJDLF9/y4s4.3-designer | © Ubisoft: numbers | ADS times raised: assault rifles and DMRs 0.30 → 0.40 s, SMGs 0.20 → 0.30 s |
+| Ubisoft, Y7S4 Pre-season Designer's Notes, https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1ijmpKD6RrqMiD5VrEqt1i/y7s4-preseason-designers-notes (by search) | © Ubisoft: number | ADS movement normalised to 2.34 m/s for all operators (was 2.6 / 2.73 for 2- / 3-speed) |
+| Tom Clancy wiki, "Rainbow Six: Armor and Speed", https://tomclancy.wiki.gg/wiki/Rainbow_Six:Armor_and_Speed | community (CC BY-SA): numbers only | 3-speed ≈ 5 m/s, 2-speed 90 % (≈ 4.5), 1-speed 75 % (≈ 3.75) |
+| Warzone patch notes (tracker.gg, 18 May 2020), via search: "FAL ADS transition-in 280 ms -> 260 ms" | press: number only | the scale of a rifle's time to the sights in that game |
+| Billing D. C. et al. (2015), load carriage and tactical combat movements (ACU research bank, via search) | paper: numbers only | +0.8 % time per kg of load over 30 m break-contact sprints, +1.1 %/kg over 6 m fire-and-movement bounds |
+| Bohemia Interactive community wiki, *Arma Reforger: Animation Editor*, *Human Variables*, *Weapon Animation* (https://community.bistudio.com/wiki/Arma_Reforger:Animation_Editor and siblings, read by search; the site answered 403 to the generic User-Agent) | © Bohemia: features only | Reforger's animation is a node graph of conditions over clips (Workspaces), with character-controller variables (aim IK among them) and locomotion sync; authored in Blender, exported as TXA, compiled to ANM |
+
+## Assets read (part 4 of the findings)
+
+| Download (gitignored) | Source | Licence (where its text is) |
+|---|---|---|
+| `makehuman/base.obj`, `default.mhskel`, `default_weights.mhw`, `LICENSE.md` | https://github.com/makehumancommunity/makehuman (`makehuman/data/3dobjs`, `data/rigs`) | CC0 1.0 for the assets (base mesh, proxies, targets, rigs, weights, clothes, poses): `LICENSE.md` part C; the weights file carries `"license": "CC0"` |
+| `makehuman/rig.game_engine.json`, `rig.cmu_mb.json` | https://github.com/makehumancommunity/mpfb2 `src/mpfb/data/rigs/standard/` | MPFB2 `LICENSE.ASSETS.md` (CC0 for the data; the add-on's code is GPL-3, a tool, not shipped) |
+| `ual/ual-standard.zip` (Universal Animation Library, Standard, 45 clips) | https://opengameart.org/content/universal-animation-library (Quaternius) | CC0 1.0: `License.txt` inside the zip, and the OpenGameArt page |
+| `100style/Neutral_FW.bvh`, `Neutral_FR.bvh`, `Neutral_TR1.bvh`, `Dataset_List.csv`, `Frame_Cuts.csv` (fetched as single members of the 1.47 GB zip by HTTP range requests) | https://zenodo.org/records/8127870 (100STYLE, Mason, Starke, Komura 2022) | CC BY 4.0 (Zenodo record metadata; project page https://ianxmason.github.io/100style/: credit "The 100STYLE Dataset - Ian Mason") |
+| `polyhaven/stretch_poplin_{diff,nor_gl,rough,ao,disp}_1k.jpg` | https://polyhaven.com/a/stretch_poplin (Colormass photography, Rico Cilliers processing) | CC0 1.0 (Poly Haven licence; the project's existing sets are the same, `CREDITS.md`) |

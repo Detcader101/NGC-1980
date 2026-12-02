@@ -1,0 +1,10 @@
+{
+  "exit_code": 143,
+  "completed_summaries": 322,
+  "totals": [
+    615,
+    0,
+    2
+  ],
+  "interpretation": "Not claimed as successful command; rerun follows. No failure summary in captured log."
+}

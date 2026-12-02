@@ -1,0 +1,9 @@
+{
+ "image": "../../../docs/ngc1980/reference/m113a2/fig1-4-traceable-side.png",
+ "out": "trace-side.json",
+ "source": "TM 55-2350-224-14 (HQDA, Transportability Guidance: M113 family, 1993) fig. 1-4 'M113A3 and M113A2', side view, all dimensions in inches; US government work, public domain. Native page scan 1105 x 1613 (PDF via military-references.com). Crop x 180-720, y 190-440 (traceable.py whitens the roof stowage frames aft of the cupola, the approach / departure lines and the M113A3 fuel-tank callout). Scale 2.287 px/in = 90.04 px/m from the 191.5 in hull (438 px); the 105 in roadwheel span reads 239 px (-0.5 %), the 98.3 in height over the MG 224.8 px (+0.3 %)",
+ "frame": "M113A2 hull frame (trackfm): x right, y up, z aft; origin on the ground midway between roadwheels 1 and 5 (native x 412.5, crop 232.5); ground native y 426.5 (crop 236.5)",
+ "threshold": 150, "eraseLen": 400, "dilate": 2,
+ "side": { "x0": 24, "x1": 462, "rows": [20, 236], "s": 90.04, "zAtX0": -2.3156, "groundPx": 236.5, "yGround": 0,
+   "centre": [[-2.32, 0.95], [2.55, 0.95]], "exclude": { "top": [], "bottom": [] } }
+}

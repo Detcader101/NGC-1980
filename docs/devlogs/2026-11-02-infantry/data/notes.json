@@ -1,0 +1,316 @@
+{
+  "title": "Infantry: hands, weapon handling and grounded strides",
+  "date": "2026-11-02",
+  "summary": [
+    "Articulated hands, continuous action channels, grounded standing strides and a developer review panel are integrated into the existing Marine. This is an incremental procedural-art pass toward the requested handling feel; the character and world retain their stylized geometry.",
+    "The visual review caught two gaps that passing state assertions missed: disconnected wrists during self-aid, and a machine-gun capture in which no reload had started. Both are documented below with the corrected evidence. Isolated performance measurements are pending; the shared-load capture run is not a valid timing comparison."
+  ],
+  "reproduce": [
+    "From the repository root: node tools/serve.mjs --port 8766; open /dev/infantry.html?lab&ui=0. Add &fixed for paused review, or open / and leave the Huey with Y for the full Marine.",
+    "Regression: npm --prefix tools test. Browser fixtures: node tools/snap.mjs tools/scenes/infantry-lab.mjs; infantrydrills.mjs; infantrysights.mjs; marine.mjs; marinepolish.mjs; infantry-reach.mjs. Set CHROME_PATH to the installed Chrome launcher. Final follow-up: node tools/snap.mjs tools/scenes/infantry-transitions.mjs --capture.",
+    "Captures: node tools/snap.mjs tools/scenes/infantry-media.mjs --capture --out tools/runs/NEW-media. Isolated sampling: node tools/benchmark.mjs tools/scenes/infantry-fidelity.mjs --frames 120 --no-capture --baseline tools/runs/infantry-fidelity-before/result.json --out tools/runs/NEW-fidelity; repeat without --baseline for infantry-gait.mjs and infantry-handling.mjs. Run one browser at a time with no CPU test batches. Use new output directories."
+  ],
+  "changes": [
+    {
+      "title": "Hands and weapon surfaces",
+      "change": "The rigid block fingers are replaced by two skinned hand meshes, each with ten bones and 3,000 triangles. Finger curl, thumb opposition and trigger-index poses follow the authored action targets. Bevels, mechanical details and restrained material highlights improve close-up weapon shapes; reflected prism faces now wind correctly.",
+      "observed": "The matched rifle-inspection frames show the same range and action sample before and after. The current hand has a rounded palm and individual bent fingers; the receiver and handguard have additional surface detail. The retained stylized geometry and visible intersections keep this well short of scanned hands or authored AAA weapon art.",
+      "checks": [
+        "Weapon presentation: 32/32 assertions, including finite geometry, material and triangle budgets, unchanged sight/hand anchors and outward-facing reflected prisms.",
+        "Final animation: 47/47 assertions, covering articulation, springs, sparse-channel interpolation, event delivery, reach, overlay boundaries, pistol release timing, reuse and reset behavior."
+      ],
+      "limitations": [
+        "Vertex-coloured Phong/Lambert surfaces have no authored roughness, normal or wear textures. Fingers are posed procedurally rather than solved against weapon surfaces."
+      ],
+      "media": [
+        {
+          "run": "before",
+          "shot": "rifle-inspect",
+          "label": "Baseline — b31de6e",
+          "caption": "Original rigid fingers in the rifle-inspection fixture.",
+          "reviewed": true
+        },
+        {
+          "run": "shared-load-media-timings-invalid",
+          "shot": "rifle-inspect",
+          "label": "Current — 2d4cdf4 game content",
+          "caption": "Articulated hand and revised rifle surfaces at the same scripted action sample.",
+          "reviewed": true
+        },
+        {
+          "run": "weapons",
+          "shot": "m1911_inspect",
+          "label": "Pistol inspection",
+          "caption": "Pistol shape and held-hand pose in the production weapon drill.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "shot": "machine-gun-idle",
+          "label": "M60 ready",
+          "caption": "Weapon and hand silhouette at the range. The weapon remains low in this view.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Continuous weapon motion",
+      "change": "Reload channels interpolate on their own keys, so a magazine visibility event cannot interrupt hand travel. Analytic springs carry mouse movement, recoil and landing impulses through variable render steps. Brief idle adjustments and class-dependent weight add small movements between actions. Weapons, magazines and ejected cases use bounded reuse.",
+      "observed": "The clips retain the original and current tactical reload, plus current idle and inspection. Inspection brings the support hand and receiver into view. Much of the magazine travel happens near or below the lower edge; these clips cannot establish every handoff contact. Sixteen decoded frames per selected clip were reviewed in addition to the saved contact sheets.",
+      "checks": [
+        "Independent sparse-channel sampling and spring partition tests pass.",
+        "The full-game Marine scenario verifies that rendered shot impulses match authoritative shots and presentation transients clear on boarding."
+      ],
+      "limitations": [
+        "Capture overhead changes encoded playback speed. Encoded duration and the requested wall-time capture window are printed for each clip; neither is measured game FPS.",
+        "A continuous interpolation path does not establish natural anatomy or correct contact for every weapon action."
+      ],
+      "media": [
+        {
+          "run": "before",
+          "clip": "tactical-reload",
+          "label": "Baseline tactical reload",
+          "caption": "Original reload captured from b31de6e.",
+          "reviewed": true
+        },
+        {
+          "run": "shared-load-media-timings-invalid",
+          "clip": "tactical-reload",
+          "label": "Current tactical reload",
+          "caption": "Current reload at the same range; lower-frame occlusion limits handoff review.",
+          "reviewed": true
+        },
+        {
+          "run": "shared-load-media-timings-invalid",
+          "clip": "idle-breathing",
+          "label": "Current idle",
+          "caption": "Small breathing and ready-weapon adjustments over the recorded interval.",
+          "reviewed": true
+        },
+        {
+          "run": "shared-load-media-timings-invalid",
+          "clip": "weapon-inspection",
+          "label": "Current inspection",
+          "caption": "Weapon rotation and support-hand articulation.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Standing strides and stance coverage",
+      "change": "Standing locomotion uses a shared distance-driven phase and a two-bone leg solve relative to the root plane. Upper-body breathing is distributed through the torso, and the lateral bob waveform no longer jumps at phase wrap.",
+      "observed": "The third-person clips show alternating steps while walking, running and strafing in the production range. The torso and existing low-poly kit remain fairly stiff. The terrain has little contact shading, so the clips alone are not proof of perfectly planted feet.",
+      "checks": [
+        "Locomotion: 35/35 assertions, including foot height, segment length, stride phase, continuity, bounded breathing and body-overlay exits.",
+        "The capture-only gait/handling fixture passes 32/32 assertions, including standing, crouch, prone and preview-pose state checks."
+      ],
+      "limitations": [
+        "Grounding uses an ideal plane through the root. No persistent world-space foot locks, per-foot terrain sampling, stairs or turn-in-place system were added.",
+        "Seated, climb, swim and self-aid gallery poses are static scripted previews, not evidence of those transitions working in a mission."
+      ],
+      "media": [
+        {
+          "run": "media",
+          "clip": "third-walk",
+          "label": "Walk",
+          "caption": "Production range, following third-person camera.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "clip": "third-run",
+          "label": "Run",
+          "caption": "Higher-speed alternating strides over a short interval.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "clip": "third-strafe",
+          "label": "Strafe",
+          "caption": "Lateral movement and leg spread in the same range.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Body actions and the wrist defect",
+      "change": "Body overlays open the palms for swimming, ladders and aid; stationary sculling is periodic, and exits blend from the last hand target. Rendered self-aid then exposed a solver defect: arm length was clamped while the wrist target remained unreachable. The corrected solver keeps forearms connected to wrists and constrains body-action reach. A final boundary audit also found a hand snap at the first/last nonzero overlay weight. Blending the effective shoulder from the weapon solve to the body solve fixes that boundary without stretching the sleeves.",
+      "observed": "The earlier self-aid screenshot visibly separates hands from forearms despite nine passing scenario assertions. The corrected full-game screenshot shows connected wrists during the medical action. These use different scripted deck positions and cameras; they are a defect/fix illustration, not a matched pixel comparison. The final cancellation clip shows hands leaving the treatment pose; the following screenshot confirms the rifle has returned. Shared-load recording drops frames, so the mathematical boundary checks carry the precise continuity claim.",
+      "checks": [
+        "Earlier body fixture: 9/9 state assertions, but visual wrist failure retained here.",
+        "Corrected full-game reach fixture: 3/3 assertions; the aid action stays active and each forearm endpoint meets its wrist within 0.00001 scene units.",
+        "The final focused animation and locomotion suites include the reach correction.",
+        "Final transition fixture: 12/12 checks across actual Marine aid cancellation and the empty-pistol reload. M16/M60 boundary tests cover first nonzero and final zero overlay weight."
+      ],
+      "limitations": [
+        "Weapon and throw targets retain their authored grip points by allowing a virtual shoulder shift when required. This is a presentation approximation rather than a full anatomical shoulder rig.",
+        "Earlier ladder and swim screenshots predate the final reach correction; they demonstrate only the recorded poses."
+      ],
+      "media": [
+        {
+          "run": "body-earlier-visual-defect",
+          "shot": "self-aid-first-person",
+          "label": "Earlier visual failure",
+          "caption": "Passing state checks did not detect the floating wrists.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "shot": "self-aid-connected-wrists",
+          "label": "Corrected wrist reach",
+          "caption": "Connected forearms and wrists during full-game self-aid.",
+          "reviewed": true
+        },
+        {
+          "run": "body-earlier-visual-defect",
+          "shot": "ladder-first-person",
+          "label": "Ladder pose — earlier revision",
+          "caption": "Open fingers and ladder reach in the scripted body fixture.",
+          "reviewed": true
+        },
+        {
+          "run": "body-earlier-visual-defect",
+          "shot": "swim-first-person",
+          "label": "Swim pose — earlier revision",
+          "caption": "Open palms above the water surface.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "clip": "self-aid-return-to-rifle",
+          "label": "Self-aid cancellation",
+          "caption": "The recorded exit from treatment. The short encoded clip ends during the return; the following still shows the settled weapon.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "shot": "self-aid-returned-to-rifle",
+          "label": "Returned rifle",
+          "caption": "After cancellation, the medical action and overlay are inactive and the rifle is visible again.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Weapon action coverage and a stronger capture fixture",
+      "change": "The handling fixture exercises pistol tactical reload, M60 reload, M203 reload and LAW extension through production actions. Visual review found that the first M60 capture was idle: its only belt was already loaded. The corrected fixture supplies a spare belt in scripted inventory and asserts the action starts before recording progresses. The final pistol audit found that sparse interpolation was closing an empty slide before the magazine was inserted. Reload slide position now follows the simulation release event; the hand gesture also recognizes the pistol-specific slideRelease key.",
+      "observed": "The corrected M60 clip visibly opens and closes the feed cover; the LAW clip raises the extended launcher and sights. Pistol and M203 handling are mostly near the bottom edge. The M203 round-visible assertion checks state, but its selected frame does not clearly expose the round to the camera.",
+      "checks": [
+        "Corrected combined media run: 32/32 assertions, zero timing samples and zero browser errors.",
+        "Each action is asserted active at the start and complete with the expected weapon state at the end. The fixture-only spare M60 belt does not change the game loadout.",
+        "Earlier media run: 28/28 state assertions; its M60 video was visually rejected. Raw results are retained for audit.",
+        "Final empty-pistol fixture confirms the slide stays locked at 50% and after insertion at 80%, closes after release at 94%, and finishes with a live chamber. Loaded reloads stay closed in the focused suite."
+      ],
+      "limitations": [
+        "A completed reload state is distinct from a visibly correct reload. These captures cover one action for each selected weapon, not all failures, retention policies and ammunition combinations."
+      ],
+      "media": [
+        {
+          "run": "media",
+          "clip": "pistol-handling",
+          "label": "Pistol tactical reload",
+          "caption": "The pistol tilts and returns; much of the handwork falls below the frame.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "clip": "machine-gun-handling",
+          "label": "M60 reload — corrected fixture",
+          "caption": "Feed cover opens, handling proceeds, and the weapon returns ready.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "clip": "launcher-handling",
+          "label": "M203 reload",
+          "caption": "Open support hand and launcher handling; round contact is poorly exposed.",
+          "reviewed": true
+        },
+        {
+          "run": "media",
+          "clip": "law-handling",
+          "label": "LAW extension",
+          "caption": "Launcher extends and rises to the ready position.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "shot": "pistol-mag-in-slide-locked",
+          "label": "Magazine in, slide still locked",
+          "caption": "At 80% of the empty reload, the newly inserted magazine has not released the slide.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "shot": "pistol-slide-released",
+          "label": "Slide released",
+          "caption": "After the production release event, the slide is forward and the chamber is live.",
+          "reviewed": true
+        },
+        {
+          "run": "transitions",
+          "clip": "pistol-empty-reload",
+          "label": "Empty pistol reload",
+          "caption": "The support hand reaches the slide stop late in the reload; much of the magazine handling remains below the frame.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Review controls and full-game integration",
+      "change": "The developer range now exposes pause, single-step, quarter/half-speed playback, view selection, weapon selection and action controls. The full-game host queues simulation events until presentation consumes them, selects world-collision touchdown events, and clears motion on spawn and exit.",
+      "observed": "The panel works at desktop and narrow widths. The Marine run covers walking on a moving deck, firing at a target, tactical magazine retention, medical inventory interactions and reboarding. A separate five-metre fall test found 77 approximate soldier-body landing events for one actual world-collision touchdown; only the latter drives the full-game landing response.",
+      "checks": [
+        "Review panel: 11/11 assertions; Marine integration: 17/17; weapon drills: 6/6; no recorded page or console errors.",
+        "Host integration: 9/9 assertions for event accumulation, authoritative landing and clearing transients.",
+        "Recovery full gate: 551/551 entries (492 syntax modules and 59 test batches), before the final wrist and pistol corrections. Final focused suites after those fixes: animation 47, motion 35, host 9 and core infantry 90; presentation 32 unchanged. All 24 changed JavaScript modules passed syntax checks."
+      ],
+      "limitations": [
+        "The host suite was added after full-gate enumeration and ran separately. The full gate was not rerun after the final reach, overlay-boundary and pistol corrections; the affected focused suites and rendered transition fixture were rerun.",
+        "Scripted placement, injuries and peaceful fixtures do not establish unscripted mission endurance or multiplayer behavior."
+      ],
+      "media": [
+        {
+          "run": "lab",
+          "shot": "animation-review-desk",
+          "label": "Desktop review panel",
+          "caption": "Production animation controls with pause and single-step.",
+          "reviewed": true
+        },
+        {
+          "run": "lab",
+          "shot": "animation-review-narrow",
+          "label": "Narrow review panel",
+          "caption": "Controls remain accessible at the tested narrow viewport.",
+          "reviewed": true
+        },
+        {
+          "run": "marine",
+          "shot": "walking-the-deck-in-a-seaway",
+          "label": "Full-game Marine",
+          "caption": "Moving-deck walking in the actual game, with scripted starting placement.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Performance evidence and its limits",
+      "change": "Timings are collected separately from screenshots and recording. The isolated runner waits for other test browsers and CPU batches to finish, then monitors for new test browsers during sampling and rejects contaminated attempts.",
+      "observed": "Isolated results are still pending. The shared-load-media-timings-invalid run contains useful visual evidence but was measured while other test browsers were active. Its timing table is preserved for audit and must not be treated as a performance regression or improvement. The original baseline also contains a 757 ms idle outlier, which is retained.",
+      "checks": [
+        "Matched comparison uses the same fidelity scene, seed, browser, renderer, viewport and 120-frame sampling policy."
+      ],
+      "limitations": [
+        "SwiftShader is a software renderer. One short run is not a stable estimate of a performance change, native GPU speed, headset comfort or large-squad behavior."
+      ],
+      "media": []
+    }
+  ],
+  "limitations": [
+    "The current character remains procedural and stylized. More anatomical hand authoring, polished item handoffs, body art, directional pose coverage and textured materials remain future work.",
+    "Terrain-aware feet, stairs and persistent planted-foot targets remain unimplemented.",
+    "No native GPU, real headset, large-squad or long-mission performance qualification is included.",
+    "The preserved shared-load timing run is excluded from isolated performance conclusions. The earlier wrist visual failure and ineffective M60 capture remain documented even though their state assertions passed.",
+    "The report retains multiple identified revisions: early lab/drill/Marine/body evidence, post-reach range clips, and the final transition fixture. Their raw game fingerprints distinguish them; earlier media are not relabelled as a new capture."
+  ]
+}

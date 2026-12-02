@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "status": "QUALIFIED",
+  "implementation_commit": "85b6ac67cd5e2ce19c4441a04222bcbd53c993e9",
+  "parent_qualified": "2ac3d2a7313b0d7efe5d8535acc81819210fb564",
+  "branch": "ngc/native-infantry-rs4",
+  "workspace": {
+    "passed": 581,
+    "failed": 0,
+    "ignored": 2
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_all_targets": true,
+    "cargo_jobs_max": 6
+  },
+  "goldens": {
+    "files": 74,
+    "cases": 7695,
+    "steps": 18189,
+    "bytes": 134461606,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 74,
+    "previous_73_hashes": "unchanged",
+    "audit": "pass",
+    "frozen": true
+  },
+  "marinesim": {
+    "cases": 8,
+    "independent_steps": 354,
+    "restored": 355864,
+    "restored_exact": 355864,
+    "next": 352571,
+    "next_exact": 352550,
+    "next_worst_relative": 9.591e-16,
+    "world_arguments": 318206,
+    "world_arguments_exact": 318199,
+    "world_arguments_worst_relative": 6.041e-16,
+    "outside": 0
+  },
+  "original_marinebench_assertions": {
+    "source": 23,
+    "native": 23,
+    "bounds": "unchanged"
+  },
+  "release_costs": {
+    "units": "microseconds",
+    "warmups": 256,
+    "samples": 4096,
+    "columns": [
+      "min",
+      "mean",
+      "worst"
+    ],
+    "Walker::step/walking/road/flat/1-60s": [
+      2.5,
+      2.634191,
+      38.671
+    ],
+    "MarineSim::step/healthy/rifleman/walking/flat/1-60s": [
+      58.251,
+      66.277434,
+      194.614
+    ],
+    "RichMarine::step/healthy/rifleman/stand/flat": [
+      26.15,
+      30.766544,
+      105.902
+    ],
+    "MarineAi::update/13-members/forced-think/no-targets": [
+      40.84,
+      42.662787,
+      90.462
+    ],
+    "FieldCare::step/9-healthy-members/no-casualty": [
+      0.48,
+      0.57929,
+      24.321
+    ],
+    "PlacementState::step/rifle/walk/no-events": [
+      0.58,
+      0.61188,
+      27.321
+    ],
+    "EventQueue/new-shot-enqueue-and-take": [
+      0.12,
+      0.137088,
+      12.37
+    ],
+    "action_sample/M16A1/tactical/L": [
+      0.05,
+      0.329978,
+      0.85
+    ],
+    "ActionState::step/M16A1/tactical/warm": [
+      3.64,
+      4.303713,
+      38.841
+    ],
+    "Viewmodel::update/M16A1/walk/warm/no-events": [
+      4.43,
+      4.663602,
+      36.411
+    ],
+    "pose_skeleton/M16A1/high/stand/flat-ground": [
+      12.92,
+      13.596605,
+      187.954
+    ]
+  },
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "318da2c0edcef47400c1cd5ddb04193ac58c1e1966a407d990b504553b8256af",
+    "native/crates/ngc-infantry/examples/runtime_costs.rs": "2d514c70981d00f1110e38ea9bade6d658190ec4664ecfb80d9f0723e5d0edb4",
+    "native/crates/ngc-infantry/src/lib.rs": "acec74d1c47c39b00ce976d00c1e4132605fb1ace8cd0192b733d4a30b9d566b",
+    "native/crates/ngc-infantry/src/marinesim.rs": "e0859155b3597160ca29d60eb7dd13ebf01b264f1386d48d5221236b5309b37a",
+    "native/crates/ngc-infantry/tests/marinebench.rs": "bda429304cd4bf99cbc09ecdb01acf0863a4b2a825ca4baa5a27356be2616eb6",
+    "native/crates/ngc-infantry/tests/marinesim.rs": "5d7922bfd1d5de3aeafa39e3cf99e4df14b5897b41a66658da04cdd42d3a3008",
+    "native/golden/infantry/marinesim.reference.json.gz": "3839b209051b4a6cdfd832abe8c5b25dc9b0290d866c64d313548fb00d449499",
+    "tools/golden/infantry/_support/marine-sim-state.mjs": "0975f12a89e8262c036778ddc6cc454b31c8f77fb611a607c72b599f2254d640",
+    "tools/golden/infantry/_support/run.mjs": "05f39078c1025d863758e54d37d6862a3a88c800ef68a394f07ce1bc0904a7da",
+    "tools/golden/infantry/evidence/rs4-marine-sim/state.json": "d084d9b5e8b84694d0351fb3e379a7248f075f4b8175b31edae4af0047ab39de",
+    "tools/golden/infantry/golden-manifest.json": "44b859181b5e3e17ca6eaf5f7cdcaca5c1b9405284491b417de508cd5f5e6686",
+    "tools/golden/infantry/marinesim.mjs": "d228afa2b20e928d3314bfc90d6bf7f3f4607c45ac5f020c9f64944933e859f2"
+  },
+  "evidence": {
+    "audit-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/audit-pre.log",
+      "bytes": 136,
+      "sha256": "4ab9210030232407bcdc586870e77cc5663d941812229a186809694cf572466b"
+    },
+    "audit.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/audit.log",
+      "bytes": 136,
+      "sha256": "4ab9210030232407bcdc586870e77cc5663d941812229a186809694cf572466b"
+    },
+    "bench-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/bench-first.log",
+      "bytes": 2537,
+      "sha256": "d1b3ee7489a4a48aacb801eee25ca35b1c3b60bf6a8b17da41a86fbb70c7519e"
+    },
+    "clippy-export-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/clippy-export-corrected.log",
+      "bytes": 177,
+      "sha256": "e3d2ce8cb28bcea689b1fa9fe6bc8a5670ca6955082f9ebc0a730b9a9cdec2ab"
+    },
+    "clippy-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/clippy-pre.log",
+      "bytes": 1280,
+      "sha256": "8afbc845844f88e137b30d1ef43360b2ad36f011fe9ca23083b4d5775f7d04f3"
+    },
+    "clippy.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/clippy.log",
+      "bytes": 70,
+      "sha256": "31572136c18a3d64d3961b792e0860b281c093f3d378c7358ca796f6977f5bb2"
+    },
+    "compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/compile-first.log",
+      "bytes": 704,
+      "sha256": "465912216ffead85f52322313f732695c8d567765d70ef078c479065c48840b0"
+    },
+    "determinism.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/determinism.log",
+      "bytes": 22454,
+      "sha256": "4abe12fea890a19314741c28eae34c7df443dd4e33d5152bb71ab5ad6bf17795"
+    },
+    "export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/export-first.log",
+      "bytes": 1090,
+      "sha256": "c000ba64aee71b289b4ea6815c5dc695ebab970e17a1a14a1394f4091cb30fc5"
+    },
+    "export-loader-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/export-loader-corrected.log",
+      "bytes": 152,
+      "sha256": "c051b2ecdc848bebfb6065e1e497c43cf60ed20bea6338a8b5ba78dda9ba1257"
+    },
+    "fmt.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "frozen-check.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/frozen-check.log",
+      "bytes": 64,
+      "sha256": "0e4e8d0d4c59ea722ff85e8a2f95b435a1a0e9ff9e2c850961314c6224471979"
+    },
+    "presentation-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/presentation-costs.log",
+      "bytes": 879,
+      "sha256": "c5c9a57eda02be9e4c29dfd90a98c33bb819be46c0c05ae0f7f8303e05c5bc45"
+    },
+    "replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/replay-first.log",
+      "bytes": 915,
+      "sha256": "5c90699a7a5e30d6b7310f298db8bbfce34be8ef40f40a83203c5fce53053609"
+    },
+    "runtime-costs-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/runtime-costs-corrected.log",
+      "bytes": 899,
+      "sha256": "b8e5e6c329e946a2aee5cfbefcf18020d520629052d16bb13f99dc3adf89ff45"
+    },
+    "runtime-costs-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/runtime-costs-pre.log",
+      "bytes": 1146,
+      "sha256": "e9c03e04f4ef16cff57bff3e71bbedf78a8586c57da06d2cc2f4f96ccd347ca1"
+    },
+    "runtime-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/runtime-costs.log",
+      "bytes": 791,
+      "sha256": "fd431a463a766e9e19b4bc28ce20d4688ae4c2b9e824bc736e44111d7bace6cc"
+    },
+    "scoped-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/scoped-corrected.log",
+      "bytes": 3274,
+      "sha256": "fa80c2f46b01dc630feff6147ace73268de1fea5093b8f497909aa56850f5c27"
+    },
+    "scoped-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/scoped-pre.log",
+      "bytes": 1146,
+      "sha256": "e9c03e04f4ef16cff57bff3e71bbedf78a8586c57da06d2cc2f4f96ccd347ca1"
+    },
+    "scoped.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/scoped.log",
+      "bytes": 3167,
+      "sha256": "511504ce2c006cdbccc4f2cf3e680f700f242f001f4764bf17da53b86480c33b"
+    },
+    "source-marinebench.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/source-marinebench.log",
+      "bytes": 1989,
+      "sha256": "8c39e1a79cd98d89e58ec31011f9f709004878c922fe90ea6c6db719d431eef3"
+    },
+    "state.json": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/state.json",
+      "bytes": 9630,
+      "sha256": "d084d9b5e8b84694d0351fb3e379a7248f075f4b8175b31edae4af0047ab39de"
+    },
+    "windows-gnu.log": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/windows-gnu.log",
+      "bytes": 177,
+      "sha256": "973682084a8d4f635fe135b475aa83f13aeb32ba62277649cfffaa3960d70c47"
+    },
+    "workspace.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-marine-sim/workspace.log.gz",
+      "bytes": 14813,
+      "sha256": "74045562508601603350195f80164e19fd378bfcfbec020cb7b45bb9a1769488"
+    }
+  }
+}

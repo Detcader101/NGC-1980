@@ -1,0 +1,24 @@
+[package]
+name = "ngc-sim"
+description = "NGC-1980 native: the whole war held together for a program (what main.js and tools/sim/headless.mjs do around war.js): one host over ngc-war, ngc-naval, ngc-air, ngc-ground, ngc-infantry and ngc-fx, built from a seed, stepped a frame at a time, read back to draw. Engine-free."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-war.workspace = true
+ngc-naval.workspace = true
+ngc-air.workspace = true
+ngc-ground.workspace = true
+ngc-infantry.workspace = true
+ngc-fx.workspace = true
+libm.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

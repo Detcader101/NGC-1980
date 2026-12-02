@@ -1,0 +1,24 @@
+PASS F9 is the default PTT binding
+PASS held keyboard key starts only one transmission
+PASS releasing keyboard while talk button is held does not send early
+PASS last held input releases one transmission
+PASS rebinding does not start the microphone
+PASS keyboard PTT binding survives reload
+PASS typing a bound letter in a text field does not transmit
+PASS browser modifier shortcuts are not captured as PTT
+PASS blur/cancel drops an unsent keyboard transmission
+PASS reload key cannot be bound
+PASS Escape cancels binding without changing the key
+PASS reset restores F9
+PASS a controller already held on connection must first be released
+PASS fresh bound controller press begins PTT
+PASS controller disconnect cancels without sending
+PASS reconnecting with the button held cannot start a transmission
+PASS controller release sends after a fresh press
+PASS paused game cannot start keyboard PTT
+PASS HOTAS PTT binding takes ownership of its button without firing a weapon
+PASS legacy raw button readers cannot fire while PTT owns the trigger
+PASS HOTAS PTT binding survives reload
+PASS unplugged controller has no active PTT binding
+PASS PTT on a gamepad trigger does not also increase throttle
+23/23 passed

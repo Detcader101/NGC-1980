@@ -1,0 +1,13 @@
+file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/view-pose-state.mjs:8
+ offset:[...p.actionOffset],last:id(p.lastAction),current:id(x.game.rifleman.cur.act),transition:p.transition,transitions:vm.animation.transitions,action:vm.animation.action,progress:vm.animation.progress,state:plain(vm.state),
+                                                                                 ^
+
+TypeError: Cannot read properties of undefined (reading 'act')
+    at actionState (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/view-pose-state.mjs:8:82)
+    at Object.read (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/viewhost.mjs:25:438)
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:61:32)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/viewhost.mjs:59:14
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/viewhost.mjs:47:7
+
+Node.js v22.23.3

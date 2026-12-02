@@ -1,0 +1,15 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.55s
+     Running tests/native_sights.rs (target/debug/deps/native_sights-e8973af25ecbcbbd)
+
+running 3 tests
+native sight ADS 60fps worst weapon step 0.006361022423m
+native sight ADS 150fps worst weapon step 0.002545200857m
+native sight ADS 360fps worst weapon step 0.001060552294m
+test native_ads_motion_is_continuous_at_60_150_360_fps_for_every_weapon ... ok
+test source_and_native_keep_same_events_rng_mechanical_state_and_gameplay ... ok
+783 actual ready sight poses: worst aperture/blade off-axis 0.00000000107640192m; worst eye-relief error 0.00000000000000003m
+test actual_aperture_and_blade_align_at_nominal_eye_relief_in_each_ready_weapon_and_aim_frame ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+

@@ -1,0 +1,35 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 8.09s
+     Running `target/release/examples/runtime_costs`
+timed fixture source result: 794 values, 794 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/stand/ordinary/1-30s: samples=4096 min_us=22.490000 mean_us=24.871232 worst_us=200.859000
+timed fixture source result: 794 values, 794 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/stand/medical-tick/1-30s: samples=4096 min_us=32.700000 mean_us=36.735976 worst_us=157.823000
+timed fixture source result: 794 values, 794 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/walk/ordinary/1-30s: samples=4096 min_us=22.760000 mean_us=25.311067 worst_us=83.762000
+timed fixture source result: 794 values, 794 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/walk/medical-tick/1-30s: samples=4096 min_us=33.041000 mean_us=36.865442 worst_us=116.142000
+timed fixture source result: 878 values, 878 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/fire/ordinary/1-30s: samples=4096 min_us=44.131000 mean_us=51.251358 worst_us=176.084000
+timed fixture source result: 878 values, 878 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/fire/medical-tick/1-30s: samples=4096 min_us=56.031000 mean_us=64.533125 worst_us=436.490000
+timed fixture source result: 839 values, 839 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/wounded/ordinary/1-30s: samples=4096 min_us=23.010000 mean_us=25.672064 worst_us=137.222000
+timed fixture source result: 839 values, 836 bit-identical (99.642 %), 0 outside rel 1e-9; worst rel err 1.140e-16 at wounded/medical-tick.rifleman.mods.med.tremor
+RichMarine::step/fixed-source/wounded/medical-tick/1-30s: samples=4096 min_us=34.090000 mean_us=39.105133 worst_us=121.433000
+timed fixture source result: 851 values, 851 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/treatment/ordinary/1-30s: samples=4096 min_us=24.760000 mean_us=29.353247 worst_us=158.253000
+timed fixture source result: 844 values, 844 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+RichMarine::step/fixed-source/treatment/medical-tick/1-30s: samples=4096 min_us=36.791000 mean_us=44.389225 worst_us=220.004000
+Walker::step/walking/road/flat/1-60s: samples=4096 min_us=2.550000 mean_us=2.725609 worst_us=58.321000
+FootCraft::update/default-slots/keyboard-walk/flat/1-60s: samples=4096 min_us=4.170000 mean_us=4.481573 worst_us=51.551000
+MarineInput::prepare_frame/keyboard-walk/no-UI/no-burden/1-60s: samples=4096 min_us=0.660000 mean_us=0.715322 worst_us=23.870000
+MarineSim::step/healthy/rifleman/walking/flat/1-60s: samples=4096 min_us=54.401000 mean_us=64.211705 worst_us=240.775000
+MarineCamera::step/first/walking-body/1-60s: samples=4096 min_us=0.370000 mean_us=0.398777 worst_us=22.540000
+RichMarine::step/healthy/rifleman/stand/flat: samples=4096 min_us=24.280000 mean_us=29.171969 worst_us=155.844000
+RichMarine::pose_source/owned-Clone-Send/standing-rifleman: samples=4096 min_us=1.810000 mean_us=1.919473 worst_us=45.221000
+MarineAi fixture: 13 squad members, no target/cover fixtures, force one think per call
+MarineAi::update/13-members/forced-think/no-targets: samples=4096 min_us=41.240000 mean_us=43.386754 worst_us=176.845000
+FieldCare::step/9-healthy-members/no-casualty: samples=4096 min_us=0.460000 mean_us=0.551692 worst_us=22.860000
+CareAdapter/14-healthy/owned-model-copy-in+step+copy-out: samples=4096 min_us=225.144000 mean_us=241.262550 worst_us=825.407000
+CareAdapter/14-healthy/shared-model-step/no-rich-copies: samples=4096 min_us=0.620000 mean_us=0.657894 worst_us=43.651000

@@ -1,0 +1,20 @@
+[package]
+name = "ngc-naval"
+description = "NGC-1980 native: the sea and the ships. Port of game/js/units/naval/** (the live sea, ship motion in a seaway, the weather, the carriers' decks, ship damage, deck operations and crew, sea life), game/js/ships.js, game/js/helm.js and war.js's ship side (makeShip, sailShip, deckY)."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-air.workspace = true
+ngc-war.workspace = true
+
+[dev-dependencies]
+ngc-models-naval.workspace = true
+ngc-golden.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

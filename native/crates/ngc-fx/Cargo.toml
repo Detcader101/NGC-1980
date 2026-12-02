@@ -1,0 +1,16 @@
+[package]
+name = "ngc-fx"
+description = "NGC-1980 native: the game's effects as a simulation (game/js/fx.js, renderkit/gamefx.js, effects.js): pools of particles, debris, decals and emitters, handed to the program as draw lists. Engine-free."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

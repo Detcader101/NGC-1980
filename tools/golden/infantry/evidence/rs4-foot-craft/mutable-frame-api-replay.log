@@ -1,0 +1,17 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0053]: method `update` has an incompatible type for trait
+  --> crates/ngc-infantry/tests/foot_craft_support/marine.rs:46:42
+   |
+46 |     fn update(&mut self, dt: f64, input: &mut Value, _: &mut dyn FootWorld, _: &mut dyn FootServices) {
+   |                                          ^^^^^^^^^^ types differ in mutability
+   |
+   = note: expected signature `fn(&mut Controller<'_>, _, &Value, &mut dyn FootWorld, &mut dyn FootServices)`
+              found signature `fn(&mut Controller<'_>, _, &mut Value, &mut dyn FootWorld, &mut dyn FootServices)`
+help: change the parameter type to match the trait
+   |
+46 -     fn update(&mut self, dt: f64, input: &mut Value, _: &mut dyn FootWorld, _: &mut dyn FootServices) {
+46 +     fn update(&mut self, dt: f64, input: &ngc_golden::Value, _: &mut dyn FootWorld, _: &mut dyn FootServices) {
+   |
+
+For more information about this error, try `rustc --explain E0053`.
+error: could not compile `ngc-infantry` (test "foot") due to 1 previous error

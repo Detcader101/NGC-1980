@@ -1,0 +1,156 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:51:34
+   |
+51 | ...   let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                    ^^
+   |
+help: must have an integer part
+   |
+51 |                     let parts=[[-0.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                  +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:51:37
+   |
+51 | ...   let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                       ^^
+   |
+help: must have an integer part
+   |
+51 |                     let parts=[[-.3,0.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                     +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:51:48
+   |
+51 | ...   let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                  ^^^
+   |
+help: must have an integer part
+   |
+51 |                     let parts=[[-.3,.3,0.],[0.,0.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                                +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:51:57
+   |
+51 | ...   let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                           ^^^
+   |
+help: must have an integer part
+   |
+51 |                     let parts=[[-.3,.3,0.],[0.,.95,0.],[0.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                                         +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:51:85
+   |
+51 | ...   let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                                                       ^^^
+   |
+help: must have an integer part
+   |
+51 |                     let parts=[[-.3,.3,0.],[0.,.95,0.],[.25,1.3,0.],[0.,1.7,0.],[0.,0.22,-1.]].map(|p|volume.part_at([x+p[0],y+p[1],z+p[2]]));
+   |                                                                                     +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:52:65
+   |
+52 | ...   let segments=[[[0.,1.,-3.],[0.,1.,3.]],[[0.,.22,-3.],[0.,.22,3.]],[[0.,3.,0.],[0.,-1.,0.]],[[3.,1.,-3.],[3.,1.,3.]]].map(|[a,b...
+   |                                                   ^^^
+   |
+help: must have an integer part
+   |
+52 |                     let segments=[[[0.,1.,-3.],[0.,1.,3.]],[[0.,0.22,-3.],[0.,.22,3.]],[[0.,3.,0.],[0.,-1.,0.]],[[3.,1.,-3.],[3.,1.,3.]]].map(|[a,b]|volume.seg_hit([a[0]+x,a[1]+y,a[2]+z],[b[0]+x,b[1]+y,b[2]+z],.02));
+   |                                                                 +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:52:78
+   |
+52 | ...   let segments=[[[0.,1.,-3.],[0.,1.,3.]],[[0.,.22,-3.],[0.,.22,3.]],[[0.,3.,0.],[0.,-1.,0.]],[[3.,1.,-3.],[3.,1.,3.]]].map(|[a,b...
+   |                                                                ^^^
+   |
+help: must have an integer part
+   |
+52 |                     let segments=[[[0.,1.,-3.],[0.,1.,3.]],[[0.,.22,-3.],[0.,0.22,3.]],[[0.,3.,0.],[0.,-1.,0.]],[[3.,1.,-3.],[3.,1.,3.]]].map(|[a,b]|volume.seg_hit([a[0]+x,a[1]+y,a[2]+z],[b[0]+x,b[1]+y,b[2]+z],.02));
+   |                                                                              +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:52:210
+   |
+52 | ...]|volume.seg_hit([a[0]+x,a[1]+y,a[2]+z],[b[0]+x,b[1]+y,b[2]+z],.02));
+   |                                                                   ^^^
+   |
+help: must have an integer part
+   |
+52 |                     let segments=[[[0.,1.,-3.],[0.,1.,3.]],[[0.,.22,-3.],[0.,.22,3.]],[[0.,3.,0.],[0.,-1.,0.]],[[3.,1.,-3.],[3.,1.,3.]]].map(|[a,b]|volume.seg_hit([a[0]+x,a[1]+y,a[2]+z],[b[0]+x,b[1]+y,b[2]+z],0.02));
+   |                                                                                                                                                                                                                  +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:88
+   |
+49 | ...   out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.2...
+   |                                                                          ^^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+0.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                        +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:94
+   |
+49 | ...   out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.2...
+   |                                                                                ^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+0.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                              +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:133
+   |
+49 | ...   out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.2...
+   |                                                                                                                       ^^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,0.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                                                                     +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:145
+   |
+49 | ...at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!(...
+   |                                                                   ^^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,0.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                                                                                 +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:153
+   |
+49 | ...3,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height...
+   |                                                                   ^^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],0.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                                                                                         +
+
+error: float literals must have an integer part
+  --> crates/ngc-infantry/tests/hit_volume.rs:49:196
+   |
+49 | ....22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s...
+   |                                                                   ^^^
+   |
+help: must have an integer part
+   |
+49 |                     out.json(&json!({"height":volume.height(),"part":volume.part_at([x+.23,y+.9,z]),"segments":[volume.seg_hit([-4.,.22,0.],[4.,.22,0.],.02),volume.seg_hit([-4.,1.,0.],[4.,1.,0.],0.02)]}),&json!({"height":s["height"],"part":s["part"],"segments":s["segments"]}),&count.to_string());
+   |                                                                                                                                                                                                    +
+
+error: could not compile `ngc-infantry` (test "hit_volume") due to 14 previous errors

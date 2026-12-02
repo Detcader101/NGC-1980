@@ -1,0 +1,12 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.78s
+     Running tests/occlusion.rs (target/debug/deps/occlusion-8ca53608d5ca61c6)
+
+running 2 tests
+test original_voicebench_narrow_door_muffles_speech ... ok
+voice wall intersection: 398 values, 398 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+voice wall ordered live world args: 1133 values, 1133 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test oriented_slabs_and_ordered_world_queries_match_source ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

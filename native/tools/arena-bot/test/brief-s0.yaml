@@ -1,0 +1,13 @@
+v: 0
+kind: brief
+event: e0-pad-to-pad
+seat: {craft: UH-1H, role: pilot, side: blue}
+goal: "land on pad-9 (FORGE): skids within 8.5 m of its centre, settled 2 s"
+land_limits: {sink_mps: 1.5, gs_mps: 3.0, tilt_deg: 10}
+limits: {tq_psi: 50, nr_pct: [90.7, 104.6], egt_c: 625}
+limit_s: 600
+rules: p0
+tick_hz: 360
+fov_deg: [91, 60]
+head_limits_deg: {yaw: 158, pitch: [-84, 40]}
+notes: "brg_deg: from the nose, + right; el_deg: above the horizon; rng_m: [estimate, band]; hud.spd_kt: the HUD's IAS figure, which is the ground speed; task.brg_deg / dist_m: the destination from the start pad; delta frames: changed keys only, gone: paths that left; actions: seq, set {cyclic [x+right, y+aft], collective 0..1, pedal +right}, press [sas, sas_on, sas_off, force_trim, engine, hyd_boost, fire_ext, landing_light], head {yaw_deg, pitch_deg}, resync, rate_hz"

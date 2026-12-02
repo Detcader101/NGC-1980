@@ -1,0 +1,139 @@
+{
+  "probes": [
+    {
+      "name": "BufferAttribute",
+      "draws": 0
+    },
+    {
+      "name": "BufferGeometry",
+      "draws": 4
+    },
+    {
+      "name": "Mesh",
+      "draws": 12
+    },
+    {
+      "name": "cold SDF hand",
+      "draws": 48
+    },
+    {
+      "name": "warm SDF hand",
+      "draws": 24
+    }
+  ],
+  "profileDraws": 100,
+  "stacks": [
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:61:5)",
+      16
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:61:5)",
+      16
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:61:5)",
+      16
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:61:5)",
+      16
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:86:3)",
+      4
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:86:3)",
+      4
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:86:3)",
+      4
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at new id (game/vendor/three.module.min.js:6:550928)\n    at nail (game/js/units/infantry/handkit.js:21:9)\n    at fpHand (game/js/units/infantry/handkit.js:86:3)",
+      4
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:33)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:33)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:33)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:33)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:82)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:82)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:82)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:82)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:147)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:147)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:147)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Es (game/vendor/three.module.min.js:6:105979)\n    at Es.clone (game/vendor/three.module.min.js:6:115217)\n    at sdfHandGeo (game/js/units/infantry/viewmodel.js:78:22)\n    at fitHand (game/js/units/infantry/viewmodel.js:219:147)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:18)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:18)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:18)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:18)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3546)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:59)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3575)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:59)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3604)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:59)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ],
+    [
+      "    at Gn (game/vendor/three.module.min.js:6:3633)\n    at new Lr (game/vendor/three.module.min.js:6:65034)\n    at new Bs (game/vendor/three.module.min.js:6:116300)\n    at fitHand (game/js/units/infantry/viewmodel.js:221:59)\n    at vm.update (game/js/units/infantry/viewmodel.js:686:7)",
+      1
+    ]
+  ]
+}

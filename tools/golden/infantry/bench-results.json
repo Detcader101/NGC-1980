@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "js_commit": "1ed57d44a7661d4bf164536ee3844b5a3b552ab6",
+  "node": "v22.23.3",
+  "results": [
+    {
+      "bench": "infantrybench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 90,
+      "failLines": 0,
+      "summary": [
+        "90 passed, 0 failed"
+      ],
+      "log": "evidence/infantry.log"
+    },
+    {
+      "bench": "medinvbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 109,
+      "failLines": 0,
+      "summary": [
+        "PASS  femoral bleed at 0:15 + strap & buckle, self: survive 30 min 29% (mean loss 2327 ml)    want 15-50%   [INFERRED: WALTERS: strap types failed on the thigh]",
+        "109 passed, 0 failed"
+      ],
+      "log": "evidence/medinv.log"
+    },
+    {
+      "bench": "buddyaidbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 28,
+      "failLines": 0,
+      "summary": [],
+      "log": "evidence/buddyaid.log"
+    },
+    {
+      "bench": "embarkbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 12,
+      "failLines": 0,
+      "summary": [
+        "12 passed, 0 failed"
+      ],
+      "log": "evidence/embark.log"
+    },
+    {
+      "bench": "footbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 28,
+      "failLines": 0,
+      "summary": [
+        "all passed"
+      ],
+      "log": "evidence/foot.log"
+    },
+    {
+      "bench": "infantrymotionbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 38,
+      "failLines": 0,
+      "summary": [
+        "38 passed, 0 failed"
+      ],
+      "log": "evidence/infantrymotion.log"
+    },
+    {
+      "bench": "infantryanimationbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 55,
+      "failLines": 0,
+      "summary": [
+        "55 passed, 0 failed"
+      ],
+      "log": "evidence/infantryanimation.log"
+    },
+    {
+      "bench": "infantryhostbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 9,
+      "failLines": 0,
+      "summary": [
+        "9 passed, 0 failed"
+      ],
+      "log": "evidence/infantryhost.log"
+    },
+    {
+      "bench": "infantrypresentationbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 33,
+      "failLines": 0,
+      "summary": [
+        "  20 exact rk=0 geometry/material contracts passed",
+        "33 passed, 0 failed"
+      ],
+      "log": "evidence/infantrypresentation.log"
+    },
+    {
+      "bench": "infantryterrainbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 195,
+      "failLines": 0,
+      "summary": [
+        "195 passed, 0 failed"
+      ],
+      "log": "evidence/infantryterrain.log"
+    },
+    {
+      "bench": "infantrytransitionbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 264,
+      "failLines": 0,
+      "summary": [
+        "264 passed, 0 failed"
+      ],
+      "log": "evidence/infantrytransition.log"
+    },
+    {
+      "bench": "peoplebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 7,
+      "failLines": 0,
+      "summary": [
+        "7 figure checks passed"
+      ],
+      "log": "evidence/people.log"
+    },
+    {
+      "bench": "facebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 1,
+      "failLines": 0,
+      "summary": [
+        "PASS facebench: bank current, 5 faces x 6 LODs within budget, kneel lowest point -0.010 m"
+      ],
+      "log": "evidence/face.log"
+    },
+    {
+      "bench": "firstpersonbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 1,
+      "failLines": 0,
+      "summary": [
+        "PASS 886 weapon/action/body/degenerate poses; maximum cuff error 2.24e-16 m; 99546 resident vertices; connected SDF surfaces without open boundaries, detailed weapons, support chirality, sleeve taper, hand morphs, inertial and overlay continuity checks."
+      ],
+      "log": "evidence/firstperson.log"
+    },
+    {
+      "bench": "thirdpersongripbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 6,
+      "failLines": 0,
+      "summary": [
+        "6 third-person grip checks passed"
+      ],
+      "log": "evidence/thirdpersongrip.log"
+    },
+    {
+      "bench": "tpgripprofilebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 1,
+      "failLines": 0,
+      "summary": [],
+      "log": "evidence/tpgripprofile.log"
+    },
+    {
+      "bench": "figurequalitybench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 22,
+      "failLines": 0,
+      "summary": [],
+      "log": "evidence/figurequality.log"
+    },
+    {
+      "bench": "figuresurfacebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 5,
+      "failLines": 0,
+      "summary": [
+        "PASS figure surfaces: 4 modes, 5 weapons × 3 states per mode; Node contracts only (GPU checks separate)."
+      ],
+      "log": "evidence/figuresurface.log"
+    },
+    {
+      "bench": "figurecrowdbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 1,
+      "failLines": 0,
+      "summary": [],
+      "log": "evidence/figurecrowd.log"
+    },
+    {
+      "bench": "voicebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 13,
+      "failLines": 0,
+      "summary": [
+        "13/13 passed"
+      ],
+      "log": "evidence/voice.log"
+    },
+    {
+      "bench": "voicecommandbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 38,
+      "failLines": 0,
+      "summary": [
+        "38/38 passed"
+      ],
+      "log": "evidence/voicecommand.log"
+    },
+    {
+      "bench": "voicebankbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 10,
+      "failLines": 0,
+      "summary": [
+        "10/10 optional voice-bank checks passed"
+      ],
+      "log": "evidence/voicebank.log"
+    },
+    {
+      "bench": "radionetbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 56,
+      "failLines": 0,
+      "summary": [
+        "56/56 passed"
+      ],
+      "log": "evidence/radionet.log"
+    },
+    {
+      "bench": "radiooperationsbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 46,
+      "failLines": 0,
+      "summary": [
+        "46/46 passed"
+      ],
+      "log": "evidence/radiooperations.log"
+    },
+    {
+      "bench": "baseradiobench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 18,
+      "failLines": 0,
+      "summary": [
+        "18/18 base-radio transaction checks passed"
+      ],
+      "log": "evidence/baseradio.log"
+    },
+    {
+      "bench": "pttbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 23,
+      "failLines": 0,
+      "summary": [
+        "23/23 passed"
+      ],
+      "log": "evidence/ptt.log"
+    },
+    {
+      "bench": "speechbench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 18,
+      "failLines": 0,
+      "summary": [
+        "18/18 passed"
+      ],
+      "log": "evidence/speech.log"
+    },
+    {
+      "bench": "livevoicebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 21,
+      "failLines": 0,
+      "summary": [
+        "21/21 passed"
+      ],
+      "log": "evidence/livevoice.log"
+    },
+    {
+      "bench": "unitvoicebench",
+      "exit": 0,
+      "signal": null,
+      "passLines": 30,
+      "failLines": 0,
+      "summary": [
+        "30/30 passed"
+      ],
+      "log": "evidence/unitvoice.log"
+    }
+  ],
+  "excluded": [
+    {
+      "bench": "radiodeskbench",
+      "reason": "Uses Puppeteer/Chromium; task A forbids browsers."
+    }
+  ]
+}

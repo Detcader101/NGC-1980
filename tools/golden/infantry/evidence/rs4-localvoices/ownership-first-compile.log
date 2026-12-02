@@ -1,0 +1,24 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+error: float literals must have an integer part
+   --> crates/ngc-radio/tests/localvoices.rs:304:229
+    |
+304 | ...coded(&playing,Decoded{data:pcm,length:16,channels:1,duration:.001});local.effects.clear();
+    |                                                                  ^^^^
+    |
+help: must have an integer part
+    |
+304 |     let playing=local.prepare(Some((1,true)),&json!({"text":"first","who":"marine"})).unwrap();local.headers(&playing,true,16.0,None);local.body(&playing,16);local.decoded(&playing,Decoded{data:pcm,length:16,channels:1,duration:0.001});local.effects.clear();
+    |                                                                                                                                                                                                                                     +
+
+error: float literals must have an integer part
+   --> crates/ngc-radio/tests/localvoices.rs:305:251
+    |
+305 | ...ded{data:Arc::new(vec![0.0;16]),length:16,channels:1,duration:.001});local.effects.clear();}
+    |                                                                  ^^^^
+    |
+help: must have an integer part
+    |
+305 |     for i in 0..40 {let t=local.prepare(Some((1,true)),&json!({"text":format!("line{i}"),"who":"marine"})).unwrap();local.headers(&t,true,16.0,None);local.body(&t,16);local.decoded(&t,Decoded{data:Arc::new(vec![0.0;16]),length:16,channels:1,duration:0.001});local.effects.clear();}
+    |                                                                                                                                                                                                                                                           +
+
+error: could not compile `ngc-radio` (test "localvoices") due to 2 previous errors

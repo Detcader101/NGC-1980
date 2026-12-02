@@ -1,0 +1,94 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0599]: no method named `carrier_mut` found for struct `Rifleman` in the current scope
+  --> crates/ngc-infantry/tests/native_sights.rs:16:22
+   |
+16 |     if slot == 2 { r.carrier_mut().unwrap().state["law"] = json!("armed"); }
+   |                      ^^^^^^^^^^^
+   |
+help: there is a method `carrier` with a similar name
+   |
+16 -     if slot == 2 { r.carrier_mut().unwrap().state["law"] = json!("armed"); }
+16 +     if slot == 2 { r.carrier().unwrap().state["law"] = json!("armed"); }
+   |
+
+error[E0502]: cannot borrow `vm.model.graph` as mutable because it is also borrowed as immutable
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:13:14
+   |
+ 8 |     let w = vm.weapon().unwrap();
+   |             -- immutable borrow occurs here
+...
+13 |             (vm.model.graph.local_to_world(q, Vector3::new(0.0, 0.006, 0.006)), q, -0.068, -0.064, 0.009, 0.0016)
+   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+...
+50 |     assert!(!points.is_empty(), "missing real blade surface {}", w.key);
+   |                                                                  ----- immutable borrow later used here
+
+error[E0502]: cannot borrow `vm.model.graph` as mutable because it is also borrowed as immutable
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:16:13
+   |
+ 8 |     let w = vm.weapon().unwrap();
+   |             -- immutable borrow occurs here
+...
+16 |             vm.model.graph.local_to_world(w.part("aperture").unwrap(), Vector3::new(0.0, 0.006, 0.0)),
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+...
+50 |     assert!(!points.is_empty(), "missing real blade surface {}", w.key);
+   |                                                                  ----- immutable borrow later used here
+
+error[E0502]: cannot borrow `vm.model.graph` as mutable because it is also borrowed as immutable
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:26:14
+   |
+ 8 |     let w = vm.weapon().unwrap();
+   |             -- immutable borrow occurs here
+...
+26 |             (vm.model.graph.local_to_world(slide, Vector3::new(0.0, 0.002, 0.0)), w.part("barrel").unwrap(), -0.554, -0.548, 0.06, 0...
+   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^  - immutable borrow later used here
+   |              |
+   |              mutable borrow occurs here
+
+error[E0502]: cannot borrow `vm.model.graph` as mutable because it is also borrowed as immutable
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:29:13
+   |
+ 8 |     let w = vm.weapon().unwrap();
+   |             -- immutable borrow occurs here
+...
+29 |             vm.model.graph.local_to_world(w.part("rearSight").unwrap(), Vector3::new(0.0, 0.027, 0.0)),
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+30 |             vm.model.graph.get_world_position(w.part("reticle").unwrap()),
+   |                                               - immutable borrow later used here
+
+error[E0502]: cannot borrow `vm.model.graph` as mutable because it is also borrowed as immutable
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:34:14
+   |
+ 8 |     let w = vm.weapon().unwrap();
+   |             -- immutable borrow occurs here
+...
+34 |             (vm.model.graph.local_to_world(slide, Vector3::new(0.0, 0.0, 0.003)), slide, -0.179, -0.168, -0.006, 0.0012)
+   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+...
+50 |     assert!(!points.is_empty(), "missing real blade surface {}", w.key);
+   |                                                                  ----- immutable borrow later used here
+
+error[E0499]: cannot borrow `vm.model.graph` as mutable more than once at a time
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:44:57
+   |
+44 |             let a = vm.model.graph.world_to_local(part, vm.model.graph.local_to_world(id, a));
+   |                     -------------- --------------       ^^^^^^^^^^^^^^ second mutable borrow occurs here
+   |                     |              |
+   |                     |              first borrow later used by call
+   |                     first mutable borrow occurs here
+   |
+help: try adding a local storing this argument...
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:44:57
+   |
+44 |             let a = vm.model.graph.world_to_local(part, vm.model.graph.local_to_world(id, a));
+   |                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: ...and then using that local as the argument to this call
+  --> crates/ngc-infantry/tests/native_sights_support/mod.rs:44:21
+   |
+44 |             let a = vm.model.graph.world_to_local(part, vm.model.graph.local_to_world(id, a));
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0499, E0502, E0599.
+For more information about an error, try `rustc --explain E0499`.
+error: could not compile `ngc-infantry` (test "native_sights") due to 7 previous errors

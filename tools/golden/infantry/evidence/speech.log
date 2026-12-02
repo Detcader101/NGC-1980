@@ -1,0 +1,19 @@
+PASS offline grammar contains complete addressed calls only
+PASS 48 kHz input produces valid one-second mono 16 kHz WAV
+PASS invalid WAV rejected
+PASS oversized WAV rejected
+PASS cancel before audio context resumes never requests microphone permission
+PASS cold-start capability timeout retries without opening a microphone
+PASS capability detection never opens the microphone
+PASS release during permission opening closes a late stream without sending
+PASS release waits for local transcript
+PASS local transcript submits once after release
+PASS cancelled local HTTP response cannot dispatch
+PASS pause before local response prevents dispatch
+PASS uncertain local audio shows rejection without dispatch
+PASS local permission denial is actionable and releases PTT
+PASS native recognition cannot stay stuck opening
+PASS speech endpoint rejects requests without its custom header
+PASS speech endpoint rejects a cross-origin caller
+PASS local speech disabled unless server opts in
+18/18 passed

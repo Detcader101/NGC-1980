@@ -1,0 +1,15 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.53s
+     Running tests/grips.rs (native/target/debug/deps/grips-111cee9e2fada9d2)
+
+running 3 tests
+source TP frames, FP sockets and articulated hand skinning: 290016 values, 290016 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_frames_fp_sockets_and_articulated_hands ... ok
+source fitted open/index/rail morph controller: 90 values, 90 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_fitted_hand_morph_weights_and_wrist ... ok
+grip rig independent restore: 5599 values, 5599 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source fitted TP rigs/skinned hands/care: 87010 values, 81600 bit-identical (93.782 %), 0 outside rel 1e-9; worst rel err 5.729e-11 at fitted/M1911A1/pistol.surfaces[0].hands.R[560][0]
+test source_fitted_third_person_rigs_surfaces_and_care_regrip ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+

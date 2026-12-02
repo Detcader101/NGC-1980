@@ -1,0 +1,21 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+warning: unused import: `Value`
+ --> crates/ngc-radio/tests/radio.rs:3:18
+  |
+3 | use serde_json::{Value, json};
+  |                  ^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-radio` (test "radio") generated 1 warning (run `cargo fix --test "radio" -p ngc-radio` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.68s
+     Running tests/radio.rs (target/debug/deps/radio-68d9ef407ead6db7)
+
+running 1 test
+radio net/duration/ducking source rules: 290 values, 290 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+radio saturation Float32 table: 4100 values, 4100 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+radio saturation Float32 source bits: 4100 values, 4100 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test net_duration_curve_and_one_step_ducking_match_source ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,413 @@
+{
+  "rows": [
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.13859188720500332,
+        1.4621618103808531,
+        0.05993805298477559
+      ],
+      "eyeRelief": 0.16,
+      "face": 0,
+      "minSignedNearest": -0.05127547954500623,
+      "padClosestBodyWorld": [
+        0.10669657168892045,
+        1.4441660857160334,
+        0.1570689228786332
+      ],
+      "padMinSignedNearest": -0.04545756184252746,
+      "posedUpperTriangles": 14307,
+      "seed": 1,
+      "shoulderWrist": [
+        0.46005501473175,
+        0.19794541528094
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.1324481121971671,
+        1.436925508504394,
+        0.12031539064346392
+      ],
+      "worstStockWorld": [
+        0.13144390591441518,
+        1.4361115940774283,
+        0.10352093261180956
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07396434160980696,
+        1.4585989418890775,
+        -0.08658683114956392
+      ],
+      "eyeRelief": 0.19,
+      "face": 0,
+      "minSignedNearest": -0.05389042386437157,
+      "padClosestBodyWorld": [
+        0.11849672517897263,
+        1.4856414295275162,
+        0.10964587641423118
+      ],
+      "padMinSignedNearest": -0.052777272142545156,
+      "posedUpperTriangles": 14307,
+      "seed": 1,
+      "shoulderWrist": [
+        0.4872848423719185,
+        0.2274305831448854
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.13445771738775072,
+        1.4355120865329365,
+        0.10543444513123729
+      ],
+      "worstStockWorld": [
+        0.10620810505759276,
+        1.4797012992786782,
+        -0.12425920850494757
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07253984102853497,
+        1.4576657752621047,
+        -0.0883287779033124
+      ],
+      "eyeRelief": 0.22,
+      "face": 0,
+      "minSignedNearest": -0.04436932315726676,
+      "padClosestBodyWorld": [
+        0.13067111400601547,
+        1.451396254638607,
+        0.05202963956518458
+      ],
+      "padMinSignedNearest": -0.030303729385921102,
+      "posedUpperTriangles": 14307,
+      "seed": 1,
+      "shoulderWrist": [
+        0.5148227060173437,
+        0.25703492538661254
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.12512371933419433,
+        1.4351397810205082,
+        0.07699500542579729
+      ],
+      "worstStockWorld": [
+        0.10102261274998797,
+        1.471881548803931,
+        -0.1192363875667121
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.0703177859833961,
+        1.4562101439772308,
+        -0.09104601201568728
+      ],
+      "eyeRelief": 0.25,
+      "face": 0,
+      "minSignedNearest": -0.04015144647633644,
+      "padClosestBodyWorld": [
+        0.103085959476334,
+        1.440554927621065,
+        0.04717844343886669
+      ],
+      "padMinSignedNearest": -0.017055028256890998,
+      "posedUpperTriangles": 14307,
+      "seed": 1,
+      "shoulderWrist": [
+        0.5426217095330919,
+        0.2867215296893143
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.09389818766175634,
+        1.4326282201036076,
+        0.03519403081832967
+      ],
+      "worstStockWorld": [
+        0.09378705293892747,
+        1.4727627881730398,
+        -0.11910562949061132
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.11779892485376559,
+        1.4856251299879983,
+        0.10732459255638126
+      ],
+      "eyeRelief": 0.16,
+      "face": 2,
+      "minSignedNearest": -0.05137031249740515,
+      "padClosestBodyWorld": [
+        0.10778493785468359,
+        1.441445505527244,
+        0.1572479585151307
+      ],
+      "padMinSignedNearest": -0.044639860117719726,
+      "posedUpperTriangles": 14281,
+      "seed": 2,
+      "shoulderWrist": [
+        0.46005501473175,
+        0.19794541528094
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.1324481121971671,
+        1.436925508504394,
+        0.12031539064346392
+      ],
+      "worstStockWorld": [
+        0.13150723423855268,
+        1.4362617180409132,
+        0.10355036139833218
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07396434160980696,
+        1.4585989418890775,
+        -0.08658683114956392
+      ],
+      "eyeRelief": 0.19,
+      "face": 2,
+      "minSignedNearest": -0.05389042386437157,
+      "padClosestBodyWorld": [
+        0.11842951066841799,
+        1.4856504517064224,
+        0.10928374627895365
+      ],
+      "padMinSignedNearest": -0.05290737269648245,
+      "posedUpperTriangles": 14281,
+      "seed": 2,
+      "shoulderWrist": [
+        0.4872848423719185,
+        0.2274305831448854
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.13476960614211855,
+        1.4355120865329365,
+        0.10500172534427543
+      ],
+      "worstStockWorld": [
+        0.10620810505759276,
+        1.4797012992786782,
+        -0.12425920850494757
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07253984102853497,
+        1.4576657752621047,
+        -0.0883287779033124
+      ],
+      "eyeRelief": 0.22,
+      "face": 2,
+      "minSignedNearest": -0.04436932315726676,
+      "padClosestBodyWorld": [
+        0.13187089656017825,
+        1.4513604980618593,
+        0.051351787930134736
+      ],
+      "padMinSignedNearest": -0.030756155071308636,
+      "posedUpperTriangles": 14281,
+      "seed": 2,
+      "shoulderWrist": [
+        0.5148227060173437,
+        0.25703492538661254
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.1261543254107672,
+        1.4355120865329365,
+        0.0770828924745186
+      ],
+      "worstStockWorld": [
+        0.10102261274998797,
+        1.471881548803931,
+        -0.1192363875667121
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.0703177859833961,
+        1.4562101439772308,
+        -0.09104601201568728
+      ],
+      "eyeRelief": 0.25,
+      "face": 2,
+      "minSignedNearest": -0.04015144647633644,
+      "padClosestBodyWorld": [
+        0.103085959476334,
+        1.440554927621065,
+        0.04717844343886669
+      ],
+      "padMinSignedNearest": -0.017055028256890998,
+      "posedUpperTriangles": 14281,
+      "seed": 2,
+      "shoulderWrist": [
+        0.5426217095330919,
+        0.2867215296893143
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.09389818766175634,
+        1.4326282201036076,
+        0.03519403081832967
+      ],
+      "worstStockWorld": [
+        0.09378705293892747,
+        1.4727627881730398,
+        -0.11910562949061132
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.13859188720500332,
+        1.4621618103808531,
+        0.05993805298477559
+      ],
+      "eyeRelief": 0.16,
+      "face": 1,
+      "minSignedNearest": -0.05127547954500623,
+      "padClosestBodyWorld": [
+        0.10669657168892045,
+        1.4441660857160334,
+        0.1570689228786332
+      ],
+      "padMinSignedNearest": -0.04545756184252746,
+      "posedUpperTriangles": 14307,
+      "seed": 4,
+      "shoulderWrist": [
+        0.46005501473175,
+        0.19794541528094
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.1324481121971671,
+        1.436925508504394,
+        0.12031539064346392
+      ],
+      "worstStockWorld": [
+        0.13144390591441518,
+        1.4361115940774283,
+        0.10352093261180956
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07396434160980696,
+        1.4585989418890775,
+        -0.08658683114956392
+      ],
+      "eyeRelief": 0.19,
+      "face": 1,
+      "minSignedNearest": -0.05389042386437157,
+      "padClosestBodyWorld": [
+        0.11849672517897263,
+        1.4856414295275162,
+        0.10964587641423118
+      ],
+      "padMinSignedNearest": -0.052777272142545156,
+      "posedUpperTriangles": 14307,
+      "seed": 4,
+      "shoulderWrist": [
+        0.4872848423719185,
+        0.2274305831448854
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.13445771738775072,
+        1.4355120865329365,
+        0.10543444513123729
+      ],
+      "worstStockWorld": [
+        0.10620810505759276,
+        1.4797012992786782,
+        -0.12425920850494757
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.07253984102853497,
+        1.4576657752621047,
+        -0.0883287779033124
+      ],
+      "eyeRelief": 0.22,
+      "face": 1,
+      "minSignedNearest": -0.04436932315726676,
+      "padClosestBodyWorld": [
+        0.13067111400601547,
+        1.451396254638607,
+        0.05202963956518458
+      ],
+      "padMinSignedNearest": -0.030303729385921102,
+      "posedUpperTriangles": 14307,
+      "seed": 4,
+      "shoulderWrist": [
+        0.5148227060173437,
+        0.25703492538661254
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.12512371933419433,
+        1.4351397810205082,
+        0.07699500542579729
+      ],
+      "worstStockWorld": [
+        0.10102261274998797,
+        1.471881548803931,
+        -0.1192363875667121
+      ]
+    },
+    {
+      "armFeasible": true,
+      "closestBodyWorld": [
+        0.0703177859833961,
+        1.4562101439772308,
+        -0.09104601201568728
+      ],
+      "eyeRelief": 0.25,
+      "face": 1,
+      "minSignedNearest": -0.04015144647633644,
+      "padClosestBodyWorld": [
+        0.103085959476334,
+        1.440554927621065,
+        0.04717844343886669
+      ],
+      "padMinSignedNearest": -0.017055028256890998,
+      "posedUpperTriangles": 14307,
+      "seed": 4,
+      "shoulderWrist": [
+        0.5426217095330919,
+        0.2867215296893143
+      ],
+      "stockSamples": 42053,
+      "worstPadWorld": [
+        0.09389818766175634,
+        1.4326282201036076,
+        0.03519403081832967
+      ],
+      "worstStockWorld": [
+        0.09378705293892747,
+        1.4727627881730398,
+        -0.11910562949061132
+      ]
+    }
+  ],
+  "scope": "Unqualified dense6mm triangle sampling against actually skinned upper-body/head/neck/shoulder mesh, with native candidate IK but no production changes. Source torso+mixed neck weights/morphs included. BVH distances spot-checked against brute force; nearest-face sign is diagnostic, not a watertight solid test. Head yaw-.5/pitch-.46/roll-.52,chestblade-.65,raked/twisted firing socket; independent eye gaze assumed,not yet implemented."
+}

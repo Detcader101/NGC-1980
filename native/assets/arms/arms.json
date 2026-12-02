@@ -1,0 +1,689 @@
+{
+ "file": "m21.glb",
+ "subject": "US Army M21 sniper rifle (accurized M14 National Match) with the Adjustable Ranging Telescope II on its side mount, c. 1980 (docs/ngc1980/findings/native-arms.md part 0)",
+ "frame": "metres; +Y up; the muzzle toward -Z; the bore axis is x = 0, y = 0; z = 0 at the butt plate's rearmost point; +X the rifle's right",
+ "length_m": 1.1252199999999999,
+ "barrel_m": 0.5588,
+ "levels": {
+  "near": {
+   "nodes": "m21 and its children (lod0_*)",
+   "triangles": 39376,
+   "budget": "30-40k",
+   "for": "first person and <= 5 m"
+  },
+  "middle": {
+   "nodes": "m21_lod1",
+   "triangles": 4499,
+   "budget": "~4.5k",
+   "for": "5-40 m"
+  },
+  "far": {
+   "nodes": "m21_lod2",
+   "triangles": 1050,
+   "budget": "~700",
+   "for": "40-250 m"
+  }
+ },
+ "near_counts": {
+  "lod0_bolt": 296,
+  "lod0_cam": 44,
+  "lod0_cap_elev": 220,
+  "lod0_cap_front": 252,
+  "lod0_cap_rear": 252,
+  "lod0_cap_wind": 220,
+  "lod0_lens_objective": 80,
+  "lod0_lens_ocular": 80,
+  "lod0_mag_release": 44,
+  "lod0_magazine": 480,
+  "lod0_mount": 5084,
+  "lod0_op_rod": 276,
+  "lod0_power_ring": 1388,
+  "lod0_rear_aperture": 40,
+  "lod0_rear_elev_knob": 188,
+  "lod0_rear_wind_knob": 156,
+  "lod0_safety": 108,
+  "lod0_scope": 2376,
+  "lod0_selector": 156,
+  "lod0_sling": 320,
+  "lod0_static": 27208,
+  "lod0_trigger": 108
+ },
+ "parts": {
+  "bolt": {
+   "node": "lod0_bolt",
+   "kind": "translate",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    -0.506
+   ],
+   "range": [
+    0.0,
+    0.098
+   ],
+   "unit": "m",
+   "note": "back from the breech face to the receiver's heel (est.: the channel's length; the M14's stroke)"
+  },
+  "op_rod": {
+   "node": "lod0_op_rod",
+   "kind": "translate",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    -0.506
+   ],
+   "range": [
+    0.0,
+    0.098
+   ],
+   "unit": "m",
+   "note": "with the bolt"
+  },
+  "trigger": {
+   "node": "lod0_trigger",
+   "kind": "rotate",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    -0.056,
+    -0.358
+   ],
+   "range": [
+    0.0,
+    9.0
+   ],
+   "unit": "deg",
+   "note": "the pull: the blade's foot goes back ~6 mm (est.); 4.5-4.75 lb (FM 23-10 B-1d)"
+  },
+  "safety": {
+   "node": "lod0_safety",
+   "kind": "rotate",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    -0.06,
+    -0.392
+   ],
+   "range": [
+    0.0,
+    14.0
+   ],
+   "unit": "deg",
+   "note": "0 = fire (forward), 14 = safe (pushed back into the trigger guard; TM 9-1005-223-10 2-2)"
+  },
+  "mag_release": {
+   "node": "lod0_mag_release",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    -0.058,
+    -0.41
+   ],
+   "range": [
+    0.0,
+    10.0
+   ],
+   "unit": "deg",
+   "note": "pressed forward (est.)"
+  },
+  "magazine": {
+   "node": "lod0_magazine",
+   "kind": "translate",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "pivot": [
+    0.0,
+    -0.04,
+    -0.447
+   ],
+   "range": [
+    0.0,
+    0.12
+   ],
+   "unit": "m",
+   "note": "seated .. clear of the well (the M14's is rocked in front first: the program adds 8 deg)"
+  },
+  "selector": {
+   "node": "lod0_selector",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "range": [
+    0.0,
+    0.0
+   ],
+   "unit": "deg",
+   "note": "the M21's selector shaft lock: semi-automatic only (an M14 with a selector turns it 180 deg: 'A' up = automatic, TM -10 2-2a)"
+  },
+  "rear_aperture": {
+   "node": "lod0_rear_aperture",
+   "kind": "translate",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0205,
+    -0.377
+   ],
+   "range": [
+    0.0,
+    0.008
+   ],
+   "unit": "m",
+   "note": "one click 1 MOA (FM 23-8 para 4: 0.7 cm at 25 m) = 0.198 mm on a 679 mm sight radius",
+   "per_click": 0.000198
+  },
+  "rear_elev_knob": {
+   "node": "lod0_rear_elev_knob",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    -0.017,
+    0.0175,
+    -0.38
+   ],
+   "range": [
+    0.0,
+    360.0
+   ],
+   "unit": "deg",
+   "note": "clockwise to elevate (TM -10 2-2e); 40 clicks a turn (est.)",
+   "per_click": 9.0
+  },
+  "rear_wind_knob": {
+   "node": "lod0_rear_wind_knob",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.016,
+    0.0175,
+    -0.38
+   ],
+   "range": [
+    -180.0,
+    180.0
+   ],
+   "unit": "deg",
+   "note": "est.",
+   "per_click": 9.0
+  },
+  "sling": {
+   "node": "lod0_sling",
+   "kind": "shape",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "range": [
+    0.0,
+    1.0
+   ],
+   "unit": "weight",
+   "note": "slack .. taut",
+   "morph": "taut"
+  },
+  "scope": {
+   "node": "lod0_scope",
+   "kind": "rotate",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.064,
+    -0.522
+   ],
+   "range": [
+    0.0,
+    0.7
+   ],
+   "unit": "deg",
+   "note": "the ballistic cam lifts the rear ring: the 300 m zero to the 900 m line (arms.rs: the cam's table from the round's ballistics)"
+  },
+  "power_ring": {
+   "node": "lod0_power_ring",
+   "kind": "rotate",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "pivot": [
+    0.0,
+    0.064,
+    -0.359
+   ],
+   "range": [
+    0.0,
+    150.0
+   ],
+   "unit": "deg",
+   "note": "3x .. 9x over 150 deg (est.); locked to the cam in the auto-ranging mode (FM 23-10 B-8a(4))"
+  },
+  "cam": {
+   "node": "lod0_cam",
+   "kind": "rotate",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "pivot": [
+    -0.014,
+    0.033,
+    -0.36
+   ],
+   "range": [
+    0.0,
+    150.0
+   ],
+   "unit": "deg",
+   "note": "turns with the power ring"
+  },
+  "cap_elev": {
+   "node": "lod0_cap_elev",
+   "kind": "rotate",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0865,
+    -0.471
+   ],
+   "range": [
+    -720.0,
+    720.0
+   ],
+   "unit": "deg",
+   "note": "the elevation dial: 0.5 MOA a click (TC 23-14 2-3b(3)); 40 clicks a turn (est.); UP arrow raises the strike",
+   "per_click": 9.0
+  },
+  "cap_wind": {
+   "node": "lod0_cap_wind",
+   "kind": "rotate",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0225,
+    0.064,
+    -0.471
+   ],
+   "range": [
+    -720.0,
+    720.0
+   ],
+   "unit": "deg",
+   "note": "the windage dial: 0.5 MOA a click; R arrow moves the strike right",
+   "per_click": 9.0
+  },
+  "cap_rear": {
+   "node": "lod0_cap_rear",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0855,
+    -0.304
+   ],
+   "range": [
+    0.0,
+    105.0
+   ],
+   "unit": "deg",
+   "note": "flip-up cover, opens forward over the ocular bell, out of the eye's way (est.)"
+  },
+  "cap_front": {
+   "node": "lod0_cap_front",
+   "kind": "rotate",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "pivot": [
+    0.0,
+    0.0905,
+    -0.634
+   ],
+   "range": [
+    0.0,
+    105.0
+   ],
+   "unit": "deg",
+   "note": "flip-up cover (est.)"
+  }
+ },
+ "sockets": {
+  "grip_r": {
+   "point": [
+    0.0,
+    -0.062,
+    -0.288
+   ],
+   "note": "the right hand's palm on the pistol grip; fwd runs up the grip (the hand's fingers wrap around it)",
+   "forward": [
+    0,
+    0.89,
+    -0.46
+   ],
+   "up": [
+    0,
+    0.46,
+    0.89
+   ]
+  },
+  "trigger": {
+   "point": [
+    0.0,
+    -0.072,
+    -0.3565
+   ],
+   "note": "the trigger finger's pad on the blade"
+  },
+  "support_l": {
+   "point": [
+    0.0,
+    -0.05,
+    -0.6
+   ],
+   "note": "the support hand under the fore-end, ahead of the magazine (prone and sitting: by the front of the sling's loop)",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "butt": {
+   "point": [
+    0.0,
+    -0.101,
+    -0.0
+   ],
+   "note": "the butt plate's centre against the shoulder pocket",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "cheek": {
+   "point": [
+    -0.012,
+    -0.029,
+    -0.2
+   ],
+   "note": "the cheek on the comb's left top edge (a right-handed firer)"
+  },
+  "eye_scope": {
+   "point": [
+    0.0,
+    0.064,
+    -0.224
+   ],
+   "note": "the eye on the telescope's axis at its eye relief behind the eyepiece (est. 84 mm)",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "eye_irons": {
+   "point": [
+    0.0,
+    0.029,
+    -0.27
+   ],
+   "note": "the eye on the iron sights' line, 90 mm behind the aperture (the line passes under the telescope)",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "muzzle": {
+   "point": [
+    0.0,
+    0.0,
+    -1.1252
+   ],
+   "note": "the flash suppressor's mouth",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "ejection": {
+   "point": [
+    0.01,
+    0.012,
+    -0.46
+   ],
+   "note": "the case leaves up and to the right",
+   "forward": [
+    0.7,
+    0.7,
+    0
+   ],
+   "up": null
+  },
+  "mag_well": {
+   "point": [
+    0.0,
+    -0.04,
+    -0.447
+   ],
+   "note": "the magazine's seat",
+   "forward": [
+    0,
+    -1,
+    0
+   ],
+   "up": null
+  },
+  "sling_front": {
+   "point": [
+    0.0,
+    -0.029,
+    -0.912
+   ],
+   "note": "the front swivel"
+  },
+  "sling_rear": {
+   "point": [
+    0.0,
+    -0.129,
+    -0.15
+   ],
+   "note": "the butt swivel"
+  },
+  "scope_axis_rear": {
+   "point": [
+    0.0,
+    0.064,
+    -0.308
+   ],
+   "note": "the eyepiece's centre (the lens_ocular disc)",
+   "forward": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ]
+  },
+  "scope_axis_front": {
+   "point": [
+    0.0,
+    0.064,
+    -0.63
+   ],
+   "note": "the objective's centre"
+  },
+  "front_sight": {
+   "point": [
+    0.0,
+    0.0298,
+    -1.043
+   ],
+   "note": "the blade's top"
+  },
+  "rear_sight": {
+   "point": [
+    0.0,
+    0.029,
+    -0.377
+   ],
+   "note": "the aperture's centre"
+  }
+ },
+ "optics": {
+  "kind": "ART II (Adjustable Ranging Telescope): a commercial 3-9x with a ranging reticle and a ballistic cam (TC 23-14 2-3)",
+  "magnification": [
+   3.0,
+   9.0
+  ],
+  "objective_m": 0.04,
+  "tube_m": 0.0254,
+  "fov_true_deg": [
+   6.487,
+   2.482
+  ],
+  "fov_note": "est.: 34 / 13 ft at 100 yd",
+  "eye_relief_m": 0.084,
+  "exit_pupil_m": [
+   0.013333333333333334,
+   0.0044444444444444444
+  ],
+  "click_moa": 0.5,
+  "zero_m": 300.0,
+  "cam_range_m": [
+   300.0,
+   900.0
+  ],
+  "focal_plane": "second",
+  "reticle": "art2",
+  "reticle_art2": {
+   "post_m_at_range": 1.0,
+   "dot_m_at_range": 0.762
+  },
+  "reticle_art1": {
+   "stadia_vertical_m_at_range": 0.381,
+   "stadia_horizontal_m_at_range": 0.762
+  },
+  "eyepiece_node": "lod0_lens_ocular",
+  "eyepiece_material": "lens_ocular",
+  "axis_point": [
+   0.0,
+   0.064,
+   -0.308
+  ],
+  "axis_forward": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "materials": {
+  "walnut": "the stock and handguard",
+  "steel_parkerized": "the metal",
+  "alu_anodized": "the mount and telescope",
+  "glass_objective": "the front lens",
+  "lens_ocular": "the eyepiece: the program draws the telescope's picture here",
+  "web_od": "the sling",
+  "marking": "stamped markings, the handguard's inside, bores",
+  "steel_bright": "worn bearing faces"
+ },
+ "sources": "docs/ngc1980/reference/m14/SOURCES.md"
+}

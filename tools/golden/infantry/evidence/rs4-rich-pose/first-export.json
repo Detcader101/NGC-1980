@@ -1,0 +1,1 @@
+{"exit_code":1,"error":"TypeError: S.vel.set is not a function","cause":"Exporter treated source plain Soldier.vel as a THREE vector; corrected exporter to Object.assign, no oracle change, no fixture written on failure."}

@@ -1,0 +1,10 @@
+{
+ "image": "../../../docs/ngc1980/reference/c130h/usaf-c130a-late-3view-corrected.png",
+ "out": "trace-side.json",
+ "source": "USAF technical-order three-view of the C-130A (late, radome nose; Wikimedia Commons 'Lockheed C-130A Hercules (late) 3-view line drawing.png', U.S. Military, public domain), every dimension labelled, stretched vertically by 1.029 to undo the scan's squash (correct.mjs). The C-130H airframe is the same (length 97 ft 9 in, span 132 ft 8 in, tailplane 52 ft 8 in, height 38 ft 4 in, wheelbase 29 ft 4 in, track 14 ft 3 in); the H differs in engines and four-blade 13 ft 6 in props. Scale 39.57 px/m from 97 ft 9 in (nose px 359.5 to tail 1538.5)",
+ "frame": "C-130 model metres (c130model.js / c130fm.js): x right, y up, z aft, origin on the wing root's quarter chord (root LE z -1.23, chord 4.93, both from the top view); nose tip z -12.78; ground (side py 2501.5, the wheel bottoms) at y -2.64 = C130M.GROUND",
+ "threshold": 170, "eraseLen": 500, "dilate": 2,
+ "side": { "x0": 360, "x1": 1537, "rows": [2017, 2486], "s": 39.57, "zAtX0": -12.767, "groundPx": 2501.5, "yGround": -2.64,
+   "centre": [[-12.77, -0.6], [-11.8, -0.6], [-10.8, -0.1], [-9.4, 0.3], [-0.4, 0.3], [7.6, 0.5], [13.6, 1.6], [17.0, 2.0]],
+   "exclude": { "top": [[-12.8, -12.7], [-8.35, -7.95], [-3.75, -3.3], [-2.3, 3.8], [5.6, 17.0]], "bottom": [[-12.8, -12.7], [-9.6, -8.55], [-0.9, 2.1]] } }
+}

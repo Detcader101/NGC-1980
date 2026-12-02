@@ -1,0 +1,53 @@
+{
+  "kind": "Opt-in class construction metadata preserves existing sl/tl/ar/aar rifleman duty",
+  "base": "a5c8c849",
+  "last_full_workspace": {
+    "head": "c14c7887",
+    "passed": 630,
+    "failed": 0,
+    "ignored": 2
+  },
+  "targeted": {
+    "passed": 17,
+    "failed": 0,
+    "ignored": 0,
+    "native_classes": 6,
+    "marine_action_defaults": 4,
+    "source_foot": 5,
+    "original_footbench": 2
+  },
+  "source_input": {
+    "steps": 230,
+    "restore": [
+      74980,
+      74980
+    ],
+    "next": [
+      74756,
+      74756
+    ],
+    "calls": [
+      3393,
+      3393
+    ],
+    "outside_tolerance": 0
+  },
+  "frozen_fixtures_unchanged": 89,
+  "per_frame_code_changes": false,
+  "benchmark_run": false,
+  "hold": "Pictures and timing runs held per CLD-20261117-001",
+  "commands": [
+    "cargo test -j 6 -p ngc-infantry --test marine_action_defaults --test native_classes --test foot --test footbench -- --nocapture",
+    "cargo clippy -j 6 -p ngc-infantry --all-targets -- -D warnings",
+    "cargo check -j 6 -p ngc-infantry -p ngc-radio --all-targets --target x86_64-pc-windows-gnu",
+    "cargo fmt --all --check",
+    "git diff --exit-code -- native/golden"
+  ],
+  "all_commands_exit": 0,
+  "hashes": {
+    "tests.log.gz": "f067e1c5219d8b65cbe72cf05b2b71f0f23cf9bfbe41669ca870d73bf3ead2ff",
+    "clippy.log.gz": "c8497b53f67236fd501e3d865a66def7d01dc6a46f862f6156d01091044126d1",
+    "windows.log.gz": "c51437e36812db56151a5c359828f017772485265c2ce56c70f320e79b88112a",
+    "fmt.log.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2"
+  }
+}

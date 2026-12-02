@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "name": "bugsweep-respawn",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "a7453bb71ccd76bb2de2e42753bee31b3ae06398e70a788f6eada0e4aac14481",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/bugsweep-respawn.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M tools/scenes/bugsweep-mbt.mjs"
+  },
+  "url": "http://127.0.0.1:37757/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "before",
+      "file": "01-before.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.2,
+      "litFraction": 0.9947,
+      "colors": 466
+    },
+    {
+      "name": "lost",
+      "file": "02-lost.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 66.7,
+      "litFraction": 0.9947,
+      "colors": 395
+    },
+    {
+      "name": "respawned",
+      "file": "03-respawned.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 78.3,
+      "litFraction": 0.9947,
+      "colors": 518
+    },
+    {
+      "name": "respawned-twice",
+      "file": "04-respawned-twice.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 76,
+      "litFraction": 0.9947,
+      "colors": 515
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__SCN = (() => { let s = __G.war.carrier.mesh; while (s.parent) s = s.parent; return s; })(), window.__C = () => { let n = 0, vis = 0, huey = 0; __SCN.traverse(o => { n++; if (o.visible) vis++; if (/huey|uh1|rotor/i.test(o.name || '')) huey++; }); return { nodes: n, visible: vis, hueyNamed: huey, warUnits: __G.war.units.length, pool: __G.pool.list.filter(V => V.exists).length, poolAll: __G.pool.list.length, lives: __G.G.lives, alive: __G.Z.alive, craft: __G.G.craft, state: __G.G.state, mat: __G.G.mat }; }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__c0 = __C(), __c0)",
+      "label": "counts at the start",
+      "value": {
+        "nodes": 8628,
+        "visible": 7718,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 3,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 90.95528999999999
+      }
+    },
+    {
+      "expr": "(__G.killPlayerZ('TEST: HUEY LOST'), { alive: __G.Z.alive, lives: __G.G.lives, why: __G.Z.lastDeath && __G.Z.lastDeath.why, msg: document.getElementById('msg').textContent })",
+      "label": "the Huey lost (killPlayerZ)",
+      "value": {
+        "alive": false,
+        "lives": 3,
+        "why": "TEST: HUEY LOST",
+        "msg": "TEST: HUEY LOST"
+      }
+    },
+    {
+      "expr": "(window.__c1 = __C(), __c1)",
+      "label": "counts after the respawn",
+      "value": {
+        "nodes": 8631,
+        "visible": 7720,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 2,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 92.84033999999997
+      }
+    },
+    {
+      "expr": "(() => { const P = __G.pool, I = __G.ISLANDS.find(I => I.owner === 1 && I.pad); const a = P.spawnM151(I), b = P.spawnM35(I); window.__sp = [a, b]; return { a: a && a.id, b: b && b.id, ...__C() }; })()",
+      "label": "two vehicles spawned",
+      "value": {
+        "a": "m151-13",
+        "b": "m35-14",
+        "nodes": 8631,
+        "visible": 7720,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 8,
+        "poolAll": 8,
+        "lives": 2,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 93.47534999999996
+      }
+    },
+    {
+      "expr": "(() => { const P = __G.pool; const r = __sp.map(V => V ? P.remove(V) : null); return { removed: r, ...__C() }; })()",
+      "label": "both removed",
+      "value": {
+        "removed": [
+          true,
+          true
+        ],
+        "nodes": 8631,
+        "visible": 7720,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 2,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 94.09037999999997
+      }
+    },
+    {
+      "expr": "(window.__c2 = __C(), __c2)",
+      "label": "counts after spawn + remove",
+      "value": {
+        "nodes": 8631,
+        "visible": 7720,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 2,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 94.09037999999997
+      }
+    },
+    {
+      "expr": "(__G.killPlayerZ('TEST: HUEY LOST AGAIN'), __G.Z.alive)",
+      "label": "lost again",
+      "value": false
+    },
+    {
+      "expr": "(window.__c3 = __C(), __c3)",
+      "label": "counts after the second respawn",
+      "value": {
+        "nodes": 8631,
+        "visible": 7722,
+        "hueyNamed": 19,
+        "warUnits": 2,
+        "pool": 6,
+        "poolAll": 6,
+        "lives": 1,
+        "alive": true,
+        "craft": "heli",
+        "state": "play",
+        "mat": 95.66537999999996
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!__G.Z.alive",
+      "label": "the Huey is lost",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__c1.alive && __c1.craft === \"heli\" && __G.H.landed",
+      "label": "back in a Huey on the deck",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__c1.lives === __c0.lives - 1 || __c1.lives === __c0.lives",
+      "label": "one life gone (or the fleet counter, not lives)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__c1.nodes - __c0.nodes) <= 40 && __c1.warUnits <= __c0.warUnits + 4 && __c1.poolAll === __c0.poolAll",
+      "label": "no orphaned scene nodes, units or vehicles after the respawn",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__c2.poolAll === __c1.poolAll && Math.abs(__c2.nodes - __c1.nodes) <= 40",
+      "label": "the pool and the scene are back where they were",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__G.Z.alive",
+      "label": "the Huey is lost again",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__c3.nodes - __c1.nodes) <= 40 && __c3.poolAll === __c1.poolAll",
+      "label": "no growth per respawn cycle",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T19:23:41.998Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M tools/scenes/bugsweep-mbt.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "23bb807c774ba75c05de920eb474fe99a49ada70",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "8dc966e75aaf50ac3cc966e537542d212295a2f0",
+    "gameSha256": "b5f94dc27547d1437c986289210f12888d286f04026346db52d341ea612d3fb4",
+    "dirty": true,
+    "status": "M tools/scenes/bugsweep-mbt.mjs\n?? docs/ngc1980/evidence/bugsweep-2/runs/"
+  },
+  "summary": "PASS: 7/7 expects, 0 page errors, 0 console errors",
+  "durationMs": 333939,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-10_19-23-41-bugsweep-respawn"
+}

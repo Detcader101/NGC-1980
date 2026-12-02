@@ -1,0 +1,25 @@
+    Checking typenum v1.20.1
+    Checking zmij v1.0.23
+    Checking serde_core v1.0.229
+    Checking libm v0.2.16
+    Checking memchr v2.8.3
+    Checking cfg-if v1.0.5
+    Checking itoa v1.0.19
+    Checking simd-adler32 v0.3.10
+    Checking adler2 v2.0.1
+    Checking crc32fast v1.5.5
+    Checking miniz_oxide v0.9.1
+    Checking cpufeatures v0.2.17
+    Checking generic-array v0.14.7
+    Checking flate2 v1.1.11
+    Checking ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking digest v0.10.7
+    Checking ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+    Checking sha2 v0.10.9
+    Checking serde_json v1.0.154
+    Checking ngc-golden v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-golden)
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Checking ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 3.85s

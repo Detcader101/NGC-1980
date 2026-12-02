@@ -1,0 +1,10 @@
+    Checking zmij v1.0.23
+    Checking serde_core v1.0.229
+    Checking libm v0.2.16
+    Checking memchr v2.8.3
+    Checking itoa v1.0.19
+    Checking ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+    Checking serde_json v1.0.154
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Checking ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 1.37s

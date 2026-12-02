@@ -1,0 +1,2 @@
+import{readFileSync,writeFileSync}from'node:fs';import{createHash}from'node:crypto';import{MAR_T}from'../../../../game/js/units/groundwar/marineai.js';
+const source=readFileSync(new URL('../../../../game/js/units/groundwar/marineai.js',import.meta.url));writeFileSync(new URL('../../../../native/crates/ngc-infantry/src/marineai.data.json',import.meta.url),JSON.stringify({source_sha256:createHash('sha256').update(source).digest('hex'),MAR_T},null,2)+'\n');

@@ -1,0 +1,60 @@
+{
+  "default_workspace": [
+    601,
+    0,
+    2
+  ],
+  "whole_cases": 19,
+  "independent_complete_steps": 192,
+  "restore_values_exact": 80091,
+  "next_ticket_cache_request_values_exact": 82555,
+  "probe_cases": 14,
+  "probe_values_exact": 407,
+  "source_frozen_sha256": {
+    "localvoices": "a87f4eff73b55e8a331aae02c93e1034a495b140405c0271a78d5a88bf99bfc3",
+    "local-probe": "0b61ba47c3ce7a902e62ecaa8226906c9f1f3aaf09939abcbb986f7014316397",
+    "local-decoding": "94f5a2cba81ef7264070a08e54b2bf84e186f4df1446d10b99e0de8e6fdfcdba"
+  },
+  "native_oversize_failure_off_default": true,
+  "previous86fixtures_unchanged": true,
+  "new_regenerations_identical": true,
+  "all89_audited": {
+    "files": 89,
+    "cases": 9238,
+    "steps": 20032,
+    "bytes": 137748891
+  },
+  "samples_per_timing": 4096,
+  "warmups": 256,
+  "adopted_owner_core_commit": "c15d6280 via d68e725a",
+  "sample_pcm_frozen_bits_still_exact": true,
+  "scope": "Engine-free optional capability probe and actual preparation/ticket/cache/HTTP/decode completion lifecycle. Generic B retains real host buffers; host owns synthesis, network and decode. No playback/full voice scheduler/hooks/radio graph claim.",
+  "logs_sha256": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "clippy-first.log": "b5dcf9b86d8c27ebe2d93b2ed3b2c9e6cb305d3fa1bb35c7fca043bf096014cb",
+    "clippy.log": "fb4774bf15853321f0571046f3d22f3746776762e693f05bd7b5225053a38c89",
+    "costs.log": "eb97c5b9bd23477a76111fd9c07207c5e79f9d0e0dec36cada2c9ffd6f199bb7",
+    "decoding-export-first.log": "c1ac7fe08a07cf2fc2ffe5e97391e01e9dfc4ae057731599c3910474950d319e",
+    "default-workspace.log.gz": "be546213b7d9b1151c0ea458820fcebe8a4a421e25a834f5d2cebb7f605ac06e",
+    "export-debug.log": "3446f0098cdcda7d422c8191ad905b42952e6ceb2e7332aea1a04e9e7adc9a17",
+    "export-first.log": "0334c616f4b9c10b1ee3961679824159b6de003b648247746a47ee3b5255633c",
+    "export-held-support-check.log": "7f0bcf4f05ea96f50a1fa91c23065d4810899c9ebef67bb0a9cb7c517904ec1f",
+    "export-second.log": "fd741785c046fd9d214a3171dd01768fabff9e159f7b132332f195ca7ae90719",
+    "export-third.log": "7f0bcf4f05ea96f50a1fa91c23065d4810899c9ebef67bb0a9cb7c517904ec1f",
+    "first-check.log": "839fea94fa3d69c819385d78e7166b2f22127c27611c0fcb51f40ce1581ad3d6",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-decoding.log": "dca7885c30f768030c0aeb74be75ca2c517336bfbce5460f4062bb2e6bf323c9",
+    "isolated-final.log": "44abd39c83f85071acb8d7a17e0d5c7adf46dc3d08a22a8d7cbc9d78719cfcef",
+    "isolated-first.log": "836b2a5c03d3382eeda5c29b47d45bd9bd511abf8426505699ece1e2644c5adf",
+    "local-decoding-export-final-check.log": "c1ac7fe08a07cf2fc2ffe5e97391e01e9dfc4ae057731599c3910474950d319e",
+    "local-decoding-export-final.log": "c1ac7fe08a07cf2fc2ffe5e97391e01e9dfc4ae057731599c3910474950d319e",
+    "local-probe-export-final-check.log": "f708be15a17aab689b020367ae4dd9c791e77e62fbca164eca44112d1fa65791",
+    "local-probe-export-final.log": "f708be15a17aab689b020367ae4dd9c791e77e62fbca164eca44112d1fa65791",
+    "localvoices-export-final-check.log": "7f0bcf4f05ea96f50a1fa91c23065d4810899c9ebef67bb0a9cb7c517904ec1f",
+    "localvoices-export-final.log": "7f0bcf4f05ea96f50a1fa91c23065d4810899c9ebef67bb0a9cb7c517904ec1f",
+    "ownership-first-compile.log": "56bb53fa8f305d2e31095a9d11faef4ff76327edcf73fa7963a5349003a2b30b",
+    "probe-export-first.log": "f708be15a17aab689b020367ae4dd9c791e77e62fbca164eca44112d1fa65791",
+    "samples-core-expm1.log": "aa07815be5ae577440a855818f46b6a8fe763240b230dd17526acd2f97f1f082",
+    "windows.log": "74a6327da4935aaa93bec3eb283c27466fb7a96aa2677d70e2a45dc9f5a74776"
+  }
+}

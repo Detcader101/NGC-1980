@@ -1,0 +1,24 @@
+{
+  "sourceSocket": {
+    "rows": 162,
+    "longitudinal_valid": 66,
+    "min_er": 0.075,
+    "max_er": 0.15243406965626374,
+    "max_baseline_off_axis": 0.10014124991412335,
+    "cheek_anchor_head_sdf_range": [
+      -0.04646658606664626,
+      -0.023076124554784777
+    ]
+  },
+  "rightPupilPole": {
+    "rows": 162,
+    "longitudinal_valid": 54,
+    "min_er": 0.075,
+    "max_er": 0.16560236212717838,
+    "max_baseline_off_axis": 0.12416985556860188,
+    "cheek_anchor_head_sdf_range": [
+      -0.032444805896823345,
+      -0.015620730196024377
+    ]
+  }
+}

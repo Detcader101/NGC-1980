@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_third",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "1d49763bf7779a048d20135233cdfeb02ab93918ede3ea0d9fb77af2a1a715f1",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_third.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": true,
+    "status": "M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs"
+  },
+  "url": "http://127.0.0.1:43211/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "third-bridge",
+      "file": "01-third-bridge.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.4,
+      "litFraction": 0.6348,
+      "colors": 197
+    },
+    {
+      "name": "third-bridge-port",
+      "file": "02-third-bridge-port.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.9,
+      "litFraction": 0.5578,
+      "colors": 223
+    },
+    {
+      "name": "third-bridge-port-model-hidden",
+      "file": "03-third-bridge-port-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.9,
+      "litFraction": 0.5568,
+      "colors": 215
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    // the camera check: the rendering camera and the Marine's feet in the ship frame; inside a wall box?\n    __Q.camCheck = () => { const G = __G, c = G.war.carrier, cam = window.__rc, p = cam.getWorldPosition(new G.THREE.Vector3()), s = G.GR.toShip(c, p.x, p.y, p.z), F = G.foot.W, f = G.GR.toShip(c, F.x, F.y, F.z);\n      const r = v => +v.toFixed(2), B = c.interior.boxes().find(b => s.x > b[0] && s.x < b[1] && s.z > b[2] && s.z < b[3] && s.y > b[4] && s.y < b[5]);\n      return { feet: [r(f.x), r(f.y), r(f.z)], cam: [r(s.x), r(s.y), r(s.z)], dy: r(s.y - f.y), d: r(Math.hypot(s.x - f.x, s.z - f.z)), inBox: B ? B.map(r) : null, persp: !!cam.isPerspectiveCamera, view: G.marine.view }; };\n    // the exterior model inside a room: the nearest 'albatross-hull' hit of five rays from the rendering camera (centre,\n    // up, down, left, right), past the near plane; indoors a hull face within 2.5 m is the model crossing the room.\n    // A level face 2.2 m or more over the Marine's feet (the room's ceiling: the next level's box) or at / under his feet\n    // (its floor) is the room's own and is not counted.\n    // (2026-11-10) A hull face behind the interior's own walls, furniture or door leaves (the visible meshes of the\n    // 'albatross-interior' group, the scene's door-leaf instanced meshes) is not seen and is not counted either: the\n    // bridge-port spot's 2.32 m face was the port bridge wing's top, outside the shut wing door, behind the bridge's wall.\n    __Q.hullRay = (full) => { const T = __G.THREE, cam = window.__rc, sc = window.__sc, c = __G.war.carrier, F = __G.foot.W, fy = __G.GR.toShip(c, F.x, F.y, F.z).y, hull = [], occ = []; cam.updateMatrixWorld(); sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      sc.traverseVisible(o => { if (o.name === 'albatross-interior') o.traverseVisible(m => { if (m.isMesh) occ.push(m); }); });\n      for (const o of sc.children) if (o.isInstancedMesh && o.visible && o.renderOrder === -3 && o.count > 0) occ.push(o);\n      let best = 99, at = null, hidden = null; for (const [nx, ny] of [[0, 0], [0, 0.5], [0, -0.5], [-0.6, 0], [0.6, 0]]) { const rc = new T.Raycaster(); rc.setFromCamera(new T.Vector2(nx, ny), cam); const hits = [], ohits = []; for (const o of hull) o.raycast(rc, hits);\n        for (const o of occ) { try { o.raycast(rc, ohits); } catch (e) { /* skip */ } } let od = 99, on = null; for (const x of ohits) if (x.distance > cam.near && x.distance < od) { od = x.distance; on = x.object.name || x.object.type; }\n        for (const x of hits) { if (x.distance <= cam.near || x.distance >= best) continue; const sp = __G.GR.toShip(c, x.point.x, x.point.y, x.point.z), sy = sp.y, n = x.face.normal.clone().transformDirection(x.object.matrixWorld);\n          if (Math.abs(n.y) > 0.9 && (sy - fy > 2.2 || sy - fy < 0.05)) continue;\n          if (od < x.distance) { if (!hidden || x.distance < hidden.d) hidden = { d: +x.distance.toFixed(2), y: +(sy - fy).toFixed(2), ny: +n.y.toFixed(2), ray: [nx, ny], tower: [+(sp.x - 10.5).toFixed(2), +(sy - 8).toFixed(2), +(sp.z - 6).toFixed(2)], behind: on, at: +od.toFixed(2) }; continue; }\n          best = x.distance; at = { y: +(sy - fy).toFixed(2), ny: +n.y.toFixed(2), ray: [nx, ny] }; } }\n      return full ? { d: +best.toFixed(2), at, hidden } : +best.toFixed(2); };\n    // a stairwell's shaft: a vertical ray (ship frame x, z) from y0 to y1 against the island model; any hit is a face of the\n    // model across the stairwell (the stacked level boxes' tops and bottoms close the hole the interior leaves for the stairs)\n    __Q.well = (x, z, y0, y1) => { const T = __G.THREE, c = __G.war.carrier, hull = []; window.__sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      // up from y0 (faces looking down: a ceiling over the well) and down from y1 (faces looking up: a floor across it)\n      const w0 = __G.GR.toWorld(c, x, z), out = [], hits = [];\n      for (const [y, d, k] of [[y0, 1, 1], [y1, -1, -1]]) { hits.length = 0; const rc = new T.Raycaster(new T.Vector3(w0.x, c.p.y + y, w0.z), new T.Vector3(0, d, 0), 0, y1 - y0); for (const o of hull) o.raycast(rc, hits); for (const h of hits) out.push(+(y + k * h.distance).toFixed(2)); }\n      return out; };\n    __Q.hull = (v) => { window.__sc.traverse(o => { if (o.name === 'albatross-hull') o.visible = v; }); return 1; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft !== 'foot'",
+      "value": true
+    },
+    {
+      "expr": "(() => { for (const k of [\"port\", \"trunk\", \"hatch\", \"prifly\"]) { const D = __DOORS.get(\"ALBATROSS#\" + k); if (D) __DOORS.open(D); } return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.2, 17.1, 1, 0, -0.08))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "bridge: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "bridge: camera check (ship frame)",
+      "value": {
+        "feet": [
+          10.7,
+          17.1,
+          7
+        ],
+        "cam": [
+          11.3,
+          19.43,
+          9.59
+        ],
+        "dy": 2.33,
+        "d": 2.66,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "bridge: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 8.69,
+        "at": {
+          "y": 1.02,
+          "ny": 0.71,
+          "ray": [
+            -0.6,
+            0
+          ]
+        },
+        "hidden": {
+          "d": 23.9,
+          "y": -8.54,
+          "ny": 0,
+          "ray": [
+            0,
+            -0.5
+          ],
+          "tower": [
+            0.8,
+            0.56,
+            -17.7
+          ],
+          "behind": "Mesh",
+          "at": 5.09
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.6, 17.1, -1, 0.5, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, d = __G.crafts.nearestDoor(W.x, W.y + 1, W.z, 2.6); if (!d) return null; const f = d.def.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return { id: d.def.id, seat: d.seat, dy: +(f.y - W.y).toFixed(2) }; })()",
+      "label": "bridge-port: the door in reach (Y)",
+      "value": null
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.camCheck()",
+      "label": "bridge-port: camera check (ship frame)",
+      "value": {
+        "feet": [
+          8.8,
+          15.46,
+          4.95
+        ],
+        "cam": [
+          9.01,
+          17.46,
+          5.19
+        ],
+        "dy": 2,
+        "d": 0.32,
+        "inBox": null,
+        "persp": true,
+        "view": "third"
+      }
+    },
+    {
+      "expr": "({ shots: __G.marine.R.shots, live: __G.marine.R.projectiles.length, tracers: __G.marine.R.projectiles.filter(P => P.tracer).length })",
+      "label": "bridge-port: the Marine's rounds (thin red lines in the shots)",
+      "value": {
+        "shots": 0,
+        "live": 0,
+        "tracers": 0
+      }
+    },
+    {
+      "expr": "__Q.hullRay(true)",
+      "value": {
+        "d": 99,
+        "at": null,
+        "hidden": {
+          "d": 2.24,
+          "y": 1.67,
+          "ny": 1,
+          "ray": [
+            0,
+            0
+          ],
+          "tower": [
+            -2.55,
+            9.12,
+            -2.75
+          ],
+          "behind": "Mesh",
+          "at": 1.88
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "bridge: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "bridge: no face of the island model within 2.5 m in front of the camera (was {\"d\":8.69,\"at\":{\"y\":1.02,\"ny\":0.71,\"ray\":[-0.6,0]},\"hidden\":{\"d\":23.9,\"y\":-8.54,\"ny\":0,\"ray\":[0,-0.5],\"tower\":[0.8,0.56,-17.7],\"behind\":\"Mesh\",\"at\":5.09}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "bridge: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2.33)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.view === 'third' && c.persp && !c.inBox; })()",
+      "label": "bridge-port: the third-person camera inside no wall",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "bridge-port: no face of the island model within 2.5 m in front of the camera (was {\"d\":99,\"at\":null,\"hidden\":{\"d\":2.24,\"y\":1.67,\"ny\":1,\"ray\":[0,0],\"tower\":[-2.55,9.12,-2.75],\"behind\":\"Mesh\",\"at\":1.88}})",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __Q.camCheck(); return c.dy > 0.25 && c.dy < 3.15; })()",
+      "label": "bridge-port: the third-person camera stays on the Marine's level (0.25 .. 3.15 m over his feet, under the next deck; was 2)",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-10T19:28:46.965Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": true,
+    "status": "M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "7f3d5fb111c032f53ae3fd7dc57aa98ec1e80575",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "0027c1fd8978c800e49183c878d5046a70214e7c",
+    "gameSha256": "dbe8232d572f7103639ae3f14697b028833f1d4185dc9e1605d94e50cd2378ac",
+    "dirty": true,
+    "status": "M tools/scenes/qa_third.mjs\n M tools/scenes/qa_tour_a.mjs"
+  },
+  "summary": "PASS: 6/6 expects, 0 page errors, 0 console errors",
+  "durationMs": 221718,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-10_19-28-46-qa_third"
+}

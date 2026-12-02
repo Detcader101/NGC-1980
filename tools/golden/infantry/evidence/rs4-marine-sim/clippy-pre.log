@@ -1,0 +1,25 @@
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0753]: expected outer doc comment
+  --> crates/ngc-infantry/src/marinesim.rs:2:1
+   |
+ 2 |   //! marinesim.js: the real player rifleman, medical/rig and world-aware walker, without engine/device code.
+   |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ 3 | / use crate::{
+ 4 | |     ballistics as b,
+ 5 | |     footsim::{Walker, WalkerWorld},
+ 6 | |     invbridge::{self, InvBridge},
+...  |
+11 | |     weapons::ItemAllocator,
+12 | | };
+   | |__- the inner doc comment doesn't annotate this `use` import
+   |
+help: to annotate the `use` import, change the doc comment from inner to outer style
+   |
+ 2 - //! marinesim.js: the real player rifleman, medical/rig and world-aware walker, without engine/device code.
+ 2 + /// marinesim.js: the real player rifleman, medical/rig and world-aware walker, without engine/device code.
+   |
+
+For more information about this error, try `rustc --explain E0753`.
+error: could not compile `ngc-infantry` (lib test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `ngc-infantry` (lib) due to 1 previous error

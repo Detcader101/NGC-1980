@@ -1,0 +1,28 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-infantry-figurebench v0.1.0 (/tmp/ngc-infantry-figurebench-7gwFSk)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.34s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/figurebench/lib.rs (native/target/infantry-figurebench/debug/deps/ngc_infantry_figurebench-5b99a70735529719)
+
+running 5 tests
+actual Albatross::crew: 36 people on the existing group, two instanced source tiers and live tug driver
+test tests::actual_albatross_deck_crew ... ok
+actual HueyCockpit::figure_parts: six sleeves and two gloves populated in place; transforms/material sharing retained
+test tests::actual_huey_cockpit_figure_parts ... ok
+actual classic crew slots: two source pilots populated in place
+test tests::actual_classic_startup_pilots ... ok
+Actual native M151 driver and M35 driver/16 troop seat records feed the source figure factory; source exterior stays intact.
+test ground_driver::actual_m151_driver_and_m35_passenger_figures ... ok
+actual HueyParts::crew: two pilots populated; original object count/order/transforms and shared material retained
+test tests::actual_hifi_startup_pilots ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+   Doc-tests ngc_infantry_figurebench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

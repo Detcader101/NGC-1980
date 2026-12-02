@@ -1,0 +1,15 @@
+# The ALBATROSS (albatross.rs / carrier.rs) as the program places her: x -1140, z 2220, heading -90 deg (the bow to
+# world +x), flight deck at y 8 (albatross.rs DECK), island at model (10.5, 6): world (-1146, 2230.5), up to y ~36.
+# The stood unit is the PBR beside her (the showcase needs one); every camera is in world metres.
+unit pbr-pose
+length 120
+state deck -
+
+deck stern-to-bow deck w -1190 9.7 2215 -1080 9 2215 60 -- on the flight deck at the stern, eye height, looking to the bow
+deck to-island deck w -1140 9.7 2210 -1146 16 2230.5 60 -- on the deck, port of the centreline, looking at the island
+deck island-close deck w -1128 9.7 2224 -1146 12 2230.5 60 -- the island's base and doors from 18 m
+deck island-up deck w -1135 9.7 2226 -1146 30 2231 60 -- the island's mast and radars from its foot
+deck bridge deck w -1142 21 2228 -1080 8 2220 60 -- from the island's bridge level, forward over the deck
+deck bow-edge deck w -1082 9.7 2219 -1060 2 2230 60 -- at the bow's edge, looking down at the sea
+deck above deck w -1175 45 2185 -1140 8 2220 60 -- the deck from above, three-quarter
+deck from-sea deck w -1050 4 2290 -1140 10 2220 60 -- the ship from the sea, a boat's eye

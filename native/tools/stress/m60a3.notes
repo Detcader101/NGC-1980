@@ -1,0 +1,18 @@
+# What is wrong in each picture of the M60A3's sheet (edge1, 2026-11-23)
+close/running: the track is a comb of separate pale blocks with gaps: the links do not join, the end connectors read white
+close/driver: the driver's three periscopes are flat black slabs on the glacis; the hull has no weld seams or bolts
+close/mantlet: the gun's thermal sleeve and the mantlet read well; the turret casting is smooth plastic (no cast texture)
+close/sight: the smoke launchers and the TTS box read well; the searchlight's face is a flat disc
+close/rear: the rear plate's lamps are flat red squares; the bustle rack is empty
+move/thrown: the thrown track simply vanishes: no track lying on the ground, the wheels bare
+move/bump: the road wheels at +0.25 m and at -0.15 m look the same: the track's run does not follow the wheels
+move/light: the searchlight on is a flat white disc: no lens, no glow
+move/burnt: the char turns her flat black: a silhouette with no texture (the aircraft barely darken: the same char)
+move/gundown: the gun at -10 deg over the side clears the fender
+seat/driver: the white compartment, the three periscopes with the world in them and the MASTER panel read; every part is a plain box
+seat/gunner: the gunner's station is a few dark blocks: no sight eyepiece detail, no handles; walls are flat white
+seat/driverpanel: the dials are black discs (blank: drawn before an update) and the T-bar a flat bar
+seat/commander: the cupola's vision block is a window in a flat white wall
+seat/loader: the breech is a cluster of grey boxes with a brass disc
+ref/photo-left: against the Reforger photograph the render's turret reads small and low; the real one carries a full bustle rack, stowage and a mine plough mounting; the road wheels and the track's line agree
+ref/render-34: against DF-ST-83-05566: the same silhouette; the photo's winter paint is dark, the render's MERDC summer verdant

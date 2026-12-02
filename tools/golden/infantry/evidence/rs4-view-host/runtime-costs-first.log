@@ -1,0 +1,7 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.11s
+     Running `native/target/release/examples/runtime_costs`
+RichMarine::step/healthy/rifleman/stand/flat: samples=4096 min_us=25.781000 mean_us=31.285823 worst_us=131.793000
+MarineAi fixture: 13 squad members, no target/cover fixtures, force one think per call
+MarineAi::update/13-members/forced-think/no-targets: samples=4096 min_us=40.131000 mean_us=42.875568 worst_us=136.589000
+FieldCare::step/9-healthy-members/no-casualty: samples=4096 min_us=0.470000 mean_us=0.552533 worst_us=14.880000

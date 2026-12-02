@@ -1,0 +1,67 @@
+# M60A3 (tankmodel.rs, as tanks.rs builds her): model frame: tracks' bottom y -0.06 (ground frame adds 0.06), gun
+# muzzle z -5.90, hull rear z +3.68; turret pivot (0, 1.754, -0.51), cupola (0.552, 2.709, 0.125). Eyes (model):
+# driver (0, 1.60, -1.95); gunner (0.56, 2.33, -0.91); commander (0.55, 2.83, 0.13).
+unit m60a3
+length 9.6
+centre 0 1.6 -0.6
+state parked -
+state hatches hatch_driver=1,hatch_loader=1,hatch_cupola=1
+state turretl az=1.57,el=0.35
+state turretr az=-1.57,el=-0.17
+state recoil recoil=0.35
+state cupola cup_az=1.2,mg_el=1.0,hatch_cupola=1
+state bump bump=0.25
+state droop bump=-0.15
+state thrown thrown_l=1
+state light light=1,tts=0
+state inside inside=1
+state burnt burnt=1
+state air lift=40
+
+turn front parked eye 0 1.5L -- front, eye height, 14 m
+turn front34 parked eye 45 1.5L -- three-quarter front (right)
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn left34 parked eye -45 1.5L -- three-quarter front, left
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+close mantlet parked g -1.6 2.6 -6.0 0 2.2 -2.2 -- gun, mantlet and turret front from the front left
+close cupola parked g 2.4 4.0 -0.8 0.55 2.8 0.1 -- the commander's cupola and the .50
+close sight parked g -2.6 3.4 -2.4 -0.9 2.4 -1.0 -- the searchlight, the sight doors (TTS) and the loader's hatch
+close driver parked g 1.2 2.6 -4.6 0 1.6 -2.4 -- the driver's hatch and periscopes, the glacis
+close running parked g 3.8 0.8 -1.0 1.6 0.6 -0.4 -- road wheels, return rollers, track and side skirt (right)
+close sprocket parked g 3.0 1.2 4.6 1.6 0.7 2.8 -- the sprocket and the rear (right)
+close rear parked g -1.6 2.4 6.6 0 1.4 3.4 -- the engine deck and the rear plate
+close markings parked g -4.2 1.8 -0.8 -1.6 1.6 -0.6 -- the left side: stencils and numbers
+
+move hatches hatches orbit 30 35 0.9L -- the driver's, loader's and cupola hatches open
+move turretl turretl eye 45 1.4L -- turret 90 deg left, gun at +0.35 rad (+20 deg)
+move turretr turretr eye 45 1.4L -- turret 90 deg right, gun at -0.17 rad (-10 deg)
+move gundown turretr g 4.6 1.4 -2.6 2.0 1.8 -1.0 -- the gun depressed over the side: clearance to the hull
+move recoil recoil g -1.6 2.6 -6.0 0 2.2 -2.2 -- the gun in recoil (0.35 m)
+move cupola cupola g 2.4 4.0 -0.8 0.55 2.8 0.1 -- the cupola turned, the .50 raised, its hatch open
+move bump bump eye 90 1.0L -- every road wheel at +0.25 m (bump)
+move droop droop eye 90 1.0L -- every road wheel at -0.15 m (droop)
+move thrown thrown eye -60 1.0L -- the left track thrown
+move light light g -2.6 3.4 -6.4 -0.6 2.6 -2.0 -- the searchlight on, the sight doors shut
+move burnt burnt eye 45 1.5L -- burnt (the ground kit's char, applied to her)
+
+lod at30 parked orbit 45 4 30 -- 30 m, 4 deg above (from the ground the land hides it)
+lod at120 parked orbit 45 7 120 -- 120 m, 7 deg above (from the ground the land hides it)
+lod at400 parked orbit 45 9 400 -- 400 m, 9 deg above (from the ground the land hides it)
+
+seat driver inside m 0 1.60 -1.95 0 1.45 -20 75 0.05 -- the driver ahead (inside)
+seat driverpanel inside m 0 1.60 -1.95 -0.3 1.1 -2.6 75 0.05 -- the driver on his panel
+seat gunner inside m 0.56 2.33 -0.91 0.56 2.2 -20 75 0.05 -- the gunner ahead
+seat gunnerpanel inside m 0.56 2.33 -0.91 0.2 1.9 -1.4 75 0.05 -- the gunner's station
+seat commander inside m 0.55 2.83 0.13 0.4 2.6 -20 75 0.05 -- the commander ahead
+seat loader inside m -0.5 2.4 -0.2 0.2 2.0 -1.2 75 0.05 -- the loader's view of the breech
+seat head hatches m 0.55 3.55 0.13 0 2.0 -20 75 0.05 -- the commander out of his hatch, ahead
+
+ref drawing - file docs/ngc1980/reference/m60a3/ms52223-sheet1-side.png -- MS52223 sheet 1, side (Distribution A, public domain)
+ref render-side air g -150 41.6 -1.1 0 41.6 -1.1 4 -- render, left side, 150 m at 4 deg (near-orthographic); stood 40 m up (lift) so that the sky is behind it
+ref photo-left - file docs/ngc1980/reference/m60a3/photo-reforger82-left.jpg -- M60A3, Reforger 82, left side (DoD, PD)
+ref photo-34 - file docs/ngc1980/reference/m60a3/photo-df-st-83-05566.jpg -- DF-ST-83-05566: M60A3, 3rd Armored Division, 26 Apr 1982 (DoD, PD)
+ref render-34 parked eye -40 1.3L -- render, three-quarter front left

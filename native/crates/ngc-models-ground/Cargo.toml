@@ -1,0 +1,19 @@
+[package]
+name = "ngc-models-ground"
+description = "NGC-1980 native: the ground vehicles and the air-defence sites as data (ngc_geo models). Port of game/js/units/wheeled/modelkit.js (scene half), m151model.js, m35model.js, cabin.js, interior.js, civmodel.js, units/armor/*model.js and the turret / station geometry, units/placeholder/boxcarmodel.js (the air defence: units/defence/kit.js and models.js, next)."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-canvas.workspace = true
+ngc-core.workspace = true
+ngc-geo.workspace = true
+ngc-ground.workspace = true
+ngc-models-naval.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

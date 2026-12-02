@@ -1,0 +1,12 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.61s
+     Running `native/target/release/examples/runtime_costs`
+Walker::step/walking/road/flat/1-60s: samples=4096 min_us=2.520000 mean_us=2.660153 worst_us=25.970000
+FootCraft::update/default-slots/keyboard-walk/flat/1-60s: samples=4096 min_us=4.040000 mean_us=4.322097 worst_us=53.691000
+MarineInput::prepare_frame/keyboard-walk/no-UI/no-burden/1-60s: samples=4096 min_us=0.670000 mean_us=0.752003 worst_us=13.810000
+MarineSim::step/healthy/rifleman/walking/flat/1-60s: samples=4096 min_us=61.832000 mean_us=70.200127 worst_us=159.084000
+MarineCamera::step/first/walking-body/1-60s: samples=4096 min_us=0.370000 mean_us=0.394468 worst_us=16.480000
+RichMarine::step/healthy/rifleman/stand/flat: samples=4096 min_us=27.811000 mean_us=31.787255 worst_us=120.733000
+MarineAi fixture: 13 squad members, no target/cover fixtures, force one think per call
+MarineAi::update/13-members/forced-think/no-targets: samples=4096 min_us=40.071000 mean_us=43.624676 worst_us=100.582000
+FieldCare::step/9-healthy-members/no-casualty: samples=4096 min_us=0.460000 mean_us=0.545111 worst_us=13.830000

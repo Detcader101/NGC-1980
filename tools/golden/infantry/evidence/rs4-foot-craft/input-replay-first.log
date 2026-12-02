@@ -1,0 +1,44 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 8.03s
+     Running tests/foot.rs (native/target/debug/deps/foot-c82cb7a791bc2ef8)
+
+running 5 tests
+35 independently restored Marine forwarding steps
+foot Marine forwarding restoration: 4041 values, 4041 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot Marine lifetime/forwarding: 4073 values, 4073 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot ordered Marine/ground/effect calls: 262 values, 262 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test marine::source_real_marine_controller_forwarding_order_and_craft_lifetimes ... ok
+417 independently restored foot leaf steps
+foot default constructors/leaf restores: 12737 values, 12737 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot weapon/medical/HUD leaves: 12664 values, 12664 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot leaf effects: 2385 values, 2385 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test leaves::source_default_constructor_spare_magazine_exhaustion_and_medical_parts ... ok
+120 independently restored real Marine camera steps
+real Marine camera restoration: 21949 values, 21949 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+real Marine breath/heart/ADS/third/dead camera: 21955 values, 21950 bit-identical (99.977 %), 0 outside rel 1e-9; worst rel err 2.594e-16 at actual marine camera breath/ADS/effort/heart/third/death/104.viewState.breathCam.hb
+real Marine camera ordered world queries: 658 values, 658 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test real_camera::actual_marine_camera_from_recorded_body_effort_and_heart_states ... ok
+230 independently restored actual Marine input steps
+actual Marine input constructors/restoration: 74943 values, 74942 bit-identical (99.999 %), 1 outside rel 0e0; worst rel err 0.000e0 at 
+    constructor.walker keys: got ["airT", "breath", "carried", "events", "eye", "gasp", "ladder", "loc", "onGround", "peakVy", "pitch", "plat", "sprinting", "stamina", "stance", "stride", "surface", "swim", "tall", "vx", "vy", "vz", "wade", "winded", "x", "y", "yaw", "z"] want ["P", "airT", "breath", "carried", "events", "eye", "gasp", "ladder", "loc", "onGround", "peakVy", "pitch", "plat", "sprinting", "stamina", "stance", "stride", "surface", "swim", "tall", "vx", "vy", "vz", "wade", "winded", "x", "y", "yaw", "z"]
+actual Marine input/event-loop/frame preparation: 74756 values, 74756 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+actual Marine ordered key/control/effect calls: 3393 values, 3393 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+
+thread 'real_input::actual_marine_keys_mouse_gamepad_reload_timers_and_frame_constraints' (423477) panicked at crates/ngc-infantry/tests/foot_craft_support/real_input.rs:158:5:
+assertion failed: raw.report() & out.report() & args.report()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test real_input::actual_marine_keys_mouse_gamepad_reload_timers_and_frame_constraints ... FAILED
+613 independently restored foot craft steps
+foot raw restoration/authored literals: 74497 values, 74497 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot isolated controller/camera/damage steps: 74682 values, 74682 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+foot ordered world/input/effect calls: 115592 values, 115592 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_foot_craft_rules_from_every_recorded_state ... ok
+
+failures:
+
+failures:
+    real_input::actual_marine_keys_mouse_gamepad_reload_timers_and_frame_constraints
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+error: test failed, to rerun pass `-p ngc-infantry --test foot`

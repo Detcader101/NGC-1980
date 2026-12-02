@@ -1,0 +1,15 @@
+[package]
+name = "ngc-core"
+description = "NGC-1980 native: JavaScript-compatible maths, the game's seeded generators, shared conventions. No engine, no I/O."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+libm.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

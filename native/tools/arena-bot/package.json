@@ -1,0 +1,20 @@
+{
+  "name": "arena-bot",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A language model in the loop on the arena's YAML feed (the verified track's harness).",
+  "type": "module",
+  "bin": {
+    "arena-bot": "./bot.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "for f in bot.mjs src/*.mjs test/*.mjs; do node --check $f || exit 1; done"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.12.0"
+  }
+}

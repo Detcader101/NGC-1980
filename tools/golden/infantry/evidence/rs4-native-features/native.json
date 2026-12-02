@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "api": "SeatController::query_offers/3visible seats",
+      "cost": {
+        "mean_us": 0.16732519531249085,
+        "min_us": 0.15,
+        "samples": 4096,
+        "worst_us": 24.371000000000002
+      }
+    },
+    {
+      "api": "SeatController::attachment/live seat frame+velocity",
+      "cost": {
+        "mean_us": 0.05101464843750304,
+        "min_us": 0.04,
+        "samples": 4096,
+        "worst_us": 0.061000000000000006
+      }
+    },
+    {
+      "api": "build_kit/Rifleman",
+      "cost": {
+        "mean_us": 63.333499999999994,
+        "min_us": 54.861000000000004,
+        "samples": 64,
+        "worst_us": 118.033
+      }
+    },
+    {
+      "api": "build_kit/Gunner",
+      "cost": {
+        "mean_us": 65.432484375,
+        "min_us": 58.150999999999996,
+        "samples": 64,
+        "worst_us": 131.368
+      }
+    },
+    {
+      "api": "build_kit/Sniper",
+      "cost": {
+        "mean_us": 64.441640625,
+        "min_us": 56.241,
+        "samples": 64,
+        "worst_us": 171.474
+      }
+    },
+    {
+      "api": "build_kit/Medic",
+      "cost": {
+        "mean_us": 125.65228124999999,
+        "min_us": 115.433,
+        "samples": 64,
+        "worst_us": 215.734
+      }
+    },
+    {
+      "api": "build_kit/Engineer",
+      "cost": {
+        "mean_us": 90.40260937499998,
+        "min_us": 84.972,
+        "samples": 64,
+        "worst_us": 163.893
+      }
+    },
+    {
+      "api": "start_revive/real Medical action+inventory snapshot",
+      "cost": {
+        "mean_us": 5.128492187499973,
+        "min_us": 4.74,
+        "samples": 4096,
+        "worst_us": 72.472
+      }
+    },
+    {
+      "api": "ObservationOptic::vertical_fov",
+      "cost": {
+        "mean_us": 0.03387768554687633,
+        "min_us": 0.03,
+        "samples": 4096,
+        "worst_us": 0.041
+      }
+    }
+  ],
+  "scope": "CPU APIs only. Steady4096after256warmups; actual kit construction64after8warmups. Vehicle fixture3seats, entry callback returns clear, no actual collision/physics/world/renderer/audio. Inventory and patient construction/clone/drop outside event timings. Revive span starts a real source action and snapshots actual supplies; it does not time the full simulated treatment. Optic is original data/view requirement, no scope rendering claim."
+}

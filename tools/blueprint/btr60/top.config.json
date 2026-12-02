@@ -1,0 +1,28 @@
+{
+ "image": "../../../docs/ngc1980/reference/btr-60pb/usareur-pam30-60-1-p103-top-mirrored.jpg",
+ "out": "trace-top.json",
+ "source": "USAREUR Pamphlet 30-60-1 Vol. IV (1 March 1973), page 103, BTR-60PB top view; scan archive.org PAM30-60-1Vol4Pt1 page n103, mirrored (bow to the left), cropped at (700, 1050); no deskew (the hull's long sides are level to 1 px)",
+ "threshold": 150,
+ "minArea": 10,
+ "half": 1,
+ "top": {
+  "x0": 100,
+  "x1": 2515,
+  "rows": [
+   10,
+   1140
+  ],
+  "s": 358.6,
+  "sz": 343.2,
+  "xRef": 105,
+  "zRef": -3.7339,
+  "centrePx": 573.5,
+  "exclude": [
+   [
+    0.11,
+    0.15
+   ]
+  ],
+  "note": "along z: sz 343.2 px/m puts the bow's front edge (px 105) and the stern (px 2510) on the side view's traced bow and stern (z -3.734, 3.273: the two views drawn at one scale to 1 %); across: s 358.6 px/m makes the hull's greatest width (1013 px at px 600) the table's 2825 mm (page 91); at the side view's scale it would be 2.93 m. Centre: midway between the long sides (rows 67.5 and 1079.5); excluded: a speck outside the right side at z 0.11..0.15"
+ }
+}

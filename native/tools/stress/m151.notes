@@ -1,0 +1,19 @@
+# What is wrong in each picture of the M151A2's sheet (edge1, 2026-11-23)
+turn/front: the headlamps are flat white discs (no lens, no reflector): they read as paper
+turn/rear: the spare wheel's face is a flat beige disc: the tyre's face reads as cardboard
+turn/side: the seats are plain boxes; the body tub's edges are sharp boxes (no rolled lips, no rivets)
+turn/top: the floor and the seats are one flat olive; the rear bench and the radio read as blocks
+close/inside: the dash's placards and gauges are good; the steering wheel is thin and flat
+move/driver: the driver's hands show (seat/driver): low-poly faceted lumps like stones on the wheel
+move/screen: the folded windscreen disappears: folded at -1.62 rad it is inside the hood
+move/top: the canvas top is a box with flat sides: no bows under it, no sag, no window
+move/bump: the wheels at +0.10 m and -0.12 m (droop) look the same as at rest at this distance
+move/steerl: (framing: the camera sat on the hood; retaken from in front)
+move/flat: the flat tyres (0.08 m lower) do not show a flat tyre's bulge
+move/lights: the lamps on look like the lamps off in daylight
+move/burnt: her char darkens her a little: she still looks parked
+seat/driver: the windscreen frame, the hood's star and the M60's barrel past the screen read well; the gloves are faceted lumps; the mirror is a flat box
+seat/dash: the dash's placards and dials read well; the steering wheel is thin
+seat/left: nothing of the jeep in the lower half of the view: the eye looks over the tub's edge without seeing it
+ref/render-right: against the photograph: the canvas top is a box over the rear half only, where the real top runs from the windscreen to the tail with doors and side curtains; the real windscreen stands taller
+ref/render-rear: the rear's jerrycan and spare read as in the photograph; the photo's TOW jeep carries far more kit

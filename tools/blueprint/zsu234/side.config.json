@@ -1,0 +1,9 @@
+{
+ "image": "../../../docs/ngc1980/reference/zsu-23-4/commons-zsu234graphic2.gif",
+ "out": "trace-side.json",
+ "source": "File:ZSU234graphic2.gif (Wikimedia Commons, public domain: US recognition graphic), side view, 427 x 277. Scale 35.2 px/m from the FM 100-2-3 length 6.5 m (hull x 106-335 = 229 px); the 3.75 m radar-up height reads 35.9 px/m (+2 %). Coarse: 2.8 cm/px",
+ "frame": "ZSU-23-4 frame (defence/models.js buildShilka): ground, midway between roadwheels 1 and 6 (circle fits x 148..283, centre x 215.5); front -z; ground y 143.5",
+ "threshold": 128, "eraseLen": 400, "dilate": 1,
+ "side": { "x0": 104, "x1": 336, "rows": [5, 143], "s": 35.2, "zAtX0": -3.1676, "groundPx": 143.5, "yGround": 0,
+   "centre": [[-3.2, 1.0], [3.4, 1.0]], "exclude": { "top": [], "bottom": [] } }
+}

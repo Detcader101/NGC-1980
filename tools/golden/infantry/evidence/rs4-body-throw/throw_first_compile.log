@@ -1,0 +1,41 @@
+    Checking ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0599]: no associated function or constant named `new` found for struct `ngc_core::three::Color` in the current scope
+   --> crates/ngc-infantry/src/throwvm.rs:216:24
+    |
+216 |                 Color::new(c[0].as_f64().unwrap(), c[1].as_f64().unwrap(), c[2].as_f64().unwrap());
+    |                        ^^^ associated function or constant not found in `ngc_core::three::Color`
+    |
+note: if you're trying to build a new `ngc_core::three::Color` consider using one of the following associated functions:
+      ngc_core::three::Color::from_hex
+      ngc_core::three::Color::rgb
+      ngc_core::three::Color::splat
+      ngc_core::three::Color::from_hsl
+      and 2 others
+   --> crates/ngc-core/src/three/color.rs:59:5
+    |
+ 59 |     pub fn from_hex(hex: f64) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+ 67 |     pub const fn rgb(r: f64, g: f64, b: f64) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+ 73 |     pub const fn splat(s: f64) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+ 78 |     pub fn from_hsl(h: f64, s: f64, l: f64) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/cmp.rs:275:4
+
+error[E0502]: cannot borrow `model.graph` as immutable because it is also borrowed as mutable
+   --> crates/ngc-infantry/src/throwvm.rs:127:45
+    |
+127 |         model.graph[fly_spoon].set_rotation(model.graph[spoon].rotation());
+    |         -----------            ------------ ^^^^^^^^^^^ immutable borrow occurs here
+    |         |                      |
+    |         |                      mutable borrow later used by call
+    |         mutable borrow occurs here
+
+Some errors have detailed explanations: E0502, E0599.
+For more information about an error, try `rustc --explain E0502`.
+error: could not compile `ngc-infantry` (lib) due to 2 previous errors

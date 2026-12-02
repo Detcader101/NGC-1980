@@ -1,0 +1,265 @@
+PASS stand>crouch, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6231972885245125,"minWeapon":0.3522333142073621}
+PASS stand>crouch, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":3.3306690738754696e-16,"maxStep":0.029812400105602443,"frames":109}
+PASS stand>prone, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.00399999999999949,"minHand":0.009547515194624543,"minWeapon":0.15693132809916674}
+PASS stand>prone, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.039332597185397916,"frames":266}
+PASS stand>prone, 0 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":9,"minHand":0.009547515194624543}
+PASS crouch>stand, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6228683554276181,"minWeapon":0.35115574154371904}
+PASS crouch>stand, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":3.885780586188048e-16,"maxStep":0.030480195998012778,"frames":122}
+PASS crouch>prone, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009567505408536152,"minWeapon":0.15662855418448537}
+PASS crouch>prone, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.03292024987308329,"frames":206}
+PASS crouch>prone, 0 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":14,"minHand":0.009567505408536152}
+PASS prone>stand, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999999476,"minHand":0.00957597607307875,"minWeapon":0.15622308892211562}
+PASS prone>stand, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.03278286325270856,"frames":386}
+PASS prone>stand, 0 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":13,"minHand":0.00957597607307875}
+PASS prone>crouch, 0 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009551030751317828,"minWeapon":0.1562314625963216}
+PASS prone>crouch, 0 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 0 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.029477991533528623,"frames":254}
+PASS prone>crouch, 0 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.009551030751317828}
+PASS stand>crouch, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.634413516694513,"minWeapon":0.9997686768229241}
+PASS stand>crouch, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":4.440892098500626e-16,"maxStep":0.0307777916133022,"frames":109}
+PASS stand>prone, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.0039999999999995595,"minHand":0.009888207744094655,"minWeapon":0.41070403067844863}
+PASS stand>prone, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.03933259628998772,"frames":266}
+PASS stand>prone, 0 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":9,"minHand":0.009888207744094655}
+PASS crouch>stand, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6344382628962796,"minWeapon":0.999112704903051}
+PASS crouch>stand, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":3.885780586188048e-16,"maxStep":0.030480195997975072,"frames":122}
+PASS crouch>prone, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009886547627734442,"minWeapon":0.41045337936205817}
+PASS crouch>prone, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.03292024925576508,"frames":206}
+PASS crouch>prone, 0 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":13,"minHand":0.009886547627734442}
+PASS prone>stand, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999999226,"minHand":0.009860866973571246,"minWeapon":0.40868597084138125}
+PASS prone>stand, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":7.216449660063518e-16,"maxStep":0.03278286325266994,"frames":386}
+PASS prone>stand, 0 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":12,"minHand":0.009860866973571246}
+PASS prone>crouch, 0 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009880451065359506,"minWeapon":0.40868597084138125}
+PASS prone>crouch, 0 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 0 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":8.326672684688674e-16,"maxStep":0.02947784732159793,"frames":254}
+PASS prone>crouch, 0 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":16,"minHand":0.009880451065359506}
+PASS stand>crouch, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.6231972885245121,"minWeapon":0.35223331420736237}
+PASS stand>crouch, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":8.881784197001252e-16,"maxStep":0.029812400105602543,"frames":109}
+PASS stand>prone, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009547515194624268,"minWeapon":0.15693132809916754}
+PASS stand>prone, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.1102230246251565e-15,"maxStep":0.03933259718539615,"frames":266}
+PASS stand>prone, 0 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":9,"minHand":0.009547515194624268}
+PASS crouch>stand, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6228683554276202,"minWeapon":0.3511557415437192}
+PASS crouch>stand, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.43689570931383e-16,"maxStep":0.03048019599801349,"frames":122}
+PASS crouch>prone, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009567505408538679,"minWeapon":0.15662855418448451}
+PASS crouch>prone, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.43689570931383e-16,"maxStep":0.032920249873083514,"frames":206}
+PASS crouch>prone, 0 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":14,"minHand":0.009567505408538679}
+PASS prone>stand, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009575976073078252,"minWeapon":0.15622308892211656}
+PASS prone>stand, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.032782863252708024,"frames":386}
+PASS prone>stand, 0 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":13,"minHand":0.009575976073078252}
+PASS prone>crouch, 0 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009551030751318024,"minWeapon":0.15623146259632037}
+PASS prone>crouch, 0 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 0 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.029477991533528144,"frames":254}
+PASS prone>crouch, 0 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.009551030751318024}
+PASS stand>crouch, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.6344135166945133,"minWeapon":0.9997686768229244}
+PASS stand>crouch, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.030777791613304194,"frames":109}
+PASS stand>prone, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009888207744094046,"minWeapon":0.4107040306784491}
+PASS stand>prone, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.03933259628998457,"frames":266}
+PASS stand>prone, 0 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":9,"minHand":0.009888207744094046}
+PASS crouch>stand, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6344382628962819,"minWeapon":0.9991127049030535}
+PASS crouch>stand, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.43689570931383e-16,"maxStep":0.030480195997972536,"frames":122}
+PASS crouch>prone, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009886547627734998,"minWeapon":0.4104533793620586}
+PASS crouch>prone, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":7.216449660063518e-16,"maxStep":0.03292024925576508,"frames":206}
+PASS crouch>prone, 0 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":13,"minHand":0.009886547627734998}
+PASS prone>stand, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009860866973571802,"minWeapon":0.4086859708413826}
+PASS prone>stand, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.032782863252668784,"frames":386}
+PASS prone>stand, 0 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":12,"minHand":0.009860866973571802}
+PASS prone>crouch, 0 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009880451065358287,"minWeapon":0.4086859708413826}
+PASS prone>crouch, 0 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 0 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.1657341758564144e-15,"maxStep":0.029477847321597535,"frames":254}
+PASS prone>crouch, 0 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":16,"minHand":0.009880451065358287}
+PASS stand>crouch, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6233453261223683,"minWeapon":0.3519249419606132}
+PASS stand>crouch, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":3.885780586188048e-16,"maxStep":0.0298724668920114,"frames":146}
+PASS stand>prone, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.0039999999999994484,"minHand":0.009549821906013915,"minWeapon":0.1570152487991102}
+PASS stand>prone, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.03529815685639297,"frames":354}
+PASS stand>prone, 20 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":12,"minHand":0.009549821906013915}
+PASS crouch>stand, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6228965136664646,"minWeapon":0.3509403656609647}
+PASS crouch>stand, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.030570002639216835,"frames":162}
+PASS crouch>prone, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009548089408810105,"minWeapon":0.15679988681692206}
+PASS crouch>prone, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.030740138669624825,"frames":274}
+PASS crouch>prone, 20 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":18,"minHand":0.009548089408810105}
+PASS prone>stand, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999999476,"minHand":0.009546642319723296,"minWeapon":0.1563016310900337}
+PASS prone>stand, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.0263631362684154,"frames":513}
+PASS prone>stand, 20 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.009546642319723296}
+PASS prone>crouch, 20 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009553910159848298,"minWeapon":0.1563325335015402}
+PASS prone>crouch, 20 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 20 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.02943861783221163,"frames":338}
+PASS prone>crouch, 20 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":23,"minHand":0.009553910159848298}
+PASS stand>crouch, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6344914443032593,"minWeapon":0.9994795490186728}
+PASS stand>crouch, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":4.440892098500626e-16,"maxStep":0.02987242919222183,"frames":146}
+PASS stand>prone, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999999337,"minHand":0.009890676429142152,"minWeapon":0.4106943523681865}
+PASS stand>prone, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.03529815524668393,"frames":354}
+PASS stand>prone, 20 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":11,"minHand":0.009890676429142152}
+PASS crouch>stand, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6344399936360117,"minWeapon":0.9989479086917172}
+PASS crouch>stand, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.030570002639179326,"frames":162}
+PASS crouch>prone, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009867884718345763,"minWeapon":0.4107218737419378}
+PASS crouch>prone, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.03074013866958767,"frames":274}
+PASS crouch>prone, 20 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.009867884718345763}
+PASS prone>stand, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999999393,"minHand":0.009891434883875087,"minWeapon":0.40868597084138125}
+PASS prone>stand, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.026363136268290677,"frames":513}
+PASS prone>stand, 20 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":16,"minHand":0.009891434883875087}
+PASS prone>crouch, 20 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009864741577143425,"minWeapon":0.40868597084138125}
+PASS prone>crouch, 20 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 20 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.029438400223910807,"frames":338}
+PASS prone>crouch, 20 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009864741577143425}
+PASS stand>crouch, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6233453261223687,"minWeapon":0.3519249419606112}
+PASS stand>crouch, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":8.881784197001252e-16,"maxStep":0.02987246689200978,"frames":146}
+PASS stand>prone, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009549821906013278,"minWeapon":0.15701524879911055}
+PASS stand>prone, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.2212453270876722e-15,"maxStep":0.035298156856391975,"frames":354}
+PASS stand>prone, 20 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":12,"minHand":0.009549821906013278}
+PASS crouch>stand, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6228965136664648,"minWeapon":0.3509403656609642}
+PASS crouch>stand, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":8.881784197001252e-16,"maxStep":0.03057000263921682,"frames":162}
+PASS crouch>prone, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009548089408808025,"minWeapon":0.15679988681692159}
+PASS crouch>prone, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.1102230246251565e-15,"maxStep":0.030740138669622722,"frames":274}
+PASS crouch>prone, 20 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":18,"minHand":0.009548089408808025}
+PASS prone>stand, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.00954664231972302,"minWeapon":0.15630163109003448}
+PASS prone>stand, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.1102230246251565e-15,"maxStep":0.02636313626841183,"frames":513}
+PASS prone>stand, 20 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.00954664231972302}
+PASS prone>crouch, 20 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.0095539101598483,"minWeapon":0.15633253350153886}
+PASS prone>crouch, 20 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 20 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.0294386178322117,"frames":338}
+PASS prone>crouch, 20 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":23,"minHand":0.0095539101598483}
+PASS stand>crouch, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.6344914443032614,"minWeapon":0.9994795490186714}
+PASS stand>crouch, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.02987242919222377,"frames":146}
+PASS stand>prone, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009890676429142431,"minWeapon":0.4106943523681892}
+PASS stand>prone, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.035298155246681895,"frames":354}
+PASS stand>prone, 20 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":11,"minHand":0.009890676429142431}
+PASS crouch>stand, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6344399936360112,"minWeapon":0.998947908691715}
+PASS crouch>stand, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.43689570931383e-16,"maxStep":0.030570002639179583,"frames":162}
+PASS crouch>prone, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009867884718346431,"minWeapon":0.4107218737419398}
+PASS crouch>prone, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.030740138669585533,"frames":274}
+PASS crouch>prone, 20 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":17,"minHand":0.009867884718346431}
+PASS prone>stand, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009891434883876116,"minWeapon":0.4086859708413826}
+PASS prone>stand, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.026363136268287853,"frames":513}
+PASS prone>stand, 20 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":16,"minHand":0.009891434883876116}
+PASS prone>crouch, 20 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009864741577141345,"minWeapon":0.4086859708413826}
+PASS prone>crouch, 20 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 20 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.029438400223908704,"frames":338}
+PASS prone>crouch, 20 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009864741577141345}
+PASS stand>crouch, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6234821650904687,"minWeapon":0.35217785205170793}
+PASS stand>crouch, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":4.996003610813204e-16,"maxStep":0.02970965324849536,"frames":182}
+PASS stand>prone, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999999365,"minHand":0.009550009935043595,"minWeapon":0.15692361000212643}
+PASS stand>prone, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":7.216449660063518e-16,"maxStep":0.032139264912514544,"frames":441}
+PASS stand>prone, 40 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":15,"minHand":0.009550009935043595}
+PASS crouch>stand, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6229387882046038,"minWeapon":0.3508403806991601}
+PASS crouch>stand, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":3.3306690738754696e-16,"maxStep":0.030611651832476838,"frames":201}
+PASS crouch>prone, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009550374471406884,"minWeapon":0.1569116710688275}
+PASS crouch>prone, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":7.216449660063518e-16,"maxStep":0.030720618141161768,"frames":342}
+PASS crouch>prone, 40 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":23,"minHand":0.009550374471406884}
+PASS prone>stand, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999999421,"minHand":0.009552641494953993,"minWeapon":0.15637987995680602}
+PASS prone>stand, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.02499383507896117,"frames":641}
+PASS prone>stand, 40 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009552641494953993}
+PASS prone>crouch, 40 kg, floor 0, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009556311593663545,"minWeapon":0.15643118424157132}
+PASS prone>crouch, 40 kg, floor 0, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 40 kg, floor 0, ADS 0 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.02966872182297171,"frames":422}
+PASS prone>crouch, 40 kg, floor 0, ADS 0 supporting palm reaches the surface: {"supportFrames":29,"minHand":0.009556311593663545}
+PASS stand>crouch, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6344919633592295,"minWeapon":0.9996283081280906}
+PASS stand>crouch, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.029709585465458113,"frames":182}
+PASS stand>prone, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999999393,"minHand":0.009890878940225748,"minWeapon":0.41022814749272773}
+PASS stand>prone, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":5.551115123125783e-16,"maxStep":0.03213926353881066,"frames":441}
+PASS stand>prone, 40 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":14,"minHand":0.009890878940225748}
+PASS crouch>stand, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.6344773913206194,"minWeapon":0.9988714056743758}
+PASS crouch>stand, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":4.440892098500626e-16,"maxStep":0.030611651832424158,"frames":201}
+PASS crouch>prone, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009868299379260813,"minWeapon":0.410724412938432}
+PASS crouch>prone, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.106226635438361e-16,"maxStep":0.030720618141121862,"frames":342}
+PASS crouch>prone, 40 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009868299379260813}
+PASS prone>stand, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999999115,"minHand":0.00986759575172577,"minWeapon":0.40868597084138125}
+PASS prone>stand, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":6.661338147750939e-16,"maxStep":0.02499383507862167,"frames":641}
+PASS prone>stand, 40 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":21,"minHand":0.00986759575172577}
+PASS prone>crouch, 40 kg, floor 0, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755338287,"minHand":0.009865564517418322,"minWeapon":0.40868597084138125}
+PASS prone>crouch, 40 kg, floor 0, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 40 kg, floor 0, ADS 1 continuous fixed-length rig and endpoint: {"limbError":8.326672684688674e-16,"maxStep":0.02966845153616302,"frames":422}
+PASS prone>crouch, 40 kg, floor 0, ADS 1 supporting palm reaches the surface: {"supportFrames":27,"minHand":0.009865564517418322}
+PASS stand>crouch, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6234821650904685,"minWeapon":0.35217785205171026}
+PASS stand>crouch, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.02970965324849238,"frames":182}
+PASS stand>prone, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009550009935043846,"minWeapon":0.15692361000212607}
+PASS stand>prone, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.03213926491251272,"frames":441}
+PASS stand>prone, 40 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":15,"minHand":0.009550009935043846}
+PASS crouch>stand, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.6229387882046034,"minWeapon":0.3508403806991609}
+PASS crouch>stand, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.030611651832474895,"frames":201}
+PASS crouch>prone, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009550374471409384,"minWeapon":0.1569116710688263}
+PASS crouch>prone, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.0547118733938987e-15,"maxStep":0.030720618141162646,"frames":342}
+PASS crouch>prone, 40 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":23,"minHand":0.009550374471409384}
+PASS prone>stand, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009552641494957825,"minWeapon":0.15637987995680547}
+PASS prone>stand, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.1657341758564144e-15,"maxStep":0.024993835078956982,"frames":641}
+PASS prone>stand, 40 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009552641494957825}
+PASS prone>crouch, 40 kg, floor 8, ADS 0 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009556311593664546,"minWeapon":0.1564311842415691}
+PASS prone>crouch, 40 kg, floor 8, ADS 0 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 40 kg, floor 8, ADS 0 continuous fixed-length rig and endpoint: {"limbError":1.1102230246251565e-15,"maxStep":0.029668721822971447,"frames":422}
+PASS prone>crouch, 40 kg, floor 8, ADS 0 supporting palm reaches the surface: {"supportFrames":29,"minHand":0.009556311593664546}
+PASS stand>crouch, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.6344919633592294,"minWeapon":0.9996283081280897}
+PASS stand>crouch, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>crouch, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.029709585465461263,"frames":182}
+PASS stand>prone, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009890878940225889,"minWeapon":0.4102281474927292}
+PASS stand>prone, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS stand>prone, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.1657341758564144e-15,"maxStep":0.0321392635388108,"frames":441}
+PASS stand>prone, 40 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":14,"minHand":0.009890878940225889}
+PASS crouch>stand, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.634477391320619,"minWeapon":0.9988714056743753}
+PASS crouch>stand, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>stand, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.03061165183242274,"frames":201}
+PASS crouch>prone, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.0004539935755349944,"minHand":0.009868299379260037,"minWeapon":0.41072441293843376}
+PASS crouch>prone, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS crouch>prone, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.030720618141123614,"frames":342}
+PASS crouch>prone, 40 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":22,"minHand":0.009868299379260037}
+PASS prone>stand, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":0.003999999999997783,"minHand":0.009867595751723357,"minWeapon":0.4086859708413826}
+PASS prone>stand, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>stand, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":1.1102230246251565e-15,"maxStep":0.024993835078619537,"frames":641}
+PASS prone>stand, 40 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":21,"minHand":0.009867595751723357}
+PASS prone>crouch, 40 kg, floor 8, ADS 1 floor clearance: {"minBone":0,"minSole":-0.00045399357553321806,"minHand":0.009865564517419045,"minWeapon":0.4086859708413826}
+PASS prone>crouch, 40 kg, floor 8, ADS 1 hands and rifle outside torso: {"handsInTorso":0,"weaponInTorso":0}
+PASS prone>crouch, 40 kg, floor 8, ADS 1 continuous fixed-length rig and endpoint: {"limbError":9.992007221626409e-16,"maxStep":0.02966845153616418,"frames":422}
+PASS prone>crouch, 40 kg, floor 8, ADS 1 supporting palm reaches the surface: {"supportFrames":27,"minHand":0.009865564517419045}
+264 passed, 0 failed

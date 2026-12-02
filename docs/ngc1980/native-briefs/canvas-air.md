@@ -1,0 +1,16 @@
+
+## Your drawings: the aircraft (crate `ngc-models-air`, which exists)
+
+Worktree `/home/jayjay/thrust-zarch/.claude/worktrees/native-canvas-air`, branch `ngc/native-canvas-air` (created from the current `ngc/native`). Findings file: continue `docs/ngc1980/findings/native-models-air.md` with a section "Canvas drawings" (read the file first: "The cockpit", "The classic and sight canvas textures", the jets' "Canvases (named, the renderer's)" lists say exactly which canvases exist, their names and sizes). Exporters: `tools/golden/models/canvas-<module>.mjs`; goldens: `native/golden/models/canvas-*.json(.gz)`.
+
+**Why.** The native program flies the UH-1H, and from the pilot's seat its instrument panel is 55 dark plates: no airspeed, no altimeter, no torque, no caution lights. Every parked aircraft is missing its insignia and lettering. The geometry and the instruments' values are already ported and proven; only the drawings are missing.
+
+**Goal, in order:**
+1. **The UH-1H cockpit** (`game/js/hueycockpit.js`): its own drawing helpers (`txt`, `faceBg`, `band`, `radial`, `needle`, `hub`, `offFlag`, `dialFace`: the Huey's copies, compare with gaugekit.rs but port what hueycockpit.js itself does), then every canvas `HueyCockpit::canvases` lists: the 28 gauges (the static face and the moving part of each: the values are `HueyCockpit::dial`, already at parity), the compass, `panelArt`, the lamps on / off, the RWR scope, the M130 panel, `apr39Legend`, the pedestals, the caution panel (which captions are lit is `caution_key`), the overhead and breaker panels and the rest. `HueyCockpit::draw_canvas(name, measure)` per the contract. Golden: build the JS cockpit on recording canvases, run the same update script the existing cockpit golden runs, and export every canvas's tape after the build and after each update step that redrew it; the Rust test replays the script and compares each.
+2. The Huey outside: `hueymodel.js`'s classic decals (`huey.classic.army`, `.serial`), `hueysight.js`'s two canvases, and `hueygeo.js`'s lettering **as far as it is drawing** (`GLYPH_TEXT`: the `fillText` calls that make the eight alpha planes; the sampling of those planes stays behind `install_huey_glyphs`: say what the program must rasterise and hand over).
+3. The fixed-wing aircraft's markings: `jetmodel.js` (`fsdNose<n>`, `fsdNavy`, `ejectTri`, `testSq` and the rest of its list), `tomcatmodel.js`, `c130model.js`, `sr71model.js`, `units/air/meshkit.js`'s `canvasTex` / `decal` users, the RUNAWAY aircraft's stencils if they draw.
+4. The other cockpits' faces as far as time allows, in this order: `units/air/tomcatcockpit.js`, `jetcockpit.js`, `sr71cockpit.js` (their builds are ported, their `update()` is not: port the static faces now and list the dynamic ones with what drives them).
+
+Not yours: `native/app/**`, `ngc-raster`, the figures; any change to geometry, materials or names.
+
+**Report additionally:** per model, the table of canvases (name, size, static or redrawn and by what, calls on the tape, golden values, bit-identical share), every canvas you did not port and why, every `getImageData` / random / clock / shadow / filter you met, and any call you had to add to the recorder.

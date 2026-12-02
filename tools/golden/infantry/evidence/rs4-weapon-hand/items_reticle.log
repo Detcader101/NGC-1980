@@ -1,0 +1,11 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.32s
+     Running tests/weapon_models.rs (native/target/debug/deps/weapon_models-837cedef93fe1e35)
+
+running 1 test
+source weapon model buffers: 195 geometries, 941 buffers (941 hash-equal), 4411264 attribute values, 4411264 bit-identical (100.000 %), worst rel err 0.000e0
+source weapon models hierarchy/parts/anchors/state: 73416 values, 73408 bit-identical (99.989 %), 0 outside rel 1e-9; worst rel err 1.202e-16 at state/M60/low/{"cover":0.4,"leaf":0.2,"bipod":0.3,"handle":0.6,"heat":1200,"beltRounds":50,"time":-0.4,"beltSwing":0.8}.objects[3].world[6]
+test source_weapon_models_parts_and_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+

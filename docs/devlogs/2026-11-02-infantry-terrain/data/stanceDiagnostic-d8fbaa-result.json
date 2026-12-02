@@ -1,0 +1,4897 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-terrain",
+  "query": "dev/infantry.html?view=model&debug&ui=0&res=1&seed=1980",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "bf45415be8e9458be880e84a9ee66d57ae2070d10b8607875982b06d77f2b1d4",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch-infantry-motion/tools/snap.mjs",
+    "tools/scenes/infantry-terrain.mjs",
+    "--no-benchmark",
+    "--capture",
+    "--out",
+    "tools/runs/infantry-terrain-final"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch-infantry-motion",
+    "commit": "eec9ee3661c0c6e97dfafc993ad215c4adfa4e9c",
+    "branch": "ngc/infantry-terrain-motion",
+    "gameTree": "54e91fa4c5ead830537b6584e1dfbe6f8c5bc1e5",
+    "gameSha256": "656c874a7adb78a4a47ef38a84aa1ba7b21b9cad94f13dd6ff8c4fe611aba185",
+    "dirty": true,
+    "status": "M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/soldiermodel.js\n?? tools/infantryterrainbench.mjs\n?? tools/scenes/infantry-terrain.mjs"
+  },
+  "url": "http://127.0.0.1:40871/dev/infantry.html?view=model&debug&ui=0&res=1&seed=1980",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "slope-foot-contact",
+      "file": "01-slope-foot-contact.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.1,
+      "litFraction": 0.9885,
+      "colors": 85
+    },
+    {
+      "name": "slope-sole-closeup",
+      "file": "02-slope-sole-closeup.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.3,
+      "litFraction": 0.9585,
+      "colors": 41
+    },
+    {
+      "name": "step-foot-contact",
+      "file": "03-step-foot-contact.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 135.8,
+      "litFraction": 0.9884,
+      "colors": 93
+    },
+    {
+      "name": "step-sole-closeup",
+      "file": "04-step-sole-closeup.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.7,
+      "litFraction": 0.9592,
+      "colors": 53
+    },
+    {
+      "name": "prone-retained",
+      "file": "05-prone-retained.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 147.6,
+      "litFraction": 0.9957,
+      "colors": 68
+    },
+    {
+      "name": "standing-return",
+      "file": "06-standing-return.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 140.4,
+      "litFraction": 0.9881,
+      "colors": 93
+    }
+  ],
+  "clips": [
+    {
+      "name": "stand-prone-stand-production-timing",
+      "file": "01-stand-prone-stand-production-timing.mp4",
+      "contact": "01-stand-prone-stand-production-timing-contact.png",
+      "poster": "01-stand-prone-stand-production-timing-poster.png",
+      "requestedDurationMs": 8500,
+      "wallMs": 8519.610584,
+      "requestedFps": 15,
+      "bytes": 71567,
+      "audio": false,
+      "durationSeconds": 6.941133,
+      "width": 800,
+      "height": 450,
+      "samples": [
+        {
+          "time": 0.8329359599999999,
+          "litFraction": 0.9870756172839507,
+          "fingerprint": "45bbcfd2"
+        },
+        {
+          "time": 3.4705665,
+          "litFraction": 0.9875096450617284,
+          "fingerprint": "216bdaac"
+        },
+        {
+          "time": 6.108197039999999,
+          "litFraction": 0.9874131944444444,
+          "fingerprint": "6bd4d4a5"
+        }
+      ],
+      "qualification": "Wall-time page capture, including DOM UI. Encoded duration may be shorter than the requested wall window; capture overhead and dropped frames affect playback. Encoded FPS is not game FPS. Contact sheet is decoded from this MP4."
+    }
+  ],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(async()=>{\n    const I=__I,T=I.THREE,{makePose,poseSkeleton}=await import('../js/units/infantry/soldiermodel.js'),{createSoldier}=await import('../js/units/infantry/soldier.js');\n    I.marines.forEach(m=>m.root.visible=false);I.models.forEach(m=>m.group.visible=false);\n    I.scene.children.filter(o=>o.isMesh).forEach(o=>o.visible=false);\n    const me=I.marines[0];me.root.visible=true;me.root.position.set(0,0,0);\n    const mat=new T.MeshLambertMaterial({color:0x756c55,side:T.DoubleSide});\n    const terrain=new T.Mesh(new T.PlaneGeometry(6,6,60,60).rotateX(-Math.PI/2),mat);I.scene.add(terrain);\n    const state=window.__terrain={me,kind:'slope',time:0,playing:false,traces:[],phase:0,S:createSoldier({rng:()=>.5,swayScale:0}),ground:(x,z)=>x*.35};\n    I.cam.t.set(0,.9,0);I.cam.yaw=-2.4;I.cam.pitch=.14;I.cam.dist=4.3;\n    const point=new T.Vector3();\n    state.read=()=>{\n      me.root.updateMatrixWorld(true);const out={kind:state.kind,minGap:Infinity,finite:true,stance:state.S.stance,stanceT:state.S.stanceT,contacts:me.state.footContacts||null,ankles:[]};\n      for(const sd of ['L','R']){const foot=me.bones['foot'+sd];foot.getWorldPosition(point);out.ankles.push([point.x,point.y,point.z]);\n        for(const x of [-.054,.054])for(const z of [-.189,.069]){point.set(x,-.071,z);foot.localToWorld(point);out.minGap=Math.min(out.minGap,point.y-state.ground(point.x,point.z));}\n      }out.finite=Object.values(me.bones).every(b=>b.matrixWorld.elements.every(Number.isFinite));return out;\n    };\n    state.pose=()=>{const phase=state.phase,stance=phase<1?'stand':phase<2?'prone':'stand',p=makePose({});\n      if(state.kind==='stance'){const t=phase<1?phase:phase<2?phase-1:phase-2;p.stance=stance;p.stanceFrom=phase<1?'stand':phase<2?'stand':'prone';p.stanceTo=phase<1?'stand':phase<2?'prone':'stand';p.stanceT=phase<1?1:Math.min(1,t/.8);}\n      poseSkeleton(me,state.playing?state.S.pose():p,1/60,state.ground);I.render();};\n    state.set=kind=>{state.kind=kind;state.phase=0;state.playing=false;me.root.position.set(0,0,0);me.root.rotation.set(0,0,0);\n      state.ground=kind==='slope'?(x,z)=>x*.35:kind==='step'?(x,z)=>x>0?.18:0:()=>0;\n      const p=terrain.geometry.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,state.ground(p.getX(i),p.getZ(i)));p.needsUpdate=true;terrain.geometry.computeVertexNormals();\n      I.cam.t.set(0,.9,0);I.cam.yaw=-2.4;I.cam.pitch=.14;I.cam.dist=4.3;state.pose();return state.read();};\n    const tick=()=>{if(state.playing){const end=Math.min(7,(performance.now()-state.started)/1000);while(state.phase<end){const dt=Math.min(1/120,end-state.phase);state.S.step(dt,{stance:state.phase<.6?'stand':state.phase<3.5?'prone':'stand'},{groundY:state.ground});state.phase+=dt;}state.pose();state.traces.push(state.read());if(state.phase>=7)state.playing=false;}requestAnimationFrame(tick);};requestAnimationFrame(tick);\n    state.set('slope');return state.read();\n  })()",
+      "value": {
+        "kind": "slope",
+        "minGap": 0.003999999999999865,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.04597315135648067,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.11247315135648067,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.04597315135648061,
+            0
+          ],
+          [
+            0.09499999999999999,
+            0.11247315135648056,
+            2.7755575615628914e-17
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "__terrain.set('slope')",
+      "value": {
+        "kind": "slope",
+        "minGap": 0.003999999999999886,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.04597315135648067,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.11247315135648067,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.045973151356480724,
+            6.938893903907228e-18
+          ],
+          [
+            0.095,
+            0.11247315135648056,
+            -1.3877787807814457e-16
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "__terrain.read()",
+      "label": "Actual sole/ground contact trace",
+      "value": {
+        "kind": "slope",
+        "minGap": 0.003999999999999886,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.04597315135648067,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.11247315135648067,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.045973151356480724,
+            6.938893903907228e-18
+          ],
+          [
+            0.095,
+            0.11247315135648056,
+            -1.3877787807814457e-16
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "(__I.cam.t.set(0,.2,0),__I.cam.dist=1.8,__I.render())",
+      "value": null
+    },
+    {
+      "expr": "__terrain.set('step')",
+      "value": {
+        "kind": "step",
+        "minGap": 0.00399999999999992,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.075,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.255,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.0749999999999999,
+            1.3877787807814457e-17
+          ],
+          [
+            0.095,
+            0.25500000000000006,
+            5.551115123125783e-17
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "__terrain.read()",
+      "label": "Actual sole/ground contact trace",
+      "value": {
+        "kind": "step",
+        "minGap": 0.00399999999999992,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.075,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": true,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.255,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.0749999999999999,
+            1.3877787807814457e-17
+          ],
+          [
+            0.095,
+            0.25500000000000006,
+            5.551115123125783e-17
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "(__I.cam.t.set(0,.2,0),__I.cam.dist=1.8,__I.render())",
+      "value": null
+    },
+    {
+      "expr": "(__terrain.set('stance'),__terrain.phase=1.95,__terrain.pose(),__terrain.read())",
+      "value": {
+        "kind": "stance",
+        "minGap": 0.058624912535796936,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": false,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.075,
+            "z": 0
+          },
+          {
+            "active": false,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.075,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.23193003305375584,
+            0.17964425910023074,
+            1.588610002582564
+          ],
+          [
+            0.23193003305375584,
+            0.17964425910023074,
+            1.588610002582564
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "(__terrain.phase=2.95,__terrain.pose(),__terrain.read())",
+      "value": {
+        "kind": "stance",
+        "minGap": 0.004000000000000017,
+        "finite": true,
+        "stance": "stand",
+        "stanceT": 1,
+        "contacts": [
+          {
+            "active": true,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": -0.095,
+            "y": 0.075,
+            "z": 0
+          },
+          {
+            "active": true,
+            "fitted": false,
+            "support": true,
+            "lift": 0,
+            "x": 0.095,
+            "y": 0.075,
+            "z": 0
+          }
+        ],
+        "ankles": [
+          [
+            -0.095,
+            0.07500000000000001,
+            -5.551115123125783e-17
+          ],
+          [
+            0.095,
+            0.07500000000000001,
+            2.0816681711721685e-17
+          ]
+        ]
+      }
+    },
+    {
+      "expr": "(__terrain.set('stance'),__terrain.S.place(0,0,0,0),__terrain.started=performance.now(),__terrain.playing=true)",
+      "value": true
+    },
+    {
+      "expr": "({frames:__terrain.traces.length,first:__terrain.traces[0],last:__terrain.traces.at(-1),sawProne:__terrain.traces.some(t=>t.stance===\"prone\"&&t.stanceT===1),trace:__terrain.traces})",
+      "label": "Rendered-frame production soldier stance trace; controlled model preview",
+      "value": {
+        "frames": 110,
+        "first": {
+          "kind": "stance",
+          "minGap": 0.003999999999999962,
+          "finite": true,
+          "stance": "stand",
+          "stanceT": 1,
+          "contacts": [
+            {
+              "active": true,
+              "fitted": false,
+              "support": true,
+              "lift": 0,
+              "x": -0.095,
+              "y": 0.075,
+              "z": 0
+            },
+            {
+              "active": true,
+              "fitted": false,
+              "support": true,
+              "lift": 0,
+              "x": 0.095,
+              "y": 0.075,
+              "z": 0
+            }
+          ],
+          "ankles": [
+            [
+              -0.095,
+              0.07499999999999996,
+              -2.7755575615628914e-17
+            ],
+            [
+              0.095,
+              0.07500000000000007,
+              2.7755575615628914e-17
+            ]
+          ]
+        },
+        "last": {
+          "kind": "stance",
+          "minGap": 0.003999999999999906,
+          "finite": true,
+          "stance": "stand",
+          "stanceT": 1,
+          "contacts": [
+            {
+              "active": true,
+              "fitted": false,
+              "support": true,
+              "lift": 0,
+              "x": -0.095,
+              "y": 0.075,
+              "z": 0
+            },
+            {
+              "active": true,
+              "fitted": false,
+              "support": true,
+              "lift": 0,
+              "x": 0.095,
+              "y": 0.075,
+              "z": 0
+            }
+          ],
+          "ankles": [
+            [
+              -0.095,
+              0.0749999999999999,
+              -2.7755575615628914e-17
+            ],
+            [
+              0.095,
+              0.07500000000000001,
+              2.0816681711721685e-17
+            ]
+          ]
+        },
+        "sawProne": false,
+        "trace": [
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999974,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999973,
+                0
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.0749999999999999,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000018,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999948,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                -2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999948,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                3.469446951953614e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -3.469446951953614e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                7.632783294297951e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999865,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -3.469446951953614e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                -2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999837,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                0
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                4.163336342344337e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999979,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999837,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999979,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999997815,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999979,
+                3.469446951953614e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -6.245004513516506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999998925,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000073,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                5.551115123125783e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999994223565895,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.00036363636312854793,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500000614520984,
+                0.07499999754418657,
+                -5.192455625191439e-9
+              ],
+              [
+                0.0950000067827151,
+                0.07499999781583072,
+                -4.7226919319687255e-9
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999948,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.006416666667598271,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                5.551115123125783e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                3.469446951953614e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.009750000000931652,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                4.85722573273506e-17
+              ],
+              [
+                0.09499999999999999,
+                0.0749999999999999,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999378277109028,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0038409090914172,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500067790117508,
+                0.07499973725662468,
+                -5.56323611497489e-7
+              ],
+              [
+                0.09500075486028393,
+                0.07499976989977258,
+                -4.990220601741591e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999993813153857,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0003863636353478154,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.0950000068455776,
+                0.07499999740298496,
+                -5.54489582721418e-9
+              ],
+              [
+                0.09500000764591383,
+                0.07499999774152727,
+                -4.945383463850206e-9
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999940542937133,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0012045454555615544,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500006630375153,
+                0.07499997510271172,
+                -5.323652293998116e-8
+              ],
+              [
+                0.09500007427206368,
+                0.07499997846821266,
+                -4.724757898810772e-8
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0014166666629417126,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999735952868677,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0025681818191979947,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500029933853049,
+                0.07499988995075607,
+                -2.3580575818360483e-7
+              ],
+              [
+                0.0950003372678053,
+                0.07499990592098355,
+                -2.0710246324134873e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999035984629917,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.004909090908583047,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500109073705992,
+                0.0749995970521018,
+                -8.579582752854531e-7
+              ],
+              [
+                0.09500123230818407,
+                0.07499965666980274,
+                -7.508465278555088e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0005416666685295612,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                0
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                5.551115123125783e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999872951153546,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0017954545459627287,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500014536990416,
+                0.07499994728153708,
+                -1.1339158607903688e-7
+              ],
+              [
+                0.09500016518271177,
+                0.07499995560218725,
+                -9.83135198390217e-8
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0033333333333335218,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                6.245004513516506e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.002374999998137617,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                -4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399997753983411,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0007500000010160742,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500002529913172,
+                0.07499999065345031,
+                -2.0074296593064478e-8
+              ],
+              [
+                0.09500002897821062,
+                0.07499999220012832,
+                -1.7280758386750694e-8
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999976,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.008083333329608478,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500000000000001,
+                0.07499999999999996,
+                -6.245004513516506e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0010000000009316445,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999979,
+                5.551115123125783e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.006125000002794035,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0067499999981374134,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.003875000001863083,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0040000000000000036,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.006499999999068918,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.007500000000000563,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                0
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999209114278424,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.003977272727273046,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500072331295281,
+                0.07499965153554916,
+                -7.117979009957365e-7
+              ],
+              [
+                0.09500084309521911,
+                0.07499970334194539,
+                -6.265368351007772e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999726,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.003874999997205975,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                -4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07499999999999973,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399933839093887,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0035681818197058116,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500058389480082,
+                0.07499970598327999,
+                -5.959290889506752e-7
+              ],
+              [
+                0.09500068350636519,
+                0.07499974927144015,
+                -5.258340169400633e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999743114175072,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0021818181813104687,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500021938628872,
+                0.07499988496930104,
+                -2.3165312885986555e-7
+              ],
+              [
+                0.09500025727394253,
+                0.07499990151110453,
+                -2.0529520868700635e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999373620994978,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0033636363646524525,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500052246379082,
+                0.07499971760975926,
+                -5.641703509640106e-7
+              ],
+              [
+                0.09500061385288422,
+                0.07499975764772454,
+                -5.011292430676106e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999801236055159,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0018409090904012637,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500015782231641,
+                0.07499990930620065,
+                -1.790360753400888e-7
+              ],
+              [
+                0.09500018567180143,
+                0.07499992159687857,
+                -1.6017757062392057e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999996318451965,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.00024999999949204543,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500000291105341,
+                0.07499999831942117,
+                -3.317356056520282e-9
+              ],
+              [
+                0.09500000343250443,
+                0.0749999985496202,
+                -2.9645277482837074e-9
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399997850847196,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0005909090904015529,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500001635547244,
+                0.07499999009102798,
+                -1.9337595982826805e-8
+              ],
+              [
+                0.09500001931251631,
+                0.07499999140397912,
+                -1.7366324961409774e-8
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.00020833333333358797,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                0
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.005416666666667181,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.07499999999999996,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0029583333324018084,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999638574939901,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.002340909091925141,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500025811784389,
+                0.07499983063938342,
+                -3.2397590715715907e-7
+              ],
+              [
+                0.09500030704105743,
+                0.07499985255811387,
+                -2.921309098097291e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000031,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.003041666668530119,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                4.163336342344337e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999391327796711,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.0030227272712034614,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500042989912276,
+                0.07499971401815142,
+                -5.450506557896917e-7
+              ],
+              [
+                0.095000513447562,
+                0.07499975149635746,
+                -4.908492932664821e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999993381159014,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.00031818181869016434,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500000474827992,
+                0.07499999690664128,
+                -5.939908384600123e-9
+              ],
+              [
+                0.09500000568582948,
+                0.07499999732599533,
+                -5.326950436312927e-9
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003998953557498616,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.003999999999491783,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500074824086568,
+                0.07499950992204685,
+                -9.370843159217657e-7
+              ],
+              [
+                0.09500089775236005,
+                0.07499957682442754,
+                -8.394393923721877e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.009291666668529985,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -4.163336342344337e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000087,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.005625000000000214,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003998799379546392,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.004522727273235609,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09500093567513895,
+                0.0749994506973633,
+                -0.0000010786947028107452
+              ],
+              [
+                0.09500113232602514,
+                0.0749995374176573,
+                -9.452609726623429e-7
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000031,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.004708333330539771,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.17533333333054016,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.0749999999999999,
+                6.938893903907228e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                8.326672684688674e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999837,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.19570833333147192,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.27845833333054043,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                4.85722573273506e-17
+              ],
+              [
+                0.095,
+                0.07500000000000018,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.5109583333305421,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                -2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.5297083333305417,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                7.632783294297951e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999837,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.6465833333305396,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                3.469446951953614e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.7822083333305327,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.8873333333323905,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                4.85722573273506e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 0.9875833333314535,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -5.551115123125783e-17
+              ],
+              [
+                0.095,
+                0.07499999999999979,
+                -5.551115123125783e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                -4.163336342344337e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                0
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                6.245004513516506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                4.85722573273506e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                -4.163336342344337e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                5.551115123125783e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999879,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999726,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999973,
+                0
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                -2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999998925,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                5.551115123125783e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000073,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                0
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999837,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                6.938893903907228e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999726,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999973,
+                2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999976,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000073,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.07500000000000007,
+                9.71445146547012e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.07500000000000018,
+                0
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999948,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.07500000000000007,
+                6.938893903907228e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999998925,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999851,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999984,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000031,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999976,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000001,
+                2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07499999999999996,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999997815,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                -2.0816681711721685e-17
+              ],
+              [
+                0.095,
+                0.07499999999999979,
+                4.85722573273506e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.09499999999999999,
+                0.07500000000000001,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                4.85722573273506e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0039999999999998925,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999974,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                4.85722573273506e-17
+              ],
+              [
+                0.095,
+                0.07499999999999973,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.00399999999999992,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000017,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                5.551115123125783e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999962,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                -6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                -2.0816681711721685e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.0040000000000001285,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000012,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000012,
+                0
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.004000000000000059,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000023,
+                -6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07500000000000007,
+                -2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999996,
+                6.938893903907228e-18
+              ],
+              [
+                0.095,
+                0.07499999999999979,
+                2.7755575615628914e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999795,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07499999999999979,
+                -3.469446951953614e-17
+              ],
+              [
+                0.095,
+                0.07499999999999984,
+                -6.938893903907228e-18
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.07500000000000007,
+                4.163336342344337e-17
+              ],
+              [
+                0.095,
+                0.0749999999999999,
+                1.3877787807814457e-17
+              ]
+            ]
+          },
+          {
+            "kind": "stance",
+            "minGap": 0.003999999999999906,
+            "finite": true,
+            "stance": "stand",
+            "stanceT": 1,
+            "contacts": [
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": -0.095,
+                "y": 0.075,
+                "z": 0
+              },
+              {
+                "active": true,
+                "fitted": false,
+                "support": true,
+                "lift": 0,
+                "x": 0.095,
+                "y": 0.075,
+                "z": 0
+              }
+            ],
+            "ankles": [
+              [
+                -0.095,
+                0.0749999999999999,
+                -2.7755575615628914e-17
+              ],
+              [
+                0.095,
+                0.07500000000000001,
+                2.0816681711721685e-17
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__terrain.read().finite",
+      "label": "Terrain fitting preserves finite production bone transforms: slope",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__terrain.read().minGap>-.002",
+      "label": "Every sampled sole corner clears its surface: slope",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__terrain.read().finite",
+      "label": "Terrain fitting preserves finite production bone transforms: step",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__terrain.read().minGap>-.002",
+      "label": "Every sampled sole corner clears its surface: step",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__terrain.read().finite",
+      "label": "Stand/prone/stand target poses remain finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__terrain.S.stance===\"stand\"&&__terrain.S.stanceT===1&&__terrain.traces.some(t=>t.stance===\"prone\"&&t.stanceT===1)",
+      "label": "Recorded production stance cycle reaches prone and returns to stand",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "notblank(standing-return)",
+      "ok": true,
+      "value": 0.9881
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T20:31:10.732Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch-infantry-motion",
+    "commit": "eec9ee3661c0c6e97dfafc993ad215c4adfa4e9c",
+    "branch": "ngc/infantry-terrain-motion",
+    "gameTree": "54e91fa4c5ead830537b6584e1dfbe6f8c5bc1e5",
+    "gameSha256": "656c874a7adb78a4a47ef38a84aa1ba7b21b9cad94f13dd6ff8c4fe611aba185",
+    "dirty": true,
+    "status": "M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/soldiermodel.js\n?? tools/infantryterrainbench.mjs\n?? tools/scenes/infantry-terrain.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch-infantry-motion",
+    "commit": "eec9ee3661c0c6e97dfafc993ad215c4adfa4e9c",
+    "branch": "ngc/infantry-terrain-motion",
+    "gameTree": "54e91fa4c5ead830537b6584e1dfbe6f8c5bc1e5",
+    "gameSha256": "656c874a7adb78a4a47ef38a84aa1ba7b21b9cad94f13dd6ff8c4fe611aba185",
+    "dirty": true,
+    "status": "M game/dev/infantry.js\n M game/js/marine.js\n M game/js/units/infantry/soldiermodel.js\n?? tools/infantryterrainbench.mjs\n?? tools/scenes/infantry-terrain.mjs"
+  },
+  "summary": "FAIL: 6/7 expects, 0 page errors, 0 console errors",
+  "durationMs": 17372,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-motion/tools/runs/infantry-terrain-final"
+}

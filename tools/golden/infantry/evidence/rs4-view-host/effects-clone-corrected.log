@@ -1,0 +1,11 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.15s
+     Running tests/viewhost_effects.rs (native/target/debug/deps/viewhost_effects-1bb6d40ed9279207)
+
+running 1 test
+actual flash/LAW-reticle buffers: 6 geometries, 26 buffers (26 hash-equal), 11648 attribute values, 11648 bit-identical (100.000 %), worst rel err 0.000e0
+flash transforms/materials and overlay global cursors: 168 values, 168 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test actual_flash_planes_overlay_constructor_draws_and_default_law_reticle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

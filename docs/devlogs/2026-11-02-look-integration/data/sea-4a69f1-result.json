@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 2,
+  "name": "looksea-all",
+  "query": "?debug&auto&kb&peace&chase&res=0.6&sea=4&nofog&rk=all",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "4b6379bae21131b51fcc63588ec24002f3188572a97b42ddbefe3c3ec9bbe555",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2/tools/snap.mjs",
+    "scenes/looksea.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "eef4b5d5e747260bad42adfe87b38f8b1dac1821",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "6b33295a8dc9ab843454eb8b1373aeab2cb06a17a31191be16fc58ffbe9108fc",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n M game/js/renderkit/atmosphere.js\n M game/js/units/naval/sealife.js\n?? game/js/renderkit/ocean.js\n?? tools/scenes/looksea.mjs"
+  },
+  "url": "http://127.0.0.1:42211/?debug&auto&kb&peace&chase&res=0.6&sea=4&nofog&rk=all",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "huey30",
+      "file": "01-huey30.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 103.6,
+      "litFraction": 1,
+      "colors": 205
+    },
+    {
+      "name": "huey200",
+      "file": "02-huey200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.9,
+      "litFraction": 1,
+      "colors": 182
+    },
+    {
+      "name": "huey200down",
+      "file": "03-huey200down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 57.2,
+      "litFraction": 1,
+      "colors": 178
+    },
+    {
+      "name": "jet1200",
+      "file": "04-jet1200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 134.7,
+      "litFraction": 1,
+      "colors": 251
+    },
+    {
+      "name": "seasun",
+      "file": "05-seasun.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 116.3,
+      "litFraction": 1,
+      "colors": 232
+    },
+    {
+      "name": "sun200",
+      "file": "06-sun200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 127.5,
+      "litFraction": 1,
+      "colors": 194
+    },
+    {
+      "name": "carrier",
+      "file": "07-carrier.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 131.1,
+      "litFraction": 1,
+      "colors": 344
+    },
+    {
+      "name": "carrierlow",
+      "file": "08-carrierlow.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 106,
+      "litFraction": 1,
+      "colors": 346
+    },
+    {
+      "name": "shore",
+      "file": "09-shore.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 116.2,
+      "litFraction": 1,
+      "colors": 331
+    },
+    {
+      "name": "ss1",
+      "file": "10-ss1.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.3,
+      "litFraction": 1,
+      "colors": 195
+    },
+    {
+      "name": "ss1sun",
+      "file": "11-ss1sun.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.3,
+      "litFraction": 1,
+      "colors": 216
+    },
+    {
+      "name": "ss7",
+      "file": "12-ss7.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 115.7,
+      "litFraction": 1,
+      "colors": 174
+    },
+    {
+      "name": "ss7sun",
+      "file": "13-ss7sun.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.3,
+      "litFraction": 1,
+      "colors": 178
+    },
+    {
+      "name": "hueycockpit",
+      "file": "14-hueycockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86,
+      "litFraction": 0.8188,
+      "colors": 292
+    },
+    {
+      "name": "hornet1200",
+      "file": "15-hornet1200.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 105,
+      "litFraction": 0.9008,
+      "colors": 429
+    },
+    {
+      "name": "deck",
+      "file": "16-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 81.1,
+      "litFraction": 0.9607,
+      "colors": 423
+    },
+    {
+      "name": "footshore",
+      "file": "17-footshore.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 148.2,
+      "litFraction": 0.9909,
+      "colors": 344
+    },
+    {
+      "name": "underwater",
+      "file": "18-underwater.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 146.6,
+      "litFraction": 0.9912,
+      "colors": 330
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => {\n    const g = __G, r = g.renderer, orig = r.render.bind(r), T = g.THREE, a = new T.Vector3(), b = new T.Vector3();\n    const W = (u, l, out) => { const c = Math.cos(u.yaw), s = Math.sin(u.yaw); return out.set(u.p.x + l[0] * c + l[2] * s, u.p.y + l[1], u.p.z - l[0] * s + l[2] * c); };\n    window.__grab = null; window.__grabReq = false;\n    r.render = (sc, cam) => { const C = window.__cam; if (C && cam === g.zCam) { if (C.u) { W(C.u, C.p, a); W(C.u, C.t, b); } else { a.set(...C.wp); b.set(...C.wt); }\n      cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); } orig(sc, cam);\n      // the frame as drawn to the canvas (the last pass to the default framebuffer: the post's output, or the scene)\n      if (window.__grabReq && r.getRenderTarget() === null) { const gl = r.getContext(), w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, d = new Uint8Array(w * hh * 4);\n        gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, d); window.__grab = { w, h: hh, d }; window.__grabReq = false; } };\n    clearInterval(window.__hold);\n    window.__shotAt = (C) => { window.__cam = C; if (C.u) W(C.u, C.p, a); else a.set(...C.wp); const H = g.H, y = Math.max(a.y + (C.hover ?? 40), g.groundY(a.x, a.z) + 30); H.reset(a.clone().setY(y), C.yaw || 0, false, 1); g.cockpitCam = false;\n      clearInterval(window.__hold); let prev = -1; window.__hold = setInterval(() => { if (g.war.time === prev) return; prev = g.war.time; H.pos.set(a.x, y, a.z); H.vel.set(0, 0, 0); g.HI.setCollective(.47); }, 16); };\n    // open, deep water: the first point on a ring round the home island that is 30 m+ deep with deep water all round\n    window.__open = (() => { const I = g.ISLANDS[0]; for (let r = I.r * 2; r < 3000; r += 60) for (let k = 0; k < 24; k++) { const an = k / 24 * 6.283, x = I.x + Math.cos(an) * r, z = I.z + Math.sin(an) * r;\n      let ok = true; for (let j = 0; j < 8 && ok; j++) ok = g.terrainH(x + Math.cos(j * .785) * 500, z + Math.sin(j * .785) * 500) < -25; if (ok && g.terrainH(x, z) < -30) return [x, z]; } return [I.x - 1500, I.z - 1500]; })();\n    window.__sunDir = () => g.sealife.bedMesh.parent.children.find(o => o.isDirectionalLight).position.clone().normalize();\n    // the sun's screen x (0..1) for the camera as it renders now\n    window.__sunX = () => { const cam = g.zCam, p = __sunDir().multiplyScalar(1e5).add(cam.position).project(cam); return { x: (p.x + 1) / 2, y: (1 - p.y) / 2, z: p.z }; };\n    // glitter: the brightest column band of the lower part of the frame vs the sun's column; far water: the horizontal\n    // pixel-to-pixel luminance difference in a band (aliasing shows as a high value)\n    window.__analyse = (yFrom, yTo, sunX) => { const G = window.__grab; if (!G) return null; const { w, h, d } = G, y0 = Math.floor(h * yFrom), y1 = Math.floor(h * yTo), col = new Float64Array(w); let grad = 0, n = 0;\n      for (let y = y0; y < y1; y++) for (let x = 0; x < w; x++) { const i = (y * w + x) * 4, l = .299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2]; col[x] += l; if (x) { const j = i - 4; grad += Math.abs(l - (.299 * d[j] + .587 * d[j + 1] + .114 * d[j + 2])); n++; } }\n      const win = Math.max(1, Math.round(w * .035)), band = new Float64Array(w); let best = 0, bx = 0; for (let x = 0; x < w; x++) { let s = 0, k = 0; for (let u = x - win; u <= x + win; u++) if (u >= 0 && u < w) { s += col[u]; k++; } band[x] = s / k / (y1 - y0); if (band[x] > best) { best = band[x]; bx = x; } }\n      const sorted = Array.from(band).sort((p, q) => p - q), med = sorted[w >> 1];\n      return { w, h, peakX: +(bx / w).toFixed(3), peak: +best.toFixed(1), median: +med.toFixed(1), ratio: +(best / Math.max(1, med)).toFixed(3), sunX: sunX == null ? null : +sunX.toFixed(3), dx: sunX == null ? null : +Math.abs(bx / w - sunX).toFixed(3), grad: +(grad / Math.max(1, n)).toFixed(2) }; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "window.__open",
+      "label": "open-sea point",
+      "value": [
+        -3000,
+        0
+      ]
+    },
+    {
+      "expr": "!!window.__rkSky",
+      "value": true
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.speed = 5.5; const fx = -Math.sin(c.yaw), fz = -Math.cos(c.yaw); __G.war.orderCarrier(c.p.x + fx * 3000, c.p.z + fz * 3000); return [c.p.x, c.p.z, c.yaw]; })()",
+      "label": "carrier under way",
+      "value": [
+        -1140,
+        2220,
+        -1.5707963267948966
+      ]
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 30, z], wt: [x + ax * 200 + az * 60, 0, z + az * 200 - ax * 60] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 200, z], wt: [x + ax * 900 + az * 300, 0, z + az * 900 - ax * 300] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.45,0.6,null)",
+      "label": "huey200-far-band",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0,
+        "peak": 162.6,
+        "median": 145.3,
+        "ratio": 1.119,
+        "sunX": null,
+        "dx": null,
+        "grad": 1.01
+      }
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 200, z], wt: [x + ax * 120, 0, z + az * 120] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; const I = __G.ISLANDS[0], dx = x - I.x, dz = z - I.z, k = 3000 / Math.hypot(dx, dz); return { wp: [x, 1200, z], wt: [x + dx * k, 0, z + dz * k], hover: -400 }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.45,0.6,null)",
+      "label": "jet1200-far-band",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0.999,
+        "peak": 175.5,
+        "median": 159.4,
+        "ratio": 1.101,
+        "sunX": null,
+        "dx": null,
+        "grad": 0.66
+      }
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 14, z], wt: [x - ax * 100, 0, z - az * 100] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.1,0.48,__sunX().x)",
+      "label": "seasun-glitter",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0.441,
+        "peak": 142.1,
+        "median": 66.8,
+        "ratio": 2.128,
+        "sunX": 0.5,
+        "dx": 0.059,
+        "grad": 6.22
+      }
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 200, z], wt: [x - ax * 700, 0, z - az * 700] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.1,0.48,__sunX().x)",
+      "label": "sun200-glitter",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0.523,
+        "peak": 166.3,
+        "median": 90.6,
+        "ratio": 1.835,
+        "sunX": 0.5,
+        "dx": 0.023,
+        "grad": 9.31
+      }
+    },
+    {
+      "expr": "(__shotAt(({ u: __G.war.carrier, p: [-30, 120, 260], t: [0, 0, -40] })),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt(({ u: __G.war.carrier, p: [70, 26, -110], t: [0, 6, 0] })),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const b = (() => { const g = __G, I = g.ISLANDS[0]; let best = null;\n    for (let k = 0; k < 64 && !best; k++) { const ang = k / 64 * 6.283 + 0.8; for (let d = I.r * .4; d < I.r * 2; d += 2) { const x = I.x + Math.cos(ang) * d, z = I.z + Math.sin(ang) * d; if (g.terrainH(x, z) < 0) { if (g.terrainH(x + Math.cos(ang) * 30, z + Math.sin(ang) * 30) < -1.5 && Math.abs(g.terrainH(x - Math.cos(ang) * 14, z - Math.sin(ang) * 14) - 3) < 3) best = { x, z, ang }; break; } } }\n    if (!best) best = { x: I.x + I.r, z: I.z, ang: 0 }; return best; })(), c = Math.cos(b.ang), s = Math.sin(b.ang); return { wp: [b.x + c * 90 - s * 40, 40, b.z + s * 90 + c * 40], wt: [b.x - s * 20, 0, b.z + c * 20] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.war.setSea(1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 60, z], wt: [x + ax * 300 + az * 100, 0, z + az * 300 - ax * 100] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 60, z], wt: [x - ax * 300, 0, z - az * 300] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.war.setSea(7), 1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__rkSky",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 60, z], wt: [x + ax * 300 + az * 100, 0, z + az * 300 - ax * 100] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__shotAt((() => { const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; return { wp: [x, 60, z], wt: [x - ax * 300, 0, z - az * 300] }; })()),1)",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__G.war.setSea(4), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { clearInterval(window.__hold); window.__cam = null; const g = __G; const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; const yaw = Math.atan2(-ax, -az) + .6; g.toHeli(); g.stowCrafts(); g.H.reset(new g.THREE.Vector3(x, 30, z), yaw, false, 1); g.cockpitCam = true;\n    let prev = -1; window.__hold = setInterval(() => { if (g.war.time === prev) return; prev = g.war.time; g.H.pos.set(x, 30, z); g.H.vel.set(0, 0, 0); g.HI.setCollective(.47); }, 16); return 1; })()",
+      "label": "hueycockpit-setup",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { clearInterval(window.__hold); window.__cam = null; const g = __G; const [x, z] = __open, L = __sunDir(), ax = -L.x, az = -L.z; clearInterval(window.__hold); g.toHeli(); g.stowCrafts(); g.launchJet(); const J = g.JP.J, I = g.ISLANDS[0], alt = 1200;\n    const yaw = Math.atan2(-(I.x - x), -(I.z - z)); J.cat = null; J.reset(x, 0, z, yaw, { running: true, airborne: true, alt, speed: 150 }); for (const e of J.eng) e.n = .9;\n    g.JP.autopilot = J => ({ pitch: Math.max(-1, Math.min(1, -J.vel.y * .03 + (alt - J.pos.y) * .004)), roll: -J.attitude().roll * 2, yaw: 0, throttle: [.7, .7], brakeL: 0, brakeR: 0 }); g.cockpitCam = true; return 1; })()",
+      "label": "hornet1200-setup",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(__grab=null,__grabReq=true,1)",
+      "value": 1
+    },
+    {
+      "expr": "__analyse(0.45,0.6,null)",
+      "label": "hornet1200-far-band",
+      "value": {
+        "w": 768,
+        "h": 432,
+        "peakX": 0.158,
+        "peak": 225.2,
+        "median": 128.9,
+        "ratio": 1.748,
+        "sunX": null,
+        "dx": null,
+        "grad": 2.89
+      }
+    },
+    {
+      "expr": "(() => { clearInterval(window.__hold); window.__cam = null; const g = __G; g.JP.autopilot = null; g.toHeli(); g.stowCrafts(); const c = g.war.carrier, s = Math.sin(c.yaw), co = Math.cos(c.yaw), x = g.H.pos.x + co * 9, z = g.H.pos.z - s * 9, y = g.groundY(x, z);\n    const yaw = c.yaw + Math.PI / 2; if (!g.foot.spawnAt([{ x, y, z, yaw }], { force: true })) throw Error('could not put the soldier on the deck'); g.crafts.control('foot', 0, 'heli'); g.marine.view = 'first'; g.marine.aim(yaw, -.06); return 1; })()",
+      "label": "deck-setup",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { clearInterval(window.__hold); window.__cam = null; const g = __G; const b = (() => { const g = __G, I = g.ISLANDS[0]; let best = null;\n    for (let k = 0; k < 64 && !best; k++) { const ang = k / 64 * 6.283 + 0.8; for (let d = I.r * .4; d < I.r * 2; d += 2) { const x = I.x + Math.cos(ang) * d, z = I.z + Math.sin(ang) * d; if (g.terrainH(x, z) < 0) { if (g.terrainH(x + Math.cos(ang) * 30, z + Math.sin(ang) * 30) < -1.5 && Math.abs(g.terrainH(x - Math.cos(ang) * 14, z - Math.sin(ang) * 14) - 3) < 3) best = { x, z, ang }; break; } } }\n    if (!best) best = { x: I.x + I.r, z: I.z, ang: 0 }; return best; })(); g.toHeli(); g.H.reset(new g.THREE.Vector3(b.x - Math.cos(b.ang) * 120, 160, b.z - Math.sin(b.ang) * 120), 0, false, 1); g.HI.setCollective(.45);\n    const x = b.x - Math.cos(b.ang) * 6, z = b.z - Math.sin(b.ang) * 6, yaw = Math.atan2(-Math.cos(b.ang), -Math.sin(b.ang));\n    g.foot.spawnAt([{ x, y: g.groundY(x, z), z, yaw }], { force: true }); g.crafts.control('foot', 0, g.crafts.active.id); g.marine.view = 'first'; g.marine.aim(yaw, -.1); return 1; })()",
+      "label": "footshore-setup",
+      "value": 1
+    },
+    {
+      "expr": "!!window.__WORLD",
+      "value": true
+    },
+    {
+      "expr": "(() => { const g = __G, I = g.ISLANDS[0]; let spot = null;\n      for (let d = 50; d < 650 && !spot; d += 2) { const x = I.x + d, z = I.z, b = g.terrainH(x, z); if (b < -6 && b > -9 && g.terrainH(x + 12, z) < -5 && g.terrainH(x + 30, z) < -6) spot = { x, z, bed: b }; }\n      if (!spot) throw Error('No natural underwater shelf found');\n      g.toHeli(); g.H.reset(new g.THREE.Vector3(I.x - 100, 140, I.z - 180), 0, false, 1); g.HI.setCollective(.45);\n      g.foot.spawnAt({ x: spot.x, y: -1.3, z: spot.z, yaw: -Math.PI / 2 }, { force: true }); g.crafts.control('foot', 0, g.crafts.active.id); g.marine.view = 'first'; g.marine.aim(-Math.PI / 2, .35);\n      return spot; })()",
+      "label": "underwater-spot",
+      "value": {
+        "__error": "No natural underwater shelf found"
+      }
+    },
+    {
+      "expr": "(clearInterval(__hold), window.__cam = null, __G.JP.autopilot = null, 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "!!__G.terrainUni.rkSeaT && 'RK_SEA' in (__G.sealife.bedMesh.parent.children.find(o => o.isMesh && o.material && o.material.defines && 'RK_WORLD' in o.material.defines) || { material: { defines: {} } }).material.defines && /rkOcean\\(/.test((__G.sealife.bedMesh.parent.children.find(o => o.isMesh && o.material && o.material.defines && 'RK_WORLD' in o.material.defines) || { material: { defines: {} } }).material.fragmentShader)",
+      "label": "sea on: the wave tile and the RK_SEA terrain shader",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "/rkFarSeaC\\(vec3 v, vec3 hor, vec3 p\\)\\{\\s*float nv/.test(__rkSky.materials.high.fragmentShader)",
+      "label": "sea + sky on: the dome draws the far sea on the same model (with clouds)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(huey30)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(huey200)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(huey200down)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(jet1200)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(seasun)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "{\"w\":768,\"h\":432,\"peakX\":0.441,\"peak\":142.1,\"median\":66.8,\"ratio\":2.128,\"sunX\":0.5,\"dx\":0.059,\"grad\":6.22}.dx < .12",
+      "label": "seasun: the brightest water column is under the sun",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(sun200)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "{\"w\":768,\"h\":432,\"peakX\":0.523,\"peak\":166.3,\"median\":90.6,\"ratio\":1.835,\"sunX\":0.5,\"dx\":0.023,\"grad\":9.31}.dx < .12",
+      "label": "sun200: the glitter path points at the sun",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "{\"w\":768,\"h\":432,\"peakX\":0.523,\"peak\":166.3,\"median\":90.6,\"ratio\":1.835,\"sunX\":0.5,\"dx\":0.023,\"grad\":9.31}.ratio > 1.1",
+      "label": "sun200: there is a glitter path (the sun column is brighter than the median water column)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(carrier)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(carrierlow)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(shore)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(ss1)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(ss1sun)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(ss7)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(ss7sun)",
+      "ok": true,
+      "value": 1
+    },
+    {
+      "expr": "notblank(hueycockpit)",
+      "ok": true,
+      "value": 0.8188
+    },
+    {
+      "expr": "__G.G.craft === \"heli\" && __G.cockpitCam",
+      "label": "hueycockpit: in the Huey cockpit",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(hornet1200)",
+      "ok": true,
+      "value": 0.9008
+    },
+    {
+      "expr": "__G.G.craft === \"jet\" && __G.JP.J.pos.y > 900",
+      "label": "hornet1200: in the Hornet, above 900 m",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(deck)",
+      "ok": true,
+      "value": 0.9607
+    },
+    {
+      "expr": "__G.G.craft === \"foot\" && __G.zCam.position.y > 10",
+      "label": "deck: on foot on the carrier deck",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "notblank(footshore)",
+      "ok": true,
+      "value": 0.9909
+    },
+    {
+      "expr": "__G.G.craft === \"foot\" && !__G.sealife.under",
+      "label": "footshore: on foot at the waterline",
+      "ok": true,
+      "value": true
+    },
+    {
+      "ok": false,
+      "msg": "waitFor timed out: __G.foot.W.swim"
+    },
+    {
+      "ok": false,
+      "msg": "waitFor timed out: __G.sealife.under && __G.sealife.camDepth > 1.5"
+    },
+    {
+      "expr": "notblank(underwater)",
+      "ok": true,
+      "value": 0.9912
+    },
+    {
+      "expr": "__G.sealife.under && __G.sealife.camDepth > 1.5",
+      "label": "underwater: the camera is under water (the surface from below, Snell's window)",
+      "ok": false,
+      "value": false
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:46:17.913Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "eef4b5d5e747260bad42adfe87b38f8b1dac1821",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "6b33295a8dc9ab843454eb8b1373aeab2cb06a17a31191be16fc58ffbe9108fc",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n M game/js/renderkit/atmosphere.js\n M game/js/units/naval/sealife.js\n?? game/js/renderkit/ocean.js\n?? tools/scenes/looksea.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2",
+    "commit": "eef4b5d5e747260bad42adfe87b38f8b1dac1821",
+    "branch": "ngc/look-sea-2",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "6b33295a8dc9ab843454eb8b1373aeab2cb06a17a31191be16fc58ffbe9108fc",
+    "dirty": true,
+    "status": "M game/js/main.js\n M game/js/renderkit/adopt.js\n M game/js/renderkit/atmosphere.js\n M game/js/units/naval/sealife.js\n?? docs/ngc1980/findings/look-sea-2.md\n?? game/js/renderkit/ocean.js\n?? tools/scenes/looksea.mjs"
+  },
+  "summary": "FAIL: 26/30 expects, 0 page errors, 0 console errors",
+  "durationMs": 1349747,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/look-sea-2/tools/runs/2026-11-02_11-46-17-looksea-all"
+}

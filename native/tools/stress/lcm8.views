@@ -1,0 +1,31 @@
+# LCM-8 (lcm8.rs) on the water 70 m off the ALBATROSS: model frame y 0 = the waterline; bow z -10.82, stern +11.25.
+unit lcm8-pose
+length 22.1
+centre 0 1.6 0.2
+state afloat -
+state ramp ramp=0.9
+state anchor anchor=1
+state burnt burnt=1
+state o-shut - lcm8
+state o-ramp - lcm8-ramp
+
+turn front afloat eye 0 1.4L -- bow, eye height above the water, 31 m
+turn front34 afloat eye 45 1.4L -- three-quarter bow
+turn side afloat eye 90 1.4L -- starboard side
+turn rear34 afloat eye 135 1.4L -- three-quarter stern
+turn rear afloat eye 180 1.4L -- stern
+turn above34 afloat orbit 35 35 1.4L -- three-quarter from above
+turn top afloat orbit 90 86 1.3L -- top
+
+close well afloat g 4 7 -2 0 1.2 -3 -- the well deck from above
+close pilothouse afloat g 5 4 12 0 3.4 8 -- the pilothouse and the stern
+
+move ramp ramp eye 20 1.0L -- the ramp lowered (0.9 rad)
+move anchor anchor g 5 2 16 0 1.2 10 -- the stern anchor out
+move burnt burnt eye 45 1.4L -- burnt
+
+lod at100 afloat orbit 45 7 100 -- 100 m, 7 deg above (from the ground the land hides it)
+lod at400 afloat orbit 45 9 400 -- 400 m, 9 deg above (from the ground the land hides it)
+
+owed lcm8-side-left o-shut w -1140 4 2315 -1140 2 2290 -- owed: left side
+owed lcm8-ramp-front o-ramp w -1160 9 2284 -1145 1.5 2290 -- owed: the ramp down, from the front

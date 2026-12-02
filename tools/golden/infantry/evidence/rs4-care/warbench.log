@@ -1,0 +1,37 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-war v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-war)
+   Compiling ngc-infantry-warbench v0.1.0 (/tmp/ngc-infantry-warbench-XQjZHm)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.76s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/warbench/lib.rs (native/target/infantry-warbench/debug/deps/ngc_infantry_warbench-b163e37018311675)
+
+running 8 tests
+test buddyaid::attacking_rich_shoot ... attacking at20 64 shots [154.0, 81.0]
+ok
+test buddyaid::care_cheap_alone ... cheap alone death Some(667.3)
+ok
+test buddyaid::care_cheap_buddy ... cheap buddy {"atCCP":true,"bleed":531.4728215883133,"callT":3.24604265562569,"carry":null,"conscious":true,"cover":null,"held":null,"medic":null,"need":59.618006302043796,"t":595.0000000000151,"treatT":59.73333333333348,"treated":true} stats {"callouts":8.0,"carried":1.0,"dow":0,"dragged":1.0,"playerTreated":0,"rtd":0,"treated":1.0,"treatments":0} events {"callout": 8, "kneel": 1, "done": 1, "treated": 1, "carry": 1, "dropped": 1, "medic": 1, "drag": 1}
+ok
+test buddyaid::care_corpsman ... corpsman {"callouts":12.0,"dow":0,"dragged":0,"playerTreated":0,"rtd":0,"treated":1.0,"treatments":7.0} events {"callout": 12, "medic": 1, "wia": 1, "treat": 7, "done": 1, "walking": 1, "kneel": 1} blood {"bleedMlMin":0.0,"bloodMl":4836.0,"cls":1,"conscious":1.0,"dbp":78.0,"hct":0.44,"hr":98.0,"lossPct":8.0,"map":92.0,"mental":"SLIGHTLY ANXIOUS","opioidMg":26.7,"pain":19.0,"rr":19.0,"sbp":121.0,"spo2":98.0}
+ok
+test buddyaid::care_external_patient ... external {"callouts":0,"dow":0,"dragged":0,"playerTreated":5.0,"rtd":0,"treated":0,"treatments":5.0} events {"medic": 1, "kneel": 1, "treat": 5}
+ok
+test buddyaid::care_fight_and_evac ... fight stats GsStats { shots: [216.0, 130.0], hits: [55.0, 47.0], rich_shots: 194.0, war_hits: [0.0, 0.0], kills: [0.0, 0.0], kia: 5.0, wia: 6.0, rtd: 1.0, dow: 0.0, evac: 0.0, frags: Some(2.0), frags_dropped: None }; care {"callouts":57.0,"dow":0,"dragged":0,"playerTreated":0,"rtd":0,"treated":1.0,"treatments":7.0}; max 13 shots 194 self 10 cost 0.08938305661086819
+ok
+test buddyaid::hit_drops_live_m67 ... dropped at Some((3.8666666666666667, 0.05185449728701209)) boom Some(3.933333333333333) events {"fragDropped": 1, "blast": 1, "shot": 1, "medic": 1, "callout": 1}
+ok
+test fights::groundwarbench_section4 ... Marines alone: [Result0 { marines: 5, kia: 4.0, wia: 5.0, machines: 5, crippled: 0, on_pad: 0, cost: 22.014290908329006, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 4, kia: 5.0, wia: 5.0, machines: 6, crippled: 1, on_pad: 0, cost: 16.886472644441127, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 5, kia: 6.0, wia: 3.0, machines: 5, crippled: 2, on_pad: 1, cost: 16.877991855552235, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 3, kia: 5.0, wia: 5.0, machines: 5, crippled: 2, on_pad: 1, cost: 16.933691480552227, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 5, kia: 8.0, wia: 0.0, machines: 7, crippled: 1, on_pad: 0, cost: 14.757013291663764, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 10, kia: 1.0, wia: 3.0, machines: 4, crippled: 3, on_pad: 0, cost: 17.686316449996525, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 7, kia: 4.0, wia: 3.0, machines: 3, crippled: 2, on_pad: 0, cost: 16.444932877774544, heli_hits: 0, heli_shots: 0, ended: None }, Result0 { marines: 0, kia: 7.0, wia: 8.0, machines: 5, crippled: 0, on_pad: 1, cost: 17.201910073898674, heli_hits: 0, heli_shots: 0, ended: Some(297.7000000000212) }]
+With Huey: [Result0 { marines: 8, kia: 2.0, wia: 3.0, machines: 0, crippled: 0, on_pad: 0, cost: 17.085425894361318, heli_hits: 44, heli_shots: 863, ended: Some(261.26666666665886) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 18.345666701733496, heli_hits: 51, heli_shots: 612, ended: Some(215.466666666657) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 18.525496590289926, heli_hits: 53, heli_shots: 801, ended: Some(269.1333333333318) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 19.004407320683548, heli_hits: 49, heli_shots: 801, ended: Some(263.499999999994) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 17.86759141289518, heli_hits: 36, heli_shots: 610, ended: Some(218.69999999999015) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 17.225566279261578, heli_hits: 43, heli_shots: 726, ended: Some(243.49999999998875) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 16.655738772043062, heli_hits: 43, heli_shots: 574, ended: Some(207.9333333333241) }, Result0 { marines: 13, kia: 0.0, wia: 0.0, machines: 0, crippled: 0, on_pad: 0, cost: 16.18240017287939, heli_hits: 61, heli_shots: 555, ended: Some(210.1666666666573) }]
+Far: Result0 { marines: 9, kia: 0.0, wia: 4.0, machines: 8, crippled: 0, on_pad: 0, cost: 3.472131300000123, heli_hits: 0, heli_shots: 0, ended: None }; near average cost 17.350327447776014
+ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 154.01s
+
+   Doc-tests ngc_infantry_warbench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

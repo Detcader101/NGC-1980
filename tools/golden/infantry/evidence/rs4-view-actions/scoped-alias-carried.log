@@ -1,0 +1,25 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 3.09s
+     Running tests/viewaction.rs (native/target/debug/deps/viewaction-bdfc9aca2164ab13)
+
+running 1 test
+720 independent action/mechanical/hand steps
+action raw identity/transforms/mechanical restoration: 363106 values, 363106 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+action independent transitions/parts/hand poses: 363118 values, 362895 bit-identical (99.939 %), 0 outside rel 1e-9; worst rel err 5.486e-15 at M203/0/true/false/4.arms.R.fo.rotation[0]
+test source_action_identity_mechanical_and_hand_loop_from_every_recorded_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+     Running tests/viewaction_bench.rs (native/target/debug/deps/viewaction_bench-b74cab7b00655429)
+
+running 6 tests
+test original_m203_held_round_keeps_carrier_magazine ... ok
+test real_weapon_starts_keep_source_identity_until_replaced_even_between_presentations ... ok
+test original_cancel_retains_instantaneous_pose_and_returns_to_ready ... ok
+test original_m1911_loaded_speed_reload_keeps_slide_closed ... ok
+test original_m1911_locked_slide_waits_for_simulation_release ... ok
+PASS original11 sparse action paths/11011 samples; largest step0.019612761772172485
+test original_sparse_action_paths_keep_hands_and_weapon_continuous ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+

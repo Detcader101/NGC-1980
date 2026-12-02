@@ -1,0 +1,56 @@
+PASS spring 0.65: identical fixed-target response at 30/60/120/240 Hz
+PASS spring 0.82: identical fixed-target response at 30/60/120/240 Hz
+PASS spring 1: identical fixed-target response at 30/60/120/240 Hz
+PASS spring skips paused/invalid time and stays finite after a two-second stall
+PASS unrelated magazine/visibility keys do not restart wrist interpolation
+PASS idle has bounded movement, long still intervals and no cycle discontinuity
+PASS L standalone bone hand: one skinned mesh, ten bones, valid weights and <=3200 triangles
+PASS L standalone bone hand: opening moves finger vertices, preserves wrist and rest pose
+PASS L standalone bone hand: index extends independently of the gripping fingers
+PASS R standalone bone hand: one skinned mesh, ten bones, valid weights and <=3200 triangles
+PASS R standalone bone hand: opening moves finger vertices, preserves wrist and rest pose
+PASS R standalone bone hand: index extends independently of the gripping fingers
+PASS L production hand: one visible welded surface retains skin material and matching morph topology
+PASS L production hand: grip/open/rail vertices and authored wrist endpoints stay exact
+PASS L production hand: index and other distal fingers move independently on every weapon fit
+PASS L production hand: cached weapon profiles restore with no per-pose geometry or material mutation
+PASS R production hand: one visible welded surface retains skin material and matching morph topology
+PASS R production hand: grip/open/rail vertices and authored wrist endpoints stay exact
+PASS R production hand: index and other distal fingers move independently on every weapon fit
+PASS R production hand: cached weapon profiles restore with no per-pose geometry or material mutation
+PASS render substeps consume each queued shot once despite reused R.events
+PASS simulation events survive several fixed steps before the next render
+PASS body landing source accepts authoritative event exactly once
+PASS walker landing source accepts authoritative event exactly once
+PASS bounded event queue reports overflow and consumes retained events once
+PASS queued shots from a different weapon do not kick or eject from the current gun
+PASS brass geometry is reused after expiration and stays bounded during long bursts
+PASS flash survives all substeps until a rendered frame sees it
+PASS 0/tactical: hands and weapon remain continuous through sparse keys
+PASS 0/speed: hands and weapon remain continuous through sparse keys
+PASS 0/charge: hands and weapon remain continuous through sparse keys
+PASS 0/inspect: hands and weapon remain continuous through sparse keys
+PASS 0/GL/reload: hands and weapon remain continuous through sparse keys
+PASS 1/reload: hands and weapon remain continuous through sparse keys
+PASS 1/barrel: hands and weapon remain continuous through sparse keys
+PASS 2/extend: hands and weapon remain continuous through sparse keys
+PASS 3/tactical: hands and weapon remain continuous through sparse keys
+PASS 3/speed: hands and weapon remain continuous through sparse keys
+PASS 3/inspect: hands and weapon remain continuous through sparse keys
+PASS M203 reload presents only the held round and preserves the carrier rifle magazine
+PASS cycling weapons reuses models and resets mechanical pose from current simulation state
+PASS resetMotion clears transient effects while preserving caches, gameplay and lifetime counters
+PASS full ADS suppresses decorative gait, velocity and idle offsets at the sight line
+PASS cancelled action preserves instantaneous hand/weapon pose then returns to ready
+PASS presentation leaves actual weapon actions, ammunition, movement and aim unchanged
+PASS anchored reach solve connects fixed-length sleeves across reachable/unreachable targets
+PASS free-hand reach solve connects fixed-length sleeves across reachable/unreachable targets
+PASS production rifle and machine-gun hand anchors retain contact with connected forearms
+PASS body aid/swim/ladder poses connect wrists throughout pitched overlay blends
+PASS overhand/underhand throw phases retain connected wrists and the held release point
+PASS M16 body overlay entry/exit retains continuous connected wrists at zero weight
+PASS M60 body overlay entry/exit retains continuous connected wrists at zero weight
+PASS M1911 speed: locked slide waits through insertion for the simulation release
+PASS M1911 tactical: locked slide waits through insertion for the simulation release
+PASS M1911 loaded speed reload never opens a slide that does not need releasing
+55 passed, 0 failed

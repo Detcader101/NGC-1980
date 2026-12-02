@@ -1,0 +1,689 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-transitions",
+  "query": "?debug&auto&kb&peace&res=0.45",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "880e8bbd935057cda3fb88da42d1017a002cd39db145edd6d0c3d3ffc290c09f",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "tools/scenes/infantry-transitions.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/dressing-baseline-transitions"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs"
+  },
+  "url": "http://127.0.0.1:42725/?debug&auto&kb&peace&res=0.45",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "self-aid-connected-wrists",
+      "file": "01-self-aid-connected-wrists.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 38,
+      "litFraction": 0.9252,
+      "colors": 317
+    },
+    {
+      "name": "self-aid-returned-to-rifle",
+      "file": "02-self-aid-returned-to-rifle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 37.1,
+      "litFraction": 0.9224,
+      "colors": 298
+    },
+    {
+      "name": "pistol-slide-held-during-reload",
+      "file": "03-pistol-slide-held-during-reload.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124,
+      "litFraction": 0.9984,
+      "colors": 111
+    },
+    {
+      "name": "pistol-mag-in-slide-locked",
+      "file": "04-pistol-mag-in-slide-locked.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.4,
+      "litFraction": 0.9994,
+      "colors": 118
+    },
+    {
+      "name": "pistol-slide-released",
+      "file": "05-pistol-slide-released.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.4,
+      "litFraction": 0.9992,
+      "colors": 114
+    },
+    {
+      "name": "stance-stand-crouch-0.5",
+      "file": "06-stance-stand-crouch-0.5.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.4,
+      "litFraction": 0.9892,
+      "colors": 88
+    },
+    {
+      "name": "stance-crouch-prone-0.5",
+      "file": "07-stance-crouch-prone-0.5.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 110.4,
+      "litFraction": 0.9942,
+      "colors": 73
+    },
+    {
+      "name": "stance-prone-stand-0.35",
+      "file": "08-stance-prone-stand-0.35.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.6,
+      "litFraction": 0.9936,
+      "colors": 77
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n    // A known dressing wound: ballistic hit() deliberately has a no-bleed RNG\n    // outcome, so it cannot be the precondition of a treatment-pose test.\n    const m=__G.marine; m.M.damage('legL',26);\n    m.M.bleeds.push({id:m.M.nextId++,region:'legL',zone:'shin',type:'light',rate:16,ctl:'tq',name:'TEST WOUND',clot:0,ctrl:1,t:0,dressed:false,packed:false,stopped:false});\n    m.aim(m.S.yaw,-.75); m.key('KeyK');\n    return {action:m.M.action,bleeds:m.M.bleeds,ui:m.ui};\n  })()",
+      "value": {
+        "action": {
+          "item": {
+            "uid": 16,
+            "id": "dressing_field",
+            "x": 0,
+            "y": 0,
+            "r": 0
+          },
+          "def": "dressing_field",
+          "kind": "dress",
+          "region": "legL",
+          "t": 0,
+          "T": 40,
+          "label": "DRESS LIGHT BLEED",
+          "by": {
+            "self": true,
+            "skill": "rifleman"
+          }
+        },
+        "bleeds": [
+          {
+            "id": 1,
+            "region": "legL",
+            "zone": "shin",
+            "type": "light",
+            "rate": 16,
+            "ctl": "tq",
+            "name": "TEST WOUND",
+            "clot": 0,
+            "ctrl": 1,
+            "t": 0,
+            "dressed": false,
+            "packed": false,
+            "stopped": false
+          }
+        ],
+        "ui": null
+      }
+    },
+    {
+      "expr": "new Promise(resolve=>{\n    const m=__G.marine,t0=__G.war.time;\n    const tick=()=>{\n      if(m.M.action?.by.self && m.BV.mode==='aid' && m.BV.k>.99){\n        window.__reachResumeState=__G.G.state;__G.G.state='paused';\n        resolve({ready:true,action:m.M.action,mode:m.BV.mode,k:m.BV.k});\n      }else if(__G.war.time-t0>15){resolve({ready:false,action:m.M.action,mode:m.BV.mode,k:m.BV.k});}\n      else requestAnimationFrame(tick);\n    };requestAnimationFrame(tick);\n  })",
+      "label": "Observe real treatment and retain its rendered endpoint for inspection",
+      "value": {
+        "ready": true,
+        "action": {
+          "item": {
+            "uid": 16,
+            "id": "dressing_field",
+            "x": 0,
+            "y": 0,
+            "r": 0
+          },
+          "def": "dressing_field",
+          "kind": "dress",
+          "region": "legL",
+          "t": 0.31666666666666665,
+          "T": 40,
+          "label": "DRESS LIGHT BLEED",
+          "by": {
+            "self": true,
+            "skill": "rifleman"
+          }
+        },
+        "mode": "aid",
+        "k": 1
+      }
+    },
+    {
+      "expr": "(__G.G.state=window.__reachResumeState||__G.G.state,delete window.__reachResumeState,true)",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.cancelTreatment()",
+      "value": null
+    },
+    {
+      "expr": "(__I.scope=false, __I.aimTarget(25), __I.W.mag.rounds=0, __I.W.chamber=null, __I.W.bolt=\"locked\", __I.advance(.1))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": null,
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "(__I.press(\"reloadSpeed\"), __I.advance(1/120))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": "speed",
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "__I.advance(__I.W.act.dur*.5-__I.W.act.t)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 0,
+        "act": "speed",
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "__I.advance(__I.W.act.dur*.8-__I.W.act.t)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": "speed",
+        "malf": null,
+        "bolt": "locked"
+      }
+    },
+    {
+      "expr": "__I.advance(__I.W.act.dur*.94-__I.W.act.t)",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": "speed",
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(async()=>{\n    const I=__I,T=I.THREE,{makePose,poseSkeleton,BONES}=await import('../js/units/infantry/soldiermodel.js'),{createSoldier}=await import('../js/units/infantry/soldier.js');\n    I.marines.forEach(m=>m.root.visible=false);I.models.forEach(m=>m.group.visible=false);\n    const me=I.marines[0];me.root.visible=true;me.root.position.set(0,0,0);me.root.rotation.set(0,0,0);\n    I.cam.t.set(0,.83,.35);I.cam.yaw=2.35;I.cam.pitch=.12;I.cam.dist=3.8;\n    const S=createSoldier({load:20,rng:()=>.5,swayScale:0}),probe=(function createContactProbe(T, sk, boneNames) {\n  const p = new T.Vector3(), q = new T.Vector3();\n  const boxes = [\n    ['pelvis', [0,-.02,0], [.17,.1,.11]],\n    ['spine', [0,.09,0], [.16,.12,.11]],\n    ['chest', [0,.07,0], [.18,.16,.12]],\n  ].map(([bone,c,h]) => ({bone,c,h,inv:new T.Matrix4()}));\n  const handIndices = new WeakMap();\n  const signedBox = (v,b) => {\n    q.copy(v).applyMatrix4(b.inv);\n    const x=Math.abs(q.x-b.c[0])-b.h[0],y=Math.abs(q.y-b.c[1])-b.h[1],z=Math.abs(q.z-b.c[2])-b.h[2];\n    return Math.hypot(Math.max(0,x),Math.max(0,y),Math.max(0,z))+Math.min(0,Math.max(x,y,z));\n  };\n  return (height = () => 0) => {\n    sk.root.updateMatrixWorld(true);\n    for(const b of boxes)b.inv.copy(sk.bones[b.bone].matrixWorld).invert();\n    const out={minBone:Infinity,minSole:Infinity,minHand:Infinity,minWeapon:Infinity,byBone:{},handsInTorso:0,handsInTorsoBySide:{L:0,R:0},weaponInTorso:0,handSamples:0,weaponSamples:0,finite:true};\n    const gap = v => v.y-height(v.x,v.z);\n    const crosses = v => boxes.some(b=>signedBox(v,b)<-.001);\n    for(const [name,bone] of Object.entries(sk.bones)) {\n      bone.getWorldPosition(p);out.byBone[name]=gap(p);out.minBone=Math.min(out.minBone,out.byBone[name]);\n      out.finite&&=bone.matrixWorld.elements.every(Number.isFinite);\n    }\n    for(const side of ['L','R'])for(const x of [-.054,.054])for(const z of [-.189,.069]){\n      p.set(x,-.071,z).applyMatrix4(sk.bones['foot'+side].matrixWorld);out.minSole=Math.min(out.minSole,gap(p));\n    }\n    const mesh=sk.person?.meshes[0];\n    if(mesh){\n      mesh.skeleton.update();const g=mesh.geometry;let ids=handIndices.get(g);\n      if(!ids){ids=[];const si=g.attributes.skinIndex,sw=g.attributes.skinWeight;\n        const hands=['handL','handR'].map(n=>boneNames.indexOf(n));\n        for(let i=0;i<si.count;i++)for(let side=0;side<2;side++){let w=0;for(let k=0;k<4;k++)if(si.getComponent(i,k)===hands[side])w+=sw.getComponent(i,k);if(w>.99)ids.push([i,side?'R':'L']);}\n        handIndices.set(g,ids);\n      }\n      for(const [i,side] of ids){mesh.getVertexPosition(i,p);p.applyMatrix4(mesh.matrixWorld);out.minHand=Math.min(out.minHand,gap(p));if(crosses(p)){out.handsInTorso++;out.handsInTorsoBySide[side]++;}out.handSamples++;}\n    }\n    sk.weaponModel?.group.traverseVisible(m=>{\n      if(!m.isMesh)return;const a=m.geometry.attributes.position;\n      for(let i=0;i<a.count;i++){p.fromBufferAttribute(a,i).applyMatrix4(m.matrixWorld);out.minWeapon=Math.min(out.minWeapon,gap(p));if(crosses(p))out.weaponInTorso++;out.weaponSamples++;}\n    });\n    out.minGap=Math.min(out.minBone,out.minSole,out.minHand,out.minWeapon);\n    return out;\n  };\n})(T,me,BONES.map(b=>b[0]));\n    const C=window.__cycle={S,me,playing:false,trace:[],queue:[],hold:0};\n    C.pose=dt=>{poseSkeleton(me,makePose(S.pose()),dt,()=>0);I.render();return probe();};\n    C.set=(from,to,t)=>{C.playing=false;S.place(0,0,0,0,from);poseSkeleton(me,makePose({stance:from,stanceFrom:from,stanceTo:to,stanceT:t}),0,()=>0);I.render();return probe();};\n    C.read=()=>probe();\n    C.start=direct=>{S.place(0,0,0,0,'stand');C.queue=direct?['prone','stand']:['crouch','prone','crouch','stand'];C.trace=[];C.elapsed=0;C.hold=.35;C.playing=true;C.started=performance.now();C.pose(0);};\n    C.report=()=>({frames:C.trace.length,done:!C.playing,stance:S.stance,minGap:Math.min(...C.trace.map(r=>r.minGap)),handsInTorso:C.trace.reduce((s,r)=>s+r.handsInTorso,0),weaponInTorso:C.trace.reduce((s,r)=>s+r.weaponInTorso,0),endpoints:[...new Set(C.trace.filter(r=>r.stanceT===1).map(r=>r.stance))]});\n    const tick=()=>{if(C.playing){const end=(performance.now()-C.started)/1000;while(C.elapsed<end&&C.playing){const dt=Math.min(1/120,end-C.elapsed);let input={};if(S.stanceT===1){if(C.hold>0)C.hold-=dt;else if(C.queue.length){input={stance:C.queue.shift()};C.hold=.35;}else C.playing=false;}S.step(dt,input,{groundY:()=>0});C.elapsed+=dt;}const r=C.pose(1/60);C.trace.push({...r,stance:S.stance,stanceT:S.stanceT,from:S.stanceFrom,to:S.stanceTo});}requestAnimationFrame(tick);};requestAnimationFrame(tick);\n    return C.set('stand','stand',1);\n  })()",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.004000000000000087,
+        "minHand": 1.1627982530526506,
+        "minWeapon": 0.8805607215202471,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.986,
+          "spine": 1.086,
+          "chest": 1.286,
+          "neck": 1.496,
+          "head": 1.576,
+          "upperArmL": 1.436,
+          "forearmL": 1.2964928553406057,
+          "handL": 1.197832677190716,
+          "upperArmR": 1.436,
+          "forearmR": 1.1902033322284349,
+          "handR": 1.2165454891339864,
+          "thighL": 0.9259999999999999,
+          "shinL": 0.4903942420681551,
+          "footL": 0.07500000000000007,
+          "thighR": 0.9259999999999999,
+          "shinR": 0.4903942420681551,
+          "footR": 0.07500000000000007
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1008,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.set('stand','crouch',0.5)",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.003999999999999976,
+        "minHand": 0.6447973946549772,
+        "minWeapon": 0.9111619445480301,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.723,
+          "spine": 0.823,
+          "chest": 1.0229375032551404,
+          "neck": 1.2329138786981058,
+          "head": 1.3129048788668545,
+          "upperArmL": 1.1729206285715443,
+          "forearmL": 0.8927129357965213,
+          "handL": 0.6859395549598257,
+          "upperArmR": 1.1729206285715443,
+          "forearmR": 1.0778125450481157,
+          "handR": 0.9944202235916938,
+          "thighL": 0.663,
+          "shinL": 0.45784888739956436,
+          "footL": 0.07600509974184294,
+          "thighR": 0.663,
+          "shinR": 0.3627244281309813,
+          "footR": 0.1640729902637162
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.read()",
+      "label": "stand>crouch geometric sample",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.003999999999999976,
+        "minHand": 0.6447973946549772,
+        "minWeapon": 0.9111619445480301,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.723,
+          "spine": 0.823,
+          "chest": 1.0229375032551404,
+          "neck": 1.2329138786981058,
+          "head": 1.3129048788668545,
+          "upperArmL": 1.1729206285715443,
+          "forearmL": 0.8927129357965213,
+          "handL": 0.6859395549598257,
+          "upperArmR": 1.1729206285715443,
+          "forearmR": 1.0778125450481157,
+          "handR": 0.9944202235916938,
+          "thighL": 0.663,
+          "shinL": 0.45784888739956436,
+          "footL": 0.07600509974184294,
+          "thighR": 0.663,
+          "shinR": 0.3627244281309813,
+          "footR": 0.1640729902637162
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.set('crouch','prone',0.5)",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.007600520154669749,
+        "minHand": 0.015408541280656437,
+        "minWeapon": 0.3543916119339998,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.3875,
+          "spine": 0.4298108339107614,
+          "chest": 0.4461671706411102,
+          "neck": 0.4964667156001236,
+          "head": 0.532474415634332,
+          "upperArmL": 0.4820954170404055,
+          "forearmL": 0.30108456514516735,
+          "handL": 0.0565507015855049,
+          "upperArmR": 0.4820954170404055,
+          "forearmR": 0.4534697094056332,
+          "handR": 0.43638471195261963,
+          "thighL": 0.36211349965354317,
+          "shinL": 0.07556349255739436,
+          "footL": 0.2050000000000001,
+          "thighR": 0.36211349965354317,
+          "shinR": 0.07556349255739436,
+          "footR": 0.2050000000000001
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.read()",
+      "label": "crouch>prone geometric sample",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.007600520154669749,
+        "minHand": 0.015408541280656437,
+        "minWeapon": 0.3543916119339998,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.3875,
+          "spine": 0.4298108339107614,
+          "chest": 0.4461671706411102,
+          "neck": 0.4964667156001236,
+          "head": 0.532474415634332,
+          "upperArmL": 0.4820954170404055,
+          "forearmL": 0.30108456514516735,
+          "handL": 0.0565507015855049,
+          "upperArmR": 0.4820954170404055,
+          "forearmR": 0.4534697094056332,
+          "handR": 0.43638471195261963,
+          "thighL": 0.36211349965354317,
+          "shinL": 0.07556349255739436,
+          "footL": 0.2050000000000001,
+          "thighR": 0.36211349965354317,
+          "shinR": 0.07556349255739436,
+          "footR": 0.2050000000000001
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.set('prone','stand',0.35)",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.003999999999999754,
+        "minHand": 0.3291258310696556,
+        "minWeapon": 0.5234091522667661,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.4420305098312484,
+          "spine": 0.5278609442675981,
+          "chest": 0.6658180261737382,
+          "neck": 0.8224273090917368,
+          "head": 0.8869787229037028,
+          "upperArmL": 0.7776817996865943,
+          "forearmL": 0.5622654488799729,
+          "handL": 0.3613046330701761,
+          "upperArmR": 0.7776817996865943,
+          "forearmR": 0.6775137989164699,
+          "handR": 0.6198189724510977,
+          "thighL": 0.3905322491694386,
+          "shinL": 0.24482933768373105,
+          "footL": 0.17565483159034756,
+          "thighR": 0.3905322491694386,
+          "shinR": 0.0749999999999994,
+          "footR": 0.19961188588605042
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    },
+    {
+      "expr": "__cycle.read()",
+      "label": "prone>stand geometric sample",
+      "value": {
+        "minBone": 0,
+        "minSole": 0.003999999999999754,
+        "minHand": 0.3291258310696556,
+        "minWeapon": 0.5234091522667661,
+        "byBone": {
+          "root": 0,
+          "pelvis": 0.4420305098312484,
+          "spine": 0.5278609442675981,
+          "chest": 0.6658180261737382,
+          "neck": 0.8224273090917368,
+          "head": 0.8869787229037028,
+          "upperArmL": 0.7776817996865943,
+          "forearmL": 0.5622654488799729,
+          "handL": 0.3613046330701761,
+          "upperArmR": 0.7776817996865943,
+          "forearmR": 0.6775137989164699,
+          "handR": 0.6198189724510977,
+          "thighL": 0.3905322491694386,
+          "shinL": 0.24482933768373105,
+          "footL": 0.17565483159034756,
+          "thighR": 0.3905322491694386,
+          "shinR": 0.0749999999999994,
+          "footR": 0.19961188588605042
+        },
+        "handsInTorso": 0,
+        "handsInTorsoBySide": {
+          "L": 0,
+          "R": 0
+        },
+        "weaponInTorso": 0,
+        "handSamples": 1002,
+        "weaponSamples": 5868,
+        "finite": true,
+        "minGap": 0
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "Object.values(__G.marine.vm.arms).every(a => {\n    const T=__G.THREE, tip=new T.Vector3(0,-.28,0).applyQuaternion(a.fo.quaternion).add(a.fo.position);\n    const wrist=a.hand.userData.wrist.clone().applyQuaternion(a.hand.quaternion).add(a.hand.position);\n    return tip.distanceTo(wrist)<1e-5;\n  })",
+      "label": "Production rifle wrists connect to the forearms without changing grip anchors",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.action?.by.self && __G.marine.BV.mode === \"aid\" && __G.marine.BV.k > .99",
+      "label": "Production self-aid reaches its connected overlay while treatment is active",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Object.values(__G.marine.vm.arms).every(a => {\n    const T=__G.THREE, tip=new T.Vector3(0,-.28,0).applyQuaternion(a.fo.quaternion).add(a.fo.position);\n    const wrist=a.hand.userData.wrist.clone().applyQuaternion(a.hand.quaternion).add(a.hand.position);\n    return tip.distanceTo(wrist)<1e-5;\n  })",
+      "label": "Self-aid keeps both wrists connected at an otherwise unreachable target",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.M.action?.by.self",
+      "label": "Reach correction preserves the production medical action",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__G.marine.M.action && __G.marine.BV.k === 0 && __G.marine.vm.model.group.visible",
+      "label": "Cancelled self-aid returns to the ready weapon",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.key === \"M1911A1\" && __I.vm.state.slide === 1",
+      "label": "Empty pistol starts with the rendered slide locked open",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.W.act?.name === \"speed\"",
+      "label": "Empty pistol speed reload starts",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.state.slide === 1 && __I.W.bolt === \"locked\"",
+      "label": "Slide stays locked halfway through the empty reload",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.state.slide === 1 && __I.W.mag.rounds > 0",
+      "label": "Inserted magazine does not close the slide before release",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.vm.state.slide === 0 && __I.W.bolt === \"fwd\" && __I.W.chamber?.state === \"live\"",
+      "label": "Production release closes the slide and chambers a round",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cycle.read().minGap>=-.02",
+      "label": "stand>crouch: every sampled surface clears the floor",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const r=__cycle.read();return !r.handsInTorso&&!r.weaponInTorso;})()",
+      "label": "stand>crouch: hands and rifle remain outside the torso",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cycle.read().minGap>=-.02",
+      "label": "crouch>prone: every sampled surface clears the floor",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const r=__cycle.read();return !r.handsInTorso&&!r.weaponInTorso;})()",
+      "label": "crouch>prone: hands and rifle remain outside the torso",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__cycle.read().minGap>=-.02",
+      "label": "prone>stand: every sampled surface clears the floor",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(()=>{const r=__cycle.read();return !r.handsInTorso&&!r.weaponInTorso;})()",
+      "label": "prone>stand: hands and rifle remain outside the torso",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T10:37:48.327Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs"
+  },
+  "summary": "PASS: 16/16 expects, 0 page errors, 0 console errors",
+  "durationMs": 91790,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/dressing-baseline-transitions"
+}

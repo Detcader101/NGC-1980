@@ -1,0 +1,44 @@
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.08s
+     Running tests/marinebench.rs (native/target/debug/deps/marinebench-8c512e42acc40a73)
+
+running 3 tests
+PASS M16 inventory magazine: Object {"cap": Number(20.0), "fit": String("M16-20"), "id": Number(20), "inst": Object {"ammo": Array [Array [String("M193"), Number(19.0)]], "id": String("mag_m16_20"), "r": Number(0), "uid": Number(20), "x": Number(0), "y": Number(0)}, "kind": String("mag"), "name": String("M16 MAGAZINE 20-RD"), "round": String("M193"), "rounds": Number(19.0), "tracerLast": Number(0)}
+PASS inventory fighting kit: 20.0
+PASS rifle thigh wound bleed: Object {"bleed": String("light"), "concussion": Bool(false), "dmg": Number(51.8), "exit": Bool(false), "face": String("front"), "fracture": Null, "hp": Number(54.7), "layers": Array [], "pen": Number(30.2), "penetrated": Bool(true), "ptx": Null, "region": String("legL"), "source": String("TEST"), "zone": String("thigh")}
+PASS rounds consumed from inventory: (19.0, 13.0)
+PASS quick time: 1.5326666666668203
+PASS loaded double time: 2.6925214352663476
+PASS tactical reload from pouch: 20.0
+PASS old magazine stowed: Some(Parent { container: 3, place: Grid(1) })
+PASS reload conserves carried rounds: (273.0, 273.0)
+PASS gear screen magazine feeds gun: Number(20)
+PASS walker stops soldier at wall: (29.99996514078319, 0.0)
+PASS prone body and walker: 0.36
+PASS full seaway deck carry: 0.00017826948309463179
+PASS feet in deck frame: 7.999272787835984
+PASS view heading carried: 4.91329199547863e-13
+PASS forward along rolling deck: (8.88943469553375, -6.04252078133527e-5)
+test original_marine_movement_and_full_seaway_deck ... ok
+PASS untreated femoral death: (381.0, String("DIED: BLOOD LOSS"))
+PASS kit cravat tourniquet: (Object {"action": String("tq"), "label": String("IMPROVISED TOURNIQUET"), "ok": Bool(true), "region": String("legL"), "time": Number(75.0)}, 75.25, 5.683385123946781)
+PASS medical leg injury slows soldier: Number(0.3423076923076923)
+test original_marine_wound_bleed_treatment_and_death ... ok
+PASS all magazines fired dry: 0.0
+PASS pad resupply: Array [String("1 MAGAZINES REFILLED"), String("6 NEW MAGAZINES"), String("DRSG")]
+PASS LAW tube discarded: None
+PASS host raycast 100m target: 5
+test original_marine_inventory_magazines_resupply_law_and_target ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.25s
+
+     Running tests/marinesim.rs (native/target/debug/deps/marinesim-0d92282924c4946e)
+
+running 1 test
+354 independently restored full MarineSim steps
+MarineSim raw constructors/restoration: 355864 values, 355864 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+MarineSim isolated coupled steps: 352571 values, 352550 bit-identical (99.994 %), 0 outside rel 1e-9; worst rel err 9.591e-16 at grenadier/26.soldier.swayPitch
+MarineSim ordered host calls: 318206 values, 318199 bit-identical (99.998 %), 0 outside rel 1e-9; worst rel err 6.041e-16 at world/23/collide[0].x
+test full_marinesim_from_each_source_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
+

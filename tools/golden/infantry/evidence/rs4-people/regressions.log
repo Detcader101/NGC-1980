@@ -1,0 +1,48 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.32s
+     Running tests/deck_bench.rs (target/debug/deps/deck_bench-99c85f2b9a56a9ee)
+
+running 2 tests
+test original_instanced_crowd_contract ... ok
+PASS production deck reflective bands mid bands[90, 90, 87, 93] maxGap0.001500015241543781
+PASS baked float-coat fit mid/stand patch11843241 count360 maxGap0.001500015241543781
+PASS baked float-coat fit mid/stand patch3159082 count180 maxGap0.0015000122528565718
+PASS baked float-coat fit mid/seated patch11843241 count360 maxGap0.0018579817823333698
+PASS baked float-coat fit mid/seated patch3159082 count180 maxGap0.001829920854603078
+PASS baked float-coat fit mid/kneel patch11843241 count360 maxGap0.0015000209239297859
+PASS baked float-coat fit mid/kneel patch3159082 count180 maxGap0.0015000186098403203
+PASS production deck reflective bands crowd bands[96, 81, 66, 57] maxGap0.0015000084776883812
+PASS baked float-coat fit crowd/stand patch11843241 count300 maxGap0.0015000084776883812
+PASS baked float-coat fit crowd/stand patch3159082 count102 maxGap0.0015000220859835657
+PASS baked float-coat fit crowd/seated patch11843241 count300 maxGap0.0022128148279497687
+PASS baked float-coat fit crowd/seated patch3159082 count102 maxGap0.0023035302663188925
+PASS baked float-coat fit crowd/kneel patch11843241 count300 maxGap0.0015000068826761359
+PASS baked float-coat fit crowd/kneel patch3159082 count102 maxGap0.0015000216897322466
+PASS production deck reflective bands far bands[48, 48, 39, 39] maxGap0.0014999694428685741
+PASS baked float-coat fit far/stand patch11843241 count174 maxGap0.0014999694428685741
+PASS baked float-coat fit far/stand patch3159082 count96 maxGap0.0015000278654704543
+PASS baked float-coat fit far/seated patch11843241 count174 maxGap0.0024600934717680474
+PASS baked float-coat fit far/seated patch3159082 count96 maxGap0.0024268051731277675
+PASS baked float-coat fit far/kneel patch11843241 count174 maxGap0.0014992106814483582
+PASS baked float-coat fit far/kneel patch3159082 count96 maxGap0.00150001230590774
+test original_production_deck_reflective_bands_and_baked_coat_fit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/deck_figures.rs (target/debug/deps/deck_figures-5d65538fadcc25d8)
+
+running 1 test
+deck source person and rest buffers: 38 geometries, 316 buffers (316 hash-equal), 6411184 attribute values, 6411184 bit-identical (100.000 %), worst rel err 0.000e0
+test source_deck_figures_and_rest_limb_weights ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
+
+     Running tests/huey_pilots.rs (target/debug/deps/huey_pilots-3b13b7ddf5604acf)
+
+running 1 test
+Huey source crew buffers: 4 geometries, 28 buffers (28 hash-equal), 637952 attribute values, 637952 bit-identical (100.000 %), worst rel err 0.000e0
+crew pose arithmetic and seat matrices: 1274 values, 1274 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_huey_pilot_meshes_and_seats ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

@@ -1,0 +1,5 @@
+PASS high: mixed surfaces, skinning attributes, colour retention, 15 weapon poses, shared texture and shader tier contract
+PASS low: mixed surfaces, skinning attributes, colour retention, 15 weapon poses, shared texture and shader tier contract
+PASS detail-off: mixed surfaces, skinning attributes, colour retention, 15 weapon poses, shared texture and shader tier contract
+PASS legacy: mixed surfaces, skinning attributes, colour retention, 15 weapon poses, shared texture and shader tier contract
+PASS figure surfaces: 4 modes, 5 weapons × 3 states per mode; Node contracts only (GPU checks separate).

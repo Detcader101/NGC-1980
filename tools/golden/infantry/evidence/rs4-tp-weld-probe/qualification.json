@@ -1,0 +1,80 @@
+{
+  "kind": "Qualified diagnostic only; candidate rejected; no library/runtime behavior change",
+  "library_base": "97ae177914b56c3819e77a42e75832c4bbd06827",
+  "prior_default_workspace": [
+    615,
+    0,
+    2
+  ],
+  "workspace_rerun": false,
+  "commands": [
+    {
+      "command": "cargo clippy -j 6 -p ngc-infantry --all-targets -- -D warnings",
+      "exit": 0
+    },
+    {
+      "command": "cargo fmt --all --check",
+      "exit": 0
+    },
+    {
+      "command": "cargo check -j 6 -p ngc-infantry -p ngc-radio --all-targets --target x86_64-pc-windows-gnu",
+      "exit": 0
+    },
+    {
+      "command": "cargo run -j 6 --release -p ngc-infantry --example weld_probe -- --dense",
+      "exit": 0
+    },
+    {
+      "command": "cargo run -j 6 --release -p ngc-infantry --example actor_costs",
+      "exit": 0
+    },
+    {
+      "command": "node tools/golden/infantry/_support/audit.mjs",
+      "exit": 0
+    },
+    {
+      "command": "git diff --exit-code -- native/golden",
+      "exit": 0
+    }
+  ],
+  "dense_rows": 12,
+  "dense_stock_samples": 504636,
+  "dense_rerun_byte_identical": true,
+  "candidate_rejected": true,
+  "source_fixtures_unchanged": 89,
+  "source_fixture_cases": 9238,
+  "source_fixture_steps": 20032,
+  "scope": "Finite triangle samples and nearest-face sign, not a continuous/watertight contact or penetration-depth proof. Independent gaze assumed, not implemented. Historical invalid observers explicitly labelled. No Source tolerances changed.",
+  "hashes": {
+    "actor-costs-restart.json": "7cd5be3816085cae94922994a7537c8092229c3fad5dfd0c8592a3f5353ec4c3",
+    "actor-costs-restart.log": "2f52515516c852a36a0d3ab466e29b6a426c869a169f11d7223e74661db8e789",
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "bladed-build.log": "e2b576b8e627ff165f5465dca4d302dfdf3cc543eb20a72289c0945c5c00b4ee",
+    "bladed.json.gz": "614e5867eb89489c0a5b94b14183157e3ff212d682c72e82f0750fbbb53178a9",
+    "build.log": "e1f9a0396cbacc41f1e905b0e13a704a14007283e09b68419173245b6357edcd",
+    "clippy.log": "efda2d4879da004f15bb56d021c9c339b6a1bb65b06d852a01229e88a0ba095a",
+    "dense-build.log": "967e1afb04927f0c94e31b65a1932e71945681f45d9dccf8d14dccd370f472b9",
+    "dense-first-build.log": "a508fdd2fc7775de730ee5beec13c541dd6bea75ad9574f60bf2b4235499b630",
+    "dense-restart.json": "db332d8bc15c76e5c002a1a89882389894c9117b3d46ff2031c8dc27bf25e77e",
+    "dense-restart.log": "8b4be83647f7f7cb5df975661712fe74635b7ea769cc3fd647ad213e3c09c104",
+    "dense.json": "db332d8bc15c76e5c002a1a89882389894c9117b3d46ff2031c8dc27bf25e77e",
+    "eyes-census-build.log": "27fe2ae58753f4d768c20375434a0f5a5febf21e9829364ad5db31848f656dca",
+    "eyes-census.json": "9818a806c31f35b692759f1a77f219103af8ec023436a788a201249e3a2d94e2",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native.json": "8417bf4d129d389f36edd0a2b85a0f69c489266ef61570d88d2394d2c4d2e17a",
+    "refine-build.log": "1b1e6d00bf6eb7db102e560291c4aa61318718488dbd96331a18693651b92201",
+    "refine.json": "0a563dd0f5bd8a3bab4720d0d4fc2cae01efcd43bb38e5258a01a450a6f74f06",
+    "rolled-before-mesh-check.json.gz": "e054f13b2641b98dba9aa9f0be579d5e38af61ece0d2324145ee8a1e3064ca36",
+    "rolled-build.log": "f47d723277b9e55b0aed23989622f129e94894b4759d934c3a68610c67ff843a",
+    "rolled-first-build.log": "eb300d042651a43bce3b4f844b2436106b85e3f7ece8143ea34d39f4f8805825",
+    "rolled-with-rigid-neck-false-positive.json.gz": "7bd40b15b8ab7ed4e7d9c4502e55281beade2f7afc0504fa823d5fba3b00d14a",
+    "rolled.json.gz": "d1c5c4e70147b9243e61b8a2d1d088265aff52db36121d2395f1a22878c8565c",
+    "search-build.log": "6201ea7afb94ff6c5ee4fae1a342d58245c1b573dd13a176b7d0c073754c1072",
+    "search-first-no-candidates.json.gz": "31cd1a891e6ba15ef900e67cd2db98282a301c483fb5ce1d2c6793f9e2e7c847",
+    "search.json": "9f2456dc45ffe83199673eb5ff003ed7c0a9764bf08bc187e85e7b04654f5602",
+    "state.json": "8a5a37a37eca82302a0b40700d9e2d2ad418fb559d9609e48281705433d5d295",
+    "summary.json": "4b7e0d64ee51ce3c07484d1c7296f2bb73bf6e8e233dd95cb0eea039e465a07a",
+    "unmodified-body.json": "8417bf4d129d389f36edd0a2b85a0f69c489266ef61570d88d2394d2c4d2e17a",
+    "windows.log": "9f1f6d007a30d7047d6969ac7e1bf095ebaf94f4442a0c06f687f3af1bb2ac7a"
+  }
+}

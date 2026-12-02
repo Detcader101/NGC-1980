@@ -1,0 +1,4 @@
+# What is wrong in each picture of the AH-1T's sheet (edge1, 2026-11-23)
+turn/top: the main rotor's blades look wider than the fuselage from above (the AH-1T's chord is 0.84 m, her fuselage 0.98 m wide): check the chord against ah1tmodel.rs's table
+turn/front34: the near blade reads as a wide flat slab; the paint is the Huey's near-black olive: markings unreadable at 21 m
+turn/side: the side silhouette (the tandem canopy, the stub wings, the tail) reads right

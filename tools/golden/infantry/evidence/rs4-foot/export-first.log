@@ -1,0 +1,499 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: deck: restore before step
++ actual - expected
+... Skipped lines
+
+  {
+    calls: [
+      {
+        after: {
+          airT: 0,
+...
+      plat: {
++       DECK: 8,
++       L: 60,
++       Wd: 20,
++       att: {
++         heave: 0,
++         pitch: 0,
++         roll: 0.02
++       },
++       p: {
++         x: 200,
++         y: 0,
++         z: 0
++       },
++       v: {
++         x: 0,
++         z: 0
++       },
++       yaw: 0
+-       '$ship': 1
+      },
+      sprinting: false,
+      stamina: 1,
+      stance: 'stand',
+      stride: 0,
+
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:63:12)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/footsim.mjs:19:86
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/footsim.mjs:15:7 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    walker: {
+      x: 203,
+      y: 8,
+      z: 10,
+      vx: 0,
+      vy: 0,
+      vz: 0,
+      yaw: 0,
+      pitch: 0,
+      stance: 'stand',
+      eye: 1.62,
+      tall: 1.8,
+      onGround: true,
+      swim: false,
+      wade: 0,
+      ladder: null,
+      sprinting: false,
+      stamina: 1,
+      winded: false,
+      surface: 'deck',
+      plat: {
+        p: { x: 200, y: 0, z: 0 },
+        yaw: 0,
+        v: { x: 0, z: 0 },
+        L: 60,
+        Wd: 20,
+        DECK: 8,
+        att: { heave: 0, pitch: 0, roll: 0.02 }
+      },
+      loc: {
+        x: 3.1593893535463975,
+        y: 7.938404053252623,
+        z: 10,
+        wx: 203,
+        wy: 8,
+        wz: 10,
+        syaw: 0,
+        ly: null
+      },
+      carried: null,
+      stride: 0,
+      airT: 0,
+      peakVy: 0,
+      events: [],
+      breath: 45,
+      gasp: false
+    },
+    scratch: {
+      sample: { h: 8, surface: 'deck', water: 0, ny: 1 },
+      collision: { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 }
+    },
+    ship: {
+      p: { x: 200, y: 0, z: 0 },
+      yaw: 0,
+      v: { x: 0, z: 0 },
+      L: 60,
+      Wd: 20,
+      DECK: 8,
+      att: { heave: 0, pitch: 0, roll: 0.02 }
+    },
+    spec: {},
+    calls: [
+      {
+        name: 'carry',
+        args: [
+          {
+            x: 203,
+            y: 8,
+            z: 10,
+            vx: 0,
+            vy: 0,
+            vz: 0,
+            yaw: 0,
+            pitch: 0,
+            stance: 'stand',
+            eye: 1.62,
+            tall: 1.8,
+            onGround: true,
+            swim: false,
+            wade: 0,
+            ladder: null,
+            sprinting: false,
+            stamina: 1,
+            winded: false,
+            surface: 'grass',
+            plat: null,
+            loc: null,
+            carried: null,
+            stride: 0,
+            airT: 0,
+            peakVy: 0,
+            events: [],
+            breath: 45,
+            gasp: false
+          }
+        ],
+        result: null,
+        after: {
+          x: 203,
+          y: 8,
+          z: 10,
+          vx: 0,
+          vy: 0,
+          vz: 0,
+          yaw: 0,
+          pitch: 0,
+          stance: 'stand',
+          eye: 1.62,
+          tall: 1.8,
+          onGround: true,
+          swim: false,
+          wade: 0,
+          ladder: null,
+          sprinting: false,
+          stamina: 1,
+          winded: false,
+          surface: 'grass',
+          plat: null,
+          loc: null,
+          carried: null,
+          stride: 0,
+          airT: 0,
+          peakVy: 0,
+          events: [],
+          breath: 45,
+          gasp: false
+        }
+      },
+      {
+        name: 'sample',
+        args: [ 203, 10, {} ],
+        result: { h: 8, surface: 'deck', water: 0, ny: 1 },
+        after: { h: 8, surface: 'deck', water: 0, ny: 1 }
+      },
+      {
+        name: 'collide',
+        args: [
+          { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 },
+          null
+        ],
+        result: 0,
+        after: { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 }
+      },
+      {
+        name: 'floor',
+        args: [ 203, 10, 8, 0.45, 1.8 ],
+        result: 8,
+        after: null
+      },
+      {
+        name: 'settle',
+        args: [
+          {
+            x: 203,
+            y: 8,
+            z: 10,
+            vx: 0,
+            vy: 0,
+            vz: 0,
+            yaw: 0,
+            pitch: 0,
+            stance: 'stand',
+            eye: 1.62,
+            tall: 1.8,
+            onGround: true,
+            swim: false,
+            wade: 0,
+            ladder: null,
+            sprinting: false,
+            stamina: 1,
+            winded: false,
+            surface: 'deck',
+            plat: null,
+            loc: null,
+            carried: null,
+            stride: 0,
+            airT: 0,
+            peakVy: 0,
+            events: [],
+            breath: 45,
+            gasp: false
+          },
+          true
+        ],
+        result: null,
+        after: {
+          x: 203,
+          y: 8,
+          z: 10,
+          vx: 0,
+          vy: 0,
+          vz: 0,
+          yaw: 0,
+          pitch: 0,
+          stance: 'stand',
+          eye: 1.62,
+          tall: 1.8,
+          onGround: true,
+          swim: false,
+          wade: 0,
+          ladder: null,
+          sprinting: false,
+          stamina: 1,
+          winded: false,
+          surface: 'deck',
+          plat: { '$ship': 1 },
+          loc: {
+            x: 3.1593893535463975,
+            y: 7.938404053252623,
+            z: 10,
+            wx: 203,
+            wy: 8,
+            wz: 10,
+            syaw: 0,
+            ly: null
+          },
+          carried: null,
+          stride: 0,
+          airT: 0,
+          peakVy: 0,
+          events: [],
+          breath: 45,
+          gasp: false
+        }
+      }
+    ]
+  },
+  expected: {
+    walker: {
+      x: 203,
+      y: 8,
+      z: 10,
+      vx: 0,
+      vy: 0,
+      vz: 0,
+      yaw: 0,
+      pitch: 0,
+      stance: 'stand',
+      eye: 1.62,
+      tall: 1.8,
+      onGround: true,
+      swim: false,
+      wade: 0,
+      ladder: null,
+      sprinting: false,
+      stamina: 1,
+      winded: false,
+      surface: 'deck',
+      plat: { '$ship': 1 },
+      loc: {
+        x: 3.1593893535463975,
+        y: 7.938404053252623,
+        z: 10,
+        wx: 203,
+        wy: 8,
+        wz: 10,
+        syaw: 0,
+        ly: null
+      },
+      carried: null,
+      stride: 0,
+      airT: 0,
+      peakVy: 0,
+      events: [],
+      breath: 45,
+      gasp: false
+    },
+    scratch: {
+      sample: { h: 8, surface: 'deck', water: 0, ny: 1 },
+      collision: { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 }
+    },
+    ship: {
+      p: { x: 200, y: 0, z: 0 },
+      yaw: 0,
+      v: { x: 0, z: 0 },
+      L: 60,
+      Wd: 20,
+      DECK: 8,
+      att: { heave: 0, pitch: 0, roll: 0.02 }
+    },
+    spec: {},
+    calls: [
+      {
+        name: 'carry',
+        args: [
+          {
+            x: 203,
+            y: 8,
+            z: 10,
+            vx: 0,
+            vy: 0,
+            vz: 0,
+            yaw: 0,
+            pitch: 0,
+            stance: 'stand',
+            eye: 1.62,
+            tall: 1.8,
+            onGround: true,
+            swim: false,
+            wade: 0,
+            ladder: null,
+            sprinting: false,
+            stamina: 1,
+            winded: false,
+            surface: 'grass',
+            plat: null,
+            loc: null,
+            carried: null,
+            stride: 0,
+            airT: 0,
+            peakVy: 0,
+            events: [],
+            breath: 45,
+            gasp: false
+          }
+        ],
+        result: null,
+        after: {
+          x: 203,
+          y: 8,
+          z: 10,
+          vx: 0,
+          vy: 0,
+          vz: 0,
+          yaw: 0,
+          pitch: 0,
+          stance: 'stand',
+          eye: 1.62,
+          tall: 1.8,
+          onGround: true,
+          swim: false,
+          wade: 0,
+          ladder: null,
+          sprinting: false,
+          stamina: 1,
+          winded: false,
+          surface: 'grass',
+          plat: null,
+          loc: null,
+          carried: null,
+          stride: 0,
+          airT: 0,
+          peakVy: 0,
+          events: [],
+          breath: 45,
+          gasp: false
+        }
+      },
+      {
+        name: 'sample',
+        args: [ 203, 10, {} ],
+        result: { h: 8, surface: 'deck', water: 0, ny: 1 },
+        after: { h: 8, surface: 'deck', water: 0, ny: 1 }
+      },
+      {
+        name: 'collide',
+        args: [
+          { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 },
+          null
+        ],
+        result: 0,
+        after: { x: 203, z: 10, r: 0.3, y0: 8.25, y1: 9.8, nx: 0, nz: 0 }
+      },
+      {
+        name: 'floor',
+        args: [ 203, 10, 8, 0.45, 1.8 ],
+        result: 8,
+        after: null
+      },
+      {
+        name: 'settle',
+        args: [
+          {
+            x: 203,
+            y: 8,
+            z: 10,
+            vx: 0,
+            vy: 0,
+            vz: 0,
+            yaw: 0,
+            pitch: 0,
+            stance: 'stand',
+            eye: 1.62,
+            tall: 1.8,
+            onGround: true,
+            swim: false,
+            wade: 0,
+            ladder: null,
+            sprinting: false,
+            stamina: 1,
+            winded: false,
+            surface: 'deck',
+            plat: null,
+            loc: null,
+            carried: null,
+            stride: 0,
+            airT: 0,
+            peakVy: 0,
+            events: [],
+            breath: 45,
+            gasp: false
+          },
+          true
+        ],
+        result: null,
+        after: {
+          x: 203,
+          y: 8,
+          z: 10,
+          vx: 0,
+          vy: 0,
+          vz: 0,
+          yaw: 0,
+          pitch: 0,
+          stance: 'stand',
+          eye: 1.62,
+          tall: 1.8,
+          onGround: true,
+          swim: false,
+          wade: 0,
+          ladder: null,
+          sprinting: false,
+          stamina: 1,
+          winded: false,
+          surface: 'deck',
+          plat: { '$ship': 1 },
+          loc: {
+            x: 3.1593893535463975,
+            y: 7.938404053252623,
+            z: 10,
+            wx: 203,
+            wy: 8,
+            wz: 10,
+            syaw: 0,
+            ly: null
+          },
+          carried: null,
+          stride: 0,
+          airT: 0,
+          peakVy: 0,
+          events: [],
+          breath: 45,
+          gasp: false
+        }
+      }
+    ]
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.3

@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 6.59s
+     Running tests/foot.rs (native/target/debug/deps/foot-c82cb7a791bc2ef8)
+
+running 1 test
+613 independently restored foot craft steps
+foot raw restoration/authored literals: 74497 values, 74497 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+foot isolated controller/camera/damage steps: 74682 values, 74682 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+foot ordered world/input/effect calls: 115592 values, 115592 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_foot_craft_rules_from_every_recorded_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+

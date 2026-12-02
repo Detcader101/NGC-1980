@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_tour_a",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "48cb360e4bad3e9fc3aba68a347eae64c43b1d8c01e69ba6129175294d408d34",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_tour_a.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "bb9bcb60eda99d532826551ce418fa8d2f12bfef",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "620113ab4a4aa83903045b2222e9056bc1cce66b",
+    "gameSha256": "2805f5f3c24bca7ddec000db63b2297a7e1676dd3b1ffb5e99463965b5640b5a",
+    "dirty": true,
+    "status": "M tools/scenes/qa_tour_a.mjs"
+  },
+  "url": "http://127.0.0.1:46161/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "in-island-door-outside",
+      "file": "01-in-island-door-outside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.8,
+      "litFraction": 0.8679,
+      "colors": 238
+    },
+    {
+      "name": "in-fdc-board",
+      "file": "02-in-fdc-board.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 31.3,
+      "litFraction": 0.9581,
+      "colors": 231
+    },
+    {
+      "name": "in-fdc-board-third",
+      "file": "03-in-fdc-board-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 49.3,
+      "litFraction": 0.9637,
+      "colors": 196
+    },
+    {
+      "name": "in-fdc-forward",
+      "file": "04-in-fdc-forward.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 30.1,
+      "litFraction": 0.7903,
+      "colors": 229
+    },
+    {
+      "name": "in-fdc-aft",
+      "file": "05-in-fdc-aft.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.2,
+      "litFraction": 0.9863,
+      "colors": 210
+    },
+    {
+      "name": "in-fdc-floor",
+      "file": "06-in-fdc-floor.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.4,
+      "litFraction": 0.6866,
+      "colors": 218
+    },
+    {
+      "name": "in-trunk-top",
+      "file": "07-in-trunk-top.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 26.7,
+      "litFraction": 0.8536,
+      "colors": 216
+    },
+    {
+      "name": "in-stairs-up-o5",
+      "file": "08-in-stairs-up-o5.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24,
+      "litFraction": 0.6232,
+      "colors": 214
+    },
+    {
+      "name": "in-stairs-up-o5-close",
+      "file": "09-in-stairs-up-o5-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 27.6,
+      "litFraction": 0.7371,
+      "colors": 213
+    },
+    {
+      "name": "in-ready-room",
+      "file": "10-in-ready-room.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24.1,
+      "litFraction": 0.6229,
+      "colors": 210
+    },
+    {
+      "name": "in-ready-room-third",
+      "file": "11-in-ready-room-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 79.7,
+      "litFraction": 0.9868,
+      "colors": 277
+    },
+    {
+      "name": "in-ready-room-back",
+      "file": "12-in-ready-room-back.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24.9,
+      "litFraction": 0.655,
+      "colors": 211
+    },
+    {
+      "name": "in-ready-room-side",
+      "file": "13-in-ready-room-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24.1,
+      "litFraction": 0.6361,
+      "colors": 212
+    },
+    {
+      "name": "in-ready-room-chairs-close",
+      "file": "14-in-ready-room-chairs-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 19.9,
+      "litFraction": 0.4865,
+      "colors": 215
+    },
+    {
+      "name": "in-ready-room-ceiling",
+      "file": "15-in-ready-room-ceiling.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 20.4,
+      "litFraction": 0.3697,
+      "colors": 212
+    },
+    {
+      "name": "in-flag-plot",
+      "file": "16-in-flag-plot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 16.5,
+      "litFraction": 0.2313,
+      "colors": 214
+    },
+    {
+      "name": "in-flag-plot-third",
+      "file": "17-in-flag-plot-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 61.6,
+      "litFraction": 0.987,
+      "colors": 393
+    },
+    {
+      "name": "in-flag-plot-fwd",
+      "file": "18-in-flag-plot-fwd.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.2,
+      "litFraction": 0.7066,
+      "colors": 309
+    },
+    {
+      "name": "in-flag-plot-window",
+      "file": "19-in-flag-plot-window.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 30.6,
+      "litFraction": 0.7789,
+      "colors": 230
+    },
+    {
+      "name": "in-flag-plot-table-close",
+      "file": "20-in-flag-plot-table-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.8,
+      "litFraction": 0.4767,
+      "colors": 282
+    },
+    {
+      "name": "in-bridge",
+      "file": "21-in-bridge.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 40.9,
+      "litFraction": 0.5302,
+      "colors": 348
+    },
+    {
+      "name": "in-bridge-third",
+      "file": "22-in-bridge-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.6,
+      "litFraction": 0.9946,
+      "colors": 346
+    },
+    {
+      "name": "in-bridge-at-the-wheel",
+      "file": "23-in-bridge-at-the-wheel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 46.8,
+      "litFraction": 0.6248,
+      "colors": 424
+    },
+    {
+      "name": "in-bridge-at-the-helm",
+      "file": "24-in-bridge-at-the-helm.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 55.6,
+      "litFraction": 0.6353,
+      "colors": 462
+    },
+    {
+      "name": "in-bridge-lee-helm",
+      "file": "25-in-bridge-lee-helm.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 44.2,
+      "litFraction": 0.6383,
+      "colors": 466
+    },
+    {
+      "name": "in-bridge-port",
+      "file": "26-in-bridge-port.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 30.7,
+      "litFraction": 0.708,
+      "colors": 230
+    },
+    {
+      "name": "in-bridge-stbd",
+      "file": "27-in-bridge-stbd.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 73.3,
+      "litFraction": 0.7496,
+      "colors": 392
+    },
+    {
+      "name": "in-bridge-sill-console",
+      "file": "28-in-bridge-sill-console.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.5,
+      "litFraction": 0.7296,
+      "colors": 479
+    },
+    {
+      "name": "in-bridge-deckhead",
+      "file": "29-in-bridge-deckhead.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.4,
+      "litFraction": 0.382,
+      "colors": 301
+    },
+    {
+      "name": "in-bridge-captains-chair-close",
+      "file": "30-in-bridge-captains-chair-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 48.7,
+      "litFraction": 0.7485,
+      "colors": 351
+    },
+    {
+      "name": "in-bridge-wing-port",
+      "file": "31-in-bridge-wing-port.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.4,
+      "litFraction": 0.9817,
+      "colors": 468
+    },
+    {
+      "name": "in-bridge-wing-port-third",
+      "file": "32-in-bridge-wing-port-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.9,
+      "litFraction": 0.994,
+      "colors": 296
+    },
+    {
+      "name": "in-bridge-wing-stbd",
+      "file": "33-in-bridge-wing-stbd.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.7,
+      "litFraction": 0.9832,
+      "colors": 339
+    },
+    {
+      "name": "in-bridge-wing-port-down",
+      "file": "34-in-bridge-wing-port-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 56.8,
+      "litFraction": 0.9696,
+      "colors": 456
+    },
+    {
+      "name": "in-top-deck",
+      "file": "35-in-top-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.6,
+      "litFraction": 0.9867,
+      "colors": 303
+    },
+    {
+      "name": "in-top-deck-third",
+      "file": "36-in-top-deck-third.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 83.7,
+      "litFraction": 0.9937,
+      "colors": 378
+    },
+    {
+      "name": "in-top-deck-fwd",
+      "file": "37-in-top-deck-fwd.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 54.5,
+      "litFraction": 0.9863,
+      "colors": 324
+    },
+    {
+      "name": "in-top-deck-hatch-close",
+      "file": "38-in-top-deck-hatch-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 53,
+      "litFraction": 0.9603,
+      "colors": 327
+    },
+    {
+      "name": "in-prifly-over-the-deck",
+      "file": "39-in-prifly-over-the-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 49.6,
+      "litFraction": 0.8633,
+      "colors": 421
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    // the Marine on the ship: ship frame (lx, y above the waterline, lz), facing yawRel (0 the bow, PI aft, -PI/2 starboard); tw: the tower frame\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    __Q.look = (yawRel, pitch = 0) => (__G.marine.aim(__G.war.carrier.yaw + yawRel, pitch), 1);\n    __Q.loc = () => { const c = __G.war.carrier, F = __G.foot.W, s = __G.GR.toShip(c, F.x, F.y, F.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft !== 'foot'",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { for (const k of [\"port\", \"trunk\", \"hatch\", \"prifly\"]) { const D = __DOORS.get(\"ALBATROSS#\" + k); if (D) __DOORS.open(D); } return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3.6, 8, -1, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-island-door-outside (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-island-door-outside",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        6.9,
+        8,
+        5
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.2, 8, -1, -1.57, -0.3))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-fdc-board (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-fdc-board",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        9.3,
+        8,
+        5
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.4, 8, -3, 0, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-fdc-forward (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-fdc-forward",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.9,
+        8.02,
+        3
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 8, -5.5, 3.14, -0.1))",
+      "value": false
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-fdc-aft (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-fdc-aft",
+      "value": {
+        "persons": [],
+        "near": {
+          "Mesh<albatross-interior<ALBATROSS<Scene": 0.65
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.9,
+        8.02,
+        3
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 8, -3, 0, -1.2))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-fdc-floor (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-fdc-floor",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.5,
+        8.02,
+        3
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.75, 8, 0.3, 3.14, -0.4))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-trunk-top (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-trunk-top",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11.25,
+        8,
+        6.3
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 8, 0.8, 3.14, 0.4))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-stairs-up-o5 (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-stairs-up-o5",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        9.95,
+        8,
+        6.8
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 8, 0.3, 3.14, 0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-stairs-up-o5-close (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-stairs-up-o5-close",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        9.95,
+        8,
+        6.3
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -1, 0, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-ready-room (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-ready-room",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11,
+        11.2,
+        5.33
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -6, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-ready-room-back (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-ready-room-back",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11,
+        11.2,
+        -0.08
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.6, 11.2, -3, -1.57, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-ready-room-side (persons within 1.6 m)",
+      "value": [
+        "Mesh<crew-fig<crew-figs<albatross-interior"
+      ]
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-ready-room-side",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        8.9,
+        11.2,
+        2.62
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 11.2, -3.5, 0, -0.5))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-ready-room-chairs-close (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-ready-room-chairs-close",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.53,
+        11.2,
+        2.62
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 11.2, -3, 0, 0.8))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-ready-room-ceiling (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-ready-room-ceiling",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11,
+        11.2,
+        2.63
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.6, 14.4, 2, 0.6, -0.2))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-flag-plot (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-flag-plot",
+      "value": {
+        "persons": [],
+        "near": {
+          "Mesh<albatross-interior<ALBATROSS<Scene": 0.37
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        12.11,
+        13.64,
+        8.01
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 14.4, -5.5, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-flag-plot-fwd (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-flag-plot-fwd",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.5,
+        14.4,
+        0.5
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.6, 14.4, -2, 1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-flag-plot-window (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-flag-plot-window",
+      "value": {
+        "persons": [],
+        "near": {
+          "albatross-hull<ALBATROSS<Scene": 0.32,
+          "Mesh<albatross-interior<ALBATROSS<Scene": 0.68
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        8.9,
+        14.81,
+        4
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.8, 14.4, 0, 0.6, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-flag-plot-table-close (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-flag-plot-table-close",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11.3,
+        14.4,
+        6
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.2, 17.1, 1, 0, -0.08))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.7,
+        17.1,
+        7
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.2, 17.1, -2.2, 0, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-at-the-wheel (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-at-the-wheel",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.3,
+        17.1,
+        3.81
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.2, 17.1, -2.85, 0, -0.18))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-at-the-helm (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-at-the-helm",
+      "value": {
+        "persons": [],
+        "near": {
+          "helm-wheel<albatross-interior<ALBATROSS<Scene": 0.7
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.3,
+        17.1,
+        3.15
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.2, 17.1, -2.85, -0.5, -0.45))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-lee-helm (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-lee-helm",
+      "value": {
+        "persons": [],
+        "near": {
+          "helm-wheel<albatross-interior<ALBATROSS<Scene": 0.71
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.3,
+        17.1,
+        3.15
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.6, 17.1, -1, 0.5, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-port (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-port",
+      "value": {
+        "persons": [],
+        "near": {
+          "albatross-hull<ALBATROSS<Scene": 0.25,
+          "Mesh<albatross-interior<ALBATROSS<Scene": 0.74
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        8.8,
+        15.47,
+        4.98
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.7, 17.1, -1.5, -0.4, -0.05))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-stbd (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-stbd",
+      "value": {
+        "persons": [],
+        "near": {
+          "Mesh<albatross-interior<ALBATROSS<Scene": 0.32,
+          "Mesh<Mesh<Group<ALBATROSS": 0.5
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        12.76,
+        17.1,
+        4.5
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1, 17.1, -4.9, 0.25, -0.62))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-sill-console (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-sill-console",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        9.5,
+        17.1,
+        1.1
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.4, 17.1, 2.4, 0, 0.5))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-deckhead (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-deckhead",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.93,
+        17.1,
+        8.33
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1, 17.1, -1, 0.9, -0.3))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-captains-chair-close (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-captains-chair-close",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        9.55,
+        17.1,
+        5.47
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3.2, 17.15, -3.2, 1.57, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-wing-port (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-wing-port",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        7.3,
+        17.12,
+        2.8
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(3.2, 17.15, -4.6, -1.57, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-wing-stbd (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-wing-stbd",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        13.7,
+        17.12,
+        1.4
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-3.2, 17.15, -3.2, 1.57, -0.7))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-bridge-wing-port-down (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-bridge-wing-port-down",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        7.3,
+        17.12,
+        2.8
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.8, 21.35, -4.5, 3.14, -0.2))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-top-deck (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-top-deck",
+      "value": {
+        "persons": [],
+        "near": {
+          "albatross-hull<ALBATROSS<Scene": 0.3
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        11.3,
+        21.33,
+        1.25
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0, 21.35, -2, 0, -0.3))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-top-deck-fwd (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-top-deck-fwd",
+      "value": {
+        "persons": [],
+        "near": {
+          "albatross-hull<ALBATROSS<Scene": 0.76
+        }
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        10.5,
+        21.33,
+        4.01
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.6, 21.35, 1, 3.14, -0.7))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-top-deck-hatch-close (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-top-deck-hatch-close",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        12.1,
+        21.3,
+        6.99
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-2.35, 21.3, 2.55, 1.72, -0.62))",
+      "value": true
+    },
+    {
+      "expr": "__Q.front(1.6).persons",
+      "label": "in-prifly-over-the-deck (persons within 1.6 m)",
+      "value": []
+    },
+    {
+      "expr": "__Q.front()",
+      "label": "in-prifly-over-the-deck",
+      "value": {
+        "persons": [],
+        "near": {}
+      }
+    },
+    {
+      "expr": "__Q.loc()",
+      "value": [
+        8.15,
+        21.32,
+        8.55
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-2.35, 21.3, 2.55, 2.52, -0.45))",
+      "value": true
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-island-door-outside: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-fdc-board: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-fdc-forward: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-fdc-aft: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-trunk-top: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-stairs-up-o5: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-ready-room: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-ready-room-back: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-ready-room-side: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-flag-plot: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-flag-plot-fwd: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-flag-plot-window: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-at-the-wheel: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-at-the-helm: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-lee-helm: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-port: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-stbd: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-sill-console: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-wing-port: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-wing-stbd: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-bridge-wing-port-down: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-top-deck: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-top-deck-fwd: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.front().persons.length === 0",
+      "label": "in-prifly-over-the-deck: no person within 0.8 m of the eye",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [
+    "harness: Protocol error (Page.captureScreenshot): Target closed"
+  ],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T09:09:47.263Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "bb9bcb60eda99d532826551ce418fa8d2f12bfef",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "620113ab4a4aa83903045b2222e9056bc1cce66b",
+    "gameSha256": "2805f5f3c24bca7ddec000db63b2297a7e1676dd3b1ffb5e99463965b5640b5a",
+    "dirty": true,
+    "status": "M tools/scenes/qa_tour_a.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "3126b6f766808eb3b67a6d22eef64b998eaa5aa1",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "620113ab4a4aa83903045b2222e9056bc1cce66b",
+    "gameSha256": "2805f5f3c24bca7ddec000db63b2297a7e1676dd3b1ffb5e99463965b5640b5a",
+    "dirty": true,
+    "status": "M tools/scenes/rioprobe.mjs"
+  },
+  "summary": "FAIL: 25/25 expects, 1 page errors, 0 console errors",
+  "durationMs": 2789561,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-06_09-09-47-qa_tour_a"
+}

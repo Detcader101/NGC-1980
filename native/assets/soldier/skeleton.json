@@ -1,0 +1,2121 @@
+{
+ "file": "soldier.glb",
+ "units": "metres",
+ "up": "+Y",
+ "forward": "-Z (the figure faces -Z)",
+ "ground": "soles at y = 0",
+ "boot_sole_lift_m": 0.0227,
+ "stature_barefoot_m": 1.756,
+ "joints": 63,
+ "eye": {
+  "bone": "eye",
+  "point": [
+   -0.0,
+   1.66956,
+   -0.13914
+  ],
+  "note": "midpoint of the eyeball centres; cornea front 0.009 m ahead"
+ },
+ "sockets": {
+  "weapon_grip": {
+   "bone": "weapon_r",
+   "point": [
+    0.54343,
+    1.03358,
+    -0.25643
+   ]
+  },
+  "support_hand": {
+   "bone": "hand_l",
+   "note": "handguard 0.62 m from the butt in the shouldered pose"
+  },
+  "cheek": {
+   "bone": "head",
+   "note": "stock comb under the right eye, 68 mm below the sight line"
+  },
+  "helmet": {
+   "bone": "head"
+  },
+  "rifle_shouldered": {
+   "butt": [
+    0.08065,
+    1.46289,
+    -0.2524
+   ],
+   "axis": [
+    -0.41524,
+    0.0276,
+    -0.90929
+   ],
+   "up": [
+    0.01146,
+    0.99962,
+    0.0251
+   ]
+  }
+ },
+ "bones": [
+  {
+   "name": "Root",
+   "parent": null,
+   "head": [
+    0.0,
+    0.02251,
+    -0.0
+   ],
+   "tail": [
+    0.0,
+    0.02251,
+    0.02658
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.0,
+    0.02251
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "pelvis",
+   "parent": "Root",
+   "head": [
+    -0.0,
+    0.97378,
+    -0.00678
+   ],
+   "tail": [
+    0.0,
+    1.06087,
+    0.02538
+   ],
+   "rest_local_translation": [
+    0.0,
+    -0.00678,
+    0.95127
+   ],
+   "rest_local_rotation_wxyz": [
+    0.820493,
+    0.571657,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "thigh_l",
+   "parent": "pelvis",
+   "head": [
+    -0.11011,
+    0.96801,
+    0.00382
+   ],
+   "tail": [
+    -0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "rest_local_translation": [
+    0.11011,
+    -0.00174,
+    -0.01194
+   ],
+   "rest_local_rotation_wxyz": [
+    0.121738,
+    -0.963522,
+    -0.075953,
+    0.225914
+   ]
+  },
+  {
+   "name": "calf_l",
+   "parent": "thigh_l",
+   "head": [
+    -0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "tail": [
+    -0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.43395,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.968069,
+    0.050434,
+    0.244781,
+    -0.019519
+   ]
+  },
+  {
+   "name": "foot_l",
+   "parent": "calf_l",
+   "head": [
+    -0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "tail": [
+    -0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.44459,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.842452,
+    -0.536108,
+    -0.040611,
+    0.034847
+   ]
+  },
+  {
+   "name": "ball_l",
+   "parent": "foot_l",
+   "head": [
+    -0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "tail": [
+    -0.19555,
+    0.03706,
+    -0.21963
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.14363,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.924246,
+    -0.247962,
+    -0.267242,
+    0.113429
+   ]
+  },
+  {
+   "name": "thigh_r",
+   "parent": "pelvis",
+   "head": [
+    0.11011,
+    0.96801,
+    0.00382
+   ],
+   "tail": [
+    0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "rest_local_translation": [
+    -0.11011,
+    -0.00174,
+    -0.01194
+   ],
+   "rest_local_rotation_wxyz": [
+    0.121738,
+    -0.963522,
+    0.075953,
+    -0.225914
+   ]
+  },
+  {
+   "name": "calf_r",
+   "parent": "thigh_r",
+   "head": [
+    0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "tail": [
+    0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.43395,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.968069,
+    0.050434,
+    -0.244781,
+    0.019519
+   ]
+  },
+  {
+   "name": "foot_r",
+   "parent": "calf_r",
+   "head": [
+    0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "tail": [
+    0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.44459,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.842452,
+    -0.536108,
+    0.040611,
+    -0.034847
+   ]
+  },
+  {
+   "name": "ball_r",
+   "parent": "foot_r",
+   "head": [
+    0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "tail": [
+    0.19555,
+    0.03706,
+    -0.21963
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.14363,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.924246,
+    -0.247962,
+    0.267242,
+    -0.113429
+   ]
+  },
+  {
+   "name": "spine_01",
+   "parent": "pelvis",
+   "head": [
+    0.0,
+    1.06087,
+    0.02538
+   ],
+   "tail": [
+    0.0,
+    1.12589,
+    0.01588
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.09284,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.969048,
+    0.246873,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "spine_02",
+   "parent": "spine_01",
+   "head": [
+    0.0,
+    1.12589,
+    0.01588
+   ],
+   "tail": [
+    0.0,
+    1.1871,
+    0.02419
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.06571,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.990209,
+    -0.13959,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "spine_03",
+   "parent": "spine_02",
+   "head": [
+    0.0,
+    1.1871,
+    0.02419
+   ],
+   "tail": [
+    0.0,
+    1.3252,
+    0.04639
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.06177,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.999925,
+    -0.012233,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "clavicle_l",
+   "parent": "spine_03",
+   "head": [
+    -0.02317,
+    1.4588,
+    -0.02694
+   ],
+   "tail": [
+    -0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "rest_local_translation": [
+    0.02317,
+    0.26014,
+    0.09361
+   ],
+   "rest_local_rotation_wxyz": [
+    0.648876,
+    0.014411,
+    0.046658,
+    -0.759326
+   ]
+  },
+  {
+   "name": "upperarm_l",
+   "parent": "clavicle_l",
+   "head": [
+    -0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "tail": [
+    -0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.18501,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.941052,
+    -0.01271,
+    0.016516,
+    -0.33762
+   ]
+  },
+  {
+   "name": "lowerarm_l",
+   "parent": "upperarm_l",
+   "head": [
+    -0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "tail": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.2965,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.918906,
+    0.392582,
+    0.028941,
+    0.025571
+   ]
+  },
+  {
+   "name": "hand_l",
+   "parent": "lowerarm_l",
+   "head": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "tail": [
+    -0.54776,
+    1.06365,
+    -0.23811
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.26351,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.885044,
+    0.098987,
+    0.454794,
+    0.007816
+   ]
+  },
+  {
+   "name": "index_01_l",
+   "parent": "hand_l",
+   "head": [
+    -0.56598,
+    1.03905,
+    -0.3144
+   ],
+   "tail": [
+    -0.56939,
+    1.02278,
+    -0.33798
+   ],
+   "rest_local_translation": [
+    -0.01399,
+    0.11688,
+    0.01015
+   ],
+   "rest_local_rotation_wxyz": [
+    0.910446,
+    0.13392,
+    0.391334,
+    -0.003378
+   ]
+  },
+  {
+   "name": "index_02_l",
+   "parent": "index_01_l",
+   "head": [
+    -0.56939,
+    1.02278,
+    -0.33798
+   ],
+   "tail": [
+    -0.56876,
+    1.0051,
+    -0.35719
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.02885,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.994979,
+    0.099455,
+    0.00958,
+    0.005803
+   ]
+  },
+  {
+   "name": "index_03_l",
+   "parent": "index_02_l",
+   "head": [
+    -0.56876,
+    1.0051,
+    -0.35719
+   ],
+   "tail": [
+    -0.56498,
+    0.98403,
+    -0.37716
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.02611,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.998028,
+    0.060545,
+    0.000993,
+    0.016545
+   ]
+  },
+  {
+   "name": "middle_01_l",
+   "parent": "hand_l",
+   "head": [
+    -0.58435,
+    1.02625,
+    -0.29541
+   ],
+   "tail": [
+    -0.59211,
+    0.99765,
+    -0.31935
+   ],
+   "rest_local_translation": [
+    0.00707,
+    0.11314,
+    -0.00998
+   ],
+   "rest_local_rotation_wxyz": [
+    0.921967,
+    0.132767,
+    0.330374,
+    -0.152321
+   ]
+  },
+  {
+   "name": "middle_02_l",
+   "parent": "middle_01_l",
+   "head": [
+    -0.59211,
+    0.99765,
+    -0.31935
+   ],
+   "tail": [
+    -0.59484,
+    0.97483,
+    -0.33883
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.0381,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.998354,
+    0.043499,
+    0.001178,
+    0.037371
+   ]
+  },
+  {
+   "name": "middle_03_l",
+   "parent": "middle_02_l",
+   "head": [
+    -0.59484,
+    0.97483,
+    -0.33883
+   ],
+   "tail": [
+    -0.5947,
+    0.95061,
+    -0.35617
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.03013,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.99794,
+    0.063722,
+    0.00355,
+    -0.006565
+   ]
+  },
+  {
+   "name": "pinky_01_l",
+   "parent": "hand_l",
+   "head": [
+    -0.59389,
+    1.00613,
+    -0.25524
+   ],
+   "tail": [
+    -0.60046,
+    0.9855,
+    -0.2644
+   ],
+   "rest_local_translation": [
+    0.04427,
+    0.09189,
+    -0.02651
+   ],
+   "rest_local_rotation_wxyz": [
+    0.92218,
+    0.089301,
+    0.224751,
+    -0.301823
+   ]
+  },
+  {
+   "name": "pinky_02_l",
+   "parent": "pinky_01_l",
+   "head": [
+    -0.60046,
+    0.9855,
+    -0.2644
+   ],
+   "tail": [
+    -0.60275,
+    0.9698,
+    -0.27151
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.02351,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.997072,
+    0.071066,
+    0.008835,
+    0.026826
+   ]
+  },
+  {
+   "name": "pinky_03_l",
+   "parent": "pinky_02_l",
+   "head": [
+    -0.60275,
+    0.9698,
+    -0.27151
+   ],
+   "tail": [
+    -0.6052,
+    0.94953,
+    -0.27978
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.01739,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.999229,
+    0.014933,
+    -0.033053,
+    -0.01505
+   ]
+  },
+  {
+   "name": "ring_01_l",
+   "parent": "hand_l",
+   "head": [
+    -0.59265,
+    1.01727,
+    -0.27644
+   ],
+   "tail": [
+    -0.60237,
+    0.98995,
+    -0.29302
+   ],
+   "rest_local_translation": [
+    0.02434,
+    0.10421,
+    -0.02144
+   ],
+   "rest_local_rotation_wxyz": [
+    0.919342,
+    0.097442,
+    0.298627,
+    -0.236931
+   ]
+  },
+  {
+   "name": "ring_02_l",
+   "parent": "ring_01_l",
+   "head": [
+    -0.60237,
+    0.98995,
+    -0.29302
+   ],
+   "tail": [
+    -0.60746,
+    0.96746,
+    -0.30809
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.03341,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.997772,
+    0.036319,
+    0.031264,
+    0.046418
+   ]
+  },
+  {
+   "name": "ring_03_l",
+   "parent": "ring_02_l",
+   "head": [
+    -0.60746,
+    0.96746,
+    -0.30809
+   ],
+   "tail": [
+    -0.61003,
+    0.94127,
+    -0.32136
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.02755,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.996777,
+    0.072765,
+    -0.020967,
+    -0.026465
+   ]
+  },
+  {
+   "name": "thumb_01_l",
+   "parent": "hand_l",
+   "head": [
+    -0.53712,
+    1.07345,
+    -0.25748
+   ],
+   "tail": [
+    -0.51329,
+    1.06437,
+    -0.28078
+   ],
+   "rest_local_translation": [
+    -0.01827,
+    0.04459,
+    0.01361
+   ],
+   "rest_local_rotation_wxyz": [
+    0.529621,
+    0.276151,
+    0.659498,
+    0.456404
+   ]
+  },
+  {
+   "name": "thumb_02_l",
+   "parent": "thumb_01_l",
+   "head": [
+    -0.51329,
+    1.06437,
+    -0.28078
+   ],
+   "tail": [
+    -0.49897,
+    1.05095,
+    -0.31644
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.03454,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.977381,
+    0.027161,
+    -0.070105,
+    -0.197671
+   ]
+  },
+  {
+   "name": "thumb_03_l",
+   "parent": "thumb_02_l",
+   "head": [
+    -0.49897,
+    1.05095,
+    -0.31644
+   ],
+   "tail": [
+    -0.49341,
+    1.03205,
+    -0.33998
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.0407,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.979442,
+    0.167885,
+    0.099845,
+    -0.050387
+   ]
+  },
+  {
+   "name": "lowerarm_twist_01_l",
+   "parent": "lowerarm_l",
+   "head": [
+    -0.46818,
+    1.14299,
+    -0.11363
+   ],
+   "tail": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.13175,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    1.0,
+    0.0,
+    1e-06,
+    0.0
+   ]
+  },
+  {
+   "name": "upperarm_twist_01_l",
+   "parent": "upperarm_l",
+   "head": [
+    -0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "tail": [
+    -0.30359,
+    1.31786,
+    -0.02068
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "clavicle_r",
+   "parent": "spine_03",
+   "head": [
+    0.02317,
+    1.4588,
+    -0.02694
+   ],
+   "tail": [
+    0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "rest_local_translation": [
+    -0.02317,
+    0.26014,
+    0.09361
+   ],
+   "rest_local_rotation_wxyz": [
+    0.648876,
+    0.014411,
+    -0.046658,
+    0.759326
+   ]
+  },
+  {
+   "name": "upperarm_r",
+   "parent": "clavicle_r",
+   "head": [
+    0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "tail": [
+    0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.18501,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.941052,
+    -0.01271,
+    -0.016516,
+    0.33762
+   ]
+  },
+  {
+   "name": "lowerarm_r",
+   "parent": "upperarm_r",
+   "head": [
+    0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "tail": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.2965,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.918906,
+    0.392582,
+    -0.028941,
+    -0.025571
+   ]
+  },
+  {
+   "name": "hand_r",
+   "parent": "lowerarm_r",
+   "head": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "tail": [
+    0.54776,
+    1.06365,
+    -0.23811
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.26351,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.885044,
+    0.098987,
+    -0.454794,
+    -0.007816
+   ]
+  },
+  {
+   "name": "index_01_r",
+   "parent": "hand_r",
+   "head": [
+    0.56598,
+    1.03905,
+    -0.3144
+   ],
+   "tail": [
+    0.56939,
+    1.02278,
+    -0.33798
+   ],
+   "rest_local_translation": [
+    0.01399,
+    0.11688,
+    0.01015
+   ],
+   "rest_local_rotation_wxyz": [
+    0.910446,
+    0.13392,
+    -0.391334,
+    0.003378
+   ]
+  },
+  {
+   "name": "index_02_r",
+   "parent": "index_01_r",
+   "head": [
+    0.56939,
+    1.02278,
+    -0.33798
+   ],
+   "tail": [
+    0.56876,
+    1.0051,
+    -0.35719
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.02885,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.994979,
+    0.099457,
+    -0.00958,
+    -0.005805
+   ]
+  },
+  {
+   "name": "index_03_r",
+   "parent": "index_02_r",
+   "head": [
+    0.56876,
+    1.0051,
+    -0.35719
+   ],
+   "tail": [
+    0.56498,
+    0.98403,
+    -0.37716
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.02611,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.998028,
+    0.060544,
+    -0.000993,
+    -0.016544
+   ]
+  },
+  {
+   "name": "middle_01_r",
+   "parent": "hand_r",
+   "head": [
+    0.58435,
+    1.02625,
+    -0.29541
+   ],
+   "tail": [
+    0.59211,
+    0.99765,
+    -0.31935
+   ],
+   "rest_local_translation": [
+    -0.00707,
+    0.11314,
+    -0.00998
+   ],
+   "rest_local_rotation_wxyz": [
+    0.921967,
+    0.132767,
+    -0.330375,
+    0.152321
+   ]
+  },
+  {
+   "name": "middle_02_r",
+   "parent": "middle_01_r",
+   "head": [
+    0.59211,
+    0.99765,
+    -0.31935
+   ],
+   "tail": [
+    0.59484,
+    0.97483,
+    -0.33883
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.0381,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.998354,
+    0.043499,
+    -0.001178,
+    -0.037371
+   ]
+  },
+  {
+   "name": "middle_03_r",
+   "parent": "middle_02_r",
+   "head": [
+    0.59484,
+    0.97483,
+    -0.33883
+   ],
+   "tail": [
+    0.5947,
+    0.95061,
+    -0.35617
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.03013,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.99794,
+    0.063724,
+    -0.00355,
+    0.006564
+   ]
+  },
+  {
+   "name": "pinky_01_r",
+   "parent": "hand_r",
+   "head": [
+    0.59389,
+    1.00613,
+    -0.25524
+   ],
+   "tail": [
+    0.60046,
+    0.9855,
+    -0.2644
+   ],
+   "rest_local_translation": [
+    -0.04427,
+    0.09189,
+    -0.02651
+   ],
+   "rest_local_rotation_wxyz": [
+    0.92218,
+    0.089301,
+    -0.224751,
+    0.301823
+   ]
+  },
+  {
+   "name": "pinky_02_r",
+   "parent": "pinky_01_r",
+   "head": [
+    0.60046,
+    0.9855,
+    -0.2644
+   ],
+   "tail": [
+    0.60275,
+    0.9698,
+    -0.27151
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.02351,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.997072,
+    0.071066,
+    -0.008835,
+    -0.026826
+   ]
+  },
+  {
+   "name": "pinky_03_r",
+   "parent": "pinky_02_r",
+   "head": [
+    0.60275,
+    0.9698,
+    -0.27151
+   ],
+   "tail": [
+    0.6052,
+    0.94953,
+    -0.27978
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.01739,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.999229,
+    0.014933,
+    0.033053,
+    0.01505
+   ]
+  },
+  {
+   "name": "ring_01_r",
+   "parent": "hand_r",
+   "head": [
+    0.59265,
+    1.01727,
+    -0.27644
+   ],
+   "tail": [
+    0.60237,
+    0.98995,
+    -0.29302
+   ],
+   "rest_local_translation": [
+    -0.02434,
+    0.10421,
+    -0.02144
+   ],
+   "rest_local_rotation_wxyz": [
+    0.919343,
+    0.097442,
+    -0.298627,
+    0.236931
+   ]
+  },
+  {
+   "name": "ring_02_r",
+   "parent": "ring_01_r",
+   "head": [
+    0.60237,
+    0.98995,
+    -0.29302
+   ],
+   "tail": [
+    0.60746,
+    0.96746,
+    -0.30809
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.03341,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.997772,
+    0.03632,
+    -0.031264,
+    -0.046418
+   ]
+  },
+  {
+   "name": "ring_03_r",
+   "parent": "ring_02_r",
+   "head": [
+    0.60746,
+    0.96746,
+    -0.30809
+   ],
+   "tail": [
+    0.61003,
+    0.94127,
+    -0.32136
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.02755,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.996777,
+    0.072765,
+    0.020967,
+    0.026465
+   ]
+  },
+  {
+   "name": "thumb_01_r",
+   "parent": "hand_r",
+   "head": [
+    0.53712,
+    1.07345,
+    -0.25748
+   ],
+   "tail": [
+    0.51329,
+    1.06437,
+    -0.28078
+   ],
+   "rest_local_translation": [
+    0.01827,
+    0.04459,
+    0.01361
+   ],
+   "rest_local_rotation_wxyz": [
+    0.529621,
+    0.276151,
+    -0.659498,
+    -0.456404
+   ]
+  },
+  {
+   "name": "thumb_02_r",
+   "parent": "thumb_01_r",
+   "head": [
+    0.51329,
+    1.06437,
+    -0.28078
+   ],
+   "tail": [
+    0.49897,
+    1.05095,
+    -0.31644
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.03454,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.977381,
+    0.027162,
+    0.070105,
+    0.19767
+   ]
+  },
+  {
+   "name": "thumb_03_r",
+   "parent": "thumb_02_r",
+   "head": [
+    0.49897,
+    1.05095,
+    -0.31644
+   ],
+   "tail": [
+    0.49341,
+    1.03205,
+    -0.33998
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.0407,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.979442,
+    0.167885,
+    -0.099845,
+    0.050388
+   ]
+  },
+  {
+   "name": "weapon_r",
+   "parent": "hand_r",
+   "head": [
+    0.54343,
+    1.03358,
+    -0.25643
+   ],
+   "tail": [
+    0.57819,
+    0.99617,
+    -0.31801
+   ],
+   "rest_local_translation": [
+    -0.0175,
+    0.06322,
+    0.01546
+   ],
+   "rest_local_rotation_wxyz": [
+    0.652412,
+    -0.052224,
+    0.755953,
+    -0.012917
+   ]
+  },
+  {
+   "name": "lowerarm_twist_01_r",
+   "parent": "lowerarm_r",
+   "head": [
+    0.46818,
+    1.14299,
+    -0.11363
+   ],
+   "tail": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.13175,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    1.0,
+    0.0,
+    -1e-06,
+    -0.0
+   ]
+  },
+  {
+   "name": "upperarm_twist_01_r",
+   "parent": "upperarm_r",
+   "head": [
+    0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "tail": [
+    0.30359,
+    1.31786,
+    -0.02068
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "neck_01",
+   "parent": "spine_03",
+   "head": [
+    -0.0,
+    1.53423,
+    -0.01506
+   ],
+   "tail": [
+    -0.0,
+    1.63098,
+    -0.04704
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.33649,
+    0.09386
+   ],
+   "rest_local_rotation_wxyz": [
+    0.971511,
+    0.236994,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "neck_01",
+   "head": [
+    -0.0,
+    1.63098,
+    -0.04704
+   ],
+   "tail": [
+    -0.0,
+    1.78527,
+    -0.04652
+   ],
+   "rest_local_translation": [
+    -0.0,
+    0.1019,
+    -0.0
+   ],
+   "rest_local_rotation_wxyz": [
+    0.987032,
+    -0.160525,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "eye",
+   "parent": "head",
+   "head": [
+    -0.0,
+    1.66956,
+    -0.13914
+   ],
+   "tail": [
+    -0.0,
+    1.66956,
+    -0.18914
+   ],
+   "rest_local_translation": [
+    0.0,
+    0.03827,
+    0.09223
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    -0.0,
+    -0.705935,
+    -0.708276
+   ]
+  },
+  {
+   "name": "ik_foot_l",
+   "parent": "Root",
+   "head": [
+    -0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "tail": [
+    -0.19698,
+    0.15535,
+    -0.01874
+   ],
+   "rest_local_translation": [
+    0.19698,
+    -0.01874,
+    0.07284
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    0.0,
+    0.707107,
+    0.707107
+   ]
+  },
+  {
+   "name": "ik_foot_r",
+   "parent": "Root",
+   "head": [
+    0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "tail": [
+    0.19698,
+    0.15535,
+    -0.01874
+   ],
+   "rest_local_translation": [
+    -0.19698,
+    -0.01874,
+    0.07284
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    0.0,
+    0.707107,
+    0.707107
+   ]
+  },
+  {
+   "name": "ik_hand_l",
+   "parent": "Root",
+   "head": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "tail": [
+    -0.53491,
+    1.13948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    0.53491,
+    -0.20782,
+    1.05697
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    0.0,
+    0.707107,
+    0.707107
+   ]
+  },
+  {
+   "name": "ik_hand_r",
+   "parent": "Root",
+   "head": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "tail": [
+    0.53491,
+    1.13948,
+    -0.20782
+   ],
+   "rest_local_translation": [
+    -0.53491,
+    -0.20782,
+    1.05697
+   ],
+   "rest_local_rotation_wxyz": [
+    0.0,
+    0.0,
+    0.707107,
+    0.707107
+   ]
+  }
+ ],
+ "hit_capsules": [
+  {
+   "bone": "pelvis",
+   "a": [
+    -0.0,
+    0.97378,
+    -0.00678
+   ],
+   "b": [
+    0.0,
+    1.06087,
+    0.02538
+   ],
+   "radius": 0.1245
+  },
+  {
+   "bone": "thigh_l",
+   "a": [
+    -0.11011,
+    0.96801,
+    0.00382
+   ],
+   "b": [
+    -0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "radius": 0.0962
+  },
+  {
+   "bone": "calf_l",
+   "a": [
+    -0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "b": [
+    -0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "radius": 0.0624
+  },
+  {
+   "bone": "foot_l",
+   "a": [
+    -0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "b": [
+    -0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "radius": 0.0511
+  },
+  {
+   "bone": "ball_l",
+   "a": [
+    -0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "b": [
+    -0.19555,
+    0.03706,
+    -0.21963
+   ],
+   "radius": 0.0347
+  },
+  {
+   "bone": "thigh_r",
+   "a": [
+    0.11011,
+    0.96801,
+    0.00382
+   ],
+   "b": [
+    0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "radius": 0.0962
+  },
+  {
+   "bone": "calf_r",
+   "a": [
+    0.14975,
+    0.53726,
+    -0.03085
+   ],
+   "b": [
+    0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "radius": 0.064
+  },
+  {
+   "bone": "foot_r",
+   "a": [
+    0.19698,
+    0.09535,
+    -0.01874
+   ],
+   "b": [
+    0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "radius": 0.0511
+  },
+  {
+   "bone": "ball_r",
+   "a": [
+    0.19978,
+    0.03104,
+    -0.14714
+   ],
+   "b": [
+    0.19555,
+    0.03706,
+    -0.21963
+   ],
+   "radius": 0.0347
+  },
+  {
+   "bone": "spine_01",
+   "a": [
+    0.0,
+    1.06087,
+    0.02538
+   ],
+   "b": [
+    0.0,
+    1.12589,
+    0.01588
+   ],
+   "radius": 0.1887
+  },
+  {
+   "bone": "spine_02",
+   "a": [
+    0.0,
+    1.12589,
+    0.01588
+   ],
+   "b": [
+    0.0,
+    1.1871,
+    0.02419
+   ],
+   "radius": 0.1826
+  },
+  {
+   "bone": "spine_03",
+   "a": [
+    0.0,
+    1.1871,
+    0.02419
+   ],
+   "b": [
+    0.0,
+    1.3252,
+    0.04639
+   ],
+   "radius": 0.2081
+  },
+  {
+   "bone": "clavicle_l",
+   "a": [
+    -0.02317,
+    1.4588,
+    -0.02694
+   ],
+   "b": [
+    -0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "radius": 0.0634
+  },
+  {
+   "bone": "upperarm_l",
+   "a": [
+    -0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "b": [
+    -0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "radius": 0.0578
+  },
+  {
+   "bone": "lowerarm_l",
+   "a": [
+    -0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "b": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "radius": 0.0435
+  },
+  {
+   "bone": "hand_l",
+   "a": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "b": [
+    -0.54776,
+    1.06365,
+    -0.23811
+   ],
+   "radius": 0.0678
+  },
+  {
+   "bone": "lowerarm_twist_01_l",
+   "a": [
+    -0.46818,
+    1.14299,
+    -0.11363
+   ],
+   "b": [
+    -0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "radius": 0.0273
+  },
+  {
+   "bone": "clavicle_r",
+   "a": [
+    0.02317,
+    1.4588,
+    -0.02694
+   ],
+   "b": [
+    0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "radius": 0.0634
+  },
+  {
+   "bone": "upperarm_r",
+   "a": [
+    0.20573,
+    1.42921,
+    -0.02192
+   ],
+   "b": [
+    0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "radius": 0.0578
+  },
+  {
+   "bone": "lowerarm_r",
+   "a": [
+    0.40145,
+    1.20651,
+    -0.01944
+   ],
+   "b": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "radius": 0.0435
+  },
+  {
+   "bone": "hand_r",
+   "a": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "b": [
+    0.54776,
+    1.06365,
+    -0.23811
+   ],
+   "radius": 0.0678
+  },
+  {
+   "bone": "lowerarm_twist_01_r",
+   "a": [
+    0.46818,
+    1.14299,
+    -0.11363
+   ],
+   "b": [
+    0.53491,
+    1.07948,
+    -0.20782
+   ],
+   "radius": 0.0273
+  },
+  {
+   "bone": "neck_01",
+   "a": [
+    -0.0,
+    1.53423,
+    -0.01506
+   ],
+   "b": [
+    -0.0,
+    1.63098,
+    -0.04704
+   ],
+   "radius": 0.0716
+  },
+  {
+   "bone": "head",
+   "a": [
+    -0.0,
+    1.63098,
+    -0.04704
+   ],
+   "b": [
+    -0.0,
+    1.78527,
+    -0.04652
+   ],
+   "radius": 0.1057
+  }
+ ],
+ "tiers": {
+  "near": {
+   "bones": "all",
+   "meshes": [
+    "lod0_ammo_case_l",
+    "lod0_ammo_case_r",
+    "lod0_belt",
+    "lod0_body",
+    "lod0_boots",
+    "lod0_canteen_l",
+    "lod0_canteen_r",
+    "lod0_etool_carrier",
+    "lod0_eyebrows",
+    "lod0_eyelashes",
+    "lod0_eyes",
+    "lod0_first_aid_case",
+    "lod0_helmet",
+    "lod0_suspenders",
+    "lod0_utilities",
+    "lod0_utilities_chest_pockets",
+    "lod0_utilities_pockets",
+    "lod0_vest"
+   ]
+  },
+  "mid": {
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "clavicle_r",
+    "upperarm_l",
+    "upperarm_r",
+    "lowerarm_l",
+    "lowerarm_r",
+    "hand_l",
+    "hand_r",
+    "thigh_l",
+    "thigh_r",
+    "calf_l",
+    "calf_r",
+    "foot_l",
+    "foot_r",
+    "ball_l",
+    "ball_r",
+    "weapon_r"
+   ],
+   "mesh": "soldier_lod1"
+  },
+  "far": {
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_02",
+    "head",
+    "upperarm_l",
+    "upperarm_r",
+    "lowerarm_l",
+    "lowerarm_r",
+    "hand_l",
+    "hand_r",
+    "thigh_l",
+    "thigh_r",
+    "calf_l",
+    "calf_r",
+    "foot_l",
+    "foot_r"
+   ],
+   "mesh": "soldier_lod2"
+  }
+ },
+ "kit_items": {
+  "helmet": {
+   "bone": "head",
+   "source": "M1 shell 279 x 238 x 178 mm; Mitchell cover green side (photo 1980-06-10)"
+  },
+  "vest": {
+   "bone": "weights",
+   "source": "M1955 armor vest (photo 1980-06-10; NPS-FM-09-118): shell 14 mm, collar 48 mm, plate rows, ribbed yoke, rope ridge, laced sides, two bellows pockets"
+  },
+  "belt": {
+   "bone": "weights",
+   "source": "LC-1 individual equipment belt, 57 mm (2.25 in) webbing"
+  },
+  "suspenders": {
+   "bone": "weights",
+   "source": "LC-1 suspenders (FM 21-15 pp. 90-91): pads 64 mm, straps 25-32 mm, buckles, hooks"
+  },
+  "ammo_case_l": {
+   "bone": "pelvis"
+  },
+  "ammo_case_r": {
+   "bone": "pelvis"
+  },
+  "canteen_l": {
+   "bone": "pelvis"
+  },
+  "canteen_r": {
+   "bone": "pelvis"
+  },
+  "etool_carrier": {
+   "bone": "pelvis"
+  },
+  "first_aid_case": {
+   "bone": "spine_03"
+  },
+  "utilities_chest_pockets": {
+   "bone": "weights",
+   "source": "utility coat chest pockets, slanted flaps (second pass)",
+   "note": "under the vest: hide in outfits that wear it"
+  }
+ },
+ "clips": [
+  "rest",
+  "stand",
+  "stress_arms_overhead",
+  "stress_deep_crouch",
+  "stress_prone_elbows",
+  "stress_rifle_shouldered"
+ ],
+ "triangles": {
+  "near": 59956,
+  "near_by_item": {
+   "ammo_case_l": 1236,
+   "ammo_case_r": 1236,
+   "belt": 1144,
+   "body": 15492,
+   "boots": 9492,
+   "canteen_l": 760,
+   "canteen_r": 760,
+   "etool_carrier": 464,
+   "eyebrows": 192,
+   "eyelashes": 368,
+   "eyes": 2040,
+   "first_aid_case": 276,
+   "helmet": 3904,
+   "suspenders": 2408,
+   "utilities": 9716,
+   "utilities_chest_pockets": 600,
+   "utilities_pockets": 1200,
+   "vest": 8668
+  },
+  "mid": 7938,
+  "far": 1897
+ }
+}

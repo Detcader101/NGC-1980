@@ -1,0 +1,3 @@
+// Exporter-only references to the existing placement scratch state; production statements are unchanged.
+import {register} from 'node:module';
+register('data:text/javascript,'+encodeURIComponent(`export async function load(url,ctx,next){const out=await next(url,ctx);if(!url.endsWith('/units/infantry/viewmodel.js'))return out;const s=typeof out.source==='string'?out.source:Buffer.from(out.source).toString('utf8'),needle='  return vm;';if(s.split(needle).length!==2)throw Error('viewmodel placement closure insertion changed');return {...out,source:s.replace(needle,'  vm.__nativePlacement=()=>({basePos,baseQ,values:_P,get flashPending(){return flashPending;},set flashPending(v){flashPending=v;}});\\n'+needle)};}`));

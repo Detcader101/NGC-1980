@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.44s
+     Running tests/marine_figures.rs (target/debug/deps/marine_figures-1e9ed9d6ea68e16d)
+
+running 2 tests
+PASS original facebench Marine budgets, kneel lowest point -0.010039955377578735m
+test original_facebench_marine_budgets_and_kneel ... ok
+Marine source geometry: 47 geometries, 423 buffers (423 hash-equal), 15264120 attribute values, 15264120 bit-identical (100.000 %), worst rel err 0.000e0
+Marine source eyelid float32 target: 1593571 values, 1593571 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+test source_marine_assembly_and_lids ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.07s
+

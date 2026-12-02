@@ -1,0 +1,4104 @@
+{
+  "schemaVersion": 2,
+  "name": "bugsweep-war",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "608be0903809fcac15de8c2e397e356c682ab49e56deaaeb69e366154dc6c808",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/snap.mjs",
+    "scenes/bugsweep-war.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:33567/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "war-start",
+      "file": "01-war-start.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 105.2,
+      "litFraction": 0.9948,
+      "colors": 287
+    },
+    {
+      "name": "war-live-1",
+      "file": "02-war-live-1.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 94.6,
+      "litFraction": 0.9943,
+      "colors": 482
+    },
+    {
+      "name": "war-live-2",
+      "file": "03-war-live-2.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 97.8,
+      "litFraction": 0.9943,
+      "colors": 466
+    },
+    {
+      "name": "war-live-3",
+      "file": "04-war-live-3.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 98.6,
+      "litFraction": 0.9945,
+      "colors": 456
+    },
+    {
+      "name": "war-after-ff-chase",
+      "file": "05-war-after-ff-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.1,
+      "litFraction": 0.9944,
+      "colors": 429
+    },
+    {
+      "name": "war-map",
+      "file": "06-war-map.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 52.7,
+      "litFraction": 0.6693,
+      "colors": 366
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => { const G = __G, W = G.war, T = G.terrainH;\n    const SCN = (() => { let s = W.carrier.mesh; while (s.parent) s = s.parent; return s; })();   // the bridge has no scene field: the root above the carrier's mesh\n    const count = () => { let n = 0; SCN.traverse(() => n++); return n; };\n    window.__ff = (secs, dt = 1 / 30) => { for (let i = 0; i < secs / dt; i++) { W.update(dt, G.PL, false); G.fx.update(dt); } return W.time; };\n    window.__snap = () => {\n      const units = W.units.map((u, i) => ({ i, type: u.type, kind: u.kind, side: u.side, x: Math.round(u.p.x), y: +u.p.y.toFixed(1), z: Math.round(u.p.z), hp: u.hp == null ? null : Math.round(u.hp), state: u.state || (u.ai && u.ai.state) || (u.rot && u.rot.AI && u.rot.AI.phase) || null, landed: !!u.landed, dead: !!(u.dead || u.dying), ground: T(u.p.x, u.p.z) < 0 ? 'sea' : 'land' }));\n      const GS = W.ground && W.ground.sim, gunits = GS ? GS.units.filter(u => u.alive).map(u => ({ id: u.id, kind: u.kind, side: u.side, x: Math.round(u.x), z: Math.round(u.z), y: u.y == null ? null : +u.y.toFixed(1), transit: !!u.transit, able: u.able, terrain: +T(u.x, u.z).toFixed(1) })) : [];\n      const bad = [];\n      for (const u of units) { if (!Number.isFinite(u.x) || !Number.isFinite(u.y) || !Number.isFinite(u.z)) bad.push({ what: 'NaN position', u }); }\n      for (const u of gunits) { if (!u.transit && u.terrain < -0.3 && u.kind !== 'hovertank') bad.push({ what: 'ground unit in the sea', u }); if (!Number.isFinite(u.x) || !Number.isFinite(u.z)) bad.push({ what: 'NaN ground unit', u }); }\n      for (let a = 0; a < units.length; a++) for (let b = a + 1; b < units.length; b++) { const A = units[a], B = units[b]; if (A.dead || B.dead || A.type !== B.type) continue; if (Math.hypot(A.x - B.x, A.z - B.z) < 1.5 && Math.abs(A.y - B.y) < 2) bad.push({ what: 'two units inside each other', a: A, b: B }); }\n      for (let a = 0; a < gunits.length; a++) for (let b = a + 1; b < gunits.length; b++) { const A = gunits[a], B = gunits[b]; if (A.kind !== B.kind || A.transit || B.transit) continue; if (Math.hypot(A.x - B.x, A.z - B.z) < 0.4) bad.push({ what: 'two ground units inside each other', a: A, b: B }); }\n      const air = units.filter(u => !u.dead && ['escort', 'transport', 'drone', 'shrike', 'reaper', 'shahed', 'bomber', 'rotary'].includes(u.type));\n      for (const u of air) { const padNear = G.ISLANDS.some(I => I.pad && Math.hypot(I.pad.x - u.x, I.pad.z - u.z) < 60), deck = W.deckY(u.x, u.z) > -1e8; if (u.landed && !padNear && !deck) bad.push({ what: 'aircraft on the ground away from any pad or deck', u }); }\n      const byType = {}; for (const u of units) { const k = u.side + ':' + (u.type || u.kind); byType[k] = (byType[k] || 0) + 1; }\n      return { t: Math.round(W.time), n: units.length, byType, ground: { n: gunits.length, kinds: gunits.reduce((o, u) => (o[u.side + ':' + u.kind] = (o[u.side + ':' + u.kind] || 0) + 1, o), {}) }, scene: count(), heli: { alive: G.Z.alive, landed: G.H.landed, pos: G.H.pos.toArray().map(v => Math.round(v)) }, islands: G.ISLANDS.map(I => I.name + ':' + I.owner).join(' '), mat: G.G.mat, lives: G.G.lives, bad, units: units.filter(u => !u.dead), gunits };\n    };\n    window.__crash = () => String(localStorage.getItem('tz_crashlog') || '').split('\\n').filter(l => /E0[1-5]|E08|E09/.test(l)).slice(-40);\n    const K = W.units.find(u => u.type === 'carrier' && u.side === 2), S = G.ISLANDS.find(I => I.name === 'SANDBAR');\n    return { kraken: K ? [Math.round(K.p.x), Math.round(K.p.z)] : null, sandbar: S ? [Math.round(S.pad.x), Math.round(S.pad.z)] : null, krakenToSandbar: K && S ? Math.round(Math.hypot(K.p.x - S.pad.x, K.p.z - S.pad.z)) : null, scene: count() }; })()",
+      "label": "the war at the start (KRAKEN to SANDBAR: the hover tank crosses at 15 m/s)",
+      "value": {
+        "kraken": [
+          1100,
+          -2260
+        ],
+        "sandbar": [
+          520,
+          900
+        ],
+        "krakenToSandbar": 3213,
+        "scene": 8234
+      }
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot 0",
+      "value": {
+        "t": 0,
+        "n": 2,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1
+        },
+        "ground": {
+          "n": 0,
+          "kinds": {}
+        },
+        "scene": 8234,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 90,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1100,
+            "y": 0,
+            "z": -2260,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": []
+      }
+    },
+    {
+      "expr": "__snap()",
+      "label": "live snapshot 1 (+20 s game time)",
+      "value": {
+        "t": 21,
+        "n": 4,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 2
+        },
+        "ground": {
+          "n": 0,
+          "kinds": {}
+        },
+        "scene": 8866,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 96.02018999999997,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1065,
+            "y": 0,
+            "z": -2232,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 32.5,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 37.6,
+            "z": -2252,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": []
+      }
+    },
+    {
+      "expr": "__snap()",
+      "label": "live snapshot 2 (+20 s game time)",
+      "value": {
+        "t": 44,
+        "n": 4,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 2
+        },
+        "ground": {
+          "n": 0,
+          "kinds": {}
+        },
+        "scene": 8866,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 102.94004999999983,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1059,
+            "y": 0,
+            "z": -2098,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 23.4,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 27.6,
+            "z": -2252,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": []
+      }
+    },
+    {
+      "expr": "__snap()",
+      "label": "live snapshot 3 (+20 s game time)",
+      "value": {
+        "t": 66,
+        "n": 7,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 3,
+          "2:freighter": 2
+        },
+        "ground": {
+          "n": 0,
+          "kinds": {}
+        },
+        "scene": 9058,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 109.59494999999984,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1060,
+            "y": 0,
+            "z": -1963,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 24.3,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 26.3,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "freighter",
+            "side": 2,
+            "x": 708,
+            "y": 0,
+            "z": -1842,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1059,
+            "y": 29,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": -1380,
+            "y": 0,
+            "z": -1580,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": []
+      }
+    },
+    {
+      "expr": "__ff(120)",
+      "label": "fast-forward chunk 1: 120 s of war",
+      "value": 188.84959999999342
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot after fast-forward 1",
+      "value": {
+        "t": 189,
+        "n": 11,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 4,
+          "2:freighter": 4,
+          "2:transport": 1
+        },
+        "ground": {
+          "n": 0,
+          "kinds": {}
+        },
+        "scene": 9518,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 146.50488000000013,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1061,
+            "y": 0,
+            "z": -1228,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 23.2,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 28.3,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "freighter",
+            "side": 2,
+            "x": 1047,
+            "y": 0,
+            "z": -1488,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 27,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "freighter",
+            "side": 2,
+            "x": 2136,
+            "y": 0,
+            "z": 879,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 284,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 23.6,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 10,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 1063,
+            "y": 10.4,
+            "z": -1192,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": []
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines so far",
+      "value": []
+    },
+    {
+      "expr": "__ff(120)",
+      "label": "fast-forward chunk 2: 120 s of war",
+      "value": 308.99970000003174
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot after fast-forward 2",
+      "value": {
+        "t": 309,
+        "n": 17,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 5,
+          "2:freighter": 4,
+          "2:transport": 1,
+          "2:reaper": 1,
+          "2:squad": 1,
+          "2:shahed": 3
+        },
+        "ground": {
+          "n": 8,
+          "kinds": {
+            "2:strider": 8
+          }
+        },
+        "scene": 9557,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:0 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 182.45991000000038,
+        "lives": 3,
+        "bad": [],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1264,
+            "y": 0,
+            "z": -1696,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 26.2,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 27.3,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 28.5,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": 2469,
+            "y": 0,
+            "z": 423,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 284,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 24.7,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 830,
+            "y": 111.2,
+            "z": -622,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 10,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1116,
+            "y": 28.5,
+            "z": -1196,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 11,
+            "type": "reaper",
+            "side": 2,
+            "x": 148,
+            "y": 226.2,
+            "z": 133,
+            "hp": 3,
+            "state": "patrol",
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 12,
+            "type": "freighter",
+            "side": 2,
+            "x": 930,
+            "y": 0,
+            "z": -1777,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 13,
+            "type": "squad",
+            "side": 2,
+            "x": 833,
+            "y": 110,
+            "z": -620,
+            "hp": 8,
+            "state": null,
+            "landed": true,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 14,
+            "type": "shahed",
+            "side": 2,
+            "x": 63,
+            "y": 84.9,
+            "z": 211,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 15,
+            "type": "shahed",
+            "side": 2,
+            "x": 71,
+            "y": 76.3,
+            "z": 174,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 16,
+            "type": "shahed",
+            "side": 2,
+            "x": 83,
+            "y": 59.6,
+            "z": 131,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          }
+        ],
+        "gunits": [
+          {
+            "id": 1,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -626,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 2,
+            "kind": "strider",
+            "side": 2,
+            "x": 837,
+            "z": -623,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 3,
+            "kind": "strider",
+            "side": 2,
+            "x": 825,
+            "z": -622,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 4,
+            "kind": "strider",
+            "side": 2,
+            "x": 840,
+            "z": -617,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 5,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -622,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 6,
+            "kind": "strider",
+            "side": 2,
+            "x": 836,
+            "z": -620,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 7,
+            "kind": "strider",
+            "side": 2,
+            "x": 826,
+            "z": -619,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 8,
+            "kind": "strider",
+            "side": 2,
+            "x": 837,
+            "z": -615,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          }
+        ]
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines so far",
+      "value": []
+    },
+    {
+      "expr": "__ff(120)",
+      "label": "fast-forward chunk 3: 120 s of war",
+      "value": 429.1331000001272
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot after fast-forward 3",
+      "value": {
+        "t": 429,
+        "n": 17,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 6,
+          "2:freighter": 5,
+          "2:transport": 2,
+          "2:reaper": 1,
+          "2:squad": 1
+        },
+        "ground": {
+          "n": 8,
+          "kinds": {
+            "2:strider": 8
+          }
+        },
+        "scene": 10067,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:2 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:0 ECHO:0",
+        "mat": 218.7199300000006,
+        "lives": 3,
+        "bad": [
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 3,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 5,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          }
+        ],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1064,
+            "y": 0,
+            "z": -1992,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 28.8,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 23.4,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 25.6,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": 2489,
+            "y": 0,
+            "z": -177,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 283,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 28.6,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 1078,
+            "y": 10.2,
+            "z": -2023,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 10,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1116,
+            "y": 24.5,
+            "z": -1196,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 11,
+            "type": "reaper",
+            "side": 2,
+            "x": -1354,
+            "y": 251,
+            "z": 2305,
+            "hp": 3,
+            "state": "patrol",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 12,
+            "type": "squad",
+            "side": 2,
+            "x": 831,
+            "y": 110,
+            "z": -639,
+            "hp": 8,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 13,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1298,
+            "y": 28.7,
+            "z": -1822,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 14,
+            "type": "freighter",
+            "side": 2,
+            "x": 1016,
+            "y": 0,
+            "z": -1115,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 15,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 1072,
+            "y": 47.4,
+            "z": -2030,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 16,
+            "type": "freighter",
+            "side": 2,
+            "x": 696,
+            "y": 0,
+            "z": -1811,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": [
+          {
+            "id": 1,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 2,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -640,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 3,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 4,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 5,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 6,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 7,
+            "kind": "strider",
+            "side": 2,
+            "x": 829,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 8,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          }
+        ]
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines so far",
+      "value": []
+    },
+    {
+      "expr": "__ff(120)",
+      "label": "fast-forward chunk 4: 120 s of war",
+      "value": 549.3163000001591
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot after fast-forward 4",
+      "value": {
+        "t": 549,
+        "n": 22,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 7,
+          "2:freighter": 5,
+          "2:reaper": 1,
+          "2:squad": 2,
+          "2:transport": 1,
+          "2:shahed": 4
+        },
+        "ground": {
+          "n": 17,
+          "kinds": {
+            "2:strider": 16,
+            "2:hovertank": 1
+          }
+        },
+        "scene": 10211,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:2 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:2 ECHO:0",
+        "mat": 254.6748900000009,
+        "lives": 3,
+        "bad": [
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 3,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 5,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 11,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 15,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          }
+        ],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 1741,
+            "y": 0,
+            "z": -1894,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 25.4,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 25.1,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 23.7,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": 2392,
+            "y": 0,
+            "z": -762,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 283,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 26.9,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1116,
+            "y": 23.7,
+            "z": -1196,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 10,
+            "type": "reaper",
+            "side": 2,
+            "x": -1355,
+            "y": 251.4,
+            "z": 2136,
+            "hp": 3,
+            "state": "patrol",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 11,
+            "type": "squad",
+            "side": 2,
+            "x": 831,
+            "y": 110,
+            "z": -639,
+            "hp": 8,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 12,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1298,
+            "y": 26.4,
+            "z": -1822,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 13,
+            "type": "freighter",
+            "side": 2,
+            "x": 1016,
+            "y": 0,
+            "z": -1115,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 14,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": -16,
+            "y": 169.8,
+            "z": -1709,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 15,
+            "type": "freighter",
+            "side": 2,
+            "x": 1147,
+            "y": 0,
+            "z": -1951,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 16,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1103,
+            "y": 27.8,
+            "z": -2017,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 17,
+            "type": "shahed",
+            "side": 2,
+            "x": -758,
+            "y": 89.1,
+            "z": 1570,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 18,
+            "type": "shahed",
+            "side": 2,
+            "x": -746,
+            "y": 87.9,
+            "z": 1544,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 19,
+            "type": "shahed",
+            "side": 2,
+            "x": -732,
+            "y": 87.7,
+            "z": 1514,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 20,
+            "type": "shahed",
+            "side": 2,
+            "x": -719,
+            "y": 88.8,
+            "z": 1485,
+            "hp": 1,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 21,
+            "type": "squad",
+            "side": 2,
+            "x": -249,
+            "y": 66,
+            "z": -1719,
+            "hp": 8,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          }
+        ],
+        "gunits": [
+          {
+            "id": 1,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 2,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -640,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 3,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 4,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 5,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 6,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 7,
+            "kind": "strider",
+            "side": 2,
+            "x": 829,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 8,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 9,
+            "kind": "hovertank",
+            "side": 2,
+            "x": 933,
+            "z": -1127,
+            "y": 0,
+            "transit": true,
+            "terrain": -8.3
+          },
+          {
+            "id": 10,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 11,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 12,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 13,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 14,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 15,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 16,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 17,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          }
+        ]
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines so far",
+      "value": []
+    },
+    {
+      "expr": "__ff(120)",
+      "label": "fast-forward chunk 5: 120 s of war",
+      "value": 669.4496000000499
+    },
+    {
+      "expr": "__snap()",
+      "label": "snapshot after fast-forward 5",
+      "value": {
+        "t": 669,
+        "n": 20,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 9,
+          "2:freighter": 4,
+          "2:reaper": 1,
+          "2:squad": 2,
+          "2:battleship": 1,
+          "2:transport": 1
+        },
+        "ground": {
+          "n": 17,
+          "kinds": {
+            "2:strider": 16,
+            "2:hovertank": 1
+          }
+        },
+        "scene": 10640,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:2 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:2 ECHO:0",
+        "mat": 289.3187902883355,
+        "lives": 3,
+        "bad": [
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 3,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 5,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 11,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 15,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          }
+        ],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 2197,
+            "y": 0,
+            "z": -1430,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 23.3,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 28.7,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 27.8,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 283,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 23.2,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1116,
+            "y": 27.8,
+            "z": -1196,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "reaper",
+            "side": 2,
+            "x": -1236,
+            "y": 251,
+            "z": 2012,
+            "hp": 3,
+            "state": "patrol",
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 10,
+            "type": "squad",
+            "side": 2,
+            "x": 826,
+            "y": 110.3,
+            "z": -656,
+            "hp": 9,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 11,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1298,
+            "y": 23.2,
+            "z": -1822,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 12,
+            "type": "freighter",
+            "side": 2,
+            "x": 1016,
+            "y": 0,
+            "z": -1115,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 13,
+            "type": "freighter",
+            "side": 2,
+            "x": 1738,
+            "y": 0,
+            "z": -1893,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 14,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1103,
+            "y": 28,
+            "z": -2017,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 15,
+            "type": "squad",
+            "side": 2,
+            "x": -249,
+            "y": 66,
+            "z": -1719,
+            "hp": 8,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 16,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1750,
+            "y": 35.4,
+            "z": -1892,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 17,
+            "type": "battleship",
+            "side": 2,
+            "x": 1004,
+            "y": 0,
+            "z": -1517,
+            "hp": 420,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 18,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 2067,
+            "y": 83.6,
+            "z": -1026,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 19,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 2184,
+            "y": 35.4,
+            "z": -1480,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": [
+          {
+            "id": 1,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 2,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -640,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 3,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 4,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 5,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 6,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 7,
+            "kind": "strider",
+            "side": 2,
+            "x": 829,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 8,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 9,
+            "kind": "hovertank",
+            "side": 2,
+            "x": 790,
+            "z": -788,
+            "y": 111.5,
+            "transit": false,
+            "terrain": 111.5
+          },
+          {
+            "id": 10,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 11,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 12,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 13,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 14,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 15,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 16,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 17,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          }
+        ]
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines so far",
+      "value": []
+    },
+    {
+      "expr": "__snap()",
+      "label": "live snapshot after the fast-forwards (+20 s game time)",
+      "value": {
+        "t": 690,
+        "n": 22,
+        "byType": {
+          "1:carrier": 1,
+          "2:carrier": 1,
+          "2:gunship": 9,
+          "2:freighter": 5,
+          "2:reaper": 1,
+          "2:squad": 2,
+          "2:battleship": 1,
+          "2:transport": 2
+        },
+        "ground": {
+          "n": 17,
+          "kinds": {
+            "2:strider": 16,
+            "2:hovertank": 1
+          }
+        },
+        "scene": 10957,
+        "heli": {
+          "alive": true,
+          "landed": true,
+          "pos": [
+            -1172,
+            10,
+            2215
+          ]
+        },
+        "islands": "HOME ISLAND:1 IRONHOLD:2 NORTH ROCK:2 SOUTH REEF:2 CITADEL:2 PELICAN:1 ANVIL:2 LOOKOUT:0 BEACON:0 FORGE:0 CINDER:2 WELLSPRING:0 SANDBAR:0 DRIFTWOOD:0 KILN:0 SPIRE:2 ECHO:0",
+        "mat": 295.32379028833543,
+        "lives": 3,
+        "bad": [
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 1,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 3,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 5,
+              "kind": "strider",
+              "side": 2,
+              "x": 830,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 4,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 6,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            },
+            "b": {
+              "id": 8,
+              "kind": "strider",
+              "side": 2,
+              "x": 831,
+              "z": -639,
+              "y": 109,
+              "transit": false,
+              "terrain": 109
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 10,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 11,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 15,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1720,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 12,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 13,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 17,
+              "kind": "strider",
+              "side": 2,
+              "x": -249,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          },
+          {
+            "what": "two ground units inside each other",
+            "a": {
+              "id": 14,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            },
+            "b": {
+              "id": 16,
+              "kind": "strider",
+              "side": 2,
+              "x": -250,
+              "z": -1719,
+              "y": 65,
+              "transit": false,
+              "terrain": 65
+            }
+          }
+        ],
+        "units": [
+          {
+            "i": 0,
+            "type": "carrier",
+            "side": 1,
+            "x": -1140,
+            "y": 0,
+            "z": 2220,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 1,
+            "type": "carrier",
+            "side": 2,
+            "x": 2229,
+            "y": 0,
+            "z": -1313,
+            "hp": 600,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 2,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1100,
+            "y": 23.6,
+            "z": -2260,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 3,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1079,
+            "y": 28.8,
+            "z": -2253,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 4,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1060,
+            "y": 28.2,
+            "z": -2033,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 5,
+            "type": "freighter",
+            "side": 2,
+            "x": -1316,
+            "y": 0,
+            "z": -1604,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 6,
+            "type": "freighter",
+            "side": 2,
+            "x": -98,
+            "y": 0,
+            "z": 283,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 7,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1061,
+            "y": 23.2,
+            "z": -1695,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 8,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1116,
+            "y": 28.2,
+            "z": -1196,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 9,
+            "type": "reaper",
+            "side": 2,
+            "x": -916,
+            "y": 251.2,
+            "z": 2273,
+            "hp": 3,
+            "state": "patrol",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 10,
+            "type": "squad",
+            "side": 2,
+            "x": 826,
+            "y": 110.3,
+            "z": -656,
+            "hp": 9,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 11,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1298,
+            "y": 23.2,
+            "z": -1822,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 12,
+            "type": "freighter",
+            "side": 2,
+            "x": 1016,
+            "y": 0,
+            "z": -1115,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 13,
+            "type": "freighter",
+            "side": 2,
+            "x": 1834,
+            "y": 0,
+            "z": -1862,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 14,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1103,
+            "y": 27.5,
+            "z": -2017,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 15,
+            "type": "squad",
+            "side": 2,
+            "x": -249,
+            "y": 66,
+            "z": -1719,
+            "hp": 8,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 16,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 1750,
+            "y": 24.4,
+            "z": -1892,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 17,
+            "type": "battleship",
+            "side": 2,
+            "x": 955,
+            "y": 0,
+            "z": -1660,
+            "hp": 420,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 18,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 1947,
+            "y": 118.7,
+            "z": -472,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "land"
+          },
+          {
+            "i": 19,
+            "type": "gunship",
+            "kind": "wasp",
+            "side": 2,
+            "x": 2184,
+            "y": 28.5,
+            "z": -1480,
+            "hp": 6,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 20,
+            "type": "transport",
+            "kind": "mv22",
+            "side": 2,
+            "x": 2240,
+            "y": 10.4,
+            "z": -1279,
+            "hp": 12,
+            "state": "go",
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          },
+          {
+            "i": 21,
+            "type": "freighter",
+            "side": 2,
+            "x": 1798,
+            "y": 0,
+            "z": 982,
+            "hp": 70,
+            "state": null,
+            "landed": false,
+            "dead": false,
+            "ground": "sea"
+          }
+        ],
+        "gunits": [
+          {
+            "id": 1,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 2,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -640,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 3,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 4,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 5,
+            "kind": "strider",
+            "side": 2,
+            "x": 830,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 6,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 7,
+            "kind": "strider",
+            "side": 2,
+            "x": 829,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 8,
+            "kind": "strider",
+            "side": 2,
+            "x": 831,
+            "z": -639,
+            "y": 109,
+            "transit": false,
+            "terrain": 109
+          },
+          {
+            "id": 9,
+            "kind": "hovertank",
+            "side": 2,
+            "x": 789,
+            "z": -788,
+            "y": 111.7,
+            "transit": false,
+            "terrain": 111.7
+          },
+          {
+            "id": 10,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 11,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 12,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 13,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 14,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 15,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1720,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 16,
+            "kind": "strider",
+            "side": 2,
+            "x": -250,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          },
+          {
+            "id": 17,
+            "kind": "strider",
+            "side": 2,
+            "x": -249,
+            "z": -1719,
+            "y": 65,
+            "transit": false,
+            "terrain": 65
+          }
+        ]
+      }
+    },
+    {
+      "expr": "({ feed: document.getElementById('feed').textContent.slice(0, 600), war: document.getElementById('war').textContent, msg: document.getElementById('msg').textContent })",
+      "label": "the HUD at the end",
+      "value": {
+        "feed": "",
+        "war": "OURS 2   ENEMY 7   FREE 8 ·  ALBATROSS 100%  ·  LEVIATHAN AT SEA 100%",
+        "msg": ""
+      }
+    },
+    {
+      "expr": "__crash()",
+      "label": "crash log E-lines (the whole ring)",
+      "value": []
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__snap().bad.length === 0",
+      "label": "no unit in the sea, inside another, NaN or stranded",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "__G.Z.alive || __G.G.lives > 0",
+      "label": "the game is still playable",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T14:07:24.877Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/gate",
+    "commit": "192dd9d54c173fc968b076651476224122eef620",
+    "branch": "",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "FAIL: 1/2 expects, 0 page errors, 0 console errors",
+  "durationMs": 1082901,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/gate/tools/runs/2026-11-06_14-07-24-bugsweep-war"
+}

@@ -1,0 +1,166 @@
+{
+  "BODY": {
+    "eye": {
+      "stand": 1.62,
+      "crouch": 1.12,
+      "prone": 0.36
+    },
+    "height": {
+      "stand": 1.8,
+      "crouch": 1.3,
+      "prone": 0.5
+    },
+    "radius": 0.3,
+    "lean": {
+      "stand": 0.34,
+      "crouch": 0.3,
+      "prone": 0.2
+    },
+    "leanRoll": {
+      "stand": 0.24434609527920614,
+      "crouch": 0.20943951023931956,
+      "prone": 0.10471975511965978
+    }
+  },
+  "SPEED": {
+    "walk": 1.52,
+    "run": 2.74,
+    "sprint": 5.8,
+    "crouchWalk": 1,
+    "crouchRun": 2.1,
+    "crawl": 0.32,
+    "crawlFast": 0.55,
+    "adsWalk": 1.2,
+    "limp": 0.9,
+    "swim": 0.8
+  },
+  "STANCE_T": {
+    "stand>crouch": 0.45,
+    "crouch>stand": 0.5,
+    "crouch>prone": 0.85,
+    "prone>crouch": 1.05,
+    "stand>prone": 1.1,
+    "prone>stand": 1.6
+  },
+  "ETA": {
+    "concrete": 1,
+    "metal": 1,
+    "wood": 1,
+    "dirt": 1.1,
+    "grass": 1.2,
+    "rock": 1.25,
+    "brush": 1.5,
+    "mud": 1.8,
+    "sand": 2.1,
+    "water": 1.8
+  },
+  "SWAY_MOA": {
+    "stand": 3.2,
+    "crouch": 2,
+    "prone": 0.9
+  },
+  "RECOIL_STANCE": {
+    "stand": 1,
+    "crouch": 0.85,
+    "prone": 0.6
+  },
+  "defaults": {
+    "W": 80,
+    "load": 20,
+    "vo2max": 50,
+    "maod": 65,
+    "hrRest": 65,
+    "hrMax": 194,
+    "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "vel": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "yaw": 0,
+    "pitch": 0,
+    "headYaw": 0,
+    "headPitch": 0,
+    "dzYaw": 0,
+    "dzPitch": 0,
+    "wYaw": 0,
+    "wPitch": 0,
+    "wYawV": 0,
+    "wPitchV": 0,
+    "swayYaw": 0,
+    "swayPitch": 0,
+    "recYaw": 0,
+    "recPitch": 0,
+    "recYawV": 0,
+    "recPitchV": 0,
+    "aimYaw": 0,
+    "aimPitch": 0,
+    "camYaw": 0,
+    "camPitch": 0,
+    "camRoll": 0,
+    "eye": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "stance": "stand",
+    "stanceFrom": "stand",
+    "stanceTo": "stand",
+    "stanceT": 1,
+    "stanceDur": 0,
+    "eyeH": 1.62,
+    "lean": 0,
+    "ads": 0,
+    "adsTarget": false,
+    "lower": 0,
+    "raiseT": 0,
+    "sprinting": false,
+    "walkMode": false,
+    "speed": 0,
+    "gait": "idle",
+    "gaitPhase": 0,
+    "stepDist": 0,
+    "footSide": 0,
+    "bob": {
+      "x": 0,
+      "y": 0
+    },
+    "onGround": true,
+    "airborne": false,
+    "fallStartY": 0,
+    "swimming": false,
+    "grade": 0,
+    "surface": "grass",
+    "bipod": false,
+    "rested": false,
+    "holdBreath": false,
+    "holdT": 0,
+    "holdMax": 8,
+    "gaspT": 0,
+    "vo2": 8,
+    "demand": 8,
+    "reserve": 65,
+    "fatigue": 0,
+    "hr": 65,
+    "breathRate": 12,
+    "breathPhase": 0,
+    "breathDepth": 0.3,
+    "pendingYaw": 0,
+    "ouY": 0,
+    "ouP": 0,
+    "tremPhase": 0,
+    "pulsePhase": 0,
+    "shake": 0,
+    "t": 0,
+    "mods": {},
+    "events": [],
+    "canFire": true,
+    "deadzone": 0,
+    "swayScale": 1
+  },
+  "source_sha256": "84aedd6bc8e1267bb13ddc9cb50c6b289334fb086be7f810bfdbddd07defba35"
+}

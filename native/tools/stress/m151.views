@@ -1,0 +1,62 @@
+# M151A2 MUTT (m151model.rs, as drive.rs builds her: the driver's place, markings, the panel's first face): model
+# frame: the wheels' bottom y -0.01 (the ground frame is the model frame), nose z -1.59, tail z +1.77. Seats (spec):
+# driver eye (-0.36, 1.38, 0.14), passenger (0.36, 1.38, 0.14), gunner (0, 1.62, 0.55).
+unit m151
+length 3.4
+centre 0 0.9 0.1
+state parked -
+state driver driver=1
+state screen screen=1
+state top top=1
+state nomount mount=0
+state bump bump=0.1
+state droop bump=-0.12
+state steerl steer=0.6
+state steerr steer=-0.6
+state flat flat0=1,flat3=1
+state lights lights=1
+state burnt burnt=1
+state air lift=40
+state airtop top=1,lift=40
+
+turn front parked eye 0 1.5L -- front, eye height, 5.1 m
+turn front34 parked eye 45 1.5L -- three-quarter front (right)
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn left34 parked eye -45 1.5L -- three-quarter front, left
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.6L -- top
+
+close grille parked g -0.9 1.0 -2.8 0 0.7 -1.4 -- grille, lamps, bumper markings
+close hood parked g 0.9 1.9 -2.2 0 1.0 -0.9 -- the hood, the star, the windscreen
+close wheel parked g 1.9 0.5 -1.8 0.8 0.4 -1.1 -- the right front wheel and its suspension
+close inside parked g 1.6 1.9 0.4 0 0.9 0.1 -- the seats and the dash from the right
+close mount parked g 1.6 2.2 1.6 0 1.6 0.9 -- the M60 mount and the rear
+close rear parked g -0.6 1.0 3.0 0 0.8 1.6 -- the tail: lamps, jerrycan, markings
+
+move driver driver g 1.6 1.9 0.4 0 0.9 0.1 -- the driver's hands and arms shown
+move screen screen eye 45 1.5L -- windscreen folded down
+move top top eye 45 1.5L -- the canvas top up
+move nomount nomount eye 135 1.5L -- no M60 mount
+move bump bump eye 90 1.2L -- every wheel at +0.10 m (bump)
+move droop droop eye 90 1.2L -- every wheel at -0.12 m (droop)
+move steerl steerl g 0 4.2 -5.2 0 0.3 -1.1 -- front wheels steered 0.6 rad left, from above
+move steerr steerr g 0 4.2 -5.2 0 0.3 -1.1 -- front wheels steered 0.6 rad right, from above
+move flat flat eye 45 1.2L -- two tyres flat (front left, rear right)
+move lights lights eye 20 1.3L -- the lights on (day)
+move burnt burnt eye 45 1.5L -- burnt (her own char_model)
+
+lod at20 parked orbit 45 4 20 -- 20 m, 4 deg above (from the ground the land hides it)
+lod at80 parked orbit 45 7 80 -- 80 m, 7 deg above (from the ground the land hides it)
+lod at250 parked orbit 45 9 250 -- 250 m, 9 deg above (from the ground the land hides it)
+
+seat driver driver g -0.36 1.38 0.14 -0.36 1.2 -10 75 0.05 -- the driver ahead
+seat dash driver g -0.36 1.38 0.14 -0.2 0.9 -0.6 75 0.05 -- the driver on the dash
+seat left driver g -0.36 1.38 0.14 -8 1.0 0.2 75 0.05 -- the driver to his left
+seat gunner parked g 0 1.62 0.55 0 1.5 -10 75 0.05 -- the gunner standing at the mount, ahead
+
+ref photo-right - file docs/ngc1980/reference/m151a2/photo-right-pd.jpg -- M151A2, right side (public domain, Commons)
+ref render-right airtop g 60 41.3 0.1 0 41 0.1 4 -- render with her canvas top, right side, 60 m at 4 deg; stood 40 m up (lift) so that the sky is behind it
+ref photo-rear - file docs/ngc1980/reference/m151a2/photo-df-st-82-08000-1981.jpg -- DF-ST-82-08000, 9 July 1981: a TOW M151A2 from behind (DoD, PD)
+ref render-rear parked eye 160 1.6L -- render from behind

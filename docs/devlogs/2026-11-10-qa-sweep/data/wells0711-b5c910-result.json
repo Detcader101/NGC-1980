@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 2,
+  "name": "qa_third",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "e6879e94e388e149aad6a46ca2cadf8832eb71689f362d5a926e9ad50b047bec",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/snap.mjs",
+    "scenes/qa_third.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "591a3e7a5ab6e1e2bb84498e6ab69c696a26dcc2",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "7f28b26b2f88a477a1cb2e53b42797ccd73296fc",
+    "gameSha256": "876302271a603dda56a98c7c01b481fde97414daf68ca8875b321fcc3d705be8",
+    "dirty": true,
+    "status": "M game/js/craft.js\n M game/js/interiors/furniture.js\n M game/js/main.js\n M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs"
+  },
+  "url": "http://127.0.0.1:41929/?debug&auto",
+  "ok": false,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "fp-flag-plot-crouch",
+      "file": "01-fp-flag-plot-crouch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 36.9,
+      "litFraction": 0.6377,
+      "colors": 269
+    },
+    {
+      "name": "fp-flag-plot-prone",
+      "file": "02-fp-flag-plot-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.2,
+      "litFraction": 0.3767,
+      "colors": 260
+    },
+    {
+      "name": "fp-prifly-prone",
+      "file": "03-fp-prifly-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 47.7,
+      "litFraction": 0.8139,
+      "colors": 304
+    },
+    {
+      "name": "fp-well-o3-o5-foot-looking-up",
+      "file": "04-fp-well-o3-o5-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23,
+      "litFraction": 0.59,
+      "colors": 212
+    },
+    {
+      "name": "fp-well-o3-o5-foot-looking-up-model-hidden",
+      "file": "05-fp-well-o3-o5-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 22.9,
+      "litFraction": 0.6018,
+      "colors": 211
+    },
+    {
+      "name": "fp-well-o3-o5-head-looking-down",
+      "file": "06-fp-well-o3-o5-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 24.9,
+      "litFraction": 0.617,
+      "colors": 216
+    },
+    {
+      "name": "fp-well-o3-o5-head-looking-down-model-hidden",
+      "file": "07-fp-well-o3-o5-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 23.7,
+      "litFraction": 0.6056,
+      "colors": 218
+    },
+    {
+      "name": "fp-well-o5-o7-foot-looking-up",
+      "file": "08-fp-well-o5-o7-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 27,
+      "litFraction": 0.676,
+      "colors": 207
+    },
+    {
+      "name": "fp-well-o5-o7-foot-looking-up-model-hidden",
+      "file": "09-fp-well-o5-o7-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.7,
+      "litFraction": 0.742,
+      "colors": 269
+    },
+    {
+      "name": "fp-well-o5-o7-head-looking-down",
+      "file": "10-fp-well-o5-o7-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 33.6,
+      "litFraction": 0.6377,
+      "colors": 285
+    },
+    {
+      "name": "fp-well-o5-o7-head-looking-down-model-hidden",
+      "file": "11-fp-well-o5-o7-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 32.2,
+      "litFraction": 0.6189,
+      "colors": 291
+    },
+    {
+      "name": "fp-well-o7-bridge-foot-looking-up",
+      "file": "12-fp-well-o7-bridge-foot-looking-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 45.9,
+      "litFraction": 0.6193,
+      "colors": 305
+    },
+    {
+      "name": "fp-well-o7-bridge-foot-looking-up-model-hidden",
+      "file": "13-fp-well-o7-bridge-foot-looking-up-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.5,
+      "litFraction": 0.6219,
+      "colors": 307
+    },
+    {
+      "name": "fp-well-o7-bridge-head-looking-down",
+      "file": "14-fp-well-o7-bridge-head-looking-down.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 30.2,
+      "litFraction": 0.6335,
+      "colors": 366
+    },
+    {
+      "name": "fp-well-o7-bridge-head-looking-down-model-hidden",
+      "file": "15-fp-well-o7-bridge-head-looking-down-model-hidden.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.9,
+      "litFraction": 0.6079,
+      "colors": 365
+    },
+    {
+      "name": "fp-port-door-open-from-the-deck",
+      "file": "16-fp-port-door-open-from-the-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 49,
+      "litFraction": 0.9699,
+      "colors": 246
+    },
+    {
+      "name": "fp-port-door-open-from-inside",
+      "file": "17-fp-port-door-open-from-inside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 38.1,
+      "litFraction": 0.9378,
+      "colors": 336
+    },
+    {
+      "name": "fp-port-door-shut-from-inside",
+      "file": "18-fp-port-door-shut-from-inside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 33.7,
+      "litFraction": 0.8928,
+      "colors": 292
+    },
+    {
+      "name": "fp-port-door-shut-from-the-deck",
+      "file": "19-fp-port-door-shut-from-the-deck.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 47.2,
+      "litFraction": 0.9227,
+      "colors": 241
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n  const G = __G, T = G.THREE, r = G.renderer, orig = r.render.bind(r), a = new T.Vector3(), b = new T.Vector3();\n  const frameOf = u => { if (typeof u === 'function') u = u(); if (!u) return null; if (u.p && u.yaw !== undefined && u.p.x !== undefined) return { x: u.p.x, y: u.p.y, z: u.p.z, yaw: u.yaw }; if (typeof u.frame === 'function') return u.frame({ x: 0, y: 0, z: 0, yaw: 0 }); return u; };\n  const W = (f, l, out) => { const c = Math.cos(f.yaw), s = Math.sin(f.yaw); return out.set(f.x + l[0] * c + l[2] * s, f.y + l[1], f.z - l[0] * s + l[2] * c); };\n  r.render = (sc, cam) => {\n    const C = window.__cam;\n    if (C && cam.isPerspectiveCamera && !cam.isArrayCamera) {\n      let ok = false;\n      if (C.obj) { C.obj.updateMatrixWorld(true); a.set(C.p[0], C.p[1], C.p[2]); C.obj.localToWorld(a); b.set(C.t[0], C.t[1], C.t[2]); C.obj.localToWorld(b); ok = true; }\n      else { const f = frameOf(C.u); if (f) { W(f, C.p, a); W(f, C.t, b); ok = true; } }\n      if (ok) { cam.position.copy(a); cam.up.set(0, 1, 0); cam.lookAt(b); cam.updateMatrixWorld(); }\n    }\n    if (sc.isScene && (!window.__sc || sc === window.__sc || sc.children.length >= window.__sc.children.length)) { window.__sc = sc; window.__rc = cam; }\n    orig(sc, cam); };\n  const PERSON = /deckcrew|crew-fig|soldier|rider|pilot|marine|figure|man\\b|sailor|crew|gunner|squad|trooper|jumper|helmsman|officer|tanker/i;\n  window.__Q = {\n    cam: (u, p, t) => { window.__cam = { u, p, t }; return 1; },\n    camObj: (obj, p, t) => { window.__cam = { obj, p, t }; return 1; },\n    off: () => (window.__cam = null, 1),\n    frameOf,\n    hold: (yaw, pitch = 0) => {\n      window.__hy = yaw === null || yaw === undefined ? null : [yaw, pitch];\n      if (!window.__hyI) window.__hyI = setInterval(() => { if (!window.__hy) return; G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; const A = G.crafts.active; if (A && A.head && typeof A.head === 'object') { A.head.yaw = __hy[0]; A.head.pitch = __hy[1]; } if (A && 'holdLook' in A) A.holdLook = true; }, 5);\n      if (window.__hy) { G.head.yaw = __hy[0]; G.head.pitch = __hy[1]; }\n      return 1; },\n    front: (D = 0.8) => {\n      const cam = window.__rc, sc = window.__sc; if (!cam || !sc) return { err: 'no camera' };\n      cam.updateMatrixWorld(); sc.updateMatrixWorld();\n      const q = cam.getWorldQuaternion(new T.Quaternion()), o = cam.getWorldPosition(new T.Vector3());\n      const meshes = [];\n      (function walk(ob, chain) { if (!ob.visible) return; const c = [ob.name || ob.type, ...chain].slice(0, 4); if (ob.isMesh && !ob.isSprite) { if (ob.isInstancedMesh) ob.boundingSphere = null; meshes.push([ob, c.join('<')]); } for (const k of ob.children) walk(k, c); })(sc, []);\n      const out = {}, persons = [], hits = [], rc = new T.Raycaster(); rc.near = 0; rc.far = D; rc.camera = cam;\n      for (let i = -4; i <= 4; i++) for (let j = -3; j <= 3; j++) {\n        rc.set(o, new T.Vector3(i * 0.11, j * 0.11, -1).normalize().applyQuaternion(q));\n        for (const [m, k] of meshes) { hits.length = 0; try { m.raycast(rc, hits); } catch (e) { continue; }\n          for (const x of hits) { if (x.distance > D) continue; out[k] = Math.min(out[k] ?? 9, +x.distance.toFixed(2)); if (PERSON.test(k) && !persons.includes(k)) persons.push(k); } }\n      }\n      return { persons, near: out };\n    },\n    // the first visible Object3D in the rendered scene whose name matches (the armour crafts keep their model private)\n    find: (re, near) => { const sc = window.__sc; if (!sc) return null; let out = null, bd = 1e9; const p = new T.Vector3();\n      sc.traverse(o => { if (!o.visible || !re.test(o.name || '')) return; if (!near) { if (!out) out = o; return; } o.getWorldPosition(p); const d = Math.hypot(p.x - near.x, p.z - near.z); if (d < bd) { bd = d; out = o; } });\n      return out; },\n    gap: (obj) => {\n      if (typeof obj === 'string') obj = __Q.find(new RegExp(obj));\n      if (!obj) return null; obj.updateMatrixWorld(true); let best = null; const box = new T.Box3();\n      obj.traverse(m => { if (!m.isMesh || !m.visible || m.isSprite || m.isInstancedMesh) return; for (let p = m.parent; p; p = p.parent) if (!p.visible) return;\n        try { box.setFromObject(m, true); } catch (e) { return; } if (!isFinite(box.min.y) || box.isEmpty()) return;\n        if (!best || box.min.y < best.minY) best = { minY: +box.min.y.toFixed(3), x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, name: m.name || (m.parent && m.parent.name) || m.type }; });\n      if (!best) return null;\n      let f = G.GR.floor(best.x, best.z, best.minY + 1.5, 0.6); if (f === Infinity) f = G.groundY(best.x, best.z);\n      best.floor = +f.toFixed(3); best.gap = +(best.minY - f).toFixed(3); best.x = +best.x.toFixed(2); best.z = +best.z.toFixed(2); return best;\n    },\n  };\n  return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0);\n    __Q.at = (lx, y, lz, yawRel, pitch = 0) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); const ok = __G.foot.spawnAt({ x: w.x, y: c.p.y + y, z: w.z, yaw: c.yaw + yawRel }); __G.marine.aim(c.yaw + yawRel, pitch); return ok; };\n    __Q.tw = (tx, y, tz, yawRel, pitch = 0) => __Q.at(10.5 + tx, y, 6 + tz, yawRel, pitch);\n    // the camera check: the rendering camera and the Marine's feet in the ship frame; inside a wall box?\n    __Q.camCheck = () => { const G = __G, c = G.war.carrier, cam = window.__rc, p = cam.getWorldPosition(new G.THREE.Vector3()), s = G.GR.toShip(c, p.x, p.y, p.z), F = G.foot.W, f = G.GR.toShip(c, F.x, F.y, F.z);\n      const r = v => +v.toFixed(2), B = c.interior.boxes().find(b => s.x > b[0] && s.x < b[1] && s.z > b[2] && s.z < b[3] && s.y > b[4] && s.y < b[5]);\n      return { feet: [r(f.x), r(f.y), r(f.z)], cam: [r(s.x), r(s.y), r(s.z)], dy: r(s.y - f.y), d: r(Math.hypot(s.x - f.x, s.z - f.z)), inBox: B ? B.map(r) : null, persp: !!cam.isPerspectiveCamera, view: G.marine.view }; };\n    // the exterior model inside a room: the nearest 'albatross-hull' hit of five rays from the rendering camera (centre,\n    // up, down, left, right), past the near plane; indoors a hull face within 2.5 m is the model crossing the room.\n    // A level face 2.2 m or more over the Marine's feet (the room's ceiling: the next level's box) or at / under his feet\n    // (its floor) is the room's own and is not counted.\n    __Q.hullRay = (full) => { const T = __G.THREE, cam = window.__rc, sc = window.__sc, c = __G.war.carrier, F = __G.foot.W, fy = __G.GR.toShip(c, F.x, F.y, F.z).y, hull = []; cam.updateMatrixWorld(); sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      let best = 99, at = null; for (const [nx, ny] of [[0, 0], [0, 0.5], [0, -0.5], [-0.6, 0], [0.6, 0]]) { const rc = new T.Raycaster(); rc.setFromCamera(new T.Vector2(nx, ny), cam); const hits = []; for (const o of hull) o.raycast(rc, hits);\n        for (const x of hits) { if (x.distance <= cam.near || x.distance >= best) continue; const sy = __G.GR.toShip(c, x.point.x, x.point.y, x.point.z).y, n = x.face.normal.clone().transformDirection(x.object.matrixWorld);\n          if (Math.abs(n.y) > 0.9 && (sy - fy > 2.2 || sy - fy < 0.05)) continue; best = x.distance; at = { y: +(sy - fy).toFixed(2), ny: +n.y.toFixed(2), ray: [nx, ny] }; } }\n      return full ? { d: +best.toFixed(2), at } : +best.toFixed(2); };\n    // a stairwell's shaft: a vertical ray (ship frame x, z) from y0 to y1 against the island model; any hit is a face of the\n    // model across the stairwell (the stacked level boxes' tops and bottoms close the hole the interior leaves for the stairs)\n    __Q.well = (x, z, y0, y1) => { const T = __G.THREE, c = __G.war.carrier, hull = []; window.__sc.traverse(o => { if (o.isMesh && o.name === 'albatross-hull') hull.push(o); });\n      const w0 = __G.GR.toWorld(c, x, z), rc = new T.Raycaster(new T.Vector3(w0.x, c.p.y + y0, w0.z), new T.Vector3(0, 1, 0), 0, y1 - y0), hits = []; for (const o of hull) o.raycast(rc, hits);\n      return hits.map(h => +(h.distance + y0).toFixed(2)); };\n    __Q.hull = (v) => { window.__sc.traverse(o => { if (o.name === 'albatross-hull') o.visible = v; }); return 1; };\n    return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__G.G.craft !== 'foot'",
+      "value": true
+    },
+    {
+      "expr": "(() => { for (const k of [\"port\", \"trunk\", \"hatch\", \"prifly\"]) { const D = __DOORS.get(\"ALBATROSS#\" + k); if (D) __DOORS.open(D); } return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1, 14.4, -1, 3.14, -0.1))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'crouch' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, -0.1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-flag-plot-crouch: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "crouch",
+        "eye": [
+          11.5,
+          15.52,
+          5
+        ],
+        "hull": {
+          "d": 99,
+          "at": null
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(0.5, 14.4, 2.8, 0, 0.05))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'prone' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, 0.05), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-flag-plot-prone: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "prone",
+        "eye": [
+          11,
+          14.76,
+          8.79
+        ],
+        "hull": {
+          "d": 21.36,
+          "at": {
+            "y": -5.65,
+            "ny": 0,
+            "ray": [
+              0,
+              -0.5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1, 21.3, 2, 1.57, 0.05))",
+      "value": true
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'prone' })",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 1.57, 0.05), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ stance: __G.marine.S.stance, eye: (() => { const c = __G.war.carrier, e = __G.marine.S.eye, s = __G.GR.toShip(c, e.x, e.y, e.z); return [+s.x.toFixed(2), +s.y.toFixed(2), +s.z.toFixed(2)]; })(), hull: __Q.hullRay(true) })",
+      "label": "fp-prifly-prone: eye (ship frame), nearest island-model face ahead",
+      "value": {
+        "stance": "prone",
+        "eye": [
+          9.5,
+          21.68,
+          8
+        ],
+        "hull": {
+          "d": 99,
+          "at": null
+        }
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "__Q.well(9.95, 9, 8.3, 11.6)",
+      "label": "well-o3-o5: island-model faces across the shaft (ship-frame y)",
+      "value": [
+        11.2
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 8, 0.4, 3.14, 0.5))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, 0.5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.55, 11.2, 6.4, 0, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.well(12.25, 9.5, 11.6, 14.8)",
+      "label": "well-o5-o7: island-model faces across the shaft (ship-frame y)",
+      "value": [
+        14.4
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.75, 11.2, 6.2, 0, 0.5))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, 0.5), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(1.75, 14.4, 0.4, 3.14, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.well(8.65, 5.4, 14.8, 17.5)",
+      "label": "well-o7-bridge: island-model faces across the shaft (ship-frame y)",
+      "value": [
+        17.01,
+        16.91
+      ]
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.85, 14.4, -3.2, 3.14, 0.45))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 3.14, 0.45), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-1.85, 17.1, 1.9, 0, -0.6))",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + 0, -0.6), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(false)",
+      "value": 1
+    },
+    {
+      "expr": "__Q.hull(true)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-4.6, 8, -1.0, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.4, 8, -1.0, 1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, false); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-0.4, 8, -1.0, 1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, false); return !!D; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.marine.view = 'first', __Q.tw(-4.6, 8, -1.0, -1.57, 0))",
+      "value": true
+    },
+    {
+      "expr": "(() => { const D = __DOORS.get('ALBATROSS#port'); if (D) __DOORS.set(D, true); return !!D; })()",
+      "value": true
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.marine.S.stance === 'crouch'",
+      "label": "fp-flag-plot-crouch: the Marine is crouch",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-flag-plot-crouch: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.S.stance === 'prone'",
+      "label": "fp-flag-plot-prone: the Marine is prone",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-flag-plot-prone: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.marine.S.stance === 'prone'",
+      "label": "fp-prifly-prone: the Marine is prone",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.hullRay() > 2.5",
+      "label": "fp-prifly-prone: no face of the island model within 2.5 m in front of the eye",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__Q.well(9.95, 9, 8.3, 11.6).length === 0",
+      "label": "well-o3-o5: no face of the island model across the stairwell ([11.2])",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "__Q.well(12.25, 9.5, 11.6, 14.8).length === 0",
+      "label": "well-o5-o7: no face of the island model across the stairwell ([14.4])",
+      "ok": false,
+      "value": false
+    },
+    {
+      "expr": "__Q.well(8.65, 5.4, 14.8, 17.5).length === 0",
+      "label": "well-o7-bridge: no face of the island model across the stairwell ([17.01,16.91])",
+      "ok": false,
+      "value": false
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-07T16:14:12.785Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "591a3e7a5ab6e1e2bb84498e6ab69c696a26dcc2",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "7f28b26b2f88a477a1cb2e53b42797ccd73296fc",
+    "gameSha256": "876302271a603dda56a98c7c01b481fde97414daf68ca8875b321fcc3d705be8",
+    "dirty": true,
+    "status": "M game/js/craft.js\n M game/js/interiors/furniture.js\n M game/js/main.js\n M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep",
+    "commit": "591a3e7a5ab6e1e2bb84498e6ab69c696a26dcc2",
+    "branch": "ngc/qa-sweep",
+    "gameTree": "7f28b26b2f88a477a1cb2e53b42797ccd73296fc",
+    "gameSha256": "876302271a603dda56a98c7c01b481fde97414daf68ca8875b321fcc3d705be8",
+    "dirty": true,
+    "status": "M game/js/craft.js\n M game/js/interiors/furniture.js\n M game/js/main.js\n M game/js/units/naval/albatross.js\n M tools/scenes/qa_third.mjs"
+  },
+  "summary": "FAIL: 6/9 expects, 0 page errors, 0 console errors",
+  "durationMs": 1394855,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/qa-sweep/tools/runs/2026-11-07_16-14-12-qa_third"
+}

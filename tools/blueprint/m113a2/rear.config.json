@@ -1,0 +1,8 @@
+{
+ "image": "../../../docs/ngc1980/reference/m113a2/fig1-4-traceable-rear.png",
+ "out": "trace-rear.json",
+ "source": "TM 55-2350-224-14 fig. 1-4 rear view (see side.config.json). Crop x 760-1080, y 225-440, 2.287 px/in (105.8 in over the rear stowage boxes = 242 px, 0.0 %); the 72 in hull height label reads 74 in on the line art (the roof line; drawing kept)",
+ "frame": "M113A2 hull frame, rear view (the tank's right on the viewer's right); centre native x 896.5 (crop 136.5), ground native y 426.5 (crop 201.5)",
+ "threshold": 150, "eraseLen": 260, "dilate": 2,
+ "front": { "rows": [10, 201], "cols": [5, 300], "s": 90.04, "centrePx": 136.5, "groundPx": 201.5, "yGround": 0 }
+}

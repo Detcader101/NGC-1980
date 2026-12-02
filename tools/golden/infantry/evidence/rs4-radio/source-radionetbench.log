@@ -1,0 +1,57 @@
+PASS request reads back without spending or launching
+PASS readback appears in mission ledger
+PASS duplicate request repeats same readback without multiplying tasks
+PASS say again never executes a pending order
+PASS recognizer grammar includes exact pending cancellation procedure
+PASS another station cannot confirm this request
+PASS wrong ending cannot confirm
+PASS correct readback executes exactly once
+PASS repeated confirmation cannot spend twice
+PASS active duplicate task is rejected
+PASS mission follows actual controller progress
+PASS actual completion generates station report
+PASS disregard cancels only an unexecuted request
+PASS changed price requires a fresh readback
+PASS changed unit identity invalidates pending confirmation
+PASS execution revalidates availability
+PASS expired readback cannot execute
+PASS pause clears unconfirmed requests
+PASS dead station cannot receive late recognition
+PASS move uses the real AI take objective, so arrival is recognized
+PASS ground squad cannot walk between islands
+PASS rally snapshots actual Command position
+PASS formation message changes squad formation
+PASS cease fire persists on squad
+PASS new movement does not silently resume fire
+PASS explicit resume returns fire decisions to squad leader
+PASS contact report has no access to hidden world enemies
+PASS stale perception is reported as last known, never current visual
+PASS named map point reaches actual ground controller
+PASS invalid map coordinates rejected
+PASS new war clears all orders, traffic and map points
+PASS new war resets unit callsigns
+PASS column changes actual AI movement destinations
+PASS line changes actual AI lateral spacing
+PASS squad can engage a perceived contact before cease fire
+PASS cease fire inhibits subsequent AI fire decisions while contact remains
+PASS resume fire restores existing AI engagement decisions
+PASS thirteen-Marine column advances its centroid toward the objective
+PASS full column retains five-meter longitudinal spacing
+PASS carrier must finish slowing before reporting arrival
+PASS carrier arrival recognizes empty path while actual controller retains its goal
+PASS carrier status reports stopped after route is consumed
+PASS changed carrier goal cancels old task even when near its old destination
+PASS roster jet recall stays active while crew flies home
+PASS duplicate active recall cannot create another watcher or recall execution
+PASS roster jet recovery completes only when parked on deck
+PASS pilot takeover cancels automated jet recovery task
+PASS jet lost during recovery fails the task
+PASS Huey structured host result retains its actual recovery watcher
+PASS Huey recovery task follows host landing outcome
+PASS thirteenth immediate movement cannot execute or allocate a watcher
+PASS cease fire remains available with twelve open tasks
+PASS new movement reuses the same squad’s task slot
+PASS hold remains available and immediately closes superseded movement
+PASS freed movement slot accepts another squad
+PASS repeated immediate orders retain bounded history and live watchers
+56/56 passed

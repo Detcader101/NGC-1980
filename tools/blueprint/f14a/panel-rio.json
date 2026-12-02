@@ -1,0 +1,22 @@
+{
+ "source": "NATOPS NAVAIR 01-F14A-1 (1 June 1972), fig. 1-4 NFO instrument panel and consoles (docs/ngc1980/reference/f14a/natops-01-f14a-1-1972-fig1-4-rio-panel.png, 3672 x 2376); the left-hand illustration, region x 648..1558, y 355..1188 of the page cropped at 2x (tools/crop.mjs) = the 1820 x 1666 trace image; items in TRACE px",
+ "scale": "the RIO's airspeed / Mach indicator (14) and altimeter (13) are 3ATI instruments (3.125 in = 79.4 mm bezel) = 160 trace px -> 2016 trace px/m (1008 page px/m); checks: TID (19) 470 px = 0.233 m = 9.2 in (the AWG-9's 9-inch TID), standby attitude (16) 125 px = 2.4 in (the pilot's 43 measures the same 0.76 of a 3ATI in fig. 1-3)",
+ "origin": "TID (19) centre at trace px (885, 1045) = panel (0, 0) m; x right, y up",
+ "units": "[NATOPS no., legend, centre x, centre y, w, h] in trace px; h = 0: a round dial of diameter w",
+ "items": [
+  [17, "DDD PANEL", 880, 400, 980, 380], [17, "DDD", 882, 418, 165, 160],
+  [16, "STANDBY ATTITUDE", 232, 690, 125, 0], [15, "UHF REMOTE", 390, 717, 160, 75], [15, "UHF PLACARD", 257, 607, 125, 35],
+  [14, "AIRSPEED / MACH", 150, 865, 160, 0], [13, "ALTIMETER", 360, 865, 160, 0],
+  [23, "CLOCK", 1405, 695, 125, 0], [22, "FUEL TOTALIZER", 1530, 695, 100, 95], [24, "THREAT LIGHTS", 1290, 785, 70, 165], [26, "BDHI", 1440, 850, 165, 0], [25, "CANOPY JETTISON", 1690, 790, 50, 220],
+  [11, "ARMAMENT", 150, 1280, 260, 560], [12, "SYSTEM TEST / POWER", 420, 1185, 240, 370],
+  [18, "NAV CONTROL / DATA READOUT", 885, 720, 600, 90], [19, "TID", 885, 1045, 470, 0], [19, "TID BEZEL", 887, 1045, 625, 710],
+  [20, "TID CONTROL", 880, 1340, 320, 120], [21, "HAND CONTROL UNIT", 885, 1560, 300, 200],
+  [27, "CAUTION ADVISORY", 1345, 1255, 150, 230], [28, "ECM DISPLAY PANEL", 1640, 1280, 320, 560], [28, "ECM DISPLAY", 1650, 1325, 270, 0]
+ ],
+ "outline": { "main": [[60, 480], [1740, 480], [1800, 995], [1200, 995], [1200, 1400], [575, 1400], [575, 995], [0, 995]], "note": "the main instrument panel face (left and right instrument panels under the coaming lip) with the TID bezel running down between the knee panels; the DDD panel (17) is a separate hooded panel above it, the knee panels (12, 27) and the vertical consoles (11, 28) separate faces" },
+ "consoles": {
+  "left (items 1-10, fig. 1-4 key diagram, forward at the top)": [["10 EJECT CMD", "out", 0.00, 0.08], ["9 RADAR IR/TV", "out", 0.08, 0.30], ["8 COMPUTER ADDRESS", "in", 0.00, 0.30], ["7 LIQ COOLING", "out", 0.30, 0.40], ["6 TACAN", "out", 0.40, 0.52], ["5 INTEGRATED CONTROL", "in", 0.30, 0.66], ["4 ICS", "out", 0.52, 0.62], ["3 COMM/NAV CMD", "out", 0.62, 0.74], ["2 OXYGEN", "both", 0.74, 0.87], ["1 G VALVE", "both", 0.87, 1.00]],
+  "right (items 29-42)": [["30 ECM DISPLAY CTL", "out", 0.00, 0.12], ["29 DDI", "in", 0.00, 0.12], ["32 ECM CONTROL", "out", 0.12, 0.26], ["31 DATA LINK / INT LT", "in", 0.12, 0.26], ["33 DECM", "out", 0.26, 0.36], ["35 IFF TRANSPONDER", "in", 0.26, 0.48], ["34 DEFOG LEVER", "edge", 0.30, 0.40], ["36 CHAFF / FLARE", "out", 0.36, 0.48], ["38 ALE-29A PROGRAMMER", "out", 0.48, 0.62], ["37 AA1 CONTROL", "in", 0.48, 0.62], ["39 IFF ANT TEST", "in", 0.62, 0.70], ["40 RADAR BEACON", "in", 0.70, 0.78], ["41 KY-28", "out", 0.70, 0.86], ["42 ELEC PWR TEST", "in", 0.78, 1.00]],
+  "note": "fractions of the console length from its forward end, from the numbered key diagram (the photographs' perspective is too oblique to measure the consoles; widths and panel splits are the diagram's)"
+ }
+}

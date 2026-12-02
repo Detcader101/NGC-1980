@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "countsLeftRightScleraIncludingCaruncleAndCornea": [
+        [
+          3324,
+          1596
+        ],
+        [
+          3324,
+          1596
+        ]
+      ],
+      "detail": "high",
+      "lod": "hero",
+      "nearGlobeVertices": 9996,
+      "rejectedOtherSkinOrMaterial": 156,
+      "vertices": 35554
+    },
+    {
+      "countsLeftRightScleraIncludingCaruncleAndCornea": [
+        [
+          720,
+          324
+        ],
+        [
+          720,
+          324
+        ]
+      ],
+      "detail": "high",
+      "lod": "near",
+      "nearGlobeVertices": 2178,
+      "rejectedOtherSkinOrMaterial": 90,
+      "vertices": 20621
+    },
+    {
+      "countsLeftRightScleraIncludingCaruncleAndCornea": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "detail": "high",
+      "lod": "mid",
+      "nearGlobeVertices": 13,
+      "rejectedOtherSkinOrMaterial": 13,
+      "vertices": 7199
+    },
+    {
+      "countsLeftRightScleraIncludingCaruncleAndCornea": [
+        [
+          720,
+          324
+        ],
+        [
+          720,
+          324
+        ]
+      ],
+      "detail": "low",
+      "lod": "near",
+      "nearGlobeVertices": 2178,
+      "rejectedOtherSkinOrMaterial": 90,
+      "vertices": 19517
+    },
+    {
+      "countsLeftRightScleraIncludingCaruncleAndCornea": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "detail": "low",
+      "lod": "mid",
+      "nearGlobeVertices": 13,
+      "rejectedOtherSkinOrMaterial": 13,
+      "vertices": 7225
+    }
+  ],
+  "scope": "Actual built geometry census, not binding or gaze qualification. Sclera candidate includes separate caruncle; connected-component/size filtering still needed."
+}

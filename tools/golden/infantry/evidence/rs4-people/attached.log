@@ -1,0 +1,13 @@
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.36s
+     Running tests/attached_figures.rs (target/debug/deps/attached_figures-63e9c412fb7c96d4)
+
+running 1 test
+source attached and grip-profile buffers: 36 geometries, 324 buffers (324 hash-equal), 13161648 attribute values, 13161648 bit-identical (100.000 %), worst rel err 0.000e0
+attached morph float32 arrays: 1331516 values, 1331516 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+attached skeleton bindings and LOD state: 20696 values, 20696 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_skinned_lods_and_profile_replacements ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s
+

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "implementation_commit": "b33d06b157e91b60210fb6bac8a9bba6e5d79038",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "source_sha256": {
+    "native/crates/ngc-infantry/src/marine.rs": "20e0ae8808898f0a53af177fae664c63ad77ded4437034d758d8a3c2ca607cde",
+    "native/crates/ngc-infantry/src/marineai.rs": "277c2a2f22ec2a8b38b9a6092965e8f20d4adfffe3c5ffd31b8f91bc95a90a3e",
+    "native/crates/ngc-infantry/tests/marine_clock.rs": "132c92333d217410be3e74f0d85fbf570c2a776fb2eacc6665e0cfd1c8b2870b",
+    "native/golden/infantry/marine-clock.reference.json": "3019497aee9c9a6bda2a9c85ae49742490ab229f22c2c3788c4c47c7fa54cc72",
+    "tools/golden/infantry/_support/run.mjs": "4caa0ac2d5481aed7d6796df801069856779603cf8ab7fc9ff440e544b442cd0",
+    "tools/golden/infantry/marine-clock.mjs": "c142388d33c1e5fc4da1da1d09154ff0a1533cb448566a329724558f05f45bb4"
+  },
+  "workspace": {
+    "passed": 461,
+    "failed": 0,
+    "ignored": 2
+  },
+  "marine_clock": {
+    "cases": 135,
+    "isolated_steps": 405,
+    "arithmetic": {
+      "values": 1620,
+      "exact": 1620,
+      "tolerance": "EXACT"
+    },
+    "state_observations": {
+      "values": 39480,
+      "exact": 39480,
+      "worst_relative_error": 0,
+      "tolerance": "DEFAULT"
+    }
+  },
+  "previous_marine": {
+    "steps": 840,
+    "arithmetic": {
+      "values": 627,
+      "exact": 627
+    },
+    "state_observations": {
+      "values": 56007,
+      "exact": 56007
+    }
+  },
+  "checks": {
+    "workspace": "workspace.log",
+    "clippy": "clippy.log",
+    "format": "fmt.log",
+    "windows": "windows-check.log",
+    "determinism": "determinism.log",
+    "saved_bytes": "saved-bytes.log",
+    "replay": "replay.log.gz"
+  },
+  "limits": [
+    "War-owned InfantryBody read_out must use Marine::stance_t; copy stance_t with set_stance_t.",
+    "The86 taped body-iterations require the war owner to remove CBody::nan_clock bypass after adapting. No removal claimed.",
+    "Remaining stack, figures, task B and canvas are still open; continuing.",
+    "No core/workspace/app/war/game-source edit, new dependency, merge/rebase/push.",
+    "No Windows runtime/render/audio/performance claim."
+  ]
+}

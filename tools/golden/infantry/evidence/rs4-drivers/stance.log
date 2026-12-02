@@ -1,0 +1,10 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 7.12s
+     Running tests/stance_pose.rs (target/debug/deps/stance_pose-7e1b0b09ddb209ea)
+
+running 1 test
+source authored stance pose: 11088 values, 11088 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_authored_stance_pose_angles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

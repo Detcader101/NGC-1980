@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "implementation_commit": "8d2248657787e6f57519af82847bcc69090cb37a",
+  "base": "ad28e6ae518c9aa1359255aee51abf4f990c5f02",
+  "branch": "ngc/native-infantry-rs3",
+  "sha256": {
+    "native/crates/ngc-infantry/src/lib.rs": "32aacbca12cd6ae400caf4efc4f80ef324b49b8c8f6bbc66039257102d572653",
+    "native/crates/ngc-infantry/src/medical.data.json": "2138da7f9fb4a6d73338662be8b0b6f13571ba6e20ea5831799abb17a12d530c",
+    "native/crates/ngc-infantry/src/medical.rs": "8bd232e8ff45107f4ae5f244588469bd3bf498713039d0149f6021153f4f844e",
+    "native/crates/ngc-infantry/tests/medical.rs": "123d1106a813cb9ee18974260a5f45b2215a6bfe3bb09fd98a7259cce99d4c33",
+    "native/crates/ngc-infantry/tests/medinvbench.rs": "1dd4b01826c43baf109c7a6183992dec05686318ffa6d25292efd5ab8defd994",
+    "native/golden/infantry/medical-more.reference.json.gz": "7652e6a9c1b002f4b7acaedfa374e6c9c972fd14f857cfff9f1502a374274970",
+    "tools/golden/infantry/_support/medical-data.mjs": "67efedc30e9a746fbcb18a6f2ecc8f85ac2a19488fff9069775c05c8b9ded835",
+    "tools/golden/infantry/_support/run.mjs": "7d7bd7492bb5d35bf59f43ee9e2869463560397a833056b0a2c9bbfc2fbb117b",
+    "tools/golden/infantry/medical-more.mjs": "3fe5bbc8a22184d725b8039c4af80a63abce6015f84b1a20f7d613b82204f8ed"
+  },
+  "modules": {
+    "medical": {
+      "cases": 126,
+      "steps": 41,
+      "arithmetic": {
+        "exact": 156,
+        "total": 156,
+        "tolerance": "EXACT"
+      },
+      "stepped_and_transcendental": {
+        "exact": 17307,
+        "total": 17307,
+        "tolerance": "DEFAULT"
+      }
+    },
+    "medical_more": {
+      "cases": 108,
+      "steps": 1224,
+      "exact": 577320,
+      "total": 577320,
+      "tolerance": "DEFAULT"
+    },
+    "external_interfaces": {
+      "exact": 342,
+      "total": 342,
+      "tolerance": "DEFAULT"
+    }
+  },
+  "workspace": {
+    "passed": 393,
+    "failed": 0,
+    "ignored": 2
+  },
+  "goldens": {
+    "files": 24,
+    "cases": 2239,
+    "steps": 5314,
+    "bytes": 14259889
+  },
+  "checks": {
+    "workspace": "workspace.log",
+    "crates": "crates.log",
+    "clippy": "clippy.log",
+    "format": "fmt.log",
+    "windows": "windows-check.log",
+    "canonical_determinism": "medical-determinism.log",
+    "domain_determinism": "determinism.log",
+    "saved_bytes": "provenance-check.log",
+    "audit": "audit.log"
+  },
+  "limits": [
+    "Medical is qualified; the requested complete Marine-stack batch is NOT complete.",
+    "marineai, richmarine, fieldcare, invbridge and required weapons/soldier/rifleman still need ports.",
+    "No war-side adapter or groundwarbench section 4 completion.",
+    "Figures, remaining task B and canvas remain, in the revised user order.",
+    "No Windows execution, renderer, physical audio or device qualification."
+  ]
+}

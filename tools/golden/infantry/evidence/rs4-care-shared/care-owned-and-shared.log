@@ -1,0 +1,16 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 3.06s
+     Running tests/fieldcare.rs (target/debug/deps/fieldcare-72520e6815a10fa2)
+
+running 2 tests
+2946 independently restored field-care operations
+fieldcare constructors/isolated restore: 3872329 values, 3872329 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+fieldcare whole loop/state/world/callbacks: 3875157 values, 3875157 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+2946 independently restored field-care operations
+fieldcare constructors/isolated restore: 3872329 values, 3872329 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+fieldcare whole loop/state/world/callbacks: 3875157 values, 3875157 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test whole_fieldcare_isolated_states_and_callback_sequence ... ok
+test shared_fieldcare_isolated_states_and_reentrant_callback_sequence ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.24s
+

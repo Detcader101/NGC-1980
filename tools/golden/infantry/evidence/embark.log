@@ -1,0 +1,20 @@
+--- CH-46E on the ALBATROSS: 13 Marines ---
+   wave-offs 0 []
+   CH-46 events {"rampDown":2.4,"firstMoves":2.4,"allAboard":17.1,"lift":22.5,"rampAtLift":0,"lseAtLift":"signal","chockAtLift":"idle","aboardAtLift":"aboard","deployed":99,"parked":202.9} crew at the end idle kneel kneel
+PASS  CH-46: stick waits clear of the rotor discs              7.3 m outside the tips   (want > 2 m)
+PASS  CH-46: stick on the deck                                 0 samples off the deck, max 0.00 m off the deck height   (want on it)
+PASS  CH-46: ramp down before the first man moves              ramp down 2.4 s, first man 2.4 s
+PASS  CH-46: all aboard, ramp up, chocks off, LSE signal, then lift aboard 17.1 s, lift 22.5 s, ramp 0.00, LSE signal, chocks idle
+PASS  CH-46: loading time                                      20.1 s ramp down to lift   (want 8-35 s)
+PASS  CH-46: troops off at the LZ, home and chocked            deployed 99 s, parked 202.9 s, chockers kneel/kneel
+--- MV-22B on the KRAKEN: 12 machine troopers ---
+   wave-offs 0 []
+   MV-22 events {"rampDown":2.8,"firstMoves":2.9,"allAboard":22.4,"lift":30.9,"rampAtLift":0,"lseAtLift":"signal","chockAtLift":"idle","aboardAtLift":"aboard","deployed":201.4,"parked":387.7} crew at the end idle kneel kneel
+PASS  MV-22: stick waits clear of the rotor discs              8.1 m outside the tips   (want > 2 m)
+PASS  MV-22: stick on the deck                                 0 samples off the deck, max 0.00 m off the deck height   (want on it)
+PASS  MV-22: ramp down before the first man moves              ramp down 2.8 s, first man 2.9 s
+PASS  MV-22: all aboard, ramp up, chocks off, LSE signal, then lift aboard 22.4 s, lift 30.9 s, ramp 0.00, LSE signal, chocks idle
+PASS  MV-22: loading time                                      28.1 s ramp down to lift   (want 8-40 s)
+PASS  MV-22: troops off at the LZ, home and chocked            deployed 201.4 s, parked 387.7 s, chockers kneel/kneel
+
+12 passed, 0 failed

@@ -1,0 +1,19 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.29s
+     Running tests/skeleton.rs (native/target/debug/deps/skeleton-ca662589078233bb)
+
+running 1 test
+
+thread 'source_independent_skeleton_pose_terrain_and_low_contacts' (958293) panicked at /home/jayjay/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.154/src/value/index.rs:78:18:
+cannot access index 0 of JSON null
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_independent_skeleton_pose_terrain_and_low_contacts ... FAILED
+
+failures:
+
+failures:
+    source_independent_skeleton_pose_terrain_and_low_contacts
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+error: test failed, to rerun pass `-p ngc-infantry --test skeleton`

@@ -1,0 +1,12 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.59s
+     Running tests/basestation.rs (target/debug/deps/basestation-a5a66b8845e38ce2)
+
+running 1 test
+142 independent base-station operations
+base station complete state restore: 9726 values, 9726 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+base station state/result/ordered host calls: 9750 values, 9750 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test base_station_live_quotes_guards_and_deployment_match_source ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

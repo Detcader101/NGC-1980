@@ -1,0 +1,58 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: keys at land: JSON one-step replay.craft
++ actual - expected
+... Skipped lines
+
+  [
+    'id',
+    'label',
+    'kind',
+    'seats',
+...
+    'lastWhy',
+-   '_padB',
+    '_dt',
+    '_fired',
+    '_anim',
+    '_lastStep',
++   '_padB'
+  ]
+
+    at assertParity (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:46:10)
+    at assertParity (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:47:42)
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:69:5)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/foot.mjs:11:14
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/foot.mjs:3:7 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'id',      'label',
+    'kind',    'seats',
+    'exists',  'alive',
+    'view',    'stance',
+    'deadT',   'firedT',
+    'platVel', 'lastWhy',
+    '_dt',     '_fired',
+    '_anim',   '_lastStep',
+    '_padB'
+  ],
+  expected: [
+    'id',        'label',
+    'kind',      'seats',
+    'exists',    'alive',
+    'view',      'stance',
+    'deadT',     'firedT',
+    'platVel',   'lastWhy',
+    '_padB',     '_dt',
+    '_fired',    '_anim',
+    '_lastStep'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.3

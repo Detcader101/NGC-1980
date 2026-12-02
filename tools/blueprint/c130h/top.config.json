@@ -1,0 +1,8 @@
+{
+ "image": "../../../docs/ngc1980/reference/c130h/usaf-c130a-late-3view-corrected-top.png",
+ "out": "trace-top.json",
+ "source": "the same T.O. figure after correct.mjs, its top view rotated 90 deg clockwise (nose left). Scale 39.64 px/m from the 132 ft 8 in span (tips px 166 / 1769)",
+ "frame": "as side.config.json; top centre line py 960; nose px 1391.8; the wing (z -1.4 .. 3.9) and the tailplane (z 11.6 ..) are left out (null)",
+ "threshold": 170, "eraseLen": 500, "dilate": 2,
+ "top": { "x0": 1393, "x1": 2560, "rows": [100, 1800], "s": 39.64, "xRef": 1391.8, "zRef": -12.78, "centrePx": 960, "probe": [0], "exclude": [[-1.4, 3.9], [11.6, 18]] }
+}

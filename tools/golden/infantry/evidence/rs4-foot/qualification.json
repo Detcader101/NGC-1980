@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "status": "QUALIFIED",
+  "implementation_commit": "ab7284c9ce169e94f93a1755d202569cb342d52d",
+  "parent_qualified": "17d4bb0ec27d380205ed66b0f4f83f1e28bce908",
+  "branch": "ngc/native-infantry-rs4",
+  "workspace": {
+    "passed": 577,
+    "failed": 0,
+    "ignored": 2
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_all_targets": true,
+    "cargo_jobs_max": 6
+  },
+  "goldens": {
+    "files": 73,
+    "cases": 7687,
+    "steps": 17835,
+    "bytes": 132744869,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 73,
+    "previous_71_hashes": "unchanged",
+    "audit": "pass",
+    "frozen": true
+  },
+  "walker": {
+    "independent_steps": 968,
+    "restored": 44454,
+    "restored_exact": 44454,
+    "next": 44504,
+    "next_exact": 44504,
+    "world_arguments": 208137,
+    "world_arguments_exact": 208137,
+    "outside": 0
+  },
+  "platform": {
+    "pure_transform_cases": 512,
+    "independent_steps": 44,
+    "restored": 710,
+    "restored_exact": 710,
+    "next": 2506,
+    "next_exact": 2482,
+    "world_arguments": 264,
+    "world_arguments_exact": 264,
+    "outside": 0,
+    "worst_relative_error": 7.33e-16
+  },
+  "original_footbench_assertions": {
+    "source": 28,
+    "native": 28,
+    "bounds": "unchanged"
+  },
+  "release_costs": {
+    "units": "microseconds",
+    "warmups": 256,
+    "samples": 4096,
+    "columns": [
+      "min",
+      "mean",
+      "worst"
+    ],
+    "Walker::step/walking/road/flat/1-60s": [
+      2.53,
+      2.678931,
+      29.601
+    ],
+    "RichMarine::step/healthy/rifleman/stand/flat": [
+      25.52,
+      33.212135,
+      599.312
+    ],
+    "MarineAi::update/13-members/forced-think/no-targets": [
+      41.12,
+      53.98867,
+      162.344
+    ],
+    "FieldCare::step/9-healthy-members/no-casualty": [
+      0.47,
+      0.565901,
+      24.7
+    ],
+    "PlacementState::step/rifle/walk/no-events": [
+      0.58,
+      0.642991,
+      92.302
+    ],
+    "EventQueue/new-shot-enqueue-and-take": [
+      0.12,
+      0.135804,
+      1.12
+    ],
+    "action_sample/M16A1/tactical/L": [
+      0.06,
+      0.365284,
+      23.231
+    ],
+    "ActionState::step/M16A1/tactical/warm": [
+      3.91,
+      4.713245,
+      36.751
+    ],
+    "Viewmodel::update/M16A1/walk/warm/no-events": [
+      4.65,
+      5.166355,
+      46.275
+    ],
+    "pose_skeleton/M16A1/high/stand/flat-ground": [
+      13.3,
+      14.425276,
+      98.702
+    ]
+  },
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "37475a44788fc7550306c372bcb06cb48af8a726de81e0d37ea803de23640770",
+    "native/crates/ngc-infantry/examples/runtime_costs.rs": "d07a311db433a5a448b0a99f15b504cbfbe8884e5e88d7dcf49c92ba5ccb7897",
+    "native/crates/ngc-infantry/src/footplatform.rs": "ae607c2a08fe083cba123ca3d15e14ecc6f7e41fe909c716e8ed6d6ffeb289ff",
+    "native/crates/ngc-infantry/src/footsim.data.json": "9195a0f1b9b7b7fe52737126bf78ce9a2593276b0eef0645c76c76f62fa7552d",
+    "native/crates/ngc-infantry/src/footsim.rs": "37929dddce9debb1d50aa196b54ba23c26b870b5087a1ca9fdd968f8b6da1450",
+    "native/crates/ngc-infantry/src/lib.rs": "2e791abf12d59561ed064fc60a42d8e943d7bed6a09b01af0e3ce5d0719f4c50",
+    "native/crates/ngc-infantry/tests/foot_support/mod.rs": "2ebd062c163e18f977105b93dc34a934ffe98876317f67ea11cce590a91d8212",
+    "native/crates/ngc-infantry/tests/footbench.rs": "a17db3c86e125021aad4835291dfa59acaa3a5dec5c2fd3e91d290f881a725db",
+    "native/crates/ngc-infantry/tests/footplatform.rs": "6b65304083dd7b7775e6135cf67f3cf13c99af891aeccfbeda777e9e70abf4c6",
+    "native/crates/ngc-infantry/tests/footsim.rs": "0cab44a0186f71613df242e9ecc3ca5b52745ad6a51f71bf92849b252e6dbe93",
+    "native/golden/infantry/footplatform.reference.json": "52097c534f677e3e195a0815ae6bff6aa3cf49748c9e787e8570e97bcea3c94b",
+    "native/golden/infantry/footsim.reference.json.gz": "9c53443e0468f1dab62d9e4626514a3177536f36d6032ca37763360ef8bba5a9",
+    "tools/golden/infantry/_support/foot-state.mjs": "c8a6704ae335af01c76e2dc8621c2e10eea880ce9de7a3bf858278740e04251d",
+    "tools/golden/infantry/_support/foot-world.mjs": "1f4b6aeda0e18e71bb2925c02da6a493ff590305859934d41fd90146ffdc6103",
+    "tools/golden/infantry/_support/run.mjs": "28d77f65762678633b897189a794f19bf8f1a95fe981733f45dd368d70e582f1",
+    "tools/golden/infantry/evidence/rs4-foot/state.json": "cdacd3ab463afc241603d6e0cf4f64657a6249340077562feaae0f362d8a26b7",
+    "tools/golden/infantry/footplatform.mjs": "988f57fdbda346379b7b1b82676c7b8a8cc9bdb17489d1427162ca35f2d151a9",
+    "tools/golden/infantry/footsim.mjs": "9e13a567ca11f2a759f2f57d6f990a82600c6f23ff619baf55dc9f099e659e55",
+    "tools/golden/infantry/golden-manifest.json": "886daeaa5093c4a7547e1bae5626214bdf7b3c4fb153315737432a766c0a9eba"
+  },
+  "evidence": {
+    "audit-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/audit-pre.log",
+      "bytes": 136,
+      "sha256": "5753cf0cf09581a57f564a7061a3bc29c616dc0a9ef53bda991239e73646819f"
+    },
+    "audit.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/audit.log",
+      "bytes": 136,
+      "sha256": "5753cf0cf09581a57f564a7061a3bc29c616dc0a9ef53bda991239e73646819f"
+    },
+    "bench-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/bench-first.log",
+      "bytes": 1960,
+      "sha256": "7228b1943ca9cc7eb061b7bbaff046f312e3ee6ce8d648ff9098edabb7110e14"
+    },
+    "clippy-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/clippy-pre.log",
+      "bytes": 177,
+      "sha256": "f9b2689aae69f6a9add0cfd62495aeba8f53dd82bba5f7100f21e4d8c7e7d2da"
+    },
+    "clippy.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/clippy.log",
+      "bytes": 70,
+      "sha256": "31572136c18a3d64d3961b792e0860b281c093f3d378c7358ca796f6977f5bb2"
+    },
+    "compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/compile-first.log",
+      "bytes": 177,
+      "sha256": "0ecef284657128c4d0c20a20cbb2784d21c694b72b785c0577991b98cc52987d"
+    },
+    "determinism.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/determinism.log",
+      "bytes": 22150,
+      "sha256": "6deb17f2c2a6662974fc3dfd3650c6bdab0840efa745a5e3a74ba33dba640eef"
+    },
+    "export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/export-first.log",
+      "bytes": 10630,
+      "sha256": "ef4dfd20289091b4ea4a4eb37e5459889ceada0455aab588df9cc203d87e1328"
+    },
+    "export-platform-identity-corrected.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/export-platform-identity-corrected.log",
+      "bytes": 150,
+      "sha256": "cb1446228492817ee9ac3a30c0d078f704b2a04af2a54a41e1f0c55255e01a8c"
+    },
+    "fmt.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "frozen-check.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/frozen-check.log",
+      "bytes": 64,
+      "sha256": "2958d90cf8b72e2904fbe8705c4f115112811fa3cbb167f6cb8cee896dcdda3c"
+    },
+    "platform-compile-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/platform-compile-first.log",
+      "bytes": 177,
+      "sha256": "3f2c3691792555a47ce7baddefc7c0d00deea8059e5857e65a30aa92199691dc"
+    },
+    "platform-export-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/platform-export-first.log",
+      "bytes": 153,
+      "sha256": "acfae98445c6c5836cfcdeaf148977272ae9c3e459fa380c09598d61e7c6717e"
+    },
+    "platform-replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/platform-replay-first.log",
+      "bytes": 1567,
+      "sha256": "8b803fea1e6593c0a1ae5f83442d66df1ec026f294ccc3fc0441875fcc4a4a1f"
+    },
+    "presentation-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/presentation-costs.log",
+      "bytes": 878,
+      "sha256": "0cfe4fd5d7b3c1132971c97878dd3bcc1bd9f1a81fe7e169db0faf253371f6d2"
+    },
+    "replay-first.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/replay-first.log",
+      "bytes": 109652,
+      "sha256": "6e3e8afda3f4d251fcec743a3206fcc16e1094a33fad37282a9f840c1236a3c7"
+    },
+    "runtime-costs-pre.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/runtime-costs-pre.log",
+      "bytes": 778,
+      "sha256": "a1128494b30791914104bc294fc61319893ddc8308f982a5d0b8437106c5b712"
+    },
+    "runtime-costs.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/runtime-costs.log",
+      "bytes": 671,
+      "sha256": "5299cc11c3d4aebb8bcead5d6101fc2df341e4c8d483725e20ae9ec4af40d6d5"
+    },
+    "scoped.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/scoped.log",
+      "bytes": 3242,
+      "sha256": "d32ec5d4693afa2faf140cb6e2031d77362117bbb0cd0ecf2e207ca69fb61be7"
+    },
+    "source-footbench.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/source-footbench.log",
+      "bytes": 2077,
+      "sha256": "4829717ee5d1da163b9db512904c41bfa88bd230de3523f2a8f38ac692a4b8da"
+    },
+    "state.json": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/state.json",
+      "bytes": 9438,
+      "sha256": "cdacd3ab463afc241603d6e0cf4f64657a6249340077562feaae0f362d8a26b7"
+    },
+    "windows-gnu.log": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/windows-gnu.log",
+      "bytes": 1145,
+      "sha256": "2d23d63e1ae7a0d10ddf6f38002de2c40b5f4a6a048aeb7516c49d9d197cdb1d"
+    },
+    "workspace.log.gz": {
+      "file": "tools/golden/infantry/evidence/rs4-foot/workspace.log.gz",
+      "bytes": 14698,
+      "sha256": "c6f8687c276c136f4cd246d5e352d046ea0751cc919090f047c2f06d92fd96c9"
+    }
+  }
+}

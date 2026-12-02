@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "implementation_commit": "a2983f8ddfe74f3886a073c42c3771d3cab2dbc7",
+  "parent_qualified": "a02364ee18bd8e89f315d30c991f7dec4ca99cae",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "scope": "FIG body ladder/swim/aid overlay, grenade throw/recover/spoon overlay, actual dressing/grenade display models and original standalone arm reach assertions",
+  "workspace": {
+    "passed": 549,
+    "failed": 0,
+    "ignored": 2,
+    "doctests": "included clean"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_infantry_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio": true,
+    "cargo_jobs_max": 6
+  },
+  "domain_goldens": {
+    "files": 64,
+    "cases": 5554,
+    "steps": 15684,
+    "bytes": 130848697,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 64,
+    "previous_62": "unchanged",
+    "audit": "pass"
+  },
+  "modules": {
+    "body_overlay": {
+      "cases": 10,
+      "steps": 126,
+      "restore_values": 27072,
+      "restore_exact": 27072,
+      "next_values": 27063,
+      "next_exact": 26395,
+      "outside": 0,
+      "tolerance": "DEFAULT; printed relative statistic2 on near-zero Euler is within fixed absolute floor"
+    },
+    "body_pad": {
+      "geometries": 1,
+      "buffers": 4,
+      "hash_equal": 4,
+      "attribute_values": 192,
+      "attribute_exact": 192,
+      "model_values": 28,
+      "model_exact": 28
+    },
+    "throw_overlay": {
+      "cases": 5,
+      "steps": 160,
+      "restore_values": 70004,
+      "restore_exact": 70004,
+      "next_values": 70008,
+      "next_exact": 69070,
+      "outside": 0,
+      "worst": 1.715e-14
+    },
+    "throw_model": {
+      "geometries": 10,
+      "buffers": 40,
+      "hash_equal": 40,
+      "attribute_values": 5104,
+      "attribute_exact": 5104,
+      "model_values": 370,
+      "model_exact": 370
+    }
+  },
+  "original_assertions": {
+    "body_motion_predicates": 4,
+    "stationary_swim_frames": 1200,
+    "scull_max_frame_step": 0.0021239217586057377,
+    "scull_bound": 0.003,
+    "exit_bound": 0.004,
+    "arm_reach_fixtures": 48,
+    "thresholds": "unchanged"
+  },
+  "open": [
+    "Full stepped viewmodel and coupled original benches",
+    "Remaining peripheral rules/assertions",
+    "Canvas last; phase2 parked"
+  ],
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "2d1b396d1114b18f7562ca9e8a98c8d74734fafd15417c9f9ac8d31fcf7a60f0",
+    "game/js/units/infantry/bodyvm.js": "06c3cf696554e023a18579cd9c9a292b4d43f2e39af68a51d9dd4332f0048331",
+    "game/js/units/infantry/throwvm.js": "f1ebeae8660d9fd4dceb63b06e345b20d1aba583709cf4b2d00d8125833e23eb",
+    "game/js/units/infantry/viewmodel.js": "8075f093a6da2a96f53ddfdb7d8ee30a94f404c972a4719cc30b0165bf1b4461",
+    "native/crates/ngc-infantry/src/bodyvm.rs": "8f4d273b3c789ca85294708a2f40124086f94cb6d0e63a7a2fe7352710a63d72",
+    "native/crates/ngc-infantry/src/lib.rs": "88eb4d5c09ac73668ad3ffd9af4f6964518c55c545ba79d8fda7d7304c5769e3",
+    "native/crates/ngc-infantry/src/throwvm.rs": "c9ceaec83dc529dd0daae2fc604bc68f41b3f5e2e15cb922a39ce9efe0feafc3",
+    "native/crates/ngc-infantry/tests/bodyvm.rs": "0644103d7a0beb8e2ee667d9bf673c5b19287bdc2cd05dc8669fe352299f0b63",
+    "native/crates/ngc-infantry/tests/fp_arm_bench.rs": "f28006efbf74ba1e6a12f4f250b68ff1cbdf7a61903f3fe8859c02144178000e",
+    "native/crates/ngc-infantry/tests/third_person_grip.rs": "8fa1eb53fd9180a93193b894fbe283941b24a9357844a5a3b9296a5a373a260b",
+    "native/crates/ngc-infantry/tests/throwvm.rs": "bb1fb5a0aa7e4741c8d2473ccae707d57935a96e45ba8d1b6d09db7a8557191e",
+    "native/golden/infantry/bodyvm.reference.json": "4a09a852de1165a8d8658c241d0d47203c7f8cb0e835bd82ae3f1ed004e8c53b",
+    "native/golden/infantry/throwvm.reference.json.gz": "16a08927d245fd7d05a3ed8f77f4ff14baf7a67101e8b1353c3c9ebe5d900bc9",
+    "tools/golden/infantry/_support/run.mjs": "df280a772174da247b25d756876fe5960051ab177e29782704f62847fc09933c",
+    "tools/golden/infantry/_support/throw-state.mjs": "9df1a23add4a6ffc3c31f681b7e38886ae2d1c3fdd39a849f34107635ce4c5be",
+    "tools/golden/infantry/bodyvm.mjs": "27cfeaaec4c6ac1e772e4a27fbf6f4caeeec5df4acde4d3149596e2a4d7dd5b4",
+    "tools/golden/infantry/golden-manifest.json": "04fb861b6707e76fdce2265b3bcc874942bfed8bad83ad484d04b41e0835efa5",
+    "tools/golden/infantry/throwvm.mjs": "24f3872a72fc8a9f8a75a497a30cf38f69574a559b46662dfc6ddd0518891682",
+    "tools/infantryanimationbench.mjs": "0e7e12b4d7fc347b81077619e6579f34fe7be1c042773abe6958b522444d8140",
+    "tools/infantrymotionbench.mjs": "08a71930377a3760e139a9451d33229e41aba9d383ff8fc545ddba9477a40880"
+  },
+  "evidence": {
+    "workspace": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/workspace.log.gz",
+      "bytes": 384290,
+      "sha256": "17a9c608c41597471b168e38703412da8a174c7559f91ba5bbd866553fec4eaf",
+      "raw_bytes": 13786489,
+      "raw_sha256": "2747f8ea9ebf953ab4be3cc26d3b793d4dcdd6ce897faa8d199fe4e42bfc76ce"
+    },
+    "clippy": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/clippy.log",
+      "bytes": 70,
+      "sha256": "31572136c18a3d64d3961b792e0860b281c093f3d378c7358ca796f6977f5bb2"
+    },
+    "fmt": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/fmt.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "windows": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/windows.log",
+      "bytes": 177,
+      "sha256": "0723ab6faa350ff7be76860e0603398b89c6c38d81f8a16c528c00a6ae05235a"
+    },
+    "goldens": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/goldens.log",
+      "bytes": 19418,
+      "sha256": "47427d2524927d5273142389238e38dd28f30ab2f213781c27ea664fd6d367d0"
+    },
+    "saved": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/saved.log",
+      "bytes": 9689,
+      "sha256": "ac37961408c9dba60a1143a6ffa2d2b434d6a2bf2662facd351a53af634aa06f"
+    },
+    "audit": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/audit.log",
+      "bytes": 136,
+      "sha256": "a354624ecf5d6ad0b754d65ef79bed7af4acb9d2fcdaa2c07000984f5d9e42cb"
+    },
+    "previous": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/previous.log",
+      "bytes": 42,
+      "sha256": "4ef528ee908a437d903a93535f3984100269d24ede834bb28d4b96a36b8dea7f"
+    },
+    "scoped": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/scoped.log",
+      "bytes": 2454,
+      "sha256": "25b2f70d430a890dc807b427ed0ae3cd2cb036aa3c493038dc4c9ed2b423ca5f"
+    },
+    "body_first_compile": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/body_first_compile.log",
+      "bytes": 464,
+      "sha256": "4ee7249578a8a7ca66f44922522acdeab3ed94c085a81f6c26d399bad28edfb5"
+    },
+    "body_replay": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/body_replay.log",
+      "bytes": 898,
+      "sha256": "bb741b9381080c1228769e7ef67eab160ba3f9b29cf394c60bf617995058e1ae"
+    },
+    "throw_first_compile": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/throw_first_compile.log",
+      "bytes": 2104,
+      "sha256": "0db4df1d2231b7b41c5e3dc492a740cd4b65d956b0104e8fc765d11877ce336f"
+    },
+    "throw_first_test_compile": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/throw_first_test_compile.log",
+      "bytes": 735,
+      "sha256": "cc4529395b35ca5c9a38da33cb44ddc08287b55b65173b93841a0d449add6681"
+    },
+    "throw_replay": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/throw_replay.log",
+      "bytes": 1081,
+      "sha256": "f44d8b196029f8c367db1d6222924d7bce1dfaa77ba90a91bea053765c29f700"
+    },
+    "arm_original": {
+      "file": "tools/golden/infantry/evidence/rs4-body-throw/arm_original.log",
+      "bytes": 535,
+      "sha256": "0bec85c67088ce126e914c48610050b95f70cc21b6c10be983895955cec4fbca"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "name": "faces",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "59edeae0d82a024b8072becc4383100383d68460a7f0f914dd3cd4072ca0338b",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "tools/scenes/faces.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-faces"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:34535/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "hero0_front",
+      "file": "01-hero0_front.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 120.6,
+      "litFraction": 0.9872,
+      "colors": 277
+    },
+    {
+      "name": "eyes0_hero",
+      "file": "02-eyes0_hero.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 127.6,
+      "litFraction": 0.993,
+      "colors": 267
+    },
+    {
+      "name": "game_1m5",
+      "file": "03-game_1m5.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 118.9,
+      "litFraction": 0.9787,
+      "colors": 255
+    },
+    {
+      "name": "game_4m",
+      "file": "04-game_4m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 116,
+      "litFraction": 0.9582,
+      "colors": 221
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "__F.NF",
+      "value": 5
+    },
+    {
+      "expr": "__F.look(0, 1.655, 0, 3.021592653589793, 0.03, 0.55, 30, \"hero0_front\")",
+      "value": true
+    },
+    {
+      "expr": "__F.look(0, 1.667, 0, 3.041592653589793, 0.02, 0.26, 30, \"eyes0_hero\")",
+      "value": true
+    },
+    {
+      "expr": "__F.look(0.6, 1.605, 2, 2.941592653589793, 0, 1.5, 70, \"game_1m5\")",
+      "value": true
+    },
+    {
+      "expr": "__F.look(1.2, 1.455, 2, 2.941592653589793, 0, 4, 70, \"game_4m\")",
+      "value": true
+    },
+    {
+      "expr": "__F.stats",
+      "value": {
+        "hero/face0": 52060,
+        "hero/face1": 52060,
+        "hero/face2": 52060,
+        "hero/face3": 52060,
+        "hero/face4": 52060,
+        "hero/m1": 64822,
+        "near/face0": 18640,
+        "near/face1": 18640,
+        "near/face2": 18640,
+        "near/face3": 18640,
+        "near/face4": 18640,
+        "near/m1": 22050,
+        "crew/face0": 12264,
+        "crew/face1": 12264,
+        "crew/face2": 12264,
+        "crew/face3": 12264,
+        "crew/face4": 12264,
+        "crew/m1": 14564,
+        "mid/face0": 6448,
+        "mid/face1": 6460,
+        "mid/face2": 6452,
+        "mid/face3": 6444,
+        "mid/face4": 6472,
+        "mid/m1": 8312,
+        "crew/marine": 14564,
+        "crew/heloPilot": 11313,
+        "crew/jetPilot": 13532,
+        "crew/deck": 10973,
+        "crew/sailor": 16188,
+        "crew/officer": 12372,
+        "crew/pilot": 9292,
+        "crew/tanker": 10288,
+        "near/marine": 22050,
+        "near/heloPilot": 18513,
+        "near/jetPilot": 22182,
+        "near/deck": 18205,
+        "near/sailor": 22042,
+        "near/officer": 18162,
+        "near/pilot": 15682,
+        "near/tanker": 16722,
+        "near/civil0": 18308,
+        "near/civil1": 18308,
+        "near/civil2": 18308,
+        "near/civil3": 18308,
+        "near/civil4": 18308,
+        "buildMs": 5034,
+        "bankCurrent": true
+      }
+    }
+  ],
+  "expects": [],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T08:00:49.973Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 0/0 expects, 0 page errors, 0 console errors",
+  "durationMs": 45143,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/before-faces"
+}

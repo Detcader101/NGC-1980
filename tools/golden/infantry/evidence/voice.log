@@ -1,0 +1,15 @@
+SKIP optional generated-bank integrity: run node tools/voice-build.mjs locally to include these six checks. Hook checks still run.
+PASS own door gun action belongs to gunner
+PASS Huey hit produces urgent directional call
+PASS Tomcat lock, Phoenix and engine failure use RIO intercom
+PASS AI modex has its own radio identity
+PASS Hornet launch and tower departure
+PASS nearby actual plane captain speaks
+PASS player reload and grenade call-outs
+PASS command board and controller identity
+PASS ground event stream provides relative contact and casualty calls
+PASS narrow door leaves muffle speech
+PASS villagers sharing a doorway remain different people
+PASS villager identities persist between polls
+PASS different vehicle crews have separate identities
+13/13 passed

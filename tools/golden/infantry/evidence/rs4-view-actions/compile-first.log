@@ -1,0 +1,9 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0063]: missing field `action_identity` in initializer of `Weapon`
+   --> crates/ngc-infantry/src/weapons.rs:383:25
+    |
+383 |             let mut w = Self { state: Value::Null, rng: self.rng.clone(), gl: None, malf_base: None, binding: None };
+    |                         ^^^^ missing `action_identity`
+
+For more information about this error, try `rustc --explain E0063`.
+error: could not compile `ngc-infantry` (lib) due to 1 previous error

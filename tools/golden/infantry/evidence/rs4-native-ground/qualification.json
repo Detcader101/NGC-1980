@@ -1,0 +1,72 @@
+{
+  "profiles": [
+    "EquipmentProfile::NativeFixedM16",
+    "GroundProfile::NativeGroundContact"
+  ],
+  "default_profiles": "Source",
+  "default_workspace": [
+    620,
+    0,
+    2
+  ],
+  "final_command_exit_code": 0,
+  "native_tests": 5,
+  "fixed_equipment_poses": 140,
+  "ground_contact_poses": 60,
+  "retained_fps": [
+    60,
+    150,
+    360
+  ],
+  "fixed_equipment_meshes": 7,
+  "fixed_equipment_vertices": 7236,
+  "vertex_budget": 8000,
+  "rifle_triangles": 1800,
+  "bake_cache_capacity": 16,
+  "source_fixtures_unchanged": 89,
+  "source_fixture_cases": 9238,
+  "source_fixture_steps": 20032,
+  "source_tolerance_waivers": 0,
+  "commands": [
+    "cargo fmt --all --check",
+    "cargo clippy -j 6 -p ngc-infantry --all-targets -- -D warnings",
+    "cargo test -j 6",
+    "cargo check -j 6 -p ngc-infantry -p ngc-radio --all-targets --target x86_64-pc-windows-gnu",
+    "cargo test -j 6 -p ngc-infantry --test native_crowd --test native_crowd_ground -- --nocapture",
+    "cargo run -j 6 --release -p ngc-infantry --example crowd_costs",
+    "node tools/golden/infantry/_support/audit.mjs",
+    "git diff --exit-code -- native/golden"
+  ],
+  "all_commands_exit": 0,
+  "scope": "Engine-free crate APIs. No importer/renderer/GPU/world-terrain timing or gain. Static native low-pose endpoints on actor-root plane, not uneven terrain/stance-route/ADS weld. Source seated rig remains independent. Root scale is selected at construction; rebuild before import for new stature. Prep outside visible frames. Source paths/defaults/fixtures remain unchanged.",
+  "resolved_candidates": [
+    "50mm far-hand grid failed proposed4mm contact; qualified8mm hands used without relaxing bounds",
+    "Unreduced29111-vertex crowd reduced to7236 before qualification",
+    "Native skin-tone baking corrected and all tests rerun on final code"
+  ],
+  "hashes": {
+    "audit.log.gz": "bfcefeb86429808d73b263556bf004de1e2cd9b323e532cf1b9b0235b9c2ff81",
+    "clippy.log.gz": "1761a46c5538e11fb2791c7a39e4e79c607fc7857255715b9b56d9e6afd76fd0",
+    "contact.log.gz": "026926d994ec33f8d3751075baac83c50ed48ee27f8018d55cdf26bdfb0a9e7a",
+    "crowd-clippy-first.log.gz": "976c96d771845d7253548cf6008ad3253c4b7c2ccfa7deaf456174a19609d492",
+    "crowd-clippy.log.gz": "86f5d481f328d5138d3b2da6be42f64f5ac9585e7cc36c057eb183e828ee106e",
+    "crowd-reduced-release.log.gz": "996f5e0a6de2ddd56e375a789f4ac3b248ab96a1012a83fc9e81765a18040964",
+    "crowd-reduced-test.log.gz": "03c887b5c575b1f61c6915ce3996c6ccd219aba74602afae11b87a82538a10d2",
+    "crowd-release.log.gz": "51600fc02f0e988535e4c0087ebc563746c4cca7e8d45d544f01b0ce55cd3c2b",
+    "crowd-windows.log.gz": "3d73ae28931afe3505b26a6765ddf20a37072990383afbc27f370ea85525a3e4",
+    "crowd-workspace.log.gz": "929c714c792f52f15f3503500e91a20b3180c0b1bd7f3e61a4896d0b4cf5d91d",
+    "fmt.log.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "native.json": "4bf0eba912b2ea241c08038145a28e8b762bda91413563f0f45bc5337b4aea7d",
+    "release.log.gz": "598128280e9fa5c37f3f34ae3894a16283a341ada974f7d308f1e7e4b5872a57",
+    "rs4-native-crowd-first.log.gz": "15295356ae4753e95c0eec9ddcea9ea213f7b14d43abdf4f6f6086625b438731",
+    "rs4-native-crowd-fourth.log.gz": "f1e3b9e9bb5e134c4cff83271795f5c2ab1f2cca8dfd050e8cd36e1fe5989b66",
+    "rs4-native-crowd-second.log.gz": "29ddd322268a08f38e16554b47fc6e2faec35629f05a8e351e4838b5e0629df9",
+    "rs4-native-crowd-third.log.gz": "51b58d59c77ac9c2b789a312afe45cfaf847a4490cb7f5443026a1d84ccdcbfe",
+    "rs4-native-ground-first.log.gz": "c7fd52071ea303bc9042ffdb2b682a036be3af5bf15ff0d9092adcf03e1d6dc4",
+    "rs4-native-ground-second.log.gz": "4fa28b60b8b4809ae84eb2aaa5ce6eef71759c0dbb258f1d96e4be74c975a502",
+    "rs4-native-ground-third.log.gz": "15b4bd113572e0df7bc519daf04848cb54bfbbc4f183bef67d5ca90c3d9e04d1",
+    "windows.log.gz": "e4a1c2ff617e1848dab88d20dce94a09dfecd21b5cec40722e7db3a9196e7b58",
+    "workspace-before-tint.log.gz": "cae88d0a378441e0f9b8b46c58a15bd9b5541f75ae978ef010b758fa2a812e68",
+    "workspace.log.gz": "7b774c718bfcd53f8ec8123b778fd2eb4068e5b583bcdcce5b494d3c7e33333c"
+  }
+}

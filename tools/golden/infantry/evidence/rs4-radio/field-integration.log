@@ -1,0 +1,40 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.01s
+     Running tests/fieldstations.rs (native/target/debug/deps/fieldstations-11322a652adbf2b4)
+
+running 3 tests
+PASS move uses the real AI take objective, so arrival is recognized
+PASS ground squad cannot walk between islands
+PASS rally snapshots actual Command position
+PASS formation message changes squad formation
+PASS cease fire persists on squad
+PASS new movement does not silently resume fire
+PASS explicit resume returns fire decisions to squad leader
+PASS contact report has no access to hidden world enemies
+PASS stale perception is reported as last known, never current visual
+PASS named map point reaches actual ground controller
+PASS invalid map coordinates rejected
+PASS new war clears all orders, traffic and map points
+PASS new war resets unit callsigns
+PASS roster jet recall stays active while crew flies home
+PASS duplicate active recall cannot create another watcher or recall execution
+PASS roster jet recovery completes only when parked on deck
+PASS pilot takeover cancels automated jet recovery task
+PASS jet lost during recovery fails the task
+PASS Huey structured host result retains its actual recovery watcher
+PASS Huey recovery task follows host landing outcome
+test original_ground_radio_and_roster_recovery_assertions ... ok
+32 independently restored field actions/watch steps
+field stations exact independent restores: 8037 values, 8037 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+field source descriptors, actions, contacts and watchers: 11438 values, 11438 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_field_contacts_factories_and_independent_watch_steps ... ok
+PASS thirteenth immediate movement cannot execute or allocate a watcher
+PASS cease fire remains available with twelve open tasks
+PASS new movement reuses the same squad’s task slot
+PASS hold remains available and immediately closes superseded movement
+PASS freed movement slot accepts another squad
+PASS repeated immediate orders retain bounded history and live watchers
+test original_twelve_open_tasks_and_forty_history_limits ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+

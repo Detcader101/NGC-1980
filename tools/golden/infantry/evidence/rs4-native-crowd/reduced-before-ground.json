@@ -1,0 +1,157 @@
+{
+  "rows": [
+    {
+      "cached_build": {
+        "mean_us": 6.3360625,
+        "min_us": 6.09,
+        "samples": 64,
+        "worst_us": 6.8709999999999996
+      },
+      "cold_build_observation_us": 9595.15,
+      "meshes": 6,
+      "pose_lite": {
+        "mean_us": 0.09177197265624466,
+        "min_us": 0.08,
+        "samples": 4096,
+        "worst_us": 10.51
+      },
+      "profile": "Source",
+      "state": "stand",
+      "vertices": 5217
+    },
+    {
+      "cached_build": {
+        "mean_us": 6.3360625,
+        "min_us": 6.09,
+        "samples": 64,
+        "worst_us": 6.8709999999999996
+      },
+      "cold_build_observation_us": 9595.15,
+      "meshes": 6,
+      "pose_lite": {
+        "mean_us": 0.1857951660156273,
+        "min_us": 0.18,
+        "samples": 4096,
+        "worst_us": 0.24
+      },
+      "profile": "Source",
+      "state": "walk",
+      "vertices": 5217
+    },
+    {
+      "cached_build": {
+        "mean_us": 6.3360625,
+        "min_us": 6.09,
+        "samples": 64,
+        "worst_us": 6.8709999999999996
+      },
+      "cold_build_observation_us": 9595.15,
+      "meshes": 6,
+      "pose_lite": {
+        "mean_us": 0.19119287109373842,
+        "min_us": 0.16999999999999998,
+        "samples": 4096,
+        "worst_us": 28.791
+      },
+      "profile": "Source",
+      "state": "kneel",
+      "vertices": 5217
+    },
+    {
+      "cached_build": {
+        "mean_us": 6.3360625,
+        "min_us": 6.09,
+        "samples": 64,
+        "worst_us": 6.8709999999999996
+      },
+      "cold_build_observation_us": 9595.15,
+      "meshes": 6,
+      "pose_lite": {
+        "mean_us": 0.12845947265624746,
+        "min_us": 0.12,
+        "samples": 4096,
+        "worst_us": 0.16
+      },
+      "profile": "Source",
+      "state": "prone",
+      "vertices": 5217
+    },
+    {
+      "cached_build": {
+        "mean_us": 11.315265624999999,
+        "min_us": 10.530000000000001,
+        "samples": 64,
+        "worst_us": 14.68
+      },
+      "cold_build_observation_us": 103985.067,
+      "meshes": 7,
+      "pose_lite": {
+        "mean_us": 0.08959423828124514,
+        "min_us": 0.08,
+        "samples": 4096,
+        "worst_us": 0.12
+      },
+      "profile": "NativeFixedM16",
+      "state": "stand",
+      "vertices": 7236
+    },
+    {
+      "cached_build": {
+        "mean_us": 11.315265624999999,
+        "min_us": 10.530000000000001,
+        "samples": 64,
+        "worst_us": 14.68
+      },
+      "cold_build_observation_us": 103985.067,
+      "meshes": 7,
+      "pose_lite": {
+        "mean_us": 0.18914184570312761,
+        "min_us": 0.18,
+        "samples": 4096,
+        "worst_us": 12.39
+      },
+      "profile": "NativeFixedM16",
+      "state": "walk",
+      "vertices": 7236
+    },
+    {
+      "cached_build": {
+        "mean_us": 11.315265624999999,
+        "min_us": 10.530000000000001,
+        "samples": 64,
+        "worst_us": 14.68
+      },
+      "cold_build_observation_us": 103985.067,
+      "meshes": 7,
+      "pose_lite": {
+        "mean_us": 0.18800927734373818,
+        "min_us": 0.16999999999999998,
+        "samples": 4096,
+        "worst_us": 24.17
+      },
+      "profile": "NativeFixedM16",
+      "state": "kneel",
+      "vertices": 7236
+    },
+    {
+      "cached_build": {
+        "mean_us": 11.315265624999999,
+        "min_us": 10.530000000000001,
+        "samples": 64,
+        "worst_us": 14.68
+      },
+      "cold_build_observation_us": 103985.067,
+      "meshes": 7,
+      "pose_lite": {
+        "mean_us": 0.13007397460937123,
+        "min_us": 0.12,
+        "samples": 4096,
+        "worst_us": 0.49
+      },
+      "profile": "NativeFixedM16",
+      "state": "prone",
+      "vertices": 7236
+    }
+  ],
+  "scope": "CPU crate only;64cached-build samples after8warmups,4096pose calls after256warmups at150fps. Actual construction, drop excluded. One cold observation, process-wide immutable caches may be warm. Cached builds reuse same scale/variant; cache retains at most16 distinct bakes. No matrices/importer/renderer/worldterrain. Source and native retain exact source lite pose rules; ground correction is a separate profile."
+}

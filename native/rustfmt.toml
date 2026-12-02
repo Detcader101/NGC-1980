@@ -1,0 +1,3 @@
+# Ported expressions keep the shape of the JS line they came from: wide lines, nothing reflowed by heuristics.
+max_width = 120
+use_small_heuristics = "Max"

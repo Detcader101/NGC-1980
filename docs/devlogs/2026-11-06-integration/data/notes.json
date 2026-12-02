@@ -1,0 +1,98 @@
+{
+  "title": "2026-11-06 integration: bug fixes, the first people pass, and the test campaign",
+  "date": "2026-11-06",
+  "summary": "Two branches reached the playable experimental build today: ngc/bugsweep-2 (six game fixes found by a bug sweep) and Sol's figure-quality phase 1 (uniform, vest, webbing, boots, blinking, seated grips, lighter figures). This report shows the gate runs on the integration head, the smoke runs on the final merge, and what the wider test campaign found before the session closed out.",
+  "reproduce": "From tools/ in a checkout of ngc/shader-library: CHROME_PATH=<chrome-headless-shell wrapper> SNAP_NAV_MS=120000 node snap.mjs scenes/<smoke.json|wheeledgame.mjs|armorgame.mjs|foot.mjs> --no-benchmark. Gate runs used the integration head 192dd9d; smoke runs used 6713a5b (integration) and 98000d4 (experimental). Node checks: node tools/check.mjs syntax | types | bench.",
+  "changes": [
+    {
+      "title": "Bug sweep fixes now in the build (ngc/bugsweep-2)",
+      "change": "The deck jeep no longer spawns nose-to-tail with the parked M35 (deck park 2 moved aft); enemy freighters no longer shove the KRAKEN carrier inland; transport helicopters limit their speed to what they can climb over; the M1A2 pivots in neutral again; a farm track no longer climbs a 14 m step. Sixteen node benches that had gone stale or exposed real faults were fixed.",
+      "observed": "The M113 rides the moving carrier deck with its commander on the .50, parked clear of the other vehicles. The armour mission ran start to finish.",
+      "checks": [
+        "armorgame 18/18, 0 page errors (integration head 192dd9d)",
+        "smoke 5/5",
+        "node benches 88/91 on the bug-sweep branch against 73/91 on the base; the three remaining are two prone-body checks Sol has since fixed and one environment setting"
+      ],
+      "limitations": [
+        "SwiftShader software rendering at 1-2 fps: no frame-time claims.",
+        "The full scene suite had reached 35 of 256 scenes at closeout; five failures there are being triaged (airfly, two bug-sweep probes, the war probe, the Huey cockpit switch scene)."
+      ],
+      "media": [
+        {
+          "run": "armorgame",
+          "shot": "m113-on-the-moving-deck",
+          "label": "192dd9d",
+          "caption": "M113A2 parked on the ALBATROSS deck under way, commander at the .50, deck crew at the bow catapults.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "River ford: the leg finally runs, and fails by one centimetre",
+      "change": "The wheeled-vehicle scene's shallows finder used to test the wrong point, so the ford leg never ran. The bug sweep fixed the finder.",
+      "observed": "The M151A2 drives into the surf at 12 km/h and the HUD warns TOO DEEP: the water is 0.54 m against the jeep's 0.53 m fording depth without a kit. The chosen crossing is one centimetre too deep for the vehicle, so the jeep does not come out the other side.",
+      "checks": [
+        "wheeledgame 26/27: only the 'forded in and out again' check fails"
+      ],
+      "limitations": [
+        "Open: the scene should pick water under the fording depth, or the leg should fit the deep-fording kit (G). Routed to the bug-triage agent."
+      ],
+      "media": [
+        {
+          "run": "wheeledgame",
+          "shot": "fording-chase",
+          "label": "192dd9d",
+          "caption": "M151A2 wading at 0.60 m with the TOO DEEP warning (0.54 m water against 0.53 m fording depth).",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "On foot on the carrier deck",
+      "change": "No change in this area today; the foot scene is part of the gate because Sol's stance and terrain-contact work (merged earlier today) touches every on-foot view.",
+      "observed": "Third person on the deck beside the Huey, rifle at the ready, deck crew and parked aircraft in the distance. This run predates Sol's figure-quality merge, so it shows the earlier uniform.",
+      "checks": [
+        "foot 12/12: deck under way, island roof, swim beside the hull, stern ladder, home pad, Huey door, take-off"
+      ],
+      "limitations": [
+        "The figure shown is the pre-phase-1 model; Sol's own qualification shots of phase 1 are in docs/devlogs/2026-11-06-infantry-figure-quality/."
+      ],
+      "media": [
+        {
+          "run": "foot",
+          "shot": "out-on-deck-third-person",
+          "label": "192dd9d, before the figure merge",
+          "caption": "Marine in third person on the moving deck beside the UH-1H.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Final merge: integration head and the experimental build",
+      "change": "Sol's figure-quality phase 1 merged clean into the integration head (6713a5b), which then merged into experimental (98000d4), the build on the NGC-1980 EXPERIMENTAL shortcut.",
+      "observed": "The experimental build boots to the carrier with the Huey spooling up on its spot and the deck crew around it.",
+      "checks": [
+        "smoke 5/5 on 6713a5b",
+        "smoke 5/5 on 98000d4",
+        "syntax 835/835, types 545 (baseline)"
+      ],
+      "limitations": [
+        "Not yet merged at closeout: qa-sweep (clipping tour, Tomcat pilot fix), look-polish (anti-aliasing, lamps, rocks, surf), look-materials (texture sets). main is unchanged and nothing is pushed."
+      ],
+      "media": [
+        {
+          "run": "experimental-smoke",
+          "shot": "landscape",
+          "label": "98000d4",
+          "caption": "Experimental build on boot: Huey on the deck with the rotor coming up to speed.",
+          "reviewed": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "All browser runs are SwiftShader (software WebGL) on a loaded PC: pass/fail and pictures only, no performance claims; real-GPU ?bench and a Quest ?xrbench are still owed before main.",
+    "Blueprint silhouette fits (same day): C-130H and F/A-18A pass; Huey front, F-14 wingtips, SR-71 front hump and CH-46 top are close; M60A3 and M113A2 are far from target; the car fits are not reproducible from their documented commands. Table in docs/ngc1980/findings/orchestrator.md.",
+    "The full scene suite stopped at 35 of 256 scenes (30 pass) when the session closed out; it resumes from its table."
+  ]
+}

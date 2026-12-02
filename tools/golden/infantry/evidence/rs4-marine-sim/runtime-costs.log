@@ -1,0 +1,8 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.06s
+     Running `native/target/release/examples/runtime_costs`
+Walker::step/walking/road/flat/1-60s: samples=4096 min_us=2.500000 mean_us=2.634191 worst_us=38.671000
+MarineSim::step/healthy/rifleman/walking/flat/1-60s: samples=4096 min_us=58.251000 mean_us=66.277434 worst_us=194.614000
+RichMarine::step/healthy/rifleman/stand/flat: samples=4096 min_us=26.150000 mean_us=30.766544 worst_us=105.902000
+MarineAi fixture: 13 squad members, no target/cover fixtures, force one think per call
+MarineAi::update/13-members/forced-think/no-targets: samples=4096 min_us=40.840000 mean_us=42.662787 worst_us=90.462000
+FieldCare::step/9-healthy-members/no-casualty: samples=4096 min_us=0.480000 mean_us=0.579290 worst_us=24.321000

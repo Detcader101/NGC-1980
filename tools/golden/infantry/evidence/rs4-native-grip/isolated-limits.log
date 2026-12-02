@@ -1,0 +1,15 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 1.97s
+     Running tests/native_grip.rs (target/debug/deps/native_grip-4f623545ba093172)
+
+running 3 tests
+native ADS 60fps worst weapon position step 0.010177504097m
+native ADS 150fps worst weapon position step 0.004072277062m
+native ADS 360fps worst weapon position step 0.001696866468m
+test native_ads_contact_and_weapon_motion_are_continuous_at_60_150_360_fps ... ok
+test native_option_preserves_other_weapons_special_poses_and_source_anchor_values ... ok
+native fitted grip 1620 poses: worst palm contact 0.00000000000000814m; wrist offset 0.08547514258543810m; worst elbow flex 141.509931430deg; upper/fore .30/.27m unchanged
+test native_fitted_palm_contacts_unchanged_fore_with_fixed_links_and_legal_elbows ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+

@@ -1,0 +1,15 @@
+v: 0
+seq: 3828
+t: 10.633
+kind: full
+ack: {seq: 3816, ok: true}
+task: {dest: pad-9, brg_deg: 36, dist_m: 1180, score: -211, state: running}
+head: {yaw_deg: 0, pitch_deg: -9}
+hud: {state: flying, fuel_pct: 100, nr_pct: 96, tq_psi: 54, n1_pct: 101, egt_c: 612, spd_kt: 1, vs_fpm: 1300, agl_m: 35, hdg_deg: 344, coll_pct: 60, assist: true, flags: [OVERTORQUE], hint: "OVERTORQUE  -  50 PSI IS THE LIMIT"}
+panel: {ias_kt: 2, att_deg: [6, -2], alt_ft: 150, turn_dps: 0.5, slip: 0.2, vsi_fpm: 1300, n2_rpm: 6320}
+view:
+  - {id: isl-7, brg_deg: -2, el_deg: 1, rng_m: [1300, 100], w_deg: 8}
+  - {id: isl-11, brg_deg: 35, el_deg: 0, rng_m: [2500, 400], w_deg: 4}
+ground: {drift_fwd_kt: 0, drift_right_kt: 1}
+sound: {rotor: normal, turbine: running}
+controls: {cyclic: [0.00, 0.00], collective: 0.60, pedal: 0.00}

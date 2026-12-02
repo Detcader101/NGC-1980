@@ -1,0 +1,30 @@
+PASS  a femoral bleed: the medic reaches for a tourniquet on that leg first  -  cravat -> legL (IMPROVISED TOURNIQUET, 36 s)
+PASS  the casualty's own kit is used first (doctrine): his cravat  -  cravat
+PASS  class III shock: the corpsman starts a Ringer's IV; a rifleman with the same bag cannot (corpsman only)  -  iv_lr / nothing
+PASS  a femoral bleed treated by a corpsman 15 s after the hit: alive at 30 min  -  6 treatments, 4863 ml blood, bleeding 1 ml/min, tq 2
+PASS  rich Marine: soldier.js inertia, then double time  -  0.55 m/s after 0.1 s, 2.69 at 10 s
+PASS  goes prone (a real stance transition) and fires the AR's bursts  -  135 rounds in 60 s
+PASS  reloads from his own MEDINV rig (rounds counted out of his pouches)  -  6 reloads, 36 rounds left
+PASS  a stoppage: SPORTS immediate action clears it  -  ia 1
+PASS  MEDINV decides: a graze, he fights on; an untreated femoral bleed puts him down, then kills him  -  down at 0 s, dead at 376.5 s
+PASS  self aid (FM 21-11): conscious with a femoral bleed, he twists his own cravat on as a tourniquet  -  1 self-aid, tq 1, alive after 10 min, 20 ml/min, was down while it bled
+PASS  cost: one rich Marine (rifleman at 1/30 s + medical at 10 Hz)  -  0.56 ms of CPU per simulated second
+PASS  the corpsman comes to a man down with a femoral bleed and puts a tourniquet on (buddy-aid API, by: corpsman)  -  7 treatments, tq 2, blood 4836 ml
+PASS  the casualty is alive 3.5 min later  -  bleeding 0 ml/min, cls 1
+PASS  events: medic assigned, kneels by the casualty  -  {"medic":1,"kneel":1,"treat":7}
+PASS  quiet again: he goes to the casualty collection point by the pad (walking wounded, or dragged by a buddy at BUDDY.dragSpeed)  -  walking 1 drag undefined, at the CCP, drag speed 0.97 m/s
+PASS  cheap model, nobody to help: he dies of his wounds in 4-12 min (GAME)  -  11.1 min
+PASS  cheap model with buddies: a rifleman does buddy aid (40-80 s) and he lives  -  1 treated, alive true
+PASS  his leg is gone (he can't walk): a buddy drags him to the CCP by the vest's drag strap (MEDINV BUDDY.dragSpeed)  -  drag 1, at the CCP true, 0.97 m/s
+PASS  the player bleeding near the squad: the corpsman comes to him and puts a tourniquet on his arm  -  5 treatments, bleeding 6 ml/min
+PASS  the Marines near the camera fight on the rifleman sim (shots from their real muzzles)  -  13 rich, 396 rifleman shots
+PASS  under fire: casualties call out, treat themselves, the corpsman goes to them  -  {"kia":2,"wia":1,"rtd":0,"dow":0,"selfAid":3,"treated":0,"dragged":0,"callouts":3,"treatments":0,"playerTreated":0}
+PASS  cost per rich Marine per frame (in a fight, 1/30 s frames)  -  0.020 ms per man per frame (0.60 ms per man per simulated s)
+PASS  evacuation: the wounded leave the island alive  -  1 evacuated
+PASS  attacking a held pad, the rich Marines fire (> 20 rounds in the first 20 s: the groundwar scene's check)  -  41 by 20 s, 90 by 40 s (machines 59)
+PASS  a rich Marine in a fireman's carry walks at MEDINV BUDDY.carrySpeed, not his walk  -  carry 1.21 m/s (BUDDY 1.21), walk 1.52 m/s, drag 0.97
+PASS  hit with the pin out and the spoon gone (cooking), he drops the M67 live at his feet  -  fuse 3.87 s left, 0.1 m from him, frags 1 -> 0
+PASS  it goes off with what was left of its fuse (4.5 s less the 0.6 s cook)  -  burst at +3.93 s, blast events 1
+PASS  hit while still drawing it (pin in): nothing goes off  -  frags in the world 0
+
+28/28 checks pass

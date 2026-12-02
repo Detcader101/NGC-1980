@@ -1,0 +1,9 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0433]: cannot find type `Vector3` in this scope
+  --> crates/ngc-infantry/tests/foot.rs:23:29
+   |
+23 |                     let p = Vector3::new(num(&a[1]), num(&a[2]), num(&a[3]));
+   |                             ^^^^^^^ use of undeclared type `Vector3`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `ngc-infantry` (test "foot") due to 1 previous error

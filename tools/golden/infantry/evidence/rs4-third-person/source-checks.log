@@ -1,0 +1,3 @@
+source attachMarine low: distances=[0,26]
+source attachMarine high: distances=[0,7,28]
+source poseSkeleton NaN stance clock -> consumed completed-clock projection: 108/108 complete retained states EXACT

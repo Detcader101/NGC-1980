@@ -1,0 +1,982 @@
+{
+  "FITS": {
+    "M16-20": {
+      "name": "M16 20-rd magazine",
+      "kind": "mag",
+      "cap": 20,
+      "round": "M193",
+      "massEmpty": 0.091
+    },
+    "M1911-7": {
+      "name": "M1911 7-rd magazine",
+      "kind": "mag",
+      "cap": 7,
+      "round": "M1911",
+      "massEmpty": 0.068
+    },
+    "M60-belt": {
+      "name": "M13-link belt (100)",
+      "kind": "belt",
+      "cap": 100,
+      "round": "M80",
+      "tracer": "M62",
+      "tracerEvery": 5,
+      "massEmpty": 0,
+      "link": 0.0033
+    },
+    "40mm": {
+      "name": "40mm grenade",
+      "kind": "round",
+      "cap": 1,
+      "round": "M433",
+      "massEmpty": 0
+    },
+    "M60-barrel": {
+      "name": "M60 spare barrel",
+      "kind": "barrel",
+      "cap": 0,
+      "massEmpty": 3.7
+    }
+  },
+  "BARREL_K": {
+    "M16A1": 0.0045,
+    "M60": 0.00265,
+    "M1911A1": 0.006,
+    "M203": 0.004,
+    "M72A2": 0
+  },
+  "WEAPONS": {
+    "M16A1": {
+      "name": "M16A1",
+      "cls": "rifle",
+      "feed": "mag",
+      "fit": "M16-20",
+      "round": "M193",
+      "tracerRound": "M196",
+      "mass": 2.89,
+      "length": 0.99,
+      "barrel": 0.508,
+      "rpm": 750,
+      "modes": [
+        "safe",
+        "semi",
+        "auto"
+      ],
+      "closedBolt": true,
+      "holdOpen": true,
+      "forwardAssist": true,
+      "sight": {
+        "kind": "aperture",
+        "radius": 0.5,
+        "height": 0.066,
+        "settings": [
+          {
+            "label": "0-300",
+            "zero": 250
+          },
+          {
+            "label": "L",
+            "zero": 375
+          }
+        ]
+      },
+      "disp": 0.9,
+      "gasV": 1250,
+      "charge": 0.00185,
+      "rise": 0.055,
+      "riseYaw": 0.02,
+      "heatPerShot": 2.2,
+      "cookoff": 300,
+      "heatFail": 750,
+      "malfBase": 0.0004,
+      "dud": 0.00016666666666666666,
+      "malfMix": {
+        "feed": 0.33,
+        "oob": 0.17,
+        "stovepipe": 0.15,
+        "extract": 0.17,
+        "double": 0.12,
+        "fire": 0.06
+      },
+      "ads": 0.28,
+      "swap": [
+        0.7,
+        0.8
+      ],
+      "actions": {
+        "speed": {
+          "dur": 2.4,
+          "keys": [
+            [
+              0.1,
+              "magRelease"
+            ],
+            [
+              0.2,
+              "dropMag"
+            ],
+            [
+              0.35,
+              "reach"
+            ],
+            [
+              0.55,
+              "draw"
+            ],
+            [
+              0.75,
+              "magIn"
+            ],
+            [
+              0.9,
+              "boltRelease"
+            ]
+          ]
+        },
+        "tactical": {
+          "dur": 4.2,
+          "keys": [
+            [
+              0.08,
+              "magRelease"
+            ],
+            [
+              0.25,
+              "reach"
+            ],
+            [
+              0.42,
+              "stowMag"
+            ],
+            [
+              0.6,
+              "draw"
+            ],
+            [
+              0.8,
+              "magIn"
+            ],
+            [
+              0.92,
+              "boltRelease"
+            ]
+          ]
+        },
+        "charge": {
+          "dur": 1,
+          "keys": [
+            [
+              0.25,
+              "chargeBack"
+            ],
+            [
+              0.6,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "boltRelease": {
+          "dur": 0.45,
+          "keys": [
+            [
+              0.5,
+              "boltRelease"
+            ]
+          ]
+        },
+        "fa": {
+          "dur": 0.5,
+          "keys": [
+            [
+              0.5,
+              "fa"
+            ]
+          ]
+        },
+        "ia": {
+          "dur": 3.4,
+          "keys": [
+            [
+              0.12,
+              "slap"
+            ],
+            [
+              0.38,
+              "chargeBack"
+            ],
+            [
+              0.55,
+              "observe"
+            ],
+            [
+              0.7,
+              "chargeFwd"
+            ],
+            [
+              0.85,
+              "fa"
+            ]
+          ]
+        },
+        "remedialStuck": {
+          "dur": 14,
+          "keys": [
+            [
+              0.1,
+              "magRelease"
+            ],
+            [
+              0.2,
+              "lockBolt"
+            ],
+            [
+              0.35,
+              "rodIn"
+            ],
+            [
+              0.75,
+              "rodOut"
+            ],
+            [
+              0.85,
+              "magIn"
+            ],
+            [
+              0.95,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "remedialDouble": {
+          "dur": 6.5,
+          "keys": [
+            [
+              0.1,
+              "lockBolt"
+            ],
+            [
+              0.25,
+              "magRelease"
+            ],
+            [
+              0.4,
+              "rack"
+            ],
+            [
+              0.55,
+              "rack"
+            ],
+            [
+              0.7,
+              "magIn"
+            ],
+            [
+              0.85,
+              "chargeBack"
+            ],
+            [
+              0.92,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "checkMag": {
+          "dur": 1.8,
+          "keys": [
+            [
+              0.2,
+              "magRelease"
+            ],
+            [
+              0.5,
+              "look"
+            ],
+            [
+              0.8,
+              "magIn"
+            ]
+          ]
+        },
+        "checkChamber": {
+          "dur": 1.5,
+          "keys": [
+            [
+              0.3,
+              "pressCheck"
+            ],
+            [
+              0.55,
+              "look"
+            ],
+            [
+              0.8,
+              "pressRelease"
+            ],
+            [
+              0.9,
+              "fa"
+            ]
+          ]
+        },
+        "inspect": {
+          "dur": 3.2,
+          "keys": [
+            [
+              0.5,
+              "turn"
+            ]
+          ]
+        }
+      },
+      "key": "M16A1",
+      "barrelK": 0.0045
+    },
+    "M203": {
+      "name": "M203",
+      "cls": "gl",
+      "feed": "single",
+      "fit": "40mm",
+      "round": "M433",
+      "mass": 1.36,
+      "length": 0.39,
+      "barrel": 0.305,
+      "rpm": 0,
+      "modes": [
+        "safe",
+        "fire"
+      ],
+      "closedBolt": true,
+      "holdOpen": false,
+      "sight": {
+        "kind": "quadrant",
+        "height": 0.05,
+        "ranges": [
+          50,
+          400,
+          25
+        ],
+        "leaf": [
+          50,
+          250,
+          50
+        ]
+      },
+      "disp": 18,
+      "gasV": 0,
+      "charge": 0,
+      "rise": 0.035,
+      "riseYaw": 0.015,
+      "heatPerShot": 0.5,
+      "cookoff": 999,
+      "heatFail": 9999,
+      "malfBase": 0.00125,
+      "dud": 0.0025,
+      "malfMix": {
+        "fire": 1
+      },
+      "ads": 0.35,
+      "swap": [
+        0.5,
+        0.5
+      ],
+      "actions": {
+        "reload": {
+          "dur": 3.6,
+          "keys": [
+            [
+              0.15,
+              "latch"
+            ],
+            [
+              0.3,
+              "open"
+            ],
+            [
+              0.45,
+              "ejectCase"
+            ],
+            [
+              0.55,
+              "reach"
+            ],
+            [
+              0.75,
+              "insert"
+            ],
+            [
+              0.9,
+              "close"
+            ]
+          ]
+        },
+        "open": {
+          "dur": 1,
+          "keys": [
+            [
+              0.4,
+              "latch"
+            ],
+            [
+              0.8,
+              "open"
+            ]
+          ]
+        },
+        "ia": {
+          "dur": 3,
+          "keys": [
+            [
+              0.3,
+              "open"
+            ],
+            [
+              0.5,
+              "ejectCase"
+            ],
+            [
+              0.8,
+              "close"
+            ]
+          ]
+        },
+        "inspect": {
+          "dur": 3,
+          "keys": [
+            [
+              0.5,
+              "turn"
+            ]
+          ]
+        }
+      },
+      "key": "M203",
+      "barrelK": 0.004
+    },
+    "M60": {
+      "name": "M60",
+      "cls": "mg",
+      "feed": "belt",
+      "fit": "M60-belt",
+      "round": "M80",
+      "tracerRound": "M62",
+      "mass": 10.5,
+      "length": 1.105,
+      "barrel": 0.56,
+      "rpm": 550,
+      "modes": [
+        "safe",
+        "auto"
+      ],
+      "closedBolt": false,
+      "holdOpen": false,
+      "bipod": true,
+      "sight": {
+        "kind": "leaf",
+        "radius": 0.55,
+        "height": 0.075,
+        "battle": 300,
+        "ranges": [
+          300,
+          1100,
+          100
+        ]
+      },
+      "disp": 1.8,
+      "gasV": 1250,
+      "charge": 0.00298,
+      "rise": 0.03,
+      "riseYaw": 0.02,
+      "heatPerShot": 0.95,
+      "cookoff": 450,
+      "heatFail": 800,
+      "barrelK": 0.00265,
+      "malfBase": 0.0005,
+      "dud": 0.00016666666666666666,
+      "malfMix": {
+        "feed": 0.45,
+        "fire": 0.15,
+        "extract": 0.25,
+        "runaway": 0.15
+      },
+      "ads": 0.5,
+      "swap": [
+        1.4,
+        1.6
+      ],
+      "actions": {
+        "reload": {
+          "dur": 9,
+          "keys": [
+            [
+              0.1,
+              "coverOpen"
+            ],
+            [
+              0.25,
+              "clearBelt"
+            ],
+            [
+              0.45,
+              "reach"
+            ],
+            [
+              0.6,
+              "beltOn"
+            ],
+            [
+              0.75,
+              "coverClose"
+            ],
+            [
+              0.88,
+              "chargeBack"
+            ],
+            [
+              0.95,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "charge": {
+          "dur": 1.2,
+          "keys": [
+            [
+              0.35,
+              "chargeBack"
+            ],
+            [
+              0.7,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "ia": {
+          "dur": 3,
+          "keys": [
+            [
+              0.3,
+              "chargeBack"
+            ],
+            [
+              0.6,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "remedialStuck": {
+          "dur": 12,
+          "keys": [
+            [
+              0.1,
+              "coverOpen"
+            ],
+            [
+              0.3,
+              "clearBelt"
+            ],
+            [
+              0.5,
+              "rodIn"
+            ],
+            [
+              0.7,
+              "rodOut"
+            ],
+            [
+              0.85,
+              "coverClose"
+            ],
+            [
+              0.95,
+              "chargeBack"
+            ]
+          ]
+        },
+        "barrel": {
+          "dur": 9,
+          "keys": [
+            [
+              0.15,
+              "barrelLatch"
+            ],
+            [
+              0.3,
+              "barrelOut"
+            ],
+            [
+              0.5,
+              "reach"
+            ],
+            [
+              0.7,
+              "barrelIn"
+            ],
+            [
+              0.85,
+              "barrelLatch"
+            ]
+          ]
+        },
+        "breakBelt": {
+          "dur": 0.8,
+          "keys": [
+            [
+              0.5,
+              "twist"
+            ]
+          ]
+        },
+        "checkChamber": {
+          "dur": 2.2,
+          "keys": [
+            [
+              0.2,
+              "coverOpen"
+            ],
+            [
+              0.6,
+              "look"
+            ],
+            [
+              0.85,
+              "coverClose"
+            ]
+          ]
+        },
+        "inspect": {
+          "dur": 3.5,
+          "keys": [
+            [
+              0.5,
+              "turn"
+            ]
+          ]
+        }
+      },
+      "key": "M60"
+    },
+    "M72A2": {
+      "name": "M72A2 LAW",
+      "cls": "law",
+      "feed": "none",
+      "round": "M72",
+      "mass": 2.36,
+      "length": 0.893,
+      "lengthClosed": 0.655,
+      "barrel": 0.893,
+      "rpm": 0,
+      "modes": [
+        "safe",
+        "fire"
+      ],
+      "closedBolt": false,
+      "sight": {
+        "kind": "law",
+        "height": 0.07,
+        "ranges": [
+          50,
+          350,
+          25
+        ]
+      },
+      "disp": 10,
+      "gasV": 0,
+      "charge": 0,
+      "rise": 0,
+      "riseYaw": 0,
+      "heatPerShot": 0,
+      "cookoff": 999,
+      "heatFail": 9999,
+      "malfBase": 0,
+      "dud": 0.01,
+      "malfMix": {
+        "fire": 1
+      },
+      "backblast": {
+        "danger": 40,
+        "cone": 60
+      },
+      "ads": 0.4,
+      "swap": [
+        1.2,
+        1
+      ],
+      "actions": {
+        "extend": {
+          "dur": 2.8,
+          "keys": [
+            [
+              0.15,
+              "pin"
+            ],
+            [
+              0.35,
+              "rearCover"
+            ],
+            [
+              0.6,
+              "extend"
+            ],
+            [
+              0.8,
+              "sights"
+            ]
+          ]
+        },
+        "arm": {
+          "dur": 0.5,
+          "keys": [
+            [
+              0.6,
+              "arm"
+            ]
+          ]
+        },
+        "collapse": {
+          "dur": 2.2,
+          "keys": [
+            [
+              0.3,
+              "safe"
+            ],
+            [
+              0.6,
+              "collapse"
+            ]
+          ]
+        },
+        "ia": {
+          "dur": 2,
+          "keys": [
+            [
+              0.5,
+              "squeeze"
+            ]
+          ]
+        },
+        "inspect": {
+          "dur": 2.5,
+          "keys": [
+            [
+              0.5,
+              "turn"
+            ]
+          ]
+        }
+      },
+      "key": "M72A2",
+      "barrelK": 0
+    },
+    "M1911A1": {
+      "name": "M1911A1",
+      "cls": "pistol",
+      "feed": "mag",
+      "fit": "M1911-7",
+      "round": "M1911",
+      "mass": 1.1,
+      "length": 0.219,
+      "barrel": 0.127,
+      "rpm": 0,
+      "modes": [
+        "safe",
+        "semi"
+      ],
+      "closedBolt": true,
+      "holdOpen": true,
+      "sight": {
+        "kind": "notch",
+        "radius": 0.165,
+        "height": 0.018,
+        "settings": [
+          {
+            "label": "fixed",
+            "zero": 25
+          }
+        ]
+      },
+      "disp": 2.6,
+      "gasV": 380,
+      "charge": 0.00032,
+      "rise": 0.16,
+      "riseYaw": 0.04,
+      "heatPerShot": 4,
+      "cookoff": 999,
+      "heatFail": 9999,
+      "malfBase": 0.0008333333333333334,
+      "dud": 0.00016666666666666666,
+      "malfMix": {
+        "feed": 0.4,
+        "stovepipe": 0.35,
+        "oob": 0.25
+      },
+      "ads": 0.22,
+      "swap": [
+        0.55,
+        0.6
+      ],
+      "actions": {
+        "speed": {
+          "dur": 2,
+          "keys": [
+            [
+              0.1,
+              "magRelease"
+            ],
+            [
+              0.2,
+              "dropMag"
+            ],
+            [
+              0.4,
+              "reach"
+            ],
+            [
+              0.55,
+              "draw"
+            ],
+            [
+              0.75,
+              "magIn"
+            ],
+            [
+              0.9,
+              "slideRelease"
+            ]
+          ]
+        },
+        "tactical": {
+          "dur": 3.4,
+          "keys": [
+            [
+              0.1,
+              "magRelease"
+            ],
+            [
+              0.3,
+              "reach"
+            ],
+            [
+              0.45,
+              "stowMag"
+            ],
+            [
+              0.6,
+              "draw"
+            ],
+            [
+              0.8,
+              "magIn"
+            ],
+            [
+              0.92,
+              "slideRelease"
+            ]
+          ]
+        },
+        "charge": {
+          "dur": 0.8,
+          "keys": [
+            [
+              0.4,
+              "chargeBack"
+            ],
+            [
+              0.7,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "ia": {
+          "dur": 1.6,
+          "keys": [
+            [
+              0.2,
+              "slap"
+            ],
+            [
+              0.5,
+              "chargeBack"
+            ],
+            [
+              0.75,
+              "chargeFwd"
+            ]
+          ]
+        },
+        "checkMag": {
+          "dur": 1.5,
+          "keys": [
+            [
+              0.25,
+              "magRelease"
+            ],
+            [
+              0.5,
+              "look"
+            ],
+            [
+              0.75,
+              "magIn"
+            ]
+          ]
+        },
+        "checkChamber": {
+          "dur": 1.3,
+          "keys": [
+            [
+              0.35,
+              "pressCheck"
+            ],
+            [
+              0.55,
+              "look"
+            ],
+            [
+              0.75,
+              "pressRelease"
+            ]
+          ]
+        },
+        "inspect": {
+          "dur": 2.6,
+          "keys": [
+            [
+              0.5,
+              "turn"
+            ]
+          ]
+        }
+      },
+      "key": "M1911A1",
+      "barrelK": 0.006
+    }
+  },
+  "malfOrder": {
+    "M16A1": [
+      "feed",
+      "oob",
+      "stovepipe",
+      "extract",
+      "double",
+      "fire"
+    ],
+    "M203": [
+      "fire"
+    ],
+    "M60": [
+      "feed",
+      "fire",
+      "extract",
+      "runaway"
+    ],
+    "M72A2": [
+      "fire"
+    ],
+    "M1911A1": [
+      "feed",
+      "stovepipe",
+      "oob"
+    ]
+  },
+  "source_sha256": "c7b70a47a6104bf5e35425ec3074272a45711948436b2d87c08cc11291fba810"
+}

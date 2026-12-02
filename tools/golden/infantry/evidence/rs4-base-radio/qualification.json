@@ -1,0 +1,43 @@
+{
+  "default_workspace": [
+    597,
+    0,
+    2
+  ],
+  "source_cases": 28,
+  "isolated_complete_operations": 142,
+  "complete_restore_values_exact": 9726,
+  "next_results_ordered_calls_exact": 9750,
+  "original_source_predicates": 18,
+  "original_native_CommandNet_real_Fleet_predicates": 18,
+  "new_frozen_sha256": "f94db76a2110975c1a8018263d8e7f2bbd2d997c23b198dfe45ebc04dbf74d5b",
+  "previous85frozenfixtures_unchanged": true,
+  "new_regenerations_identical": true,
+  "all86_audited": {
+    "files": 86,
+    "cases": 9205,
+    "steps": 19840,
+    "bytes": 137673370
+  },
+  "samples_per_timing": 4096,
+  "warmups": 256,
+  "scope": "Actual engine-free base radio binding and parser/readback transactions over real native Fleet; commander deployment remains real host boundary, with no world aircraft construction in timing fixture.",
+  "logs_sha256": {
+    "audit.log": "8d9c3ecbaaeb3d4367031ce51656e2bad8b4ee1d904b9de6d220f4b6f84ff74f",
+    "clippy.log": "45e233bdb966420d2ae5187b872840676643ccb800147b73f0f1a6d6bb57c3e0",
+    "default-workspace.log.gz": "72206b12cadeb676bcb4cf26c3380da27def38cb1d9eddebdad90bfac99a8531",
+    "export-check.log": "2dd916a2494f49b4020ddb02ece8fcfc1916726194a3663df817d0a1889878ed",
+    "export-final-check.log": "2dd916a2494f49b4020ddb02ece8fcfc1916726194a3663df817d0a1889878ed",
+    "export-final.log": "2dd916a2494f49b4020ddb02ece8fcfc1916726194a3663df817d0a1889878ed",
+    "export-first.log": "2dd916a2494f49b4020ddb02ece8fcfc1916726194a3663df817d0a1889878ed",
+    "fmt-write.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-final.log": "2b00f5df83b777f349a174d8a861037102e5ea8ad174a7dc21f987cc3e6cd474",
+    "isolated.log": "f728dc648d020e418a6a6af017d49b473cc2a2bf16bc65c39d569edc17a5a771",
+    "original-native-final.log": "cb942f39fe2656c7e479de5e65c804604ca0131de6a1f6a383dd7ab1ca54425e",
+    "original-native.log": "041599909a5145ff70fca41734b05e4eccb3fe04512e3c208af6d88ce4c66ec4",
+    "original-release.log": "ef5c7a6498f89a7538b4ab3566a3f06f714c395890159c81494d8559426e53e9",
+    "original-source.log": "ac6929360e98d8dc2d5b09cca130d0043ddc187f094c30487cfb75de64876d04",
+    "windows.log": "3aa3547b709563691a87aa0de84d52782f96ebfcfc2217da5e5f0b391eb9b57a"
+  }
+}

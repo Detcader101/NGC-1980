@@ -1,0 +1,52 @@
+{
+ "source": "NAVSHIPS 0905-074-9010, Operation and Service Instructions for River Patrol Boat PBR31 Mk2 (Department of the Navy, 1 Dec. 1967, change 1 15 Mar. 1968; US government work, no distribution restriction printed: public domain), fig. 2-1 River Patrol Boat, Exterior Outline: sheet 2 (profile, manual p. 2-3) and sheet 1 (plan, p. 2-2), rendered with pdf.js at 4x (3168 x 2448 px); scale from Table 1-1 (length 31 ft 11 in = 9.728 m over the drawn hull)",
+ "frame": "PBR Mk II model metres (pbrmodel.rs): x right, y up from the baseline (the keel's lowest point), z aft; z 0 at mid-length; the profile and plan both drawn bow right",
+ "threshold": 170,
+ "side": {
+  "x0": 370,
+  "x1": 2850,
+  "rows": [
+   400,
+   1760
+  ],
+  "s": 254,
+  "xMid": 1610.5,
+  "basePx": 1711,
+  "seed": [
+   [
+    370,
+    1420
+   ],
+   [
+    2400,
+    1420
+   ],
+   [
+    2700,
+    1370
+   ],
+   [
+    2850,
+    1325
+   ]
+  ],
+  "excludeTop": [
+   [
+    -1.47,
+    -1
+   ]
+  ]
+ },
+ "top": {
+  "x0": 430,
+  "x1": 2920,
+  "rows": [
+   700,
+   1790
+  ],
+  "s": 251.85,
+  "xMid": 1671,
+  "centrePx": 1245.5,
+  "note": "plan: its tip (px 2896) and stern (446) put at the profile's length 9.728 m: 251.85 px/m (the plan page reads 0.9 % smaller than the profile)"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "units": "metres",
+  "rows": 90,
+  "no_rescale": true,
+  "full_m16_high_length": 0.9995000362396244,
+  "full_m16_low_length": 0.9965000152587893,
+  "crowd_m16_length": 1.1800000071525574,
+  "source_camera_eye_heights": [
+    1.62,
+    1.12,
+    0.36
+  ],
+  "visual_high_seed1_eye_heights": [
+    1.6659867793602903,
+    1.1572539286355665,
+    0.5066859781131479
+  ],
+  "generic_seated_eye": 0.8257368855825906,
+  "marine_seated_eye": 0.7377438508240288,
+  "uniformed_wheeled_seated_eye_after_host_minus047": 0.7177438508240288
+}

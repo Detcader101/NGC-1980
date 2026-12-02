@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "implementation_commit": "075cff7b5d553728431262b607af9185bf0a2e86",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "dfe2b43785183b3d4640fbbb5fceec156a1a064e",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "e59187bfcee8d1a2f2adcba2c4970c7a9db4ac5c905542f09b196a964d32aae0",
+    "native/crates/ngc-infantry/src/fieldcare.rs": "2192d6756239e0804cae50c239338f0aa41854317dfeb865c824b0315a309a7c",
+    "native/crates/ngc-infantry/src/fieldcare_loop.rs": "e84c4bfde3ec97698f44a24eae9bf1f7656bfc0e0f88e5c88e648ac5b7eef659",
+    "native/crates/ngc-infantry/src/lib.rs": "ef6a61c588cd2810af93109c272e90c068214c9a846a09791ed0f9028478c49b",
+    "native/crates/ngc-infantry/tests/fieldcare.rs": "7259b079722711f29625f859ece9ae170d8d2d76c03af0cdb2f5626172172f70",
+    "native/golden/infantry/fieldcare.reference.json.gz": "336392fcf6684c36aefa5bac42f0f9ea0735cc29786181bb37dd1bce76523e90",
+    "tools/golden/infantry/_support/fieldcare-state.mjs": "fd40de532dac4482924b595a17725e3ac9f831f6c57e1f111b59aaf9eb388108",
+    "tools/golden/infantry/_support/run.mjs": "887485d8c211f7c57a9a88a03bc13850c59db1aec9bdb5dee51c65c84c0c4f51",
+    "tools/golden/infantry/_support/warbench/body.rs": "531ec210be456263c7547fe1ef83478667c8a79e3c85ee6155f06d35f3151363",
+    "tools/golden/infantry/_support/warbench/buddyaid.rs": "b6a2c242ee438356ee9c12ff7409d03427e52f22c282b8c054117592d1a39039",
+    "tools/golden/infantry/_support/warbench/care.rs": "36a14c3ff05bcf954c4c581778836a5fb61f59c51bc1391ee181c0f2427cc309",
+    "tools/golden/infantry/_support/warbench/fights.rs": "ef7d478a74b9ea96f6a39da844d6aa54a8d0bc6509677e652ca7ddf7e562ad71",
+    "tools/golden/infantry/_support/warbench/host.rs": "d6edcba7f4d30e534da05f97ccff1f2e1bfe8e06e24d254d32651b06dd587d05",
+    "tools/golden/infantry/_support/warbench/lib.rs": "884f0e43a3a05c3eb8678435f0d9cfd07a55331a03bc7ece106755e6b5ed3132",
+    "tools/golden/infantry/_support/warbench/rich.rs": "8a6a4c9d58fd11e68f4c5bf28aea6f21a6215fe5ae9be974eb6a0934877a2c09",
+    "tools/golden/infantry/_support/warbench/run.mjs": "6fec5289906a13cdd022bef37fd70c3ce460572323be472cd05cb1ce75711f00",
+    "tools/golden/infantry/fieldcare.mjs": "347f88ab2f3cd6c983b525e350314f436ebee672655805255314680da59d11ee",
+    "tools/golden/infantry/golden-manifest.json": "202a4b34c13da24d131e8fafe99327903af94aee3d532df824f2202c7a8c31fc"
+  },
+  "fieldcare": {
+    "cases": 28,
+    "isolated_steps": 2946,
+    "restore": {
+      "values": 3872329,
+      "exact": 3872329,
+      "tolerance": "EXACT"
+    },
+    "next_state_world_callbacks": {
+      "values": 3875157,
+      "exact": 3875157,
+      "tolerance": "DEFAULT",
+      "worst_relative_error": 0
+    },
+    "counts": "Includes numeric leaves, exact nonnumeric leaves, keys and lengths; all numbers enforce stated tolerance."
+  },
+  "workspace": {
+    "command": "cargo test -j 6 --manifest-path native/Cargo.toml",
+    "passed": 480,
+    "failed": 0,
+    "ignored": 2,
+    "documentation": "Initial ngc-naval rustdoc crate-artifact lookup E0463 after all unit/integration tests passed. The same ngc-naval doc invocation passed in isolation, then all default-member doctests passed sequentially. Initial log retained. No source change, skipped test or tolerance exception."
+  },
+  "integration": {
+    "command": "node tools/golden/infantry/_support/warbench/run.mjs -- --nocapture --test-threads=1",
+    "passed": 8,
+    "failed": 0,
+    "ignored": 0,
+    "scope": "Original groundwarbench section 4 and remaining buddyaidbench assertions, all source bounds/seeds/populations/durations retained. Test-only adapters call actual native war and infantry; care uses the identical fixed fully baked sandbox map, not a production map substitute.",
+    "rich": {
+      "max": 13,
+      "shots": 194,
+      "attacking_shots_before_20s": 64,
+      "external_treatments": 5,
+      "ms_per_man_frame": 0.08938305661086819,
+      "original_bound": 0.5
+    },
+    "untreated_cheap_death_s": 667.3,
+    "live_m67_burst_s": 3.933333333333333
+  },
+  "goldens": {
+    "files": 33,
+    "cases": 3464,
+    "steps": 15313,
+    "bytes": 20621048,
+    "determinism": "2/2 identical",
+    "saved_byte_checks": 33,
+    "audit": "finite/schema/provenance/compression/unique names pass",
+    "prior_32": "unchanged"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_check": true,
+    "cargo_jobs_max": 6
+  },
+  "production_war_edits": false,
+  "core_workspace_app_edits": false,
+  "tolerance_exceptions": [],
+  "figures": "next: Huey two pilots, then carrier crew, vehicle drivers; remaining task B and canvas afterwards"
+}

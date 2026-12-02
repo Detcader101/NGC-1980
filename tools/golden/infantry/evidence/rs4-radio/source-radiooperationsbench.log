@@ -1,0 +1,47 @@
+PASS four controllers expose live stations, status and requests
+PASS resource requests all require readback and live validation
+PASS controller identity survives roster refresh
+PASS listing/quoting orders cannot spend or launch
+PASS composer separates the order, destination and actual sortie cost
+PASS research refusal persists through execution
+PASS resource changes after readback are revalidated
+PASS carrier loss prevents launch
+PASS CAP dispatch charges existing launch API and remains active in the deck queue
+PASS airborne patrol is not incorrectly called complete
+PASS task follows return to carrier
+PASS actual recovery completes a patrol even after unit stow
+PASS lost flight does not report mission completion
+PASS deck queue counts toward existing three-flight limit
+PASS troop lift refuses friendly islands without an enemy landing
+PASS troop lift cannot bypass cave objectives
+PASS friendly island under attack accepts reinforcement
+PASS recovered Marine credit uses the existing troop-lift price
+PASS touchdown alone does not complete troop delivery
+PASS disembarkation completes transport without claiming objective capture
+PASS aborted lift returning with troops reports failure
+PASS heavy drop spends one reserve and the ten-materiel sortie
+PASS landed load waits for the ground crew
+PASS real de-rigged vehicle completes heavy drop
+PASS vehicle creation failure is not reported as successful delivery
+PASS logistics heavy drop requires a friendly destination
+PASS captured destination cannot consume a reserve after readback
+PASS no reserve charges vehicle purchase plus sortie once
+PASS refused drop rolls back purchase, reserves and capped ledger history
+PASS launch exception before creation cannot spend resources
+PASS late presentation exception cannot create an unpaid flight
+PASS lost load remains spent rather than silently refunding
+PASS AA request starts actual paid construction
+PASS AA completion waits for construction
+PASS lost construction cannot be acknowledged as friendly
+PASS full island build slots refuse without spending
+PASS replacement requisition pays the real fleet ledger
+PASS replacement request cannot bypass equipment research
+PASS research request pays the existing technology ledger
+PASS research reports live progress
+PASS research completion follows actual technology unlock
+PASS cancelled research does not remain permanently active
+PASS fuel costs are quoted and enforced as well as materiel
+PASS field support uses the active craft logistics gate
+PASS field support dispatches once and tracks the supplied job
+PASS field support completes only when the existing controller says so
+46/46 passed

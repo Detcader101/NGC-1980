@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.35s
+     Running tests/humanhead.rs (target/debug/deps/humanhead-48547142f1c32b1d)
+
+running 1 test
+head float32 surface arrays: 1396884 values, 1396884 bit-identical (100.000 %), 0 outside rel 1e-6; worst rel err 0.000e0 at 
+head unrounded skin weights: 195663 values, 194368 bit-identical (99.338 %), 0 outside rel 1e-9; worst rel err 5.574e-14 at fine head fallback/0[26638].neck
+head topology and metadata: 514742 values, 514742 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+head curves and face selection: 284 values, 284 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test all_head_shapes_material_masks_and_fine_fallback ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
+

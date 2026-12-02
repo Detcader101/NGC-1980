@@ -1,0 +1,133 @@
+[
+  {
+    "name": "determinism",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/run.mjs",
+      "--verify"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:50:44.275Z"
+  },
+  {
+    "name": "saved_bytes",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/run.mjs",
+      "--check"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:53:40.177Z"
+  },
+  {
+    "name": "audit",
+    "command": [
+      "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+      "tools/golden/infantry/_support/audit.mjs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:53:48.203Z"
+  },
+  {
+    "name": "workspace",
+    "command": [
+      "cargo",
+      "test",
+      "-j",
+      "6"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:43.687Z"
+  },
+  {
+    "name": "clippy",
+    "command": [
+      "cargo",
+      "clippy",
+      "-p",
+      "ngc-infantry",
+      "--all-targets",
+      "-j",
+      "6",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:44.043Z"
+  },
+  {
+    "name": "windows",
+    "command": [
+      "cargo",
+      "check",
+      "-p",
+      "ngc-infantry",
+      "-p",
+      "ngc-radio",
+      "--all-targets",
+      "--target",
+      "x86_64-pc-windows-gnu",
+      "-j",
+      "6"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:45.698Z"
+  },
+  {
+    "name": "fmt",
+    "command": [
+      "cargo",
+      "fmt",
+      "-p",
+      "ngc-infantry",
+      "-p",
+      "ngc-radio",
+      "--",
+      "--check"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:46.208Z"
+  },
+  {
+    "name": "presentation-costs",
+    "command": [
+      "cargo",
+      "run",
+      "--release",
+      "-j",
+      "6",
+      "-p",
+      "ngc-infantry",
+      "--example",
+      "presentation_costs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:47.249Z"
+  },
+  {
+    "name": "runtime-costs",
+    "command": [
+      "cargo",
+      "run",
+      "--release",
+      "-j",
+      "6",
+      "-p",
+      "ngc-infantry",
+      "--example",
+      "runtime_costs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "time": "2026-11-14T13:56:48.686Z"
+  }
+]

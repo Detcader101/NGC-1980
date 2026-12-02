@@ -1,0 +1,8 @@
+PASS one visible look-people body at every cached LOD [{"detail":"high","distance":2,"lod":"hero","triangles":41533,"meshes":12,"skin":1},{"detail":"high","distance":10,"lod":"near","triangles":24569,"meshes":12,"skin":1},{"detail":"high","distance":40,"lod":"mid","triangles":15704,"meshes":12,"skin":1},{"detail":"low","distance":2,"lod":"near","triangles":18853,"meshes":12,"skin":1},{"detail":"low","distance":10,"lod":"near","triangles":18853,"meshes":12,"skin":1},{"detail":"low","distance":40,"lod":"mid","triangles":9988,"meshes":12,"skin":1}]
+PASS named rig, bind lengths and LP material/skin attributes {"weightedVertices":69676}
+PASS walk and crouch support soles clear flat ground through all LP levels {"phases":192,"lods":3,"minSoleY":-0.0015083376338180417,"maxSupportSoleY":0.014916666667076596}
+PASS care, prone, swim, climb and seated poses retain finite connected limbs {"poses":6,"minProneBodyY":0.0061934769357456995}
+PASS seat entry and exit blend without changing final sockets {"maxPelvisStepM":0.047674187006185184}
+PASS lite seated, prone and casualty states do not leak into standing {"states":4}
+PASS baked crews and instanced crowd contracts remain intact {"crowdTriangles":3414,"bakedCrewTriangles":15660}
+7 figure checks passed

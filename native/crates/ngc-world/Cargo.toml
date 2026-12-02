@@ -1,0 +1,17 @@
+[package]
+name = "ngc-world"
+description = "NGC-1980 native: the world's ground. Port of game/js/world.js (noise, the land outside the zone) and game/js/world/terrain.js (the control zone's baked terrain and surfaces)."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+# the native terrain's baked fields (data/native-ground.bin) are deflated
+flate2.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

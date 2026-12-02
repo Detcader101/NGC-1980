@@ -1,0 +1,162 @@
+{
+  "title": "Infantry terrain contact: separate heights for standing boots",
+  "date": "2026-11-02",
+  "summary": [
+    "Standing player boots now sample their own floor heights through the existing leg solver. A 35% cross-slope and an 18 cm split step show the difference from the completed merge, while the newer bodies, materials and fitted hands remain.",
+    "This is the first terrain-contact increment. It preserves the existing simulation and stance timings; vaults, vertical ladder rung IK and a convincing prone-rise sequence remain open. Timing measurements were deferred while other agents used the machine.",
+    "Retained failures include three expected parent checks, an earlier stance-input diagnostic and the carrier run stopped for the 21:00 deadline. Its partial assertions and closed-browser error are excluded from completed current acceptance.",
+    "Current serial browser acceptance: 80 assertions across 7 completed scenes. The parent terrain fixture intentionally retains its three missing-feature failures, and an earlier input diagnostic retains one failure. These are identified separately from current acceptance. Node: 260 assertions; syntax 805/805; types 553 against unchanged baseline 553."
+  ],
+  "reproduce": "Base eec9ee3661c0c6e97dfafc993ad215c4adfa4e9c; current frozen game SHA-256 656c874a7adb78a4a47ef38a84aa1ba7b21b9cad94f13dd6ff8c4fe611aba185. From the selected worktree, CHROME_PATH=/home/jayjay/.cache/chs/chrome.sh node tools/snap.mjs tools/scenes/infantry-terrain.mjs --no-benchmark --capture --out NEW_DIRECTORY. Run the same scene on the parent for the retained baseline. Full choices, tests and limits are in docs/ngc1980/findings/infantry-terrain-motion.md.",
+  "changes": [
+    {
+      "title": "A separate surface for each boot",
+      "change": "The standing leg solver accepts the host's world-height callback, fits local surface orientation and all four sole corners, and adjusts pelvis height to retain leg reach. Valid corrections stay within 32 cm and a 0.75 gradient; missing or unreachable surfaces retain the previous pose.",
+      "observed": "On the split step, the parent leaves the upper boot embedded while the fitted version bends that knee and exposes the boot on the higher level. The sampled cross-slope gap improves from -4.815 cm to +4 mm; the step gap improves from -17.6 cm to +4 mm. Simple lighting provides weak depth cues, so the numerical traces support the controlled views.",
+      "checks": [
+        "35 terrain contracts pass across slopes, a step and three headings; segment lengths are preserved and sampled support soles clear.",
+        "Flat, invalid and out-of-reach floors preserve every fallback bone transform exactly. Special poses bypass the terrain queries.",
+        "960 retained foot-trace points accompany 5,760 posed fixture frames. Constant-speed planar support stays within 1 mm per sample; no planted-foot lock through turns is claimed."
+      ],
+      "limitations": [
+        "This is a scripted production-model inspection, not collision step-up or vault gameplay.",
+        "The surface interface assumes an upright actor root. Large discontinuities, crouch/prone terrain fitting and vertical ladder rung targets remain open."
+      ],
+      "media": [
+        {
+          "run": "before",
+          "shot": "slope-foot-contact",
+          "label": "Parent eec9ee3",
+          "caption": "Same 35% slope and camera, with the previous flat root-plane feet.",
+          "reviewed": true
+        },
+        {
+          "run": "after",
+          "shot": "slope-foot-contact",
+          "label": "Current contact solver",
+          "caption": "Separate ankle heights and surface orientation on the retained body.",
+          "reviewed": true
+        },
+        {
+          "run": "before",
+          "shot": "step-foot-contact",
+          "label": "Parent eec9ee3",
+          "caption": "The raised side intersects the upper boot.",
+          "reviewed": true
+        },
+        {
+          "run": "after",
+          "shot": "step-foot-contact",
+          "label": "Current contact solver",
+          "caption": "The knee bends to place the boot on the 18 cm higher level.",
+          "reviewed": true
+        },
+        {
+          "run": "after",
+          "shot": "slope-sole-closeup",
+          "caption": "Controlled sole/terrain inspection; lighting has no contact shadows.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Keep real stance timing and expose the intermediate defect",
+      "change": "The fixture sends edge-triggered requests to the production soldier for stand, prone and stand. Existing simulation durations drive the recorded model; terrain fitting does not replace that timing or the authored special poses.",
+      "observed": "The clip reaches prone and returns to standing. During the rise, the legs still sweep through the floor: the trace reaches -0.4868 m here and -0.4863 m on the parent at comparable transition points. This inherited choreography remains visibly unfinished.",
+      "checks": [
+        "The corrected capture observes a completed prone pose and final standing pose.",
+        "An initial repeated-input fixture toggled prone requests back to standing and failed its coverage assertion; that diagnostic remains included."
+      ],
+      "limitations": [
+        "A completed cycle is not visual acceptance of its intermediate contacts.",
+        "A follow-up should choreograph tucked legs, knee/hand support and torso/muzzle travel; raising the whole prone body would hide one defect by introducing another."
+      ],
+      "media": [
+        {
+          "run": "after",
+          "clip": "stand-prone-stand-production-timing",
+          "caption": "Production stance timing in a controlled preview. The inherited floor-crossing rise remains open.",
+          "reviewed": true
+        },
+        {
+          "run": "before",
+          "clip": "stand-prone-stand-production-timing",
+          "label": "Parent eec9ee3",
+          "caption": "Paired parent cycle retains the same intermediate contact defect.",
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "title": "Connect the production floor without replacing the figures",
+      "change": "The Marine host supplies its existing floor query, including floor/deck layer selection. The range supplies its existing terrain function. The optional hook is used for the visible player body; crowd instancing, heads, camouflage, fitted sockets and materials remain intact.",
+      "observed": "The range hill enables fitted contacts on the actual player skeleton. Its rear gameplay camera crops the boots, so this image establishes context and wiring rather than contact quality. The separate controlled close-ups show the fit.",
+      "checks": [
+        "The actual range hill asserts active fitted contacts; the parent has no such hook.",
+        "The complete current browser test table and reviewed view list accompany the findings."
+      ],
+      "limitations": [
+        "The known live third-person post overlay, cabin seating and close hand/head limits remain inherited.",
+        "MW2019-level animation smoothness and realistic graphics, plus Reforger movement/squad quality, remain goals for the 1980 USMC setting. This increment does not meet the whole bar."
+      ],
+      "media": [
+        {
+          "run": "after",
+          "shot": "range-hill-third-person",
+          "caption": "Actual range hill and player body; boot contact is cropped by this rear camera.",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "fp-ready",
+          "caption": "Preserved first-person rifle and fitted fingers.",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "tp-kneel",
+          "caption": "Preserved kneeling body; no kneeling terrain solver is added.",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "tp-prone",
+          "caption": "Preserved prone endpoint; intermediate rise contact remains unfinished.",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "cabin-production-troops-side",
+          "caption": "Preserved all-seat cabin preview, including inherited crowding and hand/contact limits.",
+          "reviewed": true
+        },
+        {
+          "run": "integration",
+          "shot": "deck-live-near",
+          "caption": "Preserved actual carrier crew; raised hands extend outside this close crop.",
+          "reviewed": true
+        },
+        {
+          "run": "xrgameplay",
+          "shot": "marine-tracked-weapon",
+          "caption": "Preserved fitted rifle/hands in both emulated eyes; blue controller proxy remains.",
+          "reviewed": true
+        },
+        {
+          "run": "classic",
+          "shot": "fp-ads",
+          "caption": "Classic sight image: byte-identical to the parent.",
+          "reviewed": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No isolated merged-build frame-time samples. Software rendering, native recording overhead and emulated XR do not establish consumer GPU frame delivery or headset comfort.",
+    "Standing feet only; upright actor roots, bounded surface heights and gradients. No new vault, collision step-up, vertical ladder rung solve, turn-in-place or persistent planted-foot lock.",
+    "The prone-rise foot penetration is inherited and remains unresolved. Endpoint assertions do not certify a smooth or grounded intermediate sequence.",
+    "The parent terrain fixture deliberately fails its two missing contact checks and missing production hook. An earlier stance-input diagnostic also fails; these records are retained separately from current acceptance.",
+    "The foot traversal run was deliberately stopped for the 21:00 closeout deadline after its initial carrier checks. Its partial assertions and closed-browser error are retained as an incomplete diagnostic, excluded from current acceptance. Full moving-deck traversal, ladder, swim, wounds and re-entry checks are not qualified by this run.",
+    "xr: Broader 38-check XR interface suite deferred for the 21:00 deadline; current full xrgameplay covers the infantry views, parent merge xr 38/38 remains historical."
+  ]
+}

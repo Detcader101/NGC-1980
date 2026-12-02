@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 2,
+  "name": "airbase",
+  "query": "?debug&auto&kb&res=0.5",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "ec2cbd8826b31de446a712225271cb4a2e8333a79127bf350343097d162ae8ec",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/snap.mjs",
+    "scenes/airbase.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:40109/?debug&auto&kb&res=0.5",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "1 fps  ·  res 50%",
+  "shots": [
+    {
+      "name": "board-c130",
+      "file": "01-board-c130.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 66.1,
+      "litFraction": 0.9947,
+      "colors": 349
+    },
+    {
+      "name": "radio-c130-traffic",
+      "file": "02-radio-c130-traffic.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 69.5,
+      "litFraction": 0.9226,
+      "colors": 329
+    },
+    {
+      "name": "ramp-ground",
+      "file": "03-ramp-ground.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.3,
+      "litFraction": 0.9969,
+      "colors": 235
+    },
+    {
+      "name": "hangar-row",
+      "file": "04-hangar-row.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 123.4,
+      "litFraction": 0.9999,
+      "colors": 230
+    },
+    {
+      "name": "tower-firestation",
+      "file": "05-tower-firestation.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 129.5,
+      "litFraction": 1,
+      "colors": 262
+    },
+    {
+      "name": "runway-threshold",
+      "file": "06-runway-threshold.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101.8,
+      "litFraction": 1,
+      "colors": 234
+    },
+    {
+      "name": "air-300m",
+      "file": "07-air-300m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 134.5,
+      "litFraction": 1,
+      "colors": 218
+    },
+    {
+      "name": "air-3000m",
+      "file": "08-air-3000m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 142.8,
+      "litFraction": 1,
+      "colors": 199
+    },
+    {
+      "name": "long-range",
+      "file": "09-long-range.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 147.6,
+      "litFraction": 1,
+      "colors": 216
+    },
+    {
+      "name": "final-approach-view",
+      "file": "10-final-approach-view.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 126.8,
+      "litFraction": 1,
+      "colors": 208
+    },
+    {
+      "name": "c130-in-hangar",
+      "file": "11-c130-in-hangar.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 90.1,
+      "litFraction": 0.9962,
+      "colors": 248
+    },
+    {
+      "name": "hangar-inside",
+      "file": "12-hangar-inside.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 53.3,
+      "litFraction": 0.9405,
+      "colors": 221
+    },
+    {
+      "name": "c130-on-ramp-chase",
+      "file": "13-c130-on-ramp-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 109.2,
+      "litFraction": 1,
+      "colors": 253
+    },
+    {
+      "name": "cockpit-on-ramp",
+      "file": "14-cockpit-on-ramp.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 87.9,
+      "litFraction": 0.8668,
+      "colors": 377
+    },
+    {
+      "name": "taxi",
+      "file": "15-taxi.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.5,
+      "litFraction": 1,
+      "colors": 267
+    },
+    {
+      "name": "lined-up",
+      "file": "16-lined-up.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 99.4,
+      "litFraction": 1,
+      "colors": 266
+    },
+    {
+      "name": "takeoff-chase",
+      "file": "17-takeoff-chase.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.7,
+      "litFraction": 1,
+      "colors": 301
+    },
+    {
+      "name": "final-cockpit",
+      "file": "18-final-cockpit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 92.1,
+      "litFraction": 0.875,
+      "colors": 432
+    },
+    {
+      "name": "flare",
+      "file": "19-flare.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.4,
+      "litFraction": 1,
+      "colors": 289
+    },
+    {
+      "name": "stopped-on-runway",
+      "file": "20-stopped-on-runway.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.5,
+      "litFraction": 1,
+      "colors": 290
+    },
+    {
+      "name": "command-map",
+      "file": "21-command-map.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 52.7,
+      "litFraction": 0.6692,
+      "colors": 367
+    },
+    {
+      "name": "minimap-at-base",
+      "file": "22-minimap-at-base.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77.4,
+      "litFraction": 0.9947,
+      "colors": 441
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench = true, { base: __AIRBASE.AIRBASE.label, x: Math.round(__AIRBASE.AIRBASE.x), z: Math.round(__AIRBASE.AIRBASE.z), E: __AIRBASE.AIRBASE.E, n: __G.fleet.n.c130, mesh: __AIRBASE.AIRBASE_MESH.lightCount })",
+      "label": "base",
+      "value": {
+        "base": "WESTGATE AFB  ·  RWY 18/36",
+        "x": -8360,
+        "z": 0,
+        "E": 34,
+        "n": 1,
+        "mesh": 790
+      }
+    },
+    {
+      "expr": "(__G.commander.open(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__G.roster.findIndex(r => r.id === 'c130')",
+      "label": "row",
+      "value": 9
+    },
+    {
+      "expr": "(__G.commander.close(), __radioCommands.open(\"orders\"), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__radioCommands.open(\"traffic\"), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__radioCommands.close(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-640, 470), q = A.toW(-737, 560); __AIRBASE.c130C.camAt = [p[0], A.E + 1.8, p[1], q[0], A.E + 6, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-560, 420), q = A.toW(-560, 560); __AIRBASE.c130C.camAt = [p[0], A.E + 3, p[1], q[0], A.E + 8, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-60, 470), q = A.toW(-150, 545); __AIRBASE.c130C.camAt = [p[0], A.E + 2, p[1], q[0], A.E + 14, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-1949, 0), q = A.toW(0, 0); __AIRBASE.c130C.camAt = [p[0], A.E + 4, p[1], q[0], A.E + 0, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW((__AIRBASE.AIRBASE.ends[0].obst < __AIRBASE.AIRBASE.ends[1].obst ? -1 : 1) * 1400, -900), q = A.toW(-400, 300); __AIRBASE.c130C.camAt = [p[0], A.E + 300, p[1], q[0], A.E + 0, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW((__AIRBASE.AIRBASE.ends[0].obst < __AIRBASE.AIRBASE.ends[1].obst ? -1 : 1) * 3500, -2500), q = A.toW(0, 300); __AIRBASE.c130C.camAt = [p[0], A.E + 3000, p[1], q[0], A.E + 0, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW((__AIRBASE.AIRBASE.ends[0].obst < __AIRBASE.AIRBASE.ends[1].obst ? -1 : 1) * 6500, -1200), q = A.toW(0, 200); __AIRBASE.c130C.camAt = [p[0], A.E + 700, p[1], q[0], A.E + 0, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW((__AIRBASE.AIRBASE.ends[0].obst < __AIRBASE.AIRBASE.ends[1].obst ? -1 : 1) * 4200, 0), q = A.toW(0, 0); __AIRBASE.c130C.camAt = [p[0], A.E + 230, p[1], q[0], A.E + 0, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { __AIRBASE.c130C.parkAt(__AIRBASE.AIRBASE.spot('c130', 'park')); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-700, 470), q = A.toW(-737, 545); __AIRBASE.c130C.camAt = [p[0], A.E + 8, p[1], q[0], A.E + 5, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const A = __AIRBASE.AIRBASE, p = A.toW(-690, 524), q = A.toW(-745, 548); __AIRBASE.c130C.camAt = [p[0], A.E + 4, p[1], q[0], A.E + 5, q[1]]; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(() => { __AIRBASE.c130C.spawnAt(__AIRBASE.AIRBASE.spot('c130', 'ramp'), 'hot'); __AIRBASE.c130C.camAt = null; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.view = 'chase', __AIRBASE.c130C.orbitTo(2.4, 0.15, 60), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.view = 'cockpit', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__p0 = __AIRBASE.c130C.S.pos.clone(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.view = 'chase', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.warp = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.warp = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.warp = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.warp = 1, __AIRBASE.c130C.view = 'cockpit', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.view = 'chase', __AIRBASE.c130C.orbitTo(0.3, 0.1, 70), __AIRBASE.c130C.warp = 3, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__AIRBASE.c130C.warp = 1, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ v: Math.round(__AIRBASE.AIRBASE.toL(__AIRBASE.c130C.S.pos.x, __AIRBASE.c130C.S.pos.z)[1] * 10) / 10, hdg: Math.round(((-__AIRBASE.c130C.S.heading * 180 / Math.PI) % 360 + 360) % 360), nzMax: __AIRBASE.c130C.S.nzMax })",
+      "label": "rollout",
+      "value": {
+        "v": 0.1,
+        "hdg": 180,
+        "nzMax": 1.7140430127586168
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.fleet.n.c130 === 1 && __AIRBASE.c130C.parked && !__AIRBASE.c130C.present()",
+      "label": "one C-130H in reserve, parked in its hangar",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__G.groundY(__AIRBASE.AIRBASE.x, __AIRBASE.AIRBASE.z) - __AIRBASE.AIRBASE.E) < 0.01",
+      "label": "the runway ground is the flattened field elevation (physics)",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "/C-130/.test(document.getElementById('cmdBoard').textContent) && /SR-71/.test(document.getElementById('cmdBoard').textContent)",
+      "label": "the command board lists the C-130H and the SR-71A",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "/DEPLOY AT WESTGATE/.test(document.querySelector('#cmdBoard .row.sel').textContent)",
+      "label": "the C-130 row deploys at the air base whatever base is selected",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__radioCommands.net.pending().some(p=>p.station==='control:westgate') && __G.fleet.n.c130===1 && !__AIRBASE.c130C.present()",
+      "label": "WESTGATE reads back the C-130 request without consuming a reserve",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'c130' && __AIRBASE.c130C.present() && __G.fleet.n.c130 === 0 && !__radioCommands.isOpen",
+      "label": "CORRECT: the existing board/baseOps transaction assigns the C-130 and closes the desk",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__AIRBASE.c130C.S.onGround && __AIRBASE.AIRBASE.onPavement(__AIRBASE.c130C.S.pos.x, __AIRBASE.c130C.S.pos.z) === 'ramp' && __AIRBASE.c130C.S.eng.every(e => e.run)",
+      "label": "on the ramp in front of the hangar, engines running",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__AIRBASE.c130C.S.onGround && !__AIRBASE.c130C.S.dead",
+      "label": "taxiing on the ramp under her own power",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__AIRBASE.AIRBASE.onRunway(__AIRBASE.c130C.S.pos.x, __AIRBASE.c130C.S.pos.z) && __AIRBASE.c130C.S.flap > 0.45",
+      "label": "SHIFT+L: lined up on the runway, flaps 50",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__AIRBASE.c130C.S.onGround && !__AIRBASE.c130C.S.dead",
+      "label": "keyboard take-off: airborne",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__AIRBASE.c130C.ap && __AIRBASE.c130C.ap.mode === 'home'",
+      "label": "N: the autopilot takes her home",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__AIRBASE.c130C.present() && __AIRBASE.c130C.sortie.airborne && __AIRBASE.AIRBASE.onRunway(__AIRBASE.c130C.S.pos.x, __AIRBASE.c130C.S.pos.z)",
+      "label": "landed on the runway and stopped",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!__AIRBASE.c130C.present() && __AIRBASE.c130C.parked && __G.fleet.n.c130 === 1 && __G.G.craft !== 'c130'",
+      "label": "O: parked in the hangar, the sortie complete, the C-130 back in reserve, you are back in another unit",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const sp = __AIRBASE.AIRBASE.spot('c130', 'park'); return Math.hypot(__AIRBASE.c130C.S.pos.x - sp.x, __AIRBASE.c130C.S.pos.z - sp.z) < 1; })()",
+      "label": "the C-130 stands in the maintenance hangar",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(minimap-at-base)",
+      "ok": true,
+      "value": 0.9947
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:44:46.979Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 15/15 expects, 0 page errors, 0 console errors",
+  "durationMs": 1871206,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/runs/2026-11-02_11-44-46-airbase"
+}

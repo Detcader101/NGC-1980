@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "title": "Integration day: seven closeout branches, a playable experimental build, the ocean, the buildings and the lighting",
+  "createdAt": "2026-11-02T17:53:30.766Z",
+  "artifacts": [
+    {
+      "file": "data/foot-22e4f6-result.json",
+      "bytes": 15623,
+      "sha256": "945a819bd8a5257ff11b96982a757ac29d971d6df4d1d83246d0de90694e593e"
+    },
+    {
+      "file": "data/airbase-61eb16-result.json",
+      "bytes": 15176,
+      "sha256": "6fda499d94f9cdd1eb5af5059b8d943741760274358a0a1db19727e60f2afba4"
+    },
+    {
+      "file": "data/sr71-4f60c4-result.json",
+      "bytes": 12777,
+      "sha256": "ada4e9d4d184be19be2283ec3e73c43c85266b5b17b0eabe0b218b0b80d49610"
+    },
+    {
+      "file": "data/xrgameplay-3d4a6b-result.json",
+      "bytes": 15978,
+      "sha256": "19615dc2e65712eedfd9f14937befe146e09672315d136dc75aa64a4221d3f45"
+    },
+    {
+      "file": "data/smoke-04d588-result.json",
+      "bytes": 4653,
+      "sha256": "e32f9e918cb2ab899a6a858966060d436a0b25350b60df09424b341c4b91e90e"
+    },
+    {
+      "file": "data/hueycockpit-ea848c-result.json",
+      "bytes": 14515,
+      "sha256": "33ba275d5e9df0bf4300246a4bbb9f3733dfc181545e364e2c9259a31be31407"
+    },
+    {
+      "file": "data/sea-4a69f1-result.json",
+      "bytes": 25790,
+      "sha256": "2d8a791c9401c8e890031196e0f43090a0ba70004286fb1ad33182ea5d7dc967"
+    },
+    {
+      "file": "data/searkoff-4a2736-result.json",
+      "bytes": 12437,
+      "sha256": "9cf2b670c6dcf01fdd97444c312ac9cfb4a159d1c63d8a75406e3bf6a32d1da0"
+    },
+    {
+      "file": "data/buildings-a861d0-result.json",
+      "bytes": 18085,
+      "sha256": "2d1f524525ecfcb2fa99d8e43de6705e314d7449797a59e7001000aa573713c4"
+    },
+    {
+      "file": "data/light2-6ce8de-result.json",
+      "bytes": 27707,
+      "sha256": "988cb3cd7d539d6c0797fa13217ab28bf8757aae536dc4327387f2317ee29a80"
+    },
+    {
+      "file": "data/fx-6956e1-result.json",
+      "bytes": 14664,
+      "sha256": "b216620a12f426949c64285c8b1eba45fbe68cdb758af9c5bf9391a0ef050c06"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 18104,
+      "sha256": "fbcdd2bf7ff4d8c02042e50e7dc9b81ff7c3d04356df0c4569bf42a3624b76ba"
+    },
+    {
+      "file": "assets/375eb55c89ac-03-walking-the-deck-under-way.png",
+      "bytes": 500996,
+      "sha256": "375eb55c89ac12c5650b662f7f3bbe3db76fc6adcade2a053a4b883d8dd929c8"
+    },
+    {
+      "file": "assets/370d55956da4-11-c130-in-hangar.png",
+      "bytes": 467091,
+      "sha256": "370d55956da4c2d665503e2a9fd2dee624f87e63f6b6d7c9fbacca5584fb738b"
+    },
+    {
+      "file": "assets/9a82d9b6527c-07-cruise-80000-cockpit.png",
+      "bytes": 393843,
+      "sha256": "9a82d9b6527c2bb88f96cb9d93e87ee9aa719d7e99202e644a42e784486c87e1"
+    },
+    {
+      "file": "assets/3eebc9afa2af-13-tomcat-pilot.png",
+      "bytes": 428780,
+      "sha256": "3eebc9afa2afa8fc9d6912ad48c5696a062e3b56eff2233c3c4a6a261f104c48"
+    },
+    {
+      "file": "assets/1a10776f70c1-06-sun200.png",
+      "bytes": 838342,
+      "sha256": "1a10776f70c1fc7740a1cc0f7d5940d9954a0050e190a2e62f70e8b84f3236fa"
+    },
+    {
+      "file": "assets/23b8a8ddbee6-01-huey30.png",
+      "bytes": 619247,
+      "sha256": "23b8a8ddbee6c9f56dbb9bab88a58b97b6ab283fca05e5af51bd40421d09df90"
+    },
+    {
+      "file": "assets/d0f2931a7c30-07-carrier.png",
+      "bytes": 920422,
+      "sha256": "d0f2931a7c3051e337966eac258006c190a4c6267f98f9a4810b39771fcfc4f6"
+    },
+    {
+      "file": "assets/1500b3e5ad3c-02-sun200.png",
+      "bytes": 701534,
+      "sha256": "1500b3e5ad3cec29865b6a63a396d5b13bacb12080149c0e0065957c31e0cfe1"
+    },
+    {
+      "file": "assets/8438eb0aa246-03-village-street-foot.png",
+      "bytes": 470297,
+      "sha256": "8438eb0aa246646bd011e90eca96375a9ad8ed9ef64344d210ef8782fbbbc1f5"
+    },
+    {
+      "file": "assets/e6d2df6fc682-05-home-hq-foot.png",
+      "bytes": 597227,
+      "sha256": "e6d2df6fc6821d6734fe4da82c5b8c8a31bee8d3f6afe246a2966c99f11e4cff"
+    },
+    {
+      "file": "assets/c50ba328deb0-08-westgate-hangar.png",
+      "bytes": 390250,
+      "sha256": "c50ba328deb016a0ae6e912567df2a6630a59a8cc4570c1f28a2637ccef081c1"
+    },
+    {
+      "file": "assets/1e0da7284be3-01-huey-chase-200m-village.png",
+      "bytes": 392223,
+      "sha256": "1e0da7284be368ef5ca002d1218e86313a10ac5db045a52100efc9f59e76a1ef"
+    },
+    {
+      "file": "assets/4eb0f7bf10b7-02-hangar.png",
+      "bytes": 289163,
+      "sha256": "4eb0f7bf10b709fe06a66eeeb790d45f55cd3f4564e5f2aa27753c27262a2575"
+    },
+    {
+      "file": "assets/29bca1dd66df-13-barracks-in.png",
+      "bytes": 270100,
+      "sha256": "29bca1dd66df32e803a60eb8421787370b60e6014b18c1969beb43124f529be3"
+    },
+    {
+      "file": "assets/c06fa9381786-07-huey200-cloud.png",
+      "bytes": 680146,
+      "sha256": "c06fa9381786970e8357f644f7ca22fd548e9af1020281179897bad79284b0be"
+    },
+    {
+      "file": "assets/74786129c654-01-deck.png",
+      "bytes": 394870,
+      "sha256": "74786129c654fea486f3a3f7ce9c3c1da16f8e97c6bd8d72d6947b57fbde5bd8"
+    },
+    {
+      "file": "assets/804cfa77b313-04-tank-hit-smoke.png",
+      "bytes": 458822,
+      "sha256": "804cfa77b31393551d60ac6f0a03e8a1b4751b549388ac5764920d4f4949a038"
+    },
+    {
+      "file": "assets/7fec80240740-08-wreck-huey200.png",
+      "bytes": 513356,
+      "sha256": "7fec80240740eecb877a689bdc9665c34fed4d95cfd6fc970361843cdd9d5fc3"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 57472,
+      "sha256": "1c49816d9a19a52b8a51f91d7aadc12e835e36d2173138765ba251a33d4cc0e3"
+    }
+  ]
+}

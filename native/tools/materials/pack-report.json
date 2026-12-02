@@ -1,0 +1,326 @@
+{
+ "grass": {
+  "source": "sparse_grass",
+  "size_m": 2,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 621494,
+    "maxErr": 114,
+    "meanErr": 8.07
+   },
+   "n": {
+    "bytes": 1244470,
+    "maxErr": 10,
+    "meanErr": 1.61
+   },
+   "m": {
+    "bytes": 255086,
+    "maxErr": 12,
+    "meanErr": 1.67
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   0.976
+  ],
+  "factorClip": 0.0098,
+  "roughMean": 0.945,
+  "aoMean": 0.857,
+  "slopeMean": 0.448,
+  "heightScale": 0.2322,
+  "hpRadiusPx": 64,
+  "kb": 2071,
+  "ms": 1353
+ },
+ "dry": {
+  "source": "withered_grass",
+  "size_m": 2,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 555854,
+    "maxErr": 49,
+    "meanErr": 3.03
+   },
+   "n": {
+    "bytes": 1306798,
+    "maxErr": 10,
+    "meanErr": 1.61
+   },
+   "m": {
+    "bytes": 311712,
+    "maxErr": 12,
+    "meanErr": 1.65
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   1
+  ],
+  "factorClip": 0,
+  "roughMean": 0.809,
+  "aoMean": 0.803,
+  "slopeMean": 0.516,
+  "heightScale": 0.1951,
+  "hpRadiusPx": 64,
+  "kb": 2123,
+  "ms": 1333
+ },
+ "forest": {
+  "source": "forrest_ground_01",
+  "size_m": 2,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 526368,
+    "maxErr": 93,
+    "meanErr": 5.02
+   },
+   "n": {
+    "bytes": 1139232,
+    "maxErr": 10,
+    "meanErr": 1.62
+   },
+   "m": {
+    "bytes": 286468,
+    "maxErr": 12,
+    "meanErr": 1.6
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   0.996
+  ],
+  "factorClip": 0.002,
+  "roughMean": 0.938,
+  "aoMean": 0.477,
+  "slopeMean": 0.42,
+  "heightScale": 0.2021,
+  "hpRadiusPx": 64,
+  "kb": 1906,
+  "ms": 1417
+ },
+ "soil": {
+  "source": "brown_mud_dry",
+  "size_m": 1.3,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 660550,
+    "maxErr": 98,
+    "meanErr": 3.44
+   },
+   "n": {
+    "bytes": 1217686,
+    "maxErr": 10,
+    "meanErr": 1.56
+   },
+   "m": {
+    "bytes": 261730,
+    "maxErr": 12,
+    "meanErr": 1.57
+   }
+  },
+  "factorMean": [
+   0.992,
+   0.978,
+   0.965
+  ],
+  "factorClip": 0.0258,
+  "roughMean": 0.527,
+  "aoMean": 0.586,
+  "slopeMean": 0.584,
+  "heightScale": 0.2793,
+  "hpRadiusPx": 64,
+  "kb": 2090,
+  "ms": 1262
+ },
+ "mud": {
+  "source": "brown_mud_03",
+  "size_m": 1.3,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 446660,
+    "maxErr": 54,
+    "meanErr": 2.02
+   },
+   "n": {
+    "bytes": 1011680,
+    "maxErr": 11,
+    "meanErr": 1.54
+   },
+   "m": {
+    "bytes": 220338,
+    "maxErr": 11,
+    "meanErr": 1.52
+   }
+  },
+  "factorMean": [
+   0.998,
+   0.998,
+   0.998
+  ],
+  "factorClip": 0.0019,
+  "roughMean": 0.524,
+  "aoMean": 0.787,
+  "slopeMean": 0.49,
+  "heightScale": 0.2646,
+  "hpRadiusPx": 64,
+  "kb": 1639,
+  "ms": 1183
+ },
+ "cliff": {
+  "source": "cliff_side",
+  "size_m": 1.8,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 463318,
+    "maxErr": 124,
+    "meanErr": 3.74
+   },
+   "n": {
+    "bytes": 740336,
+    "maxErr": 13,
+    "meanErr": 1.56
+   },
+   "m": {
+    "bytes": 79510,
+    "maxErr": 13,
+    "meanErr": 1.1
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   0.994
+  ],
+  "factorClip": 0.0026,
+  "roughMean": 0.863,
+  "aoMean": 0.962,
+  "slopeMean": 0.414,
+  "heightScale": 0.236,
+  "hpRadiusPx": 128,
+  "kb": 1253,
+  "ms": 1143
+ },
+ "granite": {
+  "source": "rock_face",
+  "size_m": 2.4,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 398484,
+    "maxErr": 69,
+    "meanErr": 2.82
+   },
+   "n": {
+    "bytes": 858810,
+    "maxErr": 12,
+    "meanErr": 1.64
+   },
+   "m": {
+    "bytes": 72634,
+    "maxErr": 13,
+    "meanErr": 1.12
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   1
+  ],
+  "factorClip": 0.0001,
+  "roughMean": 0.836,
+  "aoMean": 0.972,
+  "slopeMean": 0.25,
+  "heightScale": 0.2648,
+  "hpRadiusPx": 128,
+  "kb": 1299,
+  "ms": 1163
+ },
+ "sand": {
+  "source": "gravelly_sand",
+  "size_m": 2.5,
+  "quality": 0.9,
+  "fmax": 3,
+  "files": {
+   "c": {
+    "bytes": 578986,
+    "maxErr": 112,
+    "meanErr": 4.55
+   },
+   "n": {
+    "bytes": 1199600,
+    "maxErr": 10,
+    "meanErr": 1.62
+   },
+   "m": {
+    "bytes": 187484,
+    "maxErr": 11,
+    "meanErr": 1.57
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   0.998
+  ],
+  "factorClip": 0.0014,
+  "roughMean": 0.79,
+  "aoMean": 0.89,
+  "slopeMean": 0.399,
+  "heightScale": 0.0934,
+  "hpRadiusPx": 64,
+  "kb": 1920,
+  "ms": 1246
+ },
+ "gravel": {
+  "source": "ganges_river_pebbles",
+  "size_m": 2.2,
+  "quality": 0.9,
+  "fmax": 4,
+  "files": {
+   "c": {
+    "bytes": 332038,
+    "maxErr": 39,
+    "meanErr": 2.15
+   },
+   "n": {
+    "bytes": 964136,
+    "maxErr": 12,
+    "meanErr": 1.53
+   },
+   "m": {
+    "bytes": 190742,
+    "maxErr": 11,
+    "meanErr": 1.4
+   }
+  },
+  "factorMean": [
+   1,
+   1,
+   1
+  ],
+  "factorClip": 0,
+  "roughMean": 0.81,
+  "aoMean": 0.75,
+  "slopeMean": 0.632,
+  "heightScale": 0.3892,
+  "hpRadiusPx": 64,
+  "kb": 1452,
+  "ms": 1159
+ }
+}

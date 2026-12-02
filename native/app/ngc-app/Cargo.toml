@@ -1,0 +1,53 @@
+[package]
+name = "ngc-app"
+description = "NGC-1980 native: the game program (window, renderer, input, audio). The only place an engine crate may appear."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ngc1980"
+path = "src/main.rs"
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-air.workspace = true
+ngc-geo.workspace = true
+ngc-models-air.workspace = true
+ngc-models-world.workspace = true
+ngc-models-naval.workspace = true
+ngc-models-ground.workspace = true
+ngc-canvas.workspace = true
+ngc-raster.workspace = true
+ngc-audio.workspace = true
+ngc-fx.workspace = true
+ngc-infantry.workspace = true
+# soldier1: the new soldier on foot behind NGC_SOLDIER=new (src/soldierfoot.rs)
+ngc-soldier.workspace = true
+# The deck crew's members are handed to ngc-infantry as the JS objects they are (src/crew.rs).
+serde_json.workspace = true
+ngc-war.workspace = true
+# The war held and stepped by the program (src/war.rs).
+ngc-sim.workspace = true
+# A game mode over the war (src/modes.rs).
+ngc-modes.workspace = true
+# The ground vehicles' simulation and their hosts' traits (src/drive.rs: the M151 driven).
+ngc-ground.workspace = true
+# arenaview1: the arena's session drawn and flown (src/arenaplay.rs); the ladder's entrant record
+ngc-arena.workspace = true
+ngc-ladder.workspace = true
+# The output device for ngc-audio's renderer (src/sound.rs).
+cpal = "0.17"
+# The texture sets' packed WebPs are decoded at start (src/matlib.rs). The version the engine already brings in.
+image = { version = "0.25", default-features = false, features = ["webp"] }
+# Pinned: bevy_mod_openxr 0.6 (the OpenXR path) supports Bevy 0.19 only. "3d" = window, renderer, PBR, post, gamepads; "ui" = on-screen text.
+bevy = { version = "=0.19.1", default-features = false, features = ["3d", "ui"] }
+
+# The stick, throttle and pedals are read straight from Windows.Gaming.Input (src/hotas.rs). The same version the
+# engine's own gamepad layer brings in.
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = ["Gaming_Input", "Foundation_Collections"] }
+
+[lints]
+workspace = true

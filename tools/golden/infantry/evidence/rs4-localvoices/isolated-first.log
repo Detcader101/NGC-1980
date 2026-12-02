@@ -1,0 +1,24 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+warning: unused import: `std::collections::HashMap`
+ --> crates/ngc-radio/tests/localvoices.rs:7:5
+  |
+7 | use std::collections::HashMap;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ngc-radio` (test "localvoices") generated 1 warning (run `cargo fix --test "localvoices" -p ngc-radio` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.66s
+     Running tests/localvoices.rs (target/debug/deps/localvoices-bf31a83d1ded3c3f)
+
+running 3 tests
+test native_oversize_failure_is_opt_in_and_does_not_hold_an_active_slot ... ok
+local speech actual capability probe: 407 values, 407 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test actual_capability_probe_retries_and_filtered_voices_match_source ... ok
+171 independent whole localvoice operations
+local voice complete restore: 78691 values, 78691 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+local voice jobs/cache/real pending requests: 81001 values, 81001 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test complete_local_synthesis_jobs_and_owned_cache_match_source ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

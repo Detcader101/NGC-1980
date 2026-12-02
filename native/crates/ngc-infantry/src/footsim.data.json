@@ -1,0 +1,42 @@
+{
+  "R": 0.3,
+  "TALL": {
+    "stand": 1.8,
+    "crouch": 1.2,
+    "prone": 0.45
+  },
+  "EYE": {
+    "stand": 1.62,
+    "crouch": 1.05,
+    "prone": 0.3
+  },
+  "SPEED": {
+    "walk": 1.52,
+    "run": 2.74,
+    "sprint": 5.5,
+    "crouch": 1.4,
+    "prone": 0.5,
+    "swim": 0.9,
+    "ladder": 1.1
+  },
+  "ACCEL": 9,
+  "AIR": 1.5,
+  "JUMP_V": 2.97,
+  "STEP": 0.45,
+  "DROP": 0.55,
+  "SLOPE_TAN": 0.75,
+  "G": 9.81,
+  "FALL_HURT": 7,
+  "FALL_KILL": 12.5,
+  "WATER_HURT": 16,
+  "SWIM_D": 1.3,
+  "DIVE_D": 4.5,
+  "BREATH_S": 45,
+  "STAMINA_S": 14,
+  "STAMINA_REST_S": 25,
+  "STANCE_T": {
+    "stand": 0.35,
+    "crouch": 0.3,
+    "prone": 0.9
+  }
+}

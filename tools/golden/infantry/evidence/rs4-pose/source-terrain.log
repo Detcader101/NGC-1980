@@ -1,0 +1,196 @@
+PASS cross-slope yaw 0: finite and fixed limb lengths: {"limbError":2.220446049250313e-16}
+PASS cross-slope yaw 0: terrain target reached and sole clears: {"fitCount":960,"targetError":5.900916318210353e-16,"minGap":0.0039999999999995595,"maxSlide":1.542932922798999e-15}
+PASS cross-slope yaw 0.8: finite and fixed limb lengths: {"limbError":2.7755575615628914e-16}
+PASS cross-slope yaw 0.8: terrain target reached and sole clears: {"fitCount":960,"targetError":5.087681048627601e-16,"minGap":0.0039999999999994484,"maxSlide":1.4217791915866692e-15}
+PASS cross-slope yaw -1.7: finite and fixed limb lengths: {"limbError":3.3306690738754696e-16}
+PASS cross-slope yaw -1.7: terrain target reached and sole clears: {"fitCount":960,"targetError":9.155133597044475e-16,"minGap":0.003999999999999337,"maxSlide":1.9100999153570945e-15}
+PASS uphill yaw 0: finite and fixed limb lengths: {"limbError":3.3306690738754696e-16}
+PASS uphill yaw 0: terrain target reached and sole clears: {"fitCount":960,"targetError":9.181391706371607e-16,"minGap":0.0039999999999994484,"maxSlide":1.489585139872352e-15}
+PASS uphill yaw 0.8: finite and fixed limb lengths: {"limbError":2.220446049250313e-16}
+PASS uphill yaw 0.8: terrain target reached and sole clears: {"fitCount":960,"targetError":5.688200336284365e-16,"minGap":0.003999999999999615,"maxSlide":1.5543122344752192e-15}
+PASS uphill yaw -1.7: finite and fixed limb lengths: {"limbError":2.7755575615628914e-16}
+PASS uphill yaw -1.7: terrain target reached and sole clears: {"fitCount":960,"targetError":5.661048867003676e-16,"minGap":0.003999999999999643,"maxSlide":1.7979101253009106e-15}
+PASS downhill yaw 0: finite and fixed limb lengths: {"limbError":2.7755575615628914e-16}
+PASS downhill yaw 0: terrain target reached and sole clears: {"fitCount":960,"targetError":5.558049685633556e-16,"minGap":0.0039999999999995595,"maxSlide":1.4044019567228495e-15}
+PASS downhill yaw 0.8: finite and fixed limb lengths: {"limbError":2.7755575615628914e-16}
+PASS downhill yaw 0.8: terrain target reached and sole clears: {"fitCount":960,"targetError":4.1910000110727263e-16,"minGap":0.0039999999999995595,"maxSlide":1.4895204919483639e-15}
+PASS downhill yaw -1.7: finite and fixed limb lengths: {"limbError":2.220446049250313e-16}
+PASS downhill yaw -1.7: terrain target reached and sole clears: {"fitCount":960,"targetError":5.900916318210353e-16,"minGap":0.003999999999999601,"maxSlide":1.787596980229968e-15}
+PASS step yaw 0: finite and fixed limb lengths: {"limbError":2.220446049250313e-16}
+PASS step yaw 0: terrain target reached and sole clears: {"fitCount":60,"targetError":4.050792900924367e-16,"minGap":0.003922712104720186,"maxSlide":0}
+PASS step yaw 0.8: finite and fixed limb lengths: {"limbError":2.220446049250313e-16}
+PASS step yaw 0.8: terrain target reached and sole clears: {"fitCount":60,"targetError":4.518280359883027e-16,"minGap":0.0039227121047201025,"maxSlide":0}
+PASS step yaw -1.7: finite and fixed limb lengths: {"limbError":2.7755575615628914e-16}
+PASS step yaw -1.7: terrain target reached and sole clears: {"fitCount":60,"targetError":3.6848074723016415e-16,"minGap":0.003922712104720061,"maxSlide":0}
+PASS flat/invalid/unreachable floor preserves fallback: {"height":0,"error":0}
+PASS flat/invalid/unreachable floor preserves fallback: {"height":null,"error":0}
+PASS flat/invalid/unreachable floor preserves fallback: {"height":null,"error":0}
+PASS flat/invalid/unreachable floor preserves fallback: {"height":100,"error":0}
+PASS special pose bypasses terrain sampling: {"extra":{"seat":true},"calls":0}
+PASS special pose bypasses terrain sampling: {"extra":{"climb":0.3},"calls":0}
+PASS special pose bypasses terrain sampling: {"extra":{"swim":{"ph":0.4,"speed":1}},"calls":0}
+PASS special pose bypasses terrain sampling: {"extra":{"down":true},"calls":0}
+PASS special pose bypasses terrain sampling: {"extra":{"airborne":true},"calls":0}
+PASS crouch flat/invalid/unreachable sampler is bit-exact fallback: {"height":0,"error":0}
+PASS crouch flat/invalid/unreachable sampler is bit-exact fallback: {"height":null,"error":0}
+PASS crouch flat/invalid/unreachable sampler is bit-exact fallback: {"height":null,"error":0}
+PASS crouch flat/invalid/unreachable sampler is bit-exact fallback: {"height":100,"error":0}
+PASS crouch late invalid sample rolls back exactly after valid terrain history: {"failAt":2,"calls":17,"error":0}
+PASS crouch late invalid sample rolls back exactly after valid terrain history: {"failAt":10,"calls":17,"error":0}
+PASS crouch late invalid sample rolls back exactly after valid terrain history: {"failAt":30,"calls":33,"error":0}
+PASS crouch late invalid sample rolls back exactly after valid terrain history: {"failAt":70,"calls":281,"error":0}
+PASS crouch late invalid sample rolls back exactly after valid terrain history: {"failAt":120,"calls":337,"error":0}
+PASS crouch cross-35 yaw 0: supports clear surface: {"parts":{"soleL":0.00399999999999999,"kneeL":0.4576124562022138,"shinL":0.11229205259929359,"soleR":0.004000000000000094,"kneeR":0.010594810050208556,"shinR":0.049053753282130574},"minGap":0.00399999999999999}
+PASS crouch cross-35 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004480997569679576,"maxCorrection":0.04000000000000001,"gradient":0.35000000000000003},"limbError":1.1102230246251565e-16}
+PASS crouch cross-35 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch cross-35 yaw 0.8: supports clear surface: {"parts":{"soleL":0.004000000000000031,"kneeL":0.4575783480307165,"shinL":0.11228523096499408,"soleR":0.003999999999999698,"kneeR":0.010594810050208308,"shinR":0.04905375328213034},"minGap":0.003999999999999698}
+PASS crouch cross-35 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004480997569679589,"maxCorrection":0.04000000000000001,"gradient":0.34999999999999976},"limbError":1.6653345369377348e-16}
+PASS crouch cross-35 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch cross-35 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000031,"kneeL":0.4573263123512844,"shinL":0.11223482382910767,"soleR":0.003999999999999684,"kneeR":0.010594810050208243,"shinR":0.049053753282130255},"minGap":0.003999999999999684}
+PASS crouch cross-35 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.0044809975696796026,"maxCorrection":0.039999999999999994,"gradient":0.35000000000000014},"limbError":1.1102230246251565e-16}
+PASS crouch cross-35 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch cross-75 yaw 0: supports clear surface: {"parts":{"soleL":0.004000000000000281,"kneeL":0.5392740553745798,"shinL":0.1317837827077122,"soleR":0.004000000000000149,"kneeR":0.012499999999999997,"shinR":0.05773088532670384},"minGap":0.004000000000000149}
+PASS crouch cross-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417274,"maxCorrection":0.04000000000000001,"gradient":0.7499999999999998},"limbError":2.7755575615628914e-16}
+PASS crouch cross-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch cross-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.004000000000000503,"kneeL":0.5391801708941226,"shinL":0.13176500581162087,"soleR":0.004000000000000059,"kneeR":0.012499999999999522,"shinR":0.05773088532670343},"minGap":0.004000000000000059}
+PASS crouch cross-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417359,"maxCorrection":0.03999999999999999,"gradient":0.7499999999999994},"limbError":1.1102230246251565e-16}
+PASS crouch cross-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch cross-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.003999999999999948,"kneeL":0.5385374596207939,"shinL":0.1316364635569548,"soleR":0.004000000000000364,"kneeR":0.012499999999999914,"shinR":0.05773088532670383},"minGap":0.003999999999999948}
+PASS crouch cross-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417303,"maxCorrection":0.039999999999999855,"gradient":0.75},"limbError":1.1102230246251565e-16}
+PASS crouch cross-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch uphill-75 yaw 0: supports clear surface: {"parts":{"soleL":0.0039999999999996705,"kneeL":0.5386057724329175,"shinL":0.13165012611937926,"soleR":0.003999999999999948,"kneeR":0.012499999999999983,"shinR":0.05773088532670381},"minGap":0.0039999999999996705}
+PASS crouch uphill-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.0045674919694172755,"maxCorrection":0.03999999999999984,"gradient":0.75},"limbError":1.1102230246251565e-16}
+PASS crouch uphill-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch uphill-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.0040000000000001285,"kneeL":0.5390379010018189,"shinL":0.13173655183315983,"soleR":0.003999999999999587,"kneeR":0.012500000000000289,"shinR":0.05773088532670401},"minGap":0.003999999999999587}
+PASS crouch uphill-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417241,"maxCorrection":0.04000000000000001,"gradient":0.75},"limbError":1.6653345369377348e-16}
+PASS crouch uphill-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch uphill-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.003999999999999934,"kneeL":0.5382337655673222,"shinL":0.13157572474626036,"soleR":0.003999999999999906,"kneeR":0.012499999999999914,"shinR":0.05773088532670374},"minGap":0.003999999999999906}
+PASS crouch uphill-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.0045674919694172495,"maxCorrection":0.04000000000000002,"gradient":0.75},"limbError":1.1102230246251565e-16}
+PASS crouch uphill-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch downhill-75 yaw 0: supports clear surface: {"parts":{"soleL":0.0039999999999997815,"kneeL":0.5388374410539103,"shinL":0.13169645984357797,"soleR":0.004000000000000031,"kneeR":0.012499999999999886,"shinR":0.05773088532670375},"minGap":0.0039999999999997815}
+PASS crouch downhill-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417289,"maxCorrection":0.04000000000000008,"gradient":0.75},"limbError":1.6653345369377348e-16}
+PASS crouch downhill-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch downhill-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999906,"kneeL":0.5384379596593223,"shinL":0.13161656356466037,"soleR":0.003999999999999518,"kneeR":0.012499999999999678,"shinR":0.057730885326703466},"minGap":0.003999999999999518}
+PASS crouch downhill-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417338,"maxCorrection":0.04,"gradient":0.75},"limbError":5.551115123125783e-17}
+PASS crouch downhill-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch downhill-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000295,"kneeL":0.5392556300678277,"shinL":0.13178009764636178,"soleR":0.004000000000000649,"kneeR":0.01250000000000022,"shinR":0.05773088532670419},"minGap":0.004000000000000295}
+PASS crouch downhill-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.004567491969417326,"maxCorrection":0.03999999999999998,"gradient":0.75},"limbError":2.220446049250313e-16}
+PASS crouch downhill-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch split-step yaw 0: supports clear surface: {"parts":{"soleL":0.00399999999999992,"kneeL":0.39038867196514715,"shinL":0.0978609116992662,"soleR":0.0040000000000000036,"kneeR":0.010000000000000009,"shinR":0.04357314490294045},"minGap":0.00399999999999992}
+PASS crouch split-step yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.14810170620752064,"maxCorrection":0.23986341415858795,"gradient":0.5152926202810715},"limbError":1.6653345369377348e-16}
+PASS crouch split-step yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch split-step yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999837,"kneeL":0.41440635674300463,"shinL":0.10266444865483765,"soleR":0.004000000000000031,"kneeR":0.009999999999999842,"shinR":0.046344708261362944},"minGap":0.003999999999999837}
+PASS crouch split-step yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.13773658079594175,"maxCorrection":0.13773658079594175,"gradient":0.29931333193819604},"limbError":2.220446049250313e-16}
+PASS crouch split-step yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch split-step yaw -1.7: supports clear surface: {"parts":{"soleL":0.003999999999999948,"kneeL":0.41590456237000967,"shinL":0.10296408978023869,"soleR":0.004000000000000281,"kneeR":0.19000000000000156,"shinR":0.16137883304545278},"minGap":0.003999999999999948}
+PASS crouch split-step yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.09601329780101714,"maxCorrection":0.09601329780101714,"gradient":0.3054666836270802},"limbError":1.1102230246251565e-16}
+PASS crouch split-step yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch forward-step yaw 0: supports clear surface: {"parts":{"soleL":0.00400000000000017,"kneeL":0.4215309200305319,"shinL":0.10408936131234331,"soleR":0.004000000000000281,"kneeR":0.009999999999999787,"shinR":0.05159470826136295},"minGap":0.00400000000000017}
+PASS crouch forward-step yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.12015009960830295,"maxCorrection":0.1616185338397486,"gradient":0.2993133319381961},"limbError":2.220446049250313e-16}
+PASS crouch forward-step yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch forward-step yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999976,"kneeL":0.5199650992688922,"shinL":0.26492933447524775,"soleR":0.003999999999999976,"kneeR":0.058750000000000024,"shinR":0.16137883304545225},"minGap":0.003999999999999976}
+PASS crouch forward-step yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.12039673171180447,"maxCorrection":0.31609160852565626,"gradient":0.6688512241500258},"limbError":1.1102230246251565e-16}
+PASS crouch forward-step yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch forward-step yaw -1.7: supports clear surface: {"parts":{"soleL":0.003999999999999962,"kneeL":0.42618419485245357,"shinL":0.10502001627672752,"soleR":0.004000000000000142,"kneeR":0.010000000000000009,"shinR":0.0463447082613631},"minGap":0.003999999999999962}
+PASS crouch forward-step yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.12450163442465112,"maxCorrection":0.25747776805053924,"gradient":0.2744790031805404},"limbError":5.551115123125783e-17}
+PASS crouch forward-step yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone flat/invalid/unreachable sampler is bit-exact fallback: {"height":0,"error":0}
+PASS prone flat/invalid/unreachable sampler is bit-exact fallback: {"height":null,"error":0}
+PASS prone flat/invalid/unreachable sampler is bit-exact fallback: {"height":null,"error":0}
+PASS prone flat/invalid/unreachable sampler is bit-exact fallback: {"height":100,"error":0}
+PASS prone late invalid sample rolls back exactly after valid terrain history: {"failAt":2,"calls":22,"error":0}
+PASS prone late invalid sample rolls back exactly after valid terrain history: {"failAt":10,"calls":22,"error":0}
+PASS prone late invalid sample rolls back exactly after valid terrain history: {"failAt":30,"calls":43,"error":0}
+PASS prone late invalid sample rolls back exactly after valid terrain history: {"failAt":70,"calls":299,"error":0}
+PASS prone late invalid sample rolls back exactly after valid terrain history: {"failAt":120,"calls":345,"error":0}
+PASS prone cross-35 yaw 0: supports clear surface: {"parts":{"soleL":0.004000000000000101,"kneeL":0.03797502060672867,"shinL":0.0289752169130153,"elbowL":0.005297405025104299,"soleR":0.003999999999999948,"kneeR":0.03813208907903812,"shinR":0.029006630607477088,"elbowR":0.04618105334480348,"hips":0.04084554224362732},"minGap":0.003999999999999948}
+PASS prone cross-35 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-3.4164149105900106e-18,"maxCorrection":0.03324729817720377,"gradient":0.3499999999999999},"limbError":1.6653345369377348e-16}
+PASS prone cross-35 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone cross-35 yaw 0.8: supports clear surface: {"parts":{"soleL":0.0039999999999996705,"kneeL":0.02321901904208462,"shinL":0.026024016600086186,"elbowL":0.005297405025104274,"soleR":0.003999999999999393,"kneeR":0.015444638405951117,"shinR":0.024469140472859308,"elbowR":0.04618105334480342,"hips":0.040845542243627075},"minGap":0.003999999999999393}
+PASS prone cross-35 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-2.220446049250313e-16,"maxCorrection":0.033116400626742704,"gradient":0.35000000000000003},"limbError":1.1102230246251565e-16}
+PASS prone cross-35 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone cross-35 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000115,"kneeL":0.02873387863330279,"shinL":0.027126988518330064,"elbowL":0.0052974050251043125,"soleR":0.0039999999999998925,"kneeR":0.02762960070345749,"shinR":0.026906132932360882,"elbowR":0.04618105334480405,"hips":0.04084554224362774},"minGap":0.0039999999999998925}
+PASS prone cross-35 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":3.885780586188048e-16,"maxCorrection":0.03181850504557967,"gradient":0.35000000000000003},"limbError":1.1102230246251565e-16}
+PASS prone cross-35 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone cross-75 yaw 0: supports clear surface: {"parts":{"soleL":0.004000000000000212,"kneeL":0.044334377919134874,"shinL":0.03351630778873918,"elbowL":0.006250000000000047,"soleR":0.0040000000000000036,"kneeR":0.04053724378772357,"shinR":0.03275688096245681,"elbowR":0.05448546638159718,"hips":0.04819050795868604},"minGap":0.0040000000000000036}
+PASS prone cross-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":1.7241170677040864e-17,"maxCorrection":0.0401614222232692,"gradient":0.75},"limbError":2.220446049250313e-16}
+PASS prone cross-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone cross-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999337,"kneeL":0.0124999999999994,"shinL":0.025537358051227477,"elbowL":0.006250000000000026,"soleR":0.0039999999999997815,"kneeR":0.012499999999999845,"shinR":0.02553735805122792,"elbowR":0.05448546638159685,"hips":0.04819050795868579},"minGap":0.003999999999999337}
+PASS prone cross-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-1.1102230246251565e-16,"maxCorrection":0.039790781112225226,"gradient":0.75},"limbError":1.6653345369377348e-16}
+PASS prone cross-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone cross-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000115,"kneeL":0.012500000000000067,"shinL":0.025537358051228032,"elbowL":0.0062500000000000056,"soleR":0.004000000000000226,"kneeR":0.012499999999999512,"shinR":0.02553735805122781,"elbowR":0.05448546638159775,"hips":0.04819050795868651},"minGap":0.004000000000000115}
+PASS prone cross-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":4.440892098500626e-16,"maxCorrection":0.040206183745322116,"gradient":0.75},"limbError":1.6653345369377348e-16}
+PASS prone cross-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone uphill-75 yaw 0: supports clear surface: {"parts":{"soleL":0.0039999999999997815,"kneeL":0.012499999999999734,"shinL":0.0255373580512277,"elbowL":0.006249999999999992,"soleR":0.0040000000000000036,"kneeR":0.012499999999999734,"shinR":0.0255373580512277,"elbowR":0.05448546638159738,"hips":0.048190507958686346},"minGap":0.0039999999999997815}
+PASS prone uphill-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":2.220446049250313e-16,"maxCorrection":0.03976619518083716,"gradient":0.75},"limbError":5.551115123125783e-17}
+PASS prone uphill-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone uphill-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.0039999999999997815,"kneeL":0.012499999999999956,"shinL":0.02553735805122792,"elbowL":0.006250000000000089,"soleR":0.0040000000000000036,"kneeR":0.031131823573959716,"shinR":0.0308757969197041,"elbowR":0.05448546638159724,"hips":0.048190507958686346},"minGap":0.0039999999999997815}
+PASS prone uphill-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":3.3306690738754696e-16,"maxCorrection":0.03877770496779845,"gradient":0.7499999999999998},"limbError":1.1102230246251565e-16}
+PASS prone uphill-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone uphill-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000142,"kneeL":0.027403657400804998,"shinL":0.03013016368507304,"elbowL":0.006250000000000075,"soleR":0.0039999999999999515,"kneeR":0.04462953439569201,"shinR":0.03357533908405032,"elbowR":0.0544854663815976,"hips":0.048190507958686124},"minGap":0.0039999999999999515}
+PASS prone uphill-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":1.249000902703301e-16,"maxCorrection":0.040133994786234646,"gradient":0.75},"limbError":1.1102230246251565e-16}
+PASS prone uphill-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone downhill-75 yaw 0: supports clear surface: {"parts":{"soleL":0.004000000000000226,"kneeL":0.012499999999999845,"shinL":0.02553735805122792,"elbowL":0.006250000000000255,"soleR":0.004000000000000448,"kneeR":0.012499999999999845,"shinR":0.02553735805122792,"elbowR":0.054485466381597,"hips":0.048190507958685846},"minGap":0.004000000000000226}
+PASS prone downhill-75 yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-2.220446049250313e-16,"maxCorrection":0.03979078111222467,"gradient":0.75},"limbError":2.7755575615628914e-16}
+PASS prone downhill-75 yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone downhill-75 yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999226,"kneeL":0.012499999999999845,"shinL":0.02553735805122781,"elbowL":0.0062500000000000056,"soleR":0.0039999999999995595,"kneeR":0.012499999999999567,"shinR":0.025537358051227643,"elbowR":0.05448546638159658,"hips":0.04819050795868551},"minGap":0.003999999999999226}
+PASS prone downhill-75 yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-3.3306690738754696e-16,"maxCorrection":0.03979078111222489,"gradient":0.7499999999999998},"limbError":2.220446049250313e-16}
+PASS prone downhill-75 yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone downhill-75 yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000253,"kneeL":0.04274541467800996,"shinL":0.03319851514051422,"elbowL":0.006250000000000075,"soleR":0.004000000000000038,"kneeR":0.0446298271932942,"shinR":0.033575397643570794,"elbowR":0.05448546638159721,"hips":0.04819050795868603},"minGap":0.004000000000000038}
+PASS prone downhill-75 yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-1.249000902703301e-16,"maxCorrection":0.04003839975959976,"gradient":0.75},"limbError":1.6653345369377348e-16}
+PASS prone downhill-75 yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone split-step yaw 0: supports clear surface: {"parts":{"soleL":0.003999999999999809,"kneeL":0.06046091734969575,"shinL":0.0324517292338686,"elbowL":0.0049999999999999906,"soleR":0.0040000000000000036,"kneeR":0.010000000000000009,"shinR":0.02058988644098242,"elbowR":0.02478829530916954,"hips":0.003999999999999976},"minGap":0.003999999999999809}
+PASS prone split-step yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.062356710396593504,"maxCorrection":0.1105816213306757,"gradient":0.4081907988016713},"limbError":1.6653345369377348e-16}
+PASS prone split-step yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone split-step yaw 0.8: supports clear surface: {"parts":{"soleL":0.0040000000000000036,"kneeL":0.02002730652184448,"shinL":0.024365007068298583,"elbowL":0.03875000000000001,"soleR":0.003999999999999976,"kneeR":0.023029821325382782,"shinR":0.024965510029006155,"elbowR":0.0050000000000000044,"hips":0.004000000000000059},"minGap":0.003999999999999976}
+PASS prone split-step yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.11063195582833114,"maxCorrection":0.11063195582833114,"gradient":0.06348471073027455},"limbError":5.551115123125783e-17}
+PASS prone split-step yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone split-step yaw -1.7: supports clear surface: {"parts":{"soleL":0.00399999999999992,"kneeL":0.054446547458159994,"shinL":0.031248855255561557,"elbowL":0.014000000000000234,"soleR":0.004000000000000115,"kneeR":0.05141625814180589,"shinR":0.03064279739229083,"elbowR":0.10129461786434156,"hips":0.06996139616459585},"minGap":0.00399999999999992}
+PASS prone split-step yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":0.07465223101647729,"maxCorrection":0.1061788810332255,"gradient":0.06348471073027451},"limbError":1.1102230246251565e-16}
+PASS prone split-step yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone forward-step yaw 0: supports clear surface: {"parts":{"soleL":0.0039999999999998925,"kneeL":0.057094752150917444,"shinL":0.031778496194113014,"elbowL":0.0050000000000000044,"soleR":0.0039999999999998925,"kneeR":0.06561834264012639,"shinR":0.03348321429195481,"elbowR":0.004999999999999949,"hips":0.09203088931140396},"minGap":0.0039999999999998925}
+PASS prone forward-step yaw 0: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-0.05893752078994535,"maxCorrection":0.07404760425436344,"gradient":0.09618986856437269},"limbError":1.6653345369377348e-16}
+PASS prone forward-step yaw 0: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone forward-step yaw 0.8: supports clear surface: {"parts":{"soleL":0.003999999999999768,"kneeL":0.057094752150916334,"shinL":0.03177849619411285,"elbowL":0.0050000000000000044,"soleR":0.003999999999999726,"kneeR":0.06561834264012653,"shinR":0.03348321429195477,"elbowR":0.004999999999999949,"hips":0.09203088931140402},"minGap":0.003999999999999726}
+PASS prone forward-step yaw 0.8: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-0.058937520789945325,"maxCorrection":0.074104411889557,"gradient":0.09618986856437267},"limbError":1.1102230246251565e-16}
+PASS prone forward-step yaw 0.8: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS prone forward-step yaw -1.7: supports clear surface: {"parts":{"soleL":0.004000000000000059,"kneeL":0.028127687515895783,"shinL":0.0259850832671088,"elbowL":0.00500000000000006,"soleR":0.004000000000000059,"kneeR":0.021458010338993416,"shinR":0.02465114783172828,"elbowR":0.03874999999999995,"hips":0.0063207597913644276},"minGap":0.004000000000000059}
+PASS prone forward-step yaw -1.7: bounded contact fit and fixed links: {"fit":{"active":true,"correction":-0.04641024819357739,"maxCorrection":0.11326376742097827,"gradient":0.0781612347062985},"limbError":1.6653345369377348e-16}
+PASS prone forward-step yaw -1.7: hands and weapon preserve clearance: {"minGap":0,"handsInTorso":0,"weaponInTorso":0}
+PASS crouch slope moving under 0 kg: contact clearance: {"gap":0.003999999999999948}
+PASS crouch slope moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.08000000000000002}
+PASS crouch slope moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS crouch bound moving under 0 kg: contact clearance: {"gap":0.003999999999999837}
+PASS crouch bound moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.08000000000000002}
+PASS crouch bound moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS crouch step moving under 0 kg: contact clearance: {"gap":0.003999999999999837}
+PASS crouch step moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.23987686890209237}
+PASS crouch step moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS crouch slope moving under 40 kg: contact clearance: {"gap":0.003999999999999705}
+PASS crouch slope moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.07999999999999999}
+PASS crouch slope moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS crouch bound moving under 40 kg: contact clearance: {"gap":0.0040000000000000036}
+PASS crouch bound moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.04000000000000001}
+PASS crouch bound moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS crouch step moving under 40 kg: contact clearance: {"gap":0.0039999999999998925}
+PASS crouch step moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.23987275084376578}
+PASS crouch step moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone slope moving under 0 kg: contact clearance: {"gap":0.003999999999999837}
+PASS prone slope moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.03315547919015462}
+PASS prone slope moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone bound moving under 0 kg: contact clearance: {"gap":0.003999999999999809}
+PASS prone bound moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.04004066775003751}
+PASS prone bound moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone step moving under 0 kg: contact clearance: {"gap":0.003999999999999726}
+PASS prone step moving under 0 kg: bounded active fit: {"active":24,"maxCorrection":0.16129758144846373}
+PASS prone step moving under 0 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone slope moving under 40 kg: contact clearance: {"gap":0.003999999999999906}
+PASS prone slope moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.03317617736959507}
+PASS prone slope moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone bound moving under 40 kg: contact clearance: {"gap":0.003999999999999837}
+PASS prone bound moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.04006864762373119}
+PASS prone bound moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+PASS prone step moving under 40 kg: contact clearance: {"gap":0.003999999999999698}
+PASS prone step moving under 40 kg: bounded active fit: {"active":24,"maxCorrection":0.1611648689161076}
+PASS prone step moving under 40 kg: hands and rifle: {"weaponGap":0,"overlap":0}
+195 passed, 0 failed

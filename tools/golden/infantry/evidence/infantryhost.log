@@ -1,0 +1,10 @@
+PASS 2 m production fall produces one landing response at actual touchdown: {"soldierLandEvents":1,"worldLandEvents":1,"presentationLandings":1,"maxDip":0.005837808077100606}
+PASS 5 m production fall produces one landing response at actual touchdown: {"soldierLandEvents":77,"worldLandEvents":1,"presentationLandings":1,"maxDip":0.008479168398482591}
+PASS standalone rifleman still uses soldier landing events by default
+PASS 120 Hz host preserves all substep shots and repeated presentation does not replay them: {"simulationShots":13,"presentationShots":13,"maxBatch":1}
+PASS 60 Hz host preserves all substep shots and repeated presentation does not replay them: {"simulationShots":13,"presentationShots":13,"maxBatch":1}
+PASS 30 Hz host preserves all substep shots and repeated presentation does not replay them: {"simulationShots":13,"presentationShots":13,"maxBatch":1}
+PASS 10 Hz host preserves all substep shots and repeated presentation does not replay them: {"simulationShots":13,"presentationShots":13,"maxBatch":2}
+PASS queued shots survive reused simulation arrays and a delayed render: {"simulationShots":5,"presentationShots":5}
+PASS exit/spawn reset clears pending effects while preserving simulation, caches and lifetime counters
+9 passed, 0 failed

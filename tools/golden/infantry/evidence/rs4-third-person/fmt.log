@@ -1,0 +1,13 @@
+Diff in /home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry/examples/presentation_costs.rs:91:
+         soldiermodel::pose_skeleton(black_box(&mut sk), &pose, 1.0 / 60.0, Some(&mut ground), &mut figures);
+         black_box(&sk.state);
+     });
+-    let mut low = soldiermodel::build_marine(
+-        &json!({"seed":2,"detail":"low","weapon":"M16A1","camo":"erdl"}),
+-        &mut figures,
+-    );
++    let mut low =
++        soldiermodel::build_marine(&json!({"seed":2,"detail":"low","weapon":"M16A1","camo":"erdl"}), &mut figures);
+     let mut war_pose = soldiermodel::make_pose(&json!({"speed":1.4,"gait":"walk","moveF":1.4}));
+     sample("pose_skeleton/groundwar/M16A1/low/walk/no-height-callback", || {
+         phase += 1.0 / 60.0 * 9.5;

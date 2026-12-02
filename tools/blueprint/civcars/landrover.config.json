@@ -1,0 +1,13 @@
+{
+ "source": "Mick Bell, 'Land Rover Series III, Truck Cabbed, Pick Up', 1/76 three-view, 4 Aug 1999 (Wikimedia Commons, CC BY 4.0), top row (pick-up with truck cab, spare on the bonnet), page rendered 3840 x 5281. Side registered on the hub centres (front 983,1089; rear 1633,1089: 234.8 px/m on the 109 in wheelbase); front and top views at the same scale (the drawing's 66 in body width reads 1.695 m), front centred on the cab (px 2530), ground row 1176; top view registered on the bumper face (px 856 = the side view's z -1.959) and the centre line (row 1701). Bonnet spare wheel, mirrors, chassis rails (also under the tub: its own edge is at px 1035), rear crossmember ends and the cab's roof gutters are left out of the outline.",
+ "frame": "civmodel.js / vehiclefm: x right, y up, nose -z, origin on the ground mid-wheelbase; hubs at y 0.400 (7.50-16, tyre.js), z -+1.3843",
+ "out": "../../../game/js/units/wheeled/landrovertrace.json", "module": "LANDROVER_TRACE",
+ "side": { "image": "ref/landrover-mickbell.png", "a": [983, 1089], "b": [1633, 1089], "za": -1.3843, "zb": 1.3843, "ya": 0.4, "yb": 0.4, "s": 234.8, "z": [-2.4, 2.6], "y": [-0.05, 2.25],
+   "top": [ [[848,987],[868,985],[868,925],[878,912],[920,893],[1148,891],[1150,894],[1206,738],[1395,715],[1412,722],[1412,889],[1877,889],[1877,1024]] ],
+   "bottom": [ [[848,987],[848,1059],[874,1059],[886,1029],[906,991],[948,974],[989,972],[1036,982],[1065,1006],[1092,1035],[1101,1059],[1150,1068],[1412,1068],[1412,1035],[1500,1035],[1539,1038],[1551,994],[1574,979],[1615,972],[1662,974],[1709,988],[1733,1012],[1748,1041],[1851,1035],[1877,1024]] ] },
+ "front": { "image": "ref/landrover-mickbell.png", "a": [2530, 1176], "b": [2764.8, 1176], "xa": 0, "xb": 1, "ya": 0, "yb": 0, "s": 234.8, "x": [-1.2, 1.2], "y": [-0.05, 2.25],
+   "left": [ [[2380,718],[2356,728],[2352,755],[2359,770],[2359,846],[2342,880],[2331,906],[2331,1059]] ],
+   "right": [ [[2680,718],[2704,728],[2708,755],[2701,770],[2701,846],[2718,880],[2729,906],[2729,1059]] ] },
+ "top": { "image": "ref/landrover-mickbell.png", "a": [856, 1701], "b": [1090.8, 1701], "za": -1.959, "zb": -0.959, "xa": 0, "xb": 0, "s": 234.8, "z": [-2.4, 2.6], "x": [-1.2, 1.2],
+   "edge": [ [[856,1520],[876,1510],[1148,1510],[1150,1521],[1415,1521],[1420,1510],[1877,1510],[1877,1701]] ] }
+}

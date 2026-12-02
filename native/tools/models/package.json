@@ -1,0 +1,7 @@
+{
+  "name": "ngc-models-tools",
+  "private": true,
+  "description": "pack.mjs needs the mesh simplifier: npm install (into node_modules/, gitignored)",
+  "type": "module",
+  "dependencies": { "meshoptimizer": "0.22.0" }
+}

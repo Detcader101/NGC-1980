@@ -1,0 +1,51 @@
+{
+  "api": "MarineInput::default_actions()->&'static[MarineActionDefault]",
+  "mappings": 60,
+  "kind": "Static controls-screen descriptions, no runtime dispatch/default/behavior change",
+  "runtime_base": "c14c78870711e57c5d322181e985b00a4be35245",
+  "prior_full_workspace": [
+    630,
+    0,
+    2
+  ],
+  "new_functional_tests": 4,
+  "source_foot_tests": 5,
+  "original_footbench_tests": 2,
+  "marine_input_steps": 230,
+  "marine_input_restore_values": [
+    74980,
+    74980
+  ],
+  "marine_input_next_values": [
+    74756,
+    74756
+  ],
+  "marine_input_call_values": [
+    3393,
+    3393
+  ],
+  "frozen_fixtures_unchanged": 89,
+  "outside_source_tolerance": 0,
+  "workspace_rerun": false,
+  "benchmark_run": false,
+  "hold": "Pictures/timing runs held perCLD-20261117-001; no benchmarks after reading hold",
+  "per_frame_api_changes": false,
+  "commands": [
+    "cargo test -j 6 -p ngc-infantry --test marine_action_defaults --test footbench -- --nocapture",
+    "cargo test -j 6 -p ngc-infantry --test foot -- --nocapture",
+    "cargo clippy -j 6 -p ngc-infantry --all-targets -- -D warnings",
+    "cargo check -j 6 -p ngc-infantry -p ngc-radio --all-targets --target x86_64-pc-windows-gnu",
+    "cargo fmt --all --check",
+    "node tools/golden/infantry/_support/audit.mjs",
+    "git diff --exit-code -- native/golden"
+  ],
+  "all_commands_exit": 0,
+  "hashes": {
+    "audit.log.gz": "bfcefeb86429808d73b263556bf004de1e2cd9b323e532cf1b9b0235b9c2ff81",
+    "clippy.log.gz": "735dbde1bbf6fd6ba7768d6cf94f2432b5971d891a857738c7f05149ac6c256c",
+    "fmt.log.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "source-foot.log.gz": "314394cc360f90e6643f5c94e3f1821d8cb9c8e7a29978567fafb160429b0c3b",
+    "tests.log.gz": "5de547de41be0d905e2ee91585c6ab79de93daa6e63865486bb37bd26834bf3c",
+    "windows.log.gz": "8c0112216bc7abe3ef0b03c95f164a52b0e4d8feac0c80099bd894c39931bdae"
+  }
+}

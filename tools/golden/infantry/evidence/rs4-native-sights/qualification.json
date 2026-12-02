@@ -1,0 +1,50 @@
+{
+  "default_workspace": [
+    611,
+    0,
+    2
+  ],
+  "profile": "viewmodel::SightProfile::NativeAligned",
+  "default": "Source",
+  "independent_actual_geometry_poses": 783,
+  "source_comparison": {
+    "rows": 29,
+    "values": 667,
+    "exact": 667,
+    "outsideDefault": 0,
+    "worstAbs": 0
+  },
+  "worst_actual_mesh_off_axis_m": 1.07640192e-09,
+  "worst_nominal_eye_relief_error_m": 2.7755575615628914e-17,
+  "m203_displayed_launch_elevation_preserved": true,
+  "stepped_source_native_event_rng_mechanics_comparisons": 750,
+  "ads_0_1_0_max_step_m": {
+    "60": 0.006361022423,
+    "150": 0.002545200857,
+    "360": 0.001060552294
+  },
+  "samples_per_timing": 4096,
+  "warmups": 256,
+  "source_fresh_processes_identical": true,
+  "source_sha256": "65daf171a45eb103db0bf877a646139f3a697d3df52827ab721b87525cf40912",
+  "frozen_fixtures_unchanged": 89,
+  "scope": "Ready deployed FP sights. Source unchanged. Native M60 aperture deployment and M203 sight-arm correction only. No third-person cheek/contact, cycling-slide eye-relief or rendered-quality claim. No source, fixture, tolerance, geometry dimension, FOV, gameplay, event/RNG or dependency changes.",
+  "logs_sha256": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "clippy-first.log": "6bdf3b6edde6d9949f6e752d0efbf98ec230d28403342523d17b93f14327e1fd",
+    "clippy.log": "dda76e66612b724f870a5330cbe80a8af265f869fe15e72a8d89e0ff425a1e71",
+    "compare.log": "1cad3c48701a31b095e37879e5442c862db94adbf6e422e1a0ddda57250ae07a",
+    "costs-before-quadrant-adjustment.log": "e429e78c5767faaeb976bfb78792561e36109b3497364c294695708b3c9c4222",
+    "costs.log": "9569dddda80216f570bd2f707c1d61eae24b9abdc78bda8fc092fcab8cdb4a80",
+    "default-workspace.log.gz": "fdce176e3746f1b891f9f6384cca358155c7e99d7ce000e418107800836a3315",
+    "first-check.log": "f46cf8cbdcf7e680a30dd6dcee93d247db8add882e19f7fc3f85383d5de67f50",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-first.log": "94d7d94a27c78d6966edeea6e872fe6c48e6592438e00fdd754232112839e1ae",
+    "isolated-second.log": "d2bca12b217364e08566d04d24921976e4a8dc4637554455d917a05f160cc37a",
+    "isolated.log": "29cb8d0c68376ddd6a4e5184b3ffc5c3b6bccb0a44be84baa5e3826acbdee6cc",
+    "probe-build.log": "aa461ee4968e11c273b7d0dfa0b7b53befd671fbf11a2d057375e721d7d4a410",
+    "source.log": "65daf171a45eb103db0bf877a646139f3a697d3df52827ab721b87525cf40912",
+    "windows.log": "a61db8a4b6df52e1437e565b29b48eca28a6180636caeae9397638ee3cbc5ca6",
+    "workspace-before-quadrant-adjustment.log.gz": "0541c5cc05b8b9456ef7e6636544f40df7054edb8be37d92be610719e0202b0c"
+  }
+}

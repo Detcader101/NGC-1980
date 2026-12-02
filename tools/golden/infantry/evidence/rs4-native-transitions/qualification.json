@@ -1,0 +1,46 @@
+{
+  "default_workspace": [
+    608,
+    0,
+    2
+  ],
+  "profile": "viewmodel::ActionProfile::NativeHandTransitions",
+  "default": "Source",
+  "target_comparisons": 200,
+  "worst_quaternion_dot_deficit": 5.551115123125783e-16,
+  "interior_hand_rotations": 320,
+  "actual_slot_gl_cached_model_changes": 6,
+  "zero_time_cancel_restart_continuous": true,
+  "source_original_sparse_samples": 11011,
+  "source_original_max_step_m": 0.019612761772172485,
+  "stress_case": "fixed tactical action progress .35, 110ms captured entry; maximum hand angle per frame, not normal full-reload velocity",
+  "fps_max_radians": {
+    "60": [
+      2.234191737654959,
+      0.6205193293567627
+    ],
+    "150": [
+      2.234191737654959,
+      0.25280006717064996
+    ],
+    "360": [
+      2.234191737654959,
+      0.1056920964498082
+    ]
+  },
+  "old89_fixtures_unchanged": true,
+  "samples_per_timing": 4096,
+  "warmups": 256,
+  "scope": "Off-default presentation rotation/slot transitions only. Source alias branch preserved. Mechanics, event/RNG, gameplay and existing source tests unchanged. No rendered review claimed.",
+  "logs_sha256": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "clippy.log": "ae22a42718e7414dac9d5615369f1981590c5f3679239c59fff073f1bfb322d5",
+    "costs.log": "8eb3601c717595f280b37f64f6711268732793825aa3cba500f7dff320127425",
+    "default-workspace.log.gz": "c23398fe9136df1ce7ab7da65ef315872b831162ed7489cf480526e3586f8306",
+    "first-check.log": "cda416a27855e3c9c16e9f2c3c964ef70624f4ea12a3d41ae357f1a668f2ddb1",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-first.log": "ae159585bf3c9c17aa89e97285003549fa2d51ae06d9ae66e302b3391d354710",
+    "original-and-native.log": "816de31b060463a2777be5e56db2bd8928e111afb37f157b695d46b9cfab5ed9",
+    "windows.log": "7201e2ffe518630ad52e6dead46430a58900972579df3b46d3771632de7763eb"
+  }
+}

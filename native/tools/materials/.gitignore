@@ -1,0 +1,2 @@
+# the photoscans' 16-bit PNG sources (fetch.mjs downloads them; the repo ships only the packed files)
+src/

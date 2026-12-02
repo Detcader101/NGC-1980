@@ -1,0 +1,63 @@
+   Compiling libm v0.2.16
+   Compiling version_check v0.9.5
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling typenum v1.20.1
+   Compiling memchr v2.8.3
+   Compiling generic-array v0.14.7
+   Compiling itoa v1.0.19
+   Compiling crc32fast v1.5.5
+   Compiling cfg-if v1.0.5
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling miniz_oxide v0.9.1
+   Compiling ngc-core v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-core)
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-world v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-world)
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling flate2 v1.1.11
+   Compiling ngc-air v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-air)
+   Compiling ngc-ground v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-ground)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-golden v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-golden)
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+   Compiling ngc-war v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-war)
+   Compiling ngc-radio-operationsbench v0.1.0 (/tmp/ngc-radio-operationsbench-Yb2ECL)
+    Finished `release` profile [optimized] target(s) in 15.67s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/radio/_support/radiobench/lib.rs (native/target/radio-operationsbench/release/deps/ngc_radio_operationsbench-eff359425394e0bb)
+
+running 2 tests
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+PASS duplicate confirmation/request cannot consume another reserve
+PASS addressed request waits for readback without spending
+PASS say again preserves pending request
+PASS correct uses the board adapter once
+PASS duplicate confirmation/request cannot consume another reserve
+PASS Disregard cancels a sortie before deployment
+PASS Readback timeout cannot deploy
+PASS Reserves changing after readback require a fresh request/cost
+PASS Replacement purchase cost is read back and delegated once
+PASS Funds disappearing after readback refuse before deployment
+PASS Research gate is revalidated at confirmation
+PASS Removed airframe cannot be deployed from an old readback
+PASS Rejected board dispatch is reported as unable
+PASS Unaddressed and over-and-out requests cannot authorize a sortie
+PASS Reset removes previous sortie confirmations
+18/18 original base-radio transaction predicates passed
+test basestation::original_eighteen_base_radio_transactions ... ok
+base::station/actual-fleet-quote: samples=4096 min_us=1.640000 mean_us=1.816685 worst_us=41.361000
+base::validate/reserve: samples=4096 min_us=0.070000 mean_us=0.077279 worst_us=0.120000
+base::validate/replacement: samples=4096 min_us=0.110000 mean_us=0.123650 worst_us=1.150000
+base::execute/reserve-board: samples=4096 min_us=0.220000 mean_us=0.241965 worst_us=0.300000
+base::execute/replacement-board: samples=4096 min_us=0.300000 mean_us=0.347092 worst_us=14.010000
+test basestation::release_base_costs ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.01s
+

@@ -1,0 +1,349 @@
+{
+  "sha256": "b9cc426c17466c587144a0ec2e95277fe588154b33cd67128810b75fd9fcc39f",
+  "MED": {
+    "BLOOD_ML_PER_KG": 70,
+    "HCT0": 0.44,
+    "CLASS": [
+      0.15,
+      0.3,
+      0.4
+    ],
+    "DEATH_LOSS": 0.5,
+    "MAP0": 93,
+    "LIGHT_CLOT_S": 240,
+    "HEAVY_CLOT_S": 2400,
+    "REFILL_FRAC_PER_H": 0.25,
+    "REFILL_MAX_ML_MIN": 15,
+    "CRYST_KEEP": 0.3333333333333333,
+    "CRYST_LEAK_S": 1800,
+    "TQ_SAFE_S": 7200,
+    "TQ_LOSS_S": 21600,
+    "OPIOID_HALF_S": 9000,
+    "OPIOID_ABS_S": {
+      "im": 150,
+      "otfc": 60,
+      "iv": 10
+    },
+    "OPIOID_EC50": 9,
+    "OPIOID_SEDATE": 26,
+    "OPIOID_APNOEA": 50,
+    "ADRENALINE_S": 180,
+    "SWEAT_ML_H": [
+      400,
+      1400
+    ],
+    "KCAL_H": [
+      100,
+      500
+    ],
+    "PAIN_DECAY_S": 300
+  },
+  "REGION": {
+    "head": {
+      "name": "HEAD",
+      "hp": 35,
+      "vital": true,
+      "zones": {
+        "cranium": 0.55,
+        "face": 0.33,
+        "neck": 0.12
+      }
+    },
+    "thorax": {
+      "name": "THORAX",
+      "hp": 85,
+      "vital": true,
+      "zones": {
+        "chest": 1
+      }
+    },
+    "stomach": {
+      "name": "STOMACH",
+      "hp": 70,
+      "spill": 1.5,
+      "zones": {
+        "abdomen": 0.6,
+        "pelvis": 0.4
+      }
+    },
+    "armL": {
+      "name": "LEFT ARM",
+      "hp": 60,
+      "limb": "arm",
+      "spill": 0.7,
+      "zones": {
+        "upperArm": 0.45,
+        "forearm": 0.4,
+        "hand": 0.15
+      }
+    },
+    "armR": {
+      "name": "RIGHT ARM",
+      "hp": 60,
+      "limb": "arm",
+      "spill": 0.7,
+      "zones": {
+        "upperArm": 0.45,
+        "forearm": 0.4,
+        "hand": 0.15
+      }
+    },
+    "legL": {
+      "name": "LEFT LEG",
+      "hp": 65,
+      "limb": "leg",
+      "spill": 0.7,
+      "zones": {
+        "thigh": 0.5,
+        "shin": 0.4,
+        "foot": 0.1
+      }
+    },
+    "legR": {
+      "name": "RIGHT LEG",
+      "hp": 65,
+      "limb": "leg",
+      "spill": 0.7,
+      "zones": {
+        "thigh": 0.5,
+        "shin": 0.4,
+        "foot": 0.1
+      }
+    }
+  },
+  "REGIONS": [
+    "head",
+    "thorax",
+    "stomach",
+    "armL",
+    "armR",
+    "legL",
+    "legR"
+  ],
+  "ZONES": {
+    "cranium": {
+      "region": "head",
+      "dmgMul": 2.6,
+      "light": 15,
+      "heavyP": 0.25,
+      "heavy": 80,
+      "heavyCtl": "junctional",
+      "artery": {
+        "p": 0.03,
+        "rate": 150,
+        "ctl": "internal",
+        "name": "INTRACRANIAL"
+      },
+      "bone": 0
+    },
+    "face": {
+      "region": "head",
+      "dmgMul": 1.2,
+      "light": 20,
+      "heavyP": 0.35,
+      "heavy": 100,
+      "heavyCtl": "junctional",
+      "artery": {
+        "p": 0.08,
+        "rate": 200,
+        "ctl": "junctional",
+        "name": "FACIAL A."
+      },
+      "bone": 0.4,
+      "boneName": "JAW"
+    },
+    "neck": {
+      "region": "head",
+      "dmgMul": 1.4,
+      "light": 20,
+      "heavyP": 0.4,
+      "heavy": 150,
+      "heavyCtl": "junctional",
+      "artery": {
+        "p": 0.3,
+        "rate": 800,
+        "ctl": "junctional",
+        "name": "CAROTID A."
+      },
+      "bone": 0
+    },
+    "chest": {
+      "region": "thorax",
+      "dmgMul": 1,
+      "light": 15,
+      "heavyP": 0.3,
+      "heavy": 120,
+      "heavyCtl": "internal",
+      "artery": {
+        "p": 0.06,
+        "rate": 700,
+        "ctl": "internal",
+        "name": "GREAT VESSELS"
+      },
+      "bone": 0.3,
+      "boneName": "RIBS",
+      "ptx": 0.65
+    },
+    "abdomen": {
+      "region": "stomach",
+      "dmgMul": 1,
+      "light": 15,
+      "heavyP": 0.4,
+      "heavy": 120,
+      "heavyCtl": "internal",
+      "artery": {
+        "p": 0.06,
+        "rate": 450,
+        "ctl": "internal",
+        "name": "MESENTERIC / LIVER"
+      },
+      "bone": 0
+    },
+    "pelvis": {
+      "region": "stomach",
+      "dmgMul": 1,
+      "light": 15,
+      "heavyP": 0.3,
+      "heavy": 120,
+      "heavyCtl": "junctional",
+      "artery": {
+        "p": 0.12,
+        "rate": 600,
+        "ctl": "junctional",
+        "name": "ILIAC / COMMON FEMORAL A."
+      },
+      "bone": 0.25,
+      "boneName": "PELVIS"
+    },
+    "upperArm": {
+      "region": "arm",
+      "dmgMul": 1,
+      "light": 12,
+      "heavyP": 0.25,
+      "heavy": 80,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.1,
+        "rate": 250,
+        "ctl": "tq",
+        "name": "BRACHIAL A."
+      },
+      "bone": 0.35,
+      "boneName": "HUMERUS"
+    },
+    "forearm": {
+      "region": "arm",
+      "dmgMul": 1,
+      "light": 10,
+      "heavyP": 0.2,
+      "heavy": 60,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.12,
+        "rate": 150,
+        "ctl": "tq",
+        "name": "RADIAL / ULNAR A."
+      },
+      "bone": 0.45,
+      "boneName": "RADIUS / ULNA"
+    },
+    "hand": {
+      "region": "arm",
+      "dmgMul": 0.9,
+      "light": 8,
+      "heavyP": 0.15,
+      "heavy": 40,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.05,
+        "rate": 80,
+        "ctl": "tq",
+        "name": "PALMAR ARCH"
+      },
+      "bone": 0.5,
+      "boneName": "HAND"
+    },
+    "thigh": {
+      "region": "leg",
+      "dmgMul": 1,
+      "light": 15,
+      "heavyP": 0.3,
+      "heavy": 120,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.12,
+        "rate": 500,
+        "ctl": "tq",
+        "name": "FEMORAL A."
+      },
+      "bone": 0.4,
+      "boneName": "FEMUR"
+    },
+    "shin": {
+      "region": "leg",
+      "dmgMul": 1,
+      "light": 12,
+      "heavyP": 0.25,
+      "heavy": 80,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.08,
+        "rate": 200,
+        "ctl": "tq",
+        "name": "POPLITEAL / TIBIAL A."
+      },
+      "bone": 0.5,
+      "boneName": "TIBIA"
+    },
+    "foot": {
+      "region": "leg",
+      "dmgMul": 0.9,
+      "light": 10,
+      "heavyP": 0.2,
+      "heavy": 50,
+      "heavyCtl": "tq",
+      "artery": {
+        "p": 0.04,
+        "rate": 80,
+        "ctl": "tq",
+        "name": "DORSALIS PEDIS"
+      },
+      "bone": 0.5,
+      "boneName": "FOOT"
+    }
+  },
+  "zone_order": {
+    "head": [
+      "cranium",
+      "face",
+      "neck"
+    ],
+    "thorax": [
+      "chest"
+    ],
+    "stomach": [
+      "abdomen",
+      "pelvis"
+    ],
+    "armL": [
+      "upperArm",
+      "forearm",
+      "hand"
+    ],
+    "armR": [
+      "upperArm",
+      "forearm",
+      "hand"
+    ],
+    "legL": [
+      "thigh",
+      "shin",
+      "foot"
+    ],
+    "legR": [
+      "thigh",
+      "shin",
+      "foot"
+    ]
+  }
+}

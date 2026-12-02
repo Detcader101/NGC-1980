@@ -1,0 +1,11 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-infantry-figurebench v0.1.0 (/tmp/ngc-infantry-figurebench-eCumMU)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.52s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/figurebench/lib.rs (native/target/infantry-figurebench/debug/deps/ngc_infantry_figurebench-653661fb6a29500c)
+
+running 1 test
+actual HueyCockpit::figure_parts: six sleeves and two gloves populated in place; transforms/material sharing retained
+test tests::actual_huey_cockpit_figure_parts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.04s
+

@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 2,
+  "name": "infantrysights",
+  "query": "?debug&auto",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "56ffe147374379bebe520842a7ea31efa8d361238c5e6eac66812e4da3c29035",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/tools/snap.mjs",
+    "tools/scenes/infantrysights.mjs",
+    "--seed",
+    "1980",
+    "--out",
+    "tools/runs/infantry-sights-after"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md"
+  },
+  "url": "http://127.0.0.1:38557/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "m16_short_100",
+      "file": "01-m16_short_100.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.2,
+      "litFraction": 0.9962,
+      "colors": 106
+    },
+    {
+      "name": "m16_short_100_scope",
+      "file": "02-m16_short_100_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.4,
+      "litFraction": 0.9961,
+      "colors": 140
+    },
+    {
+      "name": "m16_L_400",
+      "file": "03-m16_L_400.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.7,
+      "litFraction": 0.9965,
+      "colors": 107
+    },
+    {
+      "name": "m16_L_400_scope",
+      "file": "04-m16_L_400_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.8,
+      "litFraction": 0.9964,
+      "colors": 129
+    },
+    {
+      "name": "m60_battle_300",
+      "file": "05-m60_battle_300.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.9,
+      "litFraction": 0.9958,
+      "colors": 104
+    },
+    {
+      "name": "m60_battle_300_scope",
+      "file": "06-m60_battle_300_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 113.6,
+      "litFraction": 0.9954,
+      "colors": 137
+    },
+    {
+      "name": "m60_leaf_600",
+      "file": "07-m60_leaf_600.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.7,
+      "litFraction": 0.9959,
+      "colors": 108
+    },
+    {
+      "name": "m203_quadrant_150",
+      "file": "08-m203_quadrant_150.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.7,
+      "litFraction": 0.9947,
+      "colors": 126
+    },
+    {
+      "name": "m203_quadrant_150_scope",
+      "file": "09-m203_quadrant_150_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111.1,
+      "litFraction": 0.993,
+      "colors": 167
+    },
+    {
+      "name": "law_150",
+      "file": "10-law_150.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 126.9,
+      "litFraction": 0.9891,
+      "colors": 131
+    },
+    {
+      "name": "law_150_scope",
+      "file": "11-law_150_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 114.2,
+      "litFraction": 0.9992,
+      "colors": 143
+    },
+    {
+      "name": "m1911_25",
+      "file": "12-m1911_25.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124.2,
+      "litFraction": 0.9831,
+      "colors": 122
+    },
+    {
+      "name": "m1911_25_scope",
+      "file": "13-m1911_25_scope.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.2,
+      "litFraction": 0.983,
+      "colors": 157
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__I.teleport(0, 1.2, 0, 'prone'), __I.advance(0.4))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.aimTarget(100), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(1, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "M16A1 0-300  101 m  5 cm high, 3 cm right  0.12 s 859 m/s  E-type 100 m (through)"
+    },
+    {
+      "expr": "((__I.press('sightUp'), __I.advance(0.1), __I.aimTarget(400)), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 19,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(1.2, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 18,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "M16A1 L      401 m  25 cm low, 9 cm left  0.57 s 514 m/s  E-type 400 m (through)"
+    },
+    {
+      "expr": "(__I.press('sightDown'), __I.press('slot2'), __I.advance(3.5, { ads: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 100,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.aimTarget(300), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 100,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(0.9, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 99,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "M60 BATTLE 301 m  5 cm high, 4 cm left  0.41 s 647 m/s  E-type 300 m (through)"
+    },
+    {
+      "expr": "(__I.W.setSight(4), __I.advance(0.1))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 99,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(__I.aimAt(0, 1.0, -600), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 99,
+        "act": null,
+        "malf": null,
+        "bolt": "cocked"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.press('slot1'), __I.advance(3.5, { ads: false }), __I.press('gl'), __I.advance(0.2), __I.W.mode = 1, __I.W.setSight(4))",
+      "value": null
+    },
+    {
+      "expr": "(__I.aimAt(14, 0.9, -150), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(2.6, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 0,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "40mm HEDP M433: detonated at 149 m"
+    },
+    {
+      "expr": "(__I.press('gl'), __I.press('slot3'), __I.advance(3.0, { ads: false }), __I.press('law'), __I.advance(3.2), __I.press('law'), __I.advance(0.8))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "((() => { const ln = __I.W.lawLines().find(l => l[0] === 150); __I.aimAt(14, 0.9, -150); __I.S.pitch += ln[1]; __I.S.wPitch += ln[1]; return 1; })(), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 1,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(1.4, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 18,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "66mm M72A2 rocket: detonated at 149 m"
+    },
+    {
+      "expr": "(__I.press('slot3'), __I.advance(2.5, { ads: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 0,
+        "rounds": 7,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.aimTarget(25), __I.advance(0.8, { ads: true }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 7,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"hidden\", document.getElementById(\"log\").style.visibility = \"hidden\", __I.scope = false, __I.render())",
+      "value": true
+    },
+    {
+      "expr": "(document.getElementById(\"hud\").style.visibility = \"\", document.getElementById(\"log\").style.visibility = \"\", __I.scope = true)",
+      "value": true
+    },
+    {
+      "expr": "(__I.advance(0.05, { ads: true, fire: true }), __I.advance(1, { ads: true, fire: false }))",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "prone",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 6,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "__I.log[0]",
+      "value": "M1911A1 fixed   26 m  0 cm low, 4 cm right  0.11 s 248 m/s  E-type 25 m (through)"
+    }
+  ],
+  "expects": [],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T11:50:45.450Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch",
+    "commit": "b6b9d031d5c43c92caf3ff4d4f07885642e02c5b",
+    "branch": "ngc/infantry-fidelity",
+    "gameTree": "b8af10a7ad9305b499160b12a23de25b2633e0f2",
+    "gameSha256": "8c09f01c6de61c12f9616136854e6446ef41a7281d4fee790e580d7f2dc676ac",
+    "dirty": true,
+    "status": "M README.md\n?? docs/ngc1980/INFANTRY_FIDELITY.md\n?? docs/ngc1980/evidence/infantry-2026-11-02-checks.json"
+  },
+  "summary": "PASS: 0/0 expects, 0 page errors, 0 console errors",
+  "durationMs": 38231,
+  "runDir": "/home/jayjay/thrust-zarch/tools/runs/infantry-sights-after"
+}

@@ -1,0 +1,2055 @@
+   Compiling ngc-war v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-war)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-naval v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-naval)
+    Finished `test` profile [optimized + debuginfo] target(s) in 10.20s
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_air-f6c0f260f61f7d25)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/airbench.rs (native/target/debug/deps/airbench-0230de6be0a36ab2)
+
+running 1 test
+test airbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+     Running tests/airbench_rw.rs (native/target/debug/deps/airbench_rw-05038a48df380dcb)
+
+running 1 test
+test runaway_aircraft ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/c130_golden.rs (native/target/debug/deps/c130_golden-214d60db297dc8ab)
+
+running 2 tests
+test pure_and_autopilot ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/c130bench.rs (native/target/debug/deps/c130bench-e53aca0da6bd2aa8)
+
+running 4 tests
+test signs_stability_stall ... ok
+test ground_ops_and_start ... ok
+test propellers_and_engines ... ok
+test speed_climb_drop ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.64s
+
+     Running tests/c130damage_golden.rs (native/target/debug/deps/c130damage_golden-5c45c48355db9bd5)
+
+running 1 test
+test every_recorded_call ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/c130dmgbench.rs (native/target/debug/deps/c130dmgbench-ad6100453ad6d442)
+
+running 1 test
+test c130dmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
+
+     Running tests/ch46_golden.rs (native/target/debug/deps/ch46_golden-46b2f80fd1334ba8)
+
+running 2 tests
+test rotor_body_and_pilot_pure ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/ch46bench.rs (native/target/debug/deps/ch46bench-af602c6a213741dd)
+
+running 4 tests
+test ground ... ok
+test engines_out_and_stability ... ok
+test signs_and_trims ... ok
+test performance ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/ch46dmgbench.rs (native/target/debug/deps/ch46dmgbench-8efc61afce63f2cf)
+
+running 1 test
+test ch46dmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/ch46play_golden.rs (native/target/debug/deps/ch46play_golden-986edfc98528a202)
+
+running 1 test
+test every_recorded_call ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+     Running tests/ch46playbench.rs (native/target/debug/deps/ch46playbench-52cd782c23fa31a7)
+
+running 1 test
+test ch46playbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/damage_golden.rs (native/target/debug/deps/damage_golden-1be2e872d821aeba)
+
+running 2 tests
+test jet_damage ... ok
+test ch46_damage ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/fd_golden.rs (native/target/debug/deps/fd_golden-300436e61d7e0bcd)
+
+running 1 test
+test every_recorded_call ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/fixedwing_golden.rs (native/target/debug/deps/fixedwing_golden-f1e995f462ecb9e5)
+
+running 1 test
+test every_recorded_step_and_autopilot_call ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gameproj_golden.rs (native/target/debug/deps/gameproj_golden-16343811c8b7aa42)
+
+running 1 test
+test every_recorded_frame ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/heavydrop_golden.rs (native/target/debug/deps/heavydrop_golden-c5f39d24e06abf9a)
+
+running 1 test
+test every_recorded_step_and_the_pure_functions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heli_golden.rs (native/target/debug/deps/heli_golden-80c7ea2109fcaa85)
+
+running 2 tests
+test toggles ... ok
+test every_recorded_read ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/huey_golden.rs (native/target/debug/deps/huey_golden-cac11a1ad58ff11d)
+
+running 3 tests
+test constants_match ... ok
+test inflow_and_vortex_ring ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/hueybench.rs (native/target/debug/deps/hueybench-08ae506738325286)
+
+running 8 tests
+test vortex_ring_state ... ok
+test skids ... ok
+test hover_derivatives ... ok
+test control_signs ... ok
+test rotor_speed_and_engine ... ok
+test autorotation ... ok
+test yaw_and_tail_rotor ... ok
+test trims_and_performance ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/jet_golden.rs (native/target/debug/deps/jet_golden-f5d0488d4e413590)
+
+running 3 tests
+test aero_coeffs_match ... ok
+test pure_functions_match ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/jetbench.rs (native/target/debug/deps/jetbench-6b579ca9da7ae05a)
+
+running 3 tests
+test control_signs_and_trim ... ok
+test ground_catapult_trap ... ok
+test envelope ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/jetfingerprint.rs (native/target/debug/deps/jetfingerprint-ed9b37c3c6522e6d)
+
+running 1 test
+test fingerprint_against_the_js_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/jetplay_golden.rs (native/target/debug/deps/jetplay_golden-eff633b5d4e08431)
+
+running 2 tests
+test hud_state ... ok
+test every_recorded_call ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/mv22_golden.rs (native/target/debug/deps/mv22_golden-5a421019b234ba3f)
+
+running 2 tests
+test pure_and_pilot ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/pilot_golden.rs (native/target/debug/deps/pilot_golden-7063e43512df1f0a)
+
+running 3 tests
+test wingman_flights ... ok
+test recovery_course_among_islands ... ok
+test every_recorded_update ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+     Running tests/rotarybench.rs (native/target/debug/deps/rotarybench-a132800892009df6)
+
+running 5 tests
+test deep_contact ... ok
+test wasp ... ok
+test mv22_conversion_and_ground ... ok
+test mv22_signs_and_hover ... ok
+test mv22_corridor_and_performance ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/rotarymission.rs (native/target/debug/deps/rotarymission-8cab94fdcae1c22e)
+
+running 1 test
+test rotarymission ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/rwfm_golden.rs (native/target/debug/deps/rwfm_golden-817e4d5b96f4f1b4)
+
+running 2 tests
+test shahed_steps_and_guidance ... ok
+test shrike_and_reaper_one_step ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/sling_golden.rs (native/target/debug/deps/sling_golden-815128d831927fce)
+
+running 3 tests
+test pure_functions ... ok
+test hook_ext_on_the_huey ... ok
+test every_recorded_step ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/slingbench.rs (native/target/debug/deps/slingbench-d64f11ac5d640f7b)
+
+running 1 test
+test slingbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/sr71_golden.rs (native/target/debug/deps/sr71_golden-c5063c89f5e96589)
+
+running 2 tests
+test pure ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/sr71bench.rs (native/target/debug/deps/sr71bench-2438e328e868519d)
+
+running 1 test
+test sr71bench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/sr71damage_golden.rs (native/target/debug/deps/sr71damage_golden-3126f78ad3c57d4e)
+
+running 2 tests
+test parts_and_zones_from_the_geometry ... ok
+test every_recorded_call ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/sr71dmgbench.rs (native/target/debug/deps/sr71dmgbench-3a5a706f5e84ab08)
+
+running 1 test
+test sr71dmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/sr71play_golden.rs (native/target/debug/deps/sr71play_golden-1f5f3d8d71ae138f)
+
+running 1 test
+test every_recorded_call ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+     Running tests/tomcat_golden.rs (native/target/debug/deps/tomcat_golden-e47c9989fd497978)
+
+running 2 tests
+test pure_functions_match ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/tomcatbench.rs (native/target/debug/deps/tomcatbench-5f0913e75b8cbb78)
+
+running 4 tests
+test signs_trim_sweep ... ok
+test deck ... ok
+test tf30 ... ok
+test envelope ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/tomcatplay_golden.rs (native/target/debug/deps/tomcatplay_golden-8625521a76f01c2e)
+
+running 2 tests
+test hud_state ... ok
+test every_recorded_call ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+
+     Running tests/tomcatsys_golden.rs (native/target/debug/deps/tomcatsys_golden-a5ea0f1f026923fd)
+
+running 2 tests
+test damage_sequences ... ok
+test every_recorded_call ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/tomcatsysbench.rs (native/target/debug/deps/tomcatsysbench-aca37519d1b30849)
+
+running 5 tests
+test stall_procedure_and_damage ... ok
+test start_air_and_airstarts ... ok
+test afcs ... ok
+test wing_sweep_controls ... ok
+test start_on_the_switches ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/transportai_golden.rs (native/target/debug/deps/transportai_golden-32d6d38bf3450c4d)
+
+running 2 tests
+test every_recorded_hands_call ... ok
+test every_recorded_ai_step ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/wasp_golden.rs (native/target/debug/deps/wasp_golden-cf6e0a103101ced4)
+
+running 2 tests
+test flow_for ... ok
+test one_step_from_every_recorded_state ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/waspai_golden.rs (native/target/debug/deps/waspai_golden-637c27be67e4e0ba)
+
+running 1 test
+test every_recorded_step ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/waspmission.rs (native/target/debug/deps/waspmission-0054ec32fabf3572)
+
+running 1 test
+test waspmission ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/wingman_layer.rs (native/target/debug/deps/wingman_layer-9ae3e3c86d430da4)
+
+running 2 tests
+test hornet_wingman_flies_the_players_jet ... ok
+test tomcat_wingman_flies_the_players_jet ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_audio-f0eb538285f854c8)
+
+running 9 tests
+test render::tests::set_target_follows_the_formula ... ok
+test ring::tests::order_and_capacity ... ok
+test timeline::tests::a_ramp_replaces_a_target_not_yet_started ... ok
+test timeline::tests::cancel_undoes_a_ramp_in_progress ... ok
+test timeline::tests::spec_shapes ... ok
+test wave::tests::fft_round_trip ... ok
+test ring::tests::across_threads ... ok
+test timeline::tests::pruning_keeps_the_values ... ok
+test wave::tests::sine_table_is_a_sine ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/aircraft.rs (native/target/debug/deps/aircraft-57af9961f1335850)
+
+running 5 tests
+test sr71sound ... ok
+test tomcatsound ... ok
+test airsound ... ok
+test c130audio ... ok
+test rotorsound ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/huey_program.rs (native/target/debug/deps/huey_program-6daa09a7df503adb)
+
+running 1 test
+test the_huey_is_heard ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/realtime.rs (native/target/debug/deps/realtime-152dbc0d8ac769c0)
+
+running 1 test
+test audio_thread_never_allocates_and_keeps_up ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.88s
+
+     Running tests/sfx.rs (native/target/debug/deps/sfx-3e164a65629d2f39)
+
+running 2 tests
+test cue_buffers ... ok
+test scripts ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/tape.rs (native/target/debug/deps/tape-c2ac65fe97e14554)
+
+running 2 tests
+test recorder_matches_node ... ok
+test the_comparison_bites ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_canvas-95a43a4afdca8335)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tape.rs (native/target/debug/deps/tape-73f14f6571b775b7)
+
+running 3 tests
+test resized ... ok
+test the_comparison_bites ... ok
+test script ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_core-af0c73788dc9566e)
+
+running 7 tests
+test jsmath::tests::coercions ... ok
+test jsmath::tests::hypot_edges ... ok
+test jsmath::tests::min_max_round_like_js ... ok
+test jsutil::tests::numbers_print_like_js ... ok
+test jsutil::tests::sorts_like_a_sort ... ok
+test jsutil::to_fixed_tests::to_fixed_like_v8 ... ok
+test rng::tests::in_unit_interval_and_repeatable ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden.rs (native/target/debug/deps/golden-c50482d14e55dc32)
+
+running 3 tests
+test generators_match_js_bit_for_bit ... ok
+test transcendental_maths_matches_js_within_tolerance ... ok
+test exact_maths_matches_js_bit_for_bit ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/jsutil.rs (native/target/debug/deps/jsutil-5765f4a2160ce66e)
+
+running 2 tests
+test sort_leaves_elements_where_v8_leaves_them ... ok
+test numbers_print_as_in_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/object3d.rs (native/target/debug/deps/object3d-215f6bd1ac08b363)
+
+running 1 test
+test transform_tree_matches_three_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/three.rs (native/target/debug/deps/three-66fe5ce4d3dc4696)
+
+running 1 test
+test three_maths_matches_three_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_geo-8f72974debc7a39e)
+
+running 2 tests
+test gamemats::tests::roles_and_presets ... ok
+test model::tests::a_model_keeps_its_parts_in_tree_order ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/buffergeometry.rs (native/target/debug/deps/buffergeometry-ad7cec61199c0169)
+
+running 2 tests
+test index_type_rule ... ok
+test buffer_geometry_matches_three ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/curves.rs (native/target/debug/deps/curves-074d44d2e9c07cb2)
+
+running 2 tests
+test arc_length_cache_is_kept_like_three ... ok
+test curves_match_three ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/detailnoise.rs (native/target/debug/deps/detailnoise-91cb1ea8c26ed28d)
+
+running 1 test
+test the_noise_tile_is_the_js_tile_byte_for_byte ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kits.rs (native/target/debug/deps/kits-3e91e9f3b1d2a75f)
+
+running 1 test
+test kits_match_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/loftkit.rs (native/target/debug/deps/loftkit-5121999815d99a84)
+
+running 2 tests
+test samplers_and_tables_are_bit_identical ... ok
+test surface_and_grids_match ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/merge.rs (native/target/debug/deps/merge-b1caebd4b5408b1c)
+
+running 2 tests
+test mover_rx_matches_js ... ok
+test merge_static_matches_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/primitives.rs (native/target/debug/deps/primitives-b415db6a6a0d0ecf)
+
+running 2 tests
+test checker_catches_a_difference - should panic ... ok
+test primitives_match_three ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/shapes.rs (native/target/debug/deps/shapes-568ea587f64f1f4f)
+
+running 2 tests
+test shape_geometries_match_three ... ok
+test earcut_matches_three ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/worldkit.rs (native/target/debug/deps/worldkit-508b4489002af6eb)
+
+running 1 test
+test world_kit_matches_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_golden-9c3c667f06041b0c)
+
+running 2 tests
+test tests::readers ... ok
+test tests::tolerance ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_ground-199510433647208f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/armorballistics_golden.rs (native/target/debug/deps/armorballistics_golden-55f7a4ba34661e67)
+
+running 1 test
+test armorballistics_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+     Running tests/armordmgbench.rs (native/target/debug/deps/armordmgbench-ead9bfafd1923f86)
+
+running 1 test
+test armordmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.70s
+
+     Running tests/armordriver_golden.rs (native/target/debug/deps/armordriver_golden-50c91a55aa27b1d0)
+
+running 1 test
+test armordriver_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/armorenv_golden.rs (native/target/debug/deps/armorenv_golden-09f2260e3a4a098f)
+
+running 1 test
+test armorenv_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/armorvehicles_golden.rs (native/target/debug/deps/armorvehicles_golden-0bfb143994b7c73f)
+
+running 1 test
+test armorvehicles_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/damage_golden.rs (native/target/debug/deps/damage_golden-8e9b964262a4e809)
+
+running 1 test
+test damage_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/driver_golden.rs (native/target/debug/deps/driver_golden-37a3cec5464529fc)
+
+running 1 test
+test driver_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/heli_damage_golden.rs (native/target/debug/deps/heli_damage_golden-e7575e5c970a88ee)
+
+running 1 test
+test heli_damage_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/spec_golden.rs (native/target/debug/deps/spec_golden-d1b7062cc3c52841)
+
+running 1 test
+test spec_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tankbench.rs (native/target/debug/deps/tankbench-934857dbf406f724)
+
+running 5 tests
+test hygiene ... ok
+test gun ... ok
+test turret ... ok
+test m113_mobility ... ok
+test m60_mobility ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.32s
+
+     Running tests/trackfm_golden.rs (native/target/debug/deps/trackfm_golden-f4098cdc250ddc4d)
+
+running 1 test
+test trackfm_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/tyre_golden.rs (native/target/debug/deps/tyre_golden-81d72361dfd57ed6)
+
+running 1 test
+test tyre_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/vehiclefm_golden.rs (native/target/debug/deps/vehiclefm_golden-10e6a5a50f61a338)
+
+running 1 test
+test vehiclefm_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+     Running tests/wheeledbench.rs (native/target/debug/deps/wheeledbench-9ff7bce88ecd8c86)
+
+running 16 tests
+test b04_braking ... ok
+test b01_static_ride ... ok
+test b10_engine ... ok
+test b05_lift_off ... ok
+test b05_stability_dynamic ... ok
+test b05_stability_static ... ok
+test b09_soft_ground ... ok
+test b08_fording ... ok
+test b06_turning_circle ... ok
+test b05_side_trip ... ok
+test b03_gradeability ... ok
+test b11_damage ... ok
+test b12_interfaces ... ok
+test b02_top_speed ... ok
+test b07_economy ... ok
+test b13_bump_course ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.42s
+
+     Running tests/wheeleddmgbench.rs (native/target/debug/deps/wheeleddmgbench-d21cb7c550de4678)
+
+running 1 test
+test wheeleddmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+     Running tests/wheelinput_golden.rs (native/target/debug/deps/wheelinput_golden-716a88925703e4ab)
+
+running 1 test
+test wheelinput_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/wheelinputbench.rs (native/target/debug/deps/wheelinputbench-45b7fa87815ccba8)
+
+running 1 test
+test wheelinputbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_infantry-0ed94a45f8e94e33)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ballistics.rs (native/target/debug/deps/ballistics-f739e38fa5acd93b)
+
+running 1 test
+test every_ballistics_case_and_isolated_flight_step ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running tests/bench.rs (native/target/debug/deps/bench-3a37124a3a0cf495)
+
+running 7 tests
+test ballistics_original_cover_and_ricochet_assertions ... ok
+test gait_is_periodic_and_alternating_at_each_original_speed ... ok
+test idle_bounds_still_intervals_and_cycle_continuity ... ok
+test spring_response_is_independent_of_fixed_target_frame_rate ... ok
+test spring_skips_invalid_time_and_handles_two_second_stall ... ok
+test unrelated_keys_do_not_restart_wrist_interpolation ... ok
+test exterior_ballistics_original_manual_and_range_assertions ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running tests/fieldcare.rs (native/target/debug/deps/fieldcare-72520e6815a10fa2)
+
+running 1 test
+test whole_fieldcare_isolated_states_and_callback_sequence ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.31s
+
+     Running tests/figgeo.rs (native/target/debug/deps/figgeo-a1616e9e8c9a09e9)
+
+running 1 test
+test figure_builder_pose_merge_and_materials ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/golden.rs (native/target/debug/deps/golden-2f393f7a5048e991)
+
+running 4 tests
+test animation_pure_and_every_isolated_spring_step ... ok
+test carepose_all_golden_inputs ... ok
+test locomotion_all_golden_inputs ... ok
+test headcodec_packed_bytes_and_decoded_values_are_exact ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/huey_cockpit_figures.rs (native/target/debug/deps/huey_cockpit_figures-312d8ceb9305a3f1)
+
+running 1 test
+test source_cockpit_sleeves_and_gloved_hands ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/huey_pilots.rs (native/target/debug/deps/huey_pilots-3b13b7ddf5604acf)
+
+running 1 test
+test source_huey_pilot_meshes_and_seats ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/humanfig.rs (native/target/debug/deps/humanfig-c8ab260f22f1ef8a)
+
+running 1 test
+test human_bind_and_all_outfit_surfaces ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/invbridge.rs (native/target/debug/deps/invbridge-aec47dd31d78567b)
+
+running 1 test
+test bridge_live_rounds_sync_resupply_and_isolated_steps ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+     Running tests/inventory.rs (native/target/debug/deps/inventory-7381cd227b86c27b)
+
+running 4 tests
+test medinvbench_inventory_assertions ... ok
+test items_all_golden_inputs ... ok
+test seeded_loot_and_rw ... ok
+test inventory_isolated_steps ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/marine.rs (native/target/debug/deps/marine-b14ef78cdf69f519)
+
+running 2 tests
+test groundwarbench_marine_body ... ok
+test marine_all_states_and_inputs ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/marine_clock.rs (native/target/debug/deps/marine_clock-f2851b93e3e207cc)
+
+running 2 tests
+test adapter_access_preserves_nan_through_sync_and_snapshot ... ok
+test undefined_duration_nan_clock_isolated_replay ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/marineai.rs (native/target/debug/deps/marineai-e9d69bbd01d9108b)
+
+running 2 tests
+test radionetbench_marine_formations_and_cease_fire ... ok
+test marine_ai_isolated_steps_and_world_calls ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.61s
+
+     Running tests/medical.rs (native/target/debug/deps/medical-c1282d4d9dfc9b92)
+
+running 3 tests
+test medical_all_golden_inputs ... ok
+test external_rng_and_inventory_armour ... ok
+test medical_all_treatments_isolated ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
+
+     Running tests/medinvbench.rs (native/target/debug/deps/medinvbench-1ad9d1a9a4eea870)
+
+running 5 tests
+test medinv_quick_slot_and_buddy_checks ... ok
+test medinv_haemorrhage_and_vitals ... ok
+test medinv_treatments ... ok
+test medinv_damage_armour_and_fragments ... ok
+test medinv_tourniquets ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.33s
+
+     Running tests/meshkit.rs (native/target/debug/deps/meshkit-1059d4f8b88cf5b7)
+
+running 1 test
+test meshkit_source_geometry_digests ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/pickaid.rs (native/target/debug/deps/pickaid-ca3116eff5519e51)
+
+running 2 tests
+test pick_aid_all_recorded_medical_and_inventory_inputs ... ok
+test buddyaidbench_treatment_chooser_and_survival ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/richmarine.rs (native/target/debug/deps/richmarine-561d37c57565489b)
+
+running 1 test
+test rich_marine_complete_isolated_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.20s
+
+     Running tests/richmarine_bench.rs (native/target/debug/deps/richmarine_bench-591b42b622905466)
+
+running 3 tests
+test buddyaidbench_rich_medical_self_aid_and_carry ... ok
+test buddyaidbench_rich_marine_inertia_fire_reload_sports ... ok
+test buddyaidbench_rich_cost ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/rifleman.rs (native/target/debug/deps/rifleman-e49f38f37be22ccc)
+
+running 2 tests
+test infantrybench_rifleman_whole_loop_and_load ... ok
+test rifleman_all_loadouts_and_isolated_hit_steps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running tests/sdfmesh.rs (native/target/debug/deps/sdfmesh-f26045e8dba75205)
+
+running 2 tests
+test original_surface_and_weight_goldens ... ok
+test custom_fields_displacement_paint_clip_band_and_projection ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/sdfsimplify.rs (native/target/debug/deps/sdfsimplify-05d76c3e9cb33897)
+
+running 1 test
+test original_surface_simplification_and_cuts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/soldier.rs (native/target/debug/deps/soldier-bc2091c8a6ce33b5)
+
+running 2 tests
+test soldier_body_and_isolated_steps ... ok
+test soldier_recoil_pose_injuries_and_host_environment ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/soldier_bench.rs (native/target/debug/deps/soldier_bench-08bfed20d49cb1cc)
+
+running 2 tests
+test infantrybench_paces_inertia_slope_fall_and_medical ... ok
+test infantrybench_march_double_time_sprints_recovery_and_rushes ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.05s
+
+     Running tests/weapons.rs (native/target/debug/deps/weapons-bd4e7fee7f9b92cf)
+
+running 3 tests
+test inventory_reference_contract ... ok
+test remaining_manual_actions_and_hot_weapons ... ok
+test weapon_definitions_sights_and_isolated_cycles ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+     Running tests/weapons_bench.rs (native/target/debug/deps/weapons_bench-cc841d7f5aca8efc)
+
+running 4 tests
+test infantrybench_single_shot_law_sequence_and_free_recoil ... ok
+test infantrybench_rates_reload_and_tracers ... ok
+test infantrybench_barrel_schedules_and_cookoff ... ok
+test infantrybench_stoppage_populations_and_sports ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_models_air-a6bee62281370c66)
+
+running 3 tests
+test hueycabin::tests::seats ... ok
+test hueygeo::tests::distances ... ok
+test hueygeo::tests::steps_and_stations ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/c130model.rs (native/target/debug/deps/c130model-5a46ee12c60af4b1)
+
+running 3 tests
+test c130_headset_and_wear_against_the_js ... ok
+test c130_animation_against_the_js ... ok
+test c130_build_against_the_js ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/canvas_huey.rs (native/target/debug/deps/canvas_huey-7fbd3c0a53f4a352)
+
+running 1 test
+test huey_outside_canvases_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/canvas_hueycockpit.rs (native/target/debug/deps/canvas_hueycockpit-7f8dc3d47432451f)
+
+running 2 tests
+test huey_cockpit_canvases_after_the_build ... ok
+test huey_cockpit_canvases_through_the_update_script ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/canvas_jetcockpit.rs (native/target/debug/deps/canvas_jetcockpit-8a649aec6bdd9108)
+
+running 2 tests
+test jet_cockpit_canvases_after_the_build ... ok
+test jet_cockpit_canvases_through_the_update_script ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/canvas_jets.rs (native/target/debug/deps/canvas_jets-8527114ed07e2d1e)
+
+running 1 test
+test jets_markings_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+     Running tests/canvas_sr71cockpit.rs (native/target/debug/deps/canvas_sr71cockpit-be99c5a7136f309a)
+
+running 1 test
+test sr71_cockpit_canvases_after_the_build_and_the_updates ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/canvas_tomcatcockpit.rs (native/target/debug/deps/canvas_tomcatcockpit-92dfcad9bdc9f804)
+
+running 2 tests
+test tomcat_cockpit_canvases_after_the_build ... ok
+test tomcat_cockpit_canvases_through_the_update_script ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/gamemats.rs (native/target/debug/deps/gamemats-e9c69f2fbeea16c5)
+
+running 1 test
+test gamemats_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gaugekit.rs (native/target/debug/deps/gaugekit-a9dee05fb4e6dff6)
+
+running 2 tests
+test pure ... ok
+test tapes ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hueycockpit.rs (native/target/debug/deps/hueycockpit-7b4368f4275dda24)
+
+running 3 tests
+test huey_cockpit_totals ... ok
+test huey_cockpit_update_against_the_js ... ok
+test huey_cockpit_build_against_the_js ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/hueygeo.rs (native/target/debug/deps/hueygeo-c625263fceeef5ff)
+
+running 5 tests
+test stationtable_samplers_and_lists ... ok
+test airfoils_and_solids ... ok
+test contours_strips_sweeps ... ok
+test sections_and_surfaces ... ok
+test steps_stations_grids ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/hueyhifi.rs (native/target/debug/deps/hueyhifi-a0ef00b086d847b2)
+
+running 4 tests
+test huey_skin_surface_against_the_js ... ok
+test huey_hifi_totals ... ok
+test huey_hifi_animation_against_the_js ... ok
+test huey_hifi_build_against_the_js ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+     Running tests/hueymodel.rs (native/target/debug/deps/hueymodel-e21ffa0068faa0f0)
+
+running 2 tests
+test huey_classic_against_the_js ... ok
+test huey_mesh_choice ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running tests/hueysight.rs (native/target/debug/deps/hueysight-f4a9f6219fdd709d)
+
+running 1 test
+test huey_sight_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hueytex.rs (native/target/debug/deps/hueytex-44deca807cd8b131)
+
+running 4 tests
+test noise_building_blocks ... ok
+test xr_bake ... ok
+test desktop_bake ... ok
+test stencil_path_bake ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+     Running tests/jetcockpit.rs (native/target/debug/deps/jetcockpit-b5d69e904e4878f7)
+
+running 1 test
+test hornet_cockpit_build_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/jetmodel.rs (native/target/debug/deps/jetmodel-f6185a3678a9843a)
+
+running 4 tests
+test hornetgeo_helpers_against_the_js ... ok
+test hornet_second_jet_against_the_js ... ok
+test hornet_animation_against_the_js ... ok
+test hornet_build_against_the_js ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/jetupdate.rs (native/target/debug/deps/jetupdate-2d04a454c4099513)
+
+running 1 test
+test jet_cockpit_update_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rwmodel.rs (native/target/debug/deps/rwmodel-9874ef6887802965)
+
+running 1 test
+test runaway_models_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/sr71cockpit.rs (native/target/debug/deps/sr71cockpit-3c3540169acbfa86)
+
+running 1 test
+test sr71_cockpit_build_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/sr71model.rs (native/target/debug/deps/sr71model-d9d50d10892eb606)
+
+running 3 tests
+test sr71geo_helpers_against_the_js ... ok
+test sr71_animation_against_the_js ... ok
+test sr71_build_against_the_js ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/sr71update.rs (native/target/debug/deps/sr71update-541d2962eae8afbf)
+
+running 1 test
+test sr71_cockpit_update_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/storesgeo.rs (native/target/debug/deps/storesgeo-1e0fbc52cd77c55e)
+
+running 1 test
+test stores_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tomcatcockpit.rs (native/target/debug/deps/tomcatcockpit-5206f0cc4f20e5bc)
+
+running 1 test
+test tomcat_cockpit_build_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/tomcatmodel.rs (native/target/debug/deps/tomcatmodel-69af38a8b6d8762b)
+
+running 3 tests
+test tomcatgeo_helpers_against_the_js ... ok
+test tomcat_build_against_the_js ... ok
+test tomcat_animation_against_the_js ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
+     Running tests/tomcatupdate.rs (native/target/debug/deps/tomcatupdate-bc79e3f077fa110e)
+
+running 1 test
+test tomcat_cockpit_update_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_models_ground-d1e7c40ac5048967)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/armorstations.rs (native/target/debug/deps/armorstations-595ffff2e731fe40)
+
+running 1 test
+test stations_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/boxcarmodel.rs (native/target/debug/deps/boxcarmodel-797d999790634295)
+
+running 1 test
+test boxcar_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cabin.rs (native/target/debug/deps/cabin-4763e90f0b9e7037)
+
+running 1 test
+test interiors_and_cabs_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/civmodel.rs (native/target/debug/deps/civmodel-399b06a65284b98a)
+
+running 1 test
+test cars_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/m113model.rs (native/target/debug/deps/m113model-4e5507c9fa1b3165)
+
+running 1 test
+test m113_and_m741_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/m151model.rs (native/target/debug/deps/m151model-824ee75c9e383f7f)
+
+running 1 test
+test m151_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/m35model.rs (native/target/debug/deps/m35model-0207779447723166)
+
+running 1 test
+test m35_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/modelkit.rs (native/target/debug/deps/modelkit-4ad8cc12f5b4edb2)
+
+running 1 test
+test modelkit_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tankinterior.rs (native/target/debug/deps/tankinterior-9156790ccd053350)
+
+running 1 test
+test tank_interiors_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tankmodel.rs (native/target/debug/deps/tankmodel-f661960773410dea)
+
+running 1 test
+test m60a3_against_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_models_naval-49c6dfbc48a4ec20)
+
+running 2 tests
+test albatross::tests::deck_contract ... ok
+test navkit::tests::the_lcg_matches_its_definition ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/albatross.rs (native/target/debug/deps/albatross-e30f24087c633a34)
+
+running 5 tests
+test totals ... ok
+test the_deck_is_the_js_deck ... ok
+test the_named_places_are_the_js_ones ... ok
+test the_carrier_is_built_as_in_the_js ... ok
+test the_animation_moves_what_the_js_moves ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/canvas_navkit.rs (native/target/debug/deps/canvas_navkit-ec37bb9f6fc84771)
+
+running 1 test
+test tapes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/canvas_ships.rs (native/target/debug/deps/canvas_ships-6c9643028e67270f)
+
+running 8 tests
+test containership ... ok
+test leviathan ... ok
+test landing_craft ... ok
+test kraken_deck_dice ... ok
+test albatross_deck_dice ... ok
+test bridge_faces ... ok
+test kraken ... ok
+test albatross ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/interior.rs (native/target/debug/deps/interior-cf88340838d49dbd)
+
+running 3 tests
+test the_interior_plan_is_the_js_plan ... ok
+test the_bridge_live_parts_are_the_js_ones ... ok
+test the_interior_geometry_and_queries_are_the_js_ones ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/kraken.rs (native/target/debug/deps/kraken-f48211cea9da4227)
+
+running 2 tests
+test the_kraken_deck_and_animation ... ok
+test the_kraken_is_built_as_in_the_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/landingcraft.rs (native/target/debug/deps/landingcraft-2c06af2aef0164e8)
+
+running 2 tests
+test the_lcac_is_built_as_in_the_js ... ok
+test the_lcm8_is_built_as_in_the_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ships.rs (native/target/debug/deps/ships-6d2dfcbc9bc732c2)
+
+running 2 tests
+test the_container_ship_is_built_as_in_the_js ... ok
+test the_leviathan_is_built_as_in_the_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_models_world-2c19b0aa352f0444)
+
+running 1 test
+test chunkgen::tests::streaming_rules_as_life_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/airbase.rs (native/target/debug/deps/airbase-3e49c736f905cc00)
+
+running 1 test
+test airbase_matches_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/chunks.rs (native/target/debug/deps/chunks-ef99b32088065263)
+
+running 1 test
+test chunks_match_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.13s
+
+     Running tests/gfx.rs (native/target/debug/deps/gfx-53473115ba26c0b2)
+
+running 1 test
+test materials_and_geo_from_match_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/models.rs (native/target/debug/deps/models-7b61e0dbe2470c25)
+
+running 1 test
+test recipes_match_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/nature.rs (native/target/debug/deps/nature-a82dba2f8204ce8f)
+
+running 4 tests
+test data_matches_the_js ... ok
+test the_models_hold_the_meshes_in_the_js_order ... ok
+test every_mesh_matches_the_js ... ok
+test the_leaf_atlas_matches_the_js ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/natureplace.rs (native/target/debug/deps/natureplace-1f89f3721fc44fc5)
+
+running 4 tests
+test the_eye_of_a_camera ... ok
+test slicing_does_not_change_what_is_drawn ... ok
+test the_forest_script_matches_the_js ... ok
+test the_clutter_script_matches_the_js ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/natureshader.rs (native/target/debug/deps/natureshader-98be088ede03cef7)
+
+running 1 test
+test the_shader_formulas_match_the_transcription ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/outcrops.rs (native/target/debug/deps/outcrops-0462f0f6d9a1e394)
+
+running 2 tests
+test tiers_meshes_and_materials_match_the_js ... ok
+test the_placement_script_matches_the_js ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/structures.rs (native/target/debug/deps/structures-1414c9e5cd3f95ce)
+
+running 1 test
+test site_dressing_matches_the_js ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.71s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_naval-b5fd348c94ee21a5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/catdeckbench.rs (native/target/debug/deps/catdeckbench-1442de7f8ee3e877)
+
+running 1 test
+test catdeckbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running tests/deckcrew.rs (native/target/debug/deps/deckcrew-7ea529ebfd2fa6e8)
+
+running 1 test
+test deck_crew ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/deckops.rs (native/target/debug/deps/deckops-1285d90a431fb789)
+
+running 1 test
+test deckops_scripts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/deckopsbench.rs (native/target/debug/deps/deckopsbench-fe8a4650f223f4a8)
+
+running 1 test
+test deckopsbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/fishlooks.rs (native/target/debug/deps/fishlooks-ee0f4ca5565e5e99)
+
+running 1 test
+test fish_looks ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/fishlooksbench.rs (native/target/debug/deps/fishlooksbench-56f9aaa93f2b97f5)
+
+running 1 test
+test fishlooksbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/fishsim.rs (native/target/debug/deps/fishsim-d75d285c30875ce1)
+
+running 1 test
+test fish_tables_and_helpers ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/helm.rs (native/target/debug/deps/helm-56147d97706eb55b)
+
+running 1 test
+test helm_scripts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/navalbench.rs (native/target/debug/deps/navalbench-f671e9e067876b36)
+
+running 1 test
+test navalbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/navaldamage.rs (native/target/debug/deps/navaldamage-80167da944b60432)
+
+running 1 test
+test navaldamage_scripts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/navaldmgbench.rs (native/target/debug/deps/navaldmgbench-f0cabcb489b25950)
+
+running 1 test
+test navaldmgbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/navalunitsbench.rs (native/target/debug/deps/navalunitsbench-19c7fda1f7474b47)
+
+running 1 test
+test navalunitsbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/navy.rs (native/target/debug/deps/navy-27c8a766cfefbbb0)
+
+running 3 tests
+test make_ship ... ok
+test sail_ship_one_step ... ok
+test ships_phase_and_deck_queries ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/sea.rs (native/target/debug/deps/sea-6010942c60b0a3c2)
+
+running 8 tests
+test sea_uniforms ... ok
+test tables_rows_spectrum ... ok
+test visibility ... ok
+test live_sea_scripts ... ok
+test make_sea_cases ... ok
+test ship_motion_one_step ... ok
+test weather_scripts ... ok
+test ship_point ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/seabench.rs (native/target/debug/deps/seabench-f13b5c85e37f342c)
+
+running 1 test
+test seabench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/seabirds.rs (native/target/debug/deps/seabirds-39558e049a0686b9)
+
+running 1 test
+test seabirds_one_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/ships.rs (native/target/debug/deps/ships-0b17874fc5b284da)
+
+running 4 tests
+test other_ships ... ok
+test albatross_plan ... ok
+test height_fields ... ok
+test albatross_built ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_radio-bd559f565247c578)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/corners.rs (native/target/debug/deps/corners-a14604e71b82b6f6)
+
+running 2 tests
+test fuel_decimal_ties_follow_js_to_fixed ... ok
+test js_numeric_spelling_and_niner_word_boundaries ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden.rs (native/target/debug/deps/golden-e5b3b0f793864a2f)
+
+running 3 tests
+test delivery_all_golden_inputs ... ok
+test every_phrase_golden_case ... ok
+test every_command_golden_case ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_raster-ba168ea89181c837)
+
+running 2 tests
+test css::tests::colours ... ok
+test css::tests::fonts ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/dial.rs (native/target/debug/deps/dial-cf055b1857b266cb)
+
+running 1 test
+test an_airspeed_face ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/draw.rs (native/target/debug/deps/draw-c72596499b730104)
+
+running 12 tests
+test a_new_canvas_is_transparent ... ok
+test clear_rect_clip_and_restore ... ok
+test arcs_fill_and_sweep ... ok
+test draw_image_and_put_image_data ... ok
+test fill_rect_colours_and_transforms ... ok
+test global_alpha_and_composite_operations ... ok
+test rotation_turns_clockwise_on_a_y_down_canvas ... ok
+test strokes_width_caps_dashes_and_scale ... ok
+test unsupported_things_are_named ... ok
+test what_a_browser_ignores_is_ignored ... ok
+test gradients ... ok
+test text_lands_where_the_alignment_says ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_war-9f1e8da1fa6f3f21)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/casevac.rs (native/target/debug/deps/casevac-0f15e626a8101866)
+
+running 1 test
+test casevac_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/cm.rs (native/target/debug/deps/cm-10a2d13baeac04b3)
+
+running 1 test
+test scripts_replay ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/commanderbench.rs (native/target/debug/deps/commanderbench-5d5941eb5ef14325)
+
+running 5 tests
+test huey_ai_left_on_the_ground_stays_down ... ok
+test huey_ai_loaded_departure_clears_rising_ground ... ok
+test huey_ai_lands_on_a_pad_over_a_hill ... ok
+test huey_ai_lands_on_a_deck_under_way ... ok
+test huey_ai_recovers_a_fast_low_descent ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/damagecore.rs (native/target/debug/deps/damagecore-13f028286556ab54)
+
+running 2 tests
+test seeded_is_mulberry32 ... ok
+test scripts_replay ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/damagefx.rs (native/target/debug/deps/damagefx-011c79b18ea25fec)
+
+running 1 test
+test damagefx_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/defence.rs (native/target/debug/deps/defence-70ca34802e5b902c)
+
+running 2 tests
+test tune_table_matches_the_js ... ok
+test brain_steps_from_recorded_states ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/defenceunitsbench.rs (native/target/debug/deps/defenceunitsbench-d2f8147454fb76d5)
+
+running 1 test
+test defenceunitsbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/doctrine.rs (native/target/debug/deps/doctrine-29c56d3ab0c7d475)
+
+running 2 tests
+test tables_and_lookup_match ... ok
+test research_policy_matches ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/economybench.rs (native/target/debug/deps/economybench-d6a7c8c682960b89)
+
+running 1 test
+test economybench_research_budget ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+
+     Running tests/fleet.rs (native/target/debug/deps/fleet-1dd23c7a3524db91)
+
+running 2 tests
+test techbench_fleet_ids_exist ... ok
+test types_and_scripts_match ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/groundsim.rs (native/target/debug/deps/groundsim-03aff5df416f83ee)
+
+running 3 tests
+test groundsim_wounded ... ok
+test groundsim_care ... ok
+test groundsim_fights ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.01s
+
+     Running tests/groundwar.rs (native/target/debug/deps/groundwar-17d0fd3bbb211066)
+
+running 1 test
+test groundwar_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+
+     Running tests/groundwarbench.rs (native/target/debug/deps/groundwarbench-688ec6463b6f9530)
+
+running 2 tests
+test section3_road_routes ... ok
+test section2_mbts_on_trackfm ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/gwmap.rs (native/target/debug/deps/gwmap-8cc3a1ca45cb3004)
+
+running 1 test
+test battle_maps_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/heliai.rs (native/target/debug/deps/heliai-228307b6be1b3906)
+
+running 1 test
+test heliai_steps_from_recorded_states ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/islands.rs (native/target/debug/deps/islands-3fa2eb96b31f1c5e)
+
+running 1 test
+test islands_replay_on_their_tapes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.89s
+
+     Running tests/machines.rs (native/target/debug/deps/machines-91bc8ae944e90274)
+
+running 1 test
+test machines_step_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/mbtdrive.rs (native/target/debug/deps/mbtdrive-77ac0de4598d33ed)
+
+running 1 test
+test mbt_drive_steps_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+     Running tests/mbttrack.rs (native/target/debug/deps/mbttrack-53d6306f5ad5e909)
+
+running 1 test
+test specs_and_routes_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/naturehost.rs (native/target/debug/deps/naturehost-9f952d076db4caa9)
+
+running 4 tests
+test zone_trees_match ... ok
+test open_ground_and_shrubs_match ... ok
+test host_timings ... ok
+test clutter_and_outcrop_samples_match ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.55s
+
+     Running tests/orders.rs (native/target/debug/deps/orders-10b73d235dfe8777)
+
+running 1 test
+test orders_replay_on_their_tapes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s
+
+     Running tests/proj.rs (native/target/debug/deps/proj-9d25d31794a396c9)
+
+running 1 test
+test update_proj_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.99s
+
+     Running tests/runawaybench.rs (native/target/debug/deps/runawaybench-b0cc5e26482b2c2e)
+
+running 5 tests
+test d_outnumbered ... ignored, chaotic free run: depends on the last bit of V8's glibc cos (ngc-core request); stepped parity in tests/sandbox.rs
+test c_mbts ... ok
+test b_hovertank ... ok
+test a_strider ... ok
+test d_squad_ai ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.52s
+
+     Running tests/rwworld.rs (native/target/debug/deps/rwworld-0e6f9391b7e76b02)
+
+running 2 tests
+test hit_contract_matches ... ok
+test world_query_and_island_match ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/sandbox.rs (native/target/debug/deps/sandbox-8f76f4275f47116f)
+
+running 1 test
+test sandbox_steps_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+     Running tests/strider.rs (native/target/debug/deps/strider-73c994a83d0e9295)
+
+running 1 test
+test strider_steps_match ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
+     Running tests/strike.rs (native/target/debug/deps/strike-457ab3ea1a96f957)
+
+running 1 test
+test strike_wing_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+
+     Running tests/techbench.rs (native/target/debug/deps/techbench-d4e1a96af88cb78f)
+
+running 1 test
+test techbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/techtree.rs (native/target/debug/deps/techtree-0e3aeceec8148d12)
+
+running 3 tests
+test tables_match_the_js ... ok
+test start_from_query_matches ... ok
+test scripts_replay ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/telemetry.rs (native/target/debug/deps/telemetry-1a6824c69c478d92)
+
+running 3 tests
+test telemetrybench_synthetic ... ok
+test fun_metrics_match ... ok
+test synthetic_wars_replay ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/think.rs (native/target/debug/deps/think-997b0baf1e8544b4)
+
+running 2 tests
+test commander_replays_on_its_tape ... ok
+test think_replays_on_its_tape ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
+
+     Running tests/war.rs (native/target/debug/deps/war-f2f8bb784b7bf6eb)
+
+running 1 test
+test war_rules_replay ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.13s
+
+     Running tests/wingman.rs (native/target/debug/deps/wingman-2681b4cf1c2287bb)
+
+running 1 test
+test wingman_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/zone.rs (native/target/debug/deps/zone-874fae326c3faeb4)
+
+running 2 tests
+test synthetic_hards_match ... ok
+test zone_script_matches ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.77s
+
+     Running tests/zonebench.rs (native/target/debug/deps/zonebench-29a1b71fcd02f83a)
+
+running 2 tests
+test visibilitybench_pads_hards_and_fleet_route ... ok
+test simbench_baked_ground_within_5cm ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.17s
+
+     Running unittests src/lib.rs (native/target/debug/deps/ngc_world-30b76a2ddf0dc036)
+
+running 3 tests
+test noise::tests::perm_is_a_permutation ... ok
+test noise::tests::noise_is_zero_on_the_lattice_and_bounded ... ok
+test noise::tests::the_two_smoothsteps_agree ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/airbase.rs (native/target/debug/deps/airbase-4ec3409fbd04344f)
+
+running 3 tests
+test airbase_bench_ground ... ok
+test airbase_matches ... ok
+test raw_h_matches ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+
+     Running tests/coast.rs (native/target/debug/deps/coast-73bf80b5113f052a)
+
+running 2 tests
+test coast_matches ... ok
+test visibilitybench ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s
+
+     Running tests/damage.rs (native/target/debug/deps/damage-caeac3926b0bd4a6)
+
+running 3 tests
+test worldpolishbench_damage ... ok
+test visibility_matches ... ok
+test damage_matches ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/forest.rs (native/target/debug/deps/forest-366338941341dd65)
+
+running 1 test
+test forest_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+
+     Running tests/golden.rs (native/target/debug/deps/golden-7193be71f6ce6711)
+
+running 5 tests
+test noise_family_is_bit_identical ... ok
+test wild_land_matches ... ok
+test zone_queries_match ... ok
+test zone_grid_matches ... ok
+test zone_grid_is_bit_identical ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+     Running tests/naturehost.rs (native/target/debug/deps/naturehost-1f6c3990bfa373ec)
+
+running 2 tests
+test rk_n2js_and_sstep_match ... ok
+test chunk_nature_matches ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+     Running tests/nav.rs (native/target/debug/deps/nav-0593ddd94cabd37c)
+
+running 2 tests
+test island_at_and_fleet_start_match ... ok
+test nav_matches ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/net.rs (native/target/debug/deps/net-6daef7f39034c735)
+
+running 1 test
+test net_script_matches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.19s
+
+     Running tests/solid.rs (native/target/debug/deps/solid-add8906d03076c81)
+
+running 3 tests
+test plans_of_every_type_match ... ok
+test worldsolidbench ... ok
+test solid_script_matches ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.81s
+
+     Running tests/worldbench.rs (native/target/debug/deps/worldbench-919619a106d2c33c)
+
+running 1 test
+test worldbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+     Running tests/worldpolishbench.rs (native/target/debug/deps/worldpolishbench-31de6d8ddf9f054f)
+
+running 1 test
+test worldpolishbench_contents ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.76s
+
+   Doc-tests ngc_air
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_audio
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_canvas
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_geo
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_golden
+
+running 1 test
+test crates/ngc-golden/src/lib.rs - (line 7) ... ignored
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+all doctests ran in 0.13s; merged doctests compilation took 0.13s
+   Doc-tests ngc_ground
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_infantry
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_models_air
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_models_ground
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_models_naval
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_models_world
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_naval
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_radio
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_raster
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_war
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ngc_world
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

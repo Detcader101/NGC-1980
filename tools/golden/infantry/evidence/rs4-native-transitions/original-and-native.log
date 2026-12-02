@@ -1,0 +1,24 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.72s
+     Running tests/viewaction_bench.rs (native/target/debug/deps/viewaction_bench-b74cab7b00655429)
+
+running 10 tests
+test original_m203_held_round_keeps_carrier_magazine ... ok
+test original_cancel_retains_instantaneous_pose_and_returns_to_ready ... ok
+test native_cancellation_and_identical_restart_capture_the_presented_orientation_at_zero_time ... ok
+test real_weapon_starts_keep_source_identity_until_replaced_even_between_presentations ... ok
+test original_m1911_loaded_speed_reload_keeps_slide_closed ... ok
+retained native profile: 6 real slot/GL changes retain current hand orientation and settle; cached model reuse included
+test retained_native_profile_captures_slot_and_launcher_changes_including_cached_models ... ok
+hand rotation 60fps source/native max radians per frame 2.234191737654959/0.6205193293567627
+test original_m1911_locked_slide_waits_for_simulation_release ... ok
+hand rotation 150fps source/native max radians per frame 2.234191737654959/0.25280006717064996
+hand rotation 360fps source/native max radians per frame 2.234191737654959/0.1056920964498082
+test native_rotation_replaces_the_source_end_snap_with_measured_motion_at_60_150_360_fps ... ok
+PASS original11 sparse action paths/11011 samples; largest step0.019612761772172485
+test original_sparse_action_paths_keep_hands_and_weapon_continuous ... ok
+native transitions 200 independent target comparisons;worst quaternion dot deficit 0.00000000000000056;320 interior hand rotations;mechanics unchanged
+test native_transition_rotates_toward_the_actual_channel_target_without_changing_mechanics ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.03s
+

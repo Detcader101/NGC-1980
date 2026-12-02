@@ -1,0 +1,12 @@
+[package]
+name = "ngc-ladder"
+description = "NGC-1980 native: the arena's ladder and tournaments (docs/ngc1980/ARENA.md): match records, ratings (Glicko-2), pairings, standings. No simulation inside: it reads records and writes tables. Not a port. Engine-free."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

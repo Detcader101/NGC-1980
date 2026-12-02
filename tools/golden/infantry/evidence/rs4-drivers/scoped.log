@@ -1,0 +1,107 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.06s
+     Running tests/crew_model.rs (target/debug/deps/crew_model-4d828a8d2992df6f)
+
+running 1 test
+source crew figure buffers: 40 geometries, 280 buffers (280 hash-equal), 11734480 attribute values, 11734480 bit-identical (100.000 %), worst rel err 0.000e0
+crew source Model hierarchy and LOD: 916 values, 916 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_crew_geometry_and_single_multi_figure_models ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.75s
+
+     Running tests/figure_quality.rs (target/debug/deps/figure_quality-e80e1d6405749370)
+
+running 2 tests
+PASS original seated M16 hero/L: inside0 nearest0.00001887101800960439 contacts104
+PASS original seated M16 near/L: inside0 nearest0.000012458536774999363 contacts56
+PASS original seated M16 mid/L: inside0 nearest0.00026596920855872716 contacts10
+PASS original seated M16 hero/R: inside0 nearest0.000017974518281723556 contacts102
+PASS original seated M16 near/R: inside0 nearest0.00005641732132573643 contacts57
+PASS original seated M16 mid/R: inside0 nearest0.0000006362782099568476 contacts13
+test original_seated_handguard_contacts ... ok
+PASS original cabin visibility/reuse/floor, hands2 rifle1 skinMeshes1 y[-0.00279667890838578,1.3478621877246522]
+test original_cabin_visibility_reuse_and_floor_clearance ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+     Running tests/figure_rng.rs (target/debug/deps/figure_rng-a3c779587ee446fe)
+
+running 1 test
+"build/0" draws=484 want=484
+"pose/1" draws=2336 want=2336
+"pose/2" draws=0 want=0
+"pose/3" draws=0 want=0
+"pose/4" draws=0 want=0
+"build/5" draws=52 want=52
+"pose/6" draws=488 want=488
+"pose/7" draws=0 want=0
+"pose/8" draws=0 want=0
+"pose/9" draws=0 want=0
+"build/10" draws=53 want=53
+"pose/11" draws=2268 want=2268
+"pose/12" draws=0 want=0
+"pose/13" draws=0 want=0
+"pose/14" draws=0 want=0
+"build/15" draws=54 want=54
+"pose/16" draws=488 want=488
+"pose/17" draws=0 want=0
+"pose/18" draws=0 want=0
+"pose/19" draws=0 want=0
+"build/20" draws=241 want=241
+"pose/21" draws=0 want=0
+"pose/22" draws=0 want=0
+"pose/23" draws=0 want=0
+"pose/24" draws=0 want=0
+"build/25" draws=52 want=52
+"pose/26" draws=0 want=0
+"pose/27" draws=0 want=0
+"pose/28" draws=0 want=0
+"pose/29" draws=0 want=0
+"build/30" draws=53 want=53
+"pose/31" draws=492 want=492
+"pose/32" draws=0 want=0
+"pose/33" draws=0 want=0
+"pose/34" draws=0 want=0
+"build/35" draws=53 want=53
+"pose/36" draws=488 want=488
+"pose/37" draws=0 want=0
+"pose/38" draws=0 want=0
+"pose/39" draws=0 want=0
+"build/40" draws=52 want=52
+"pose/41" draws=2324 want=2324
+"pose/42" draws=0 want=0
+"pose/43" draws=0 want=0
+"pose/44" draws=0 want=0
+source figure global draws and cursor: 810 values, 810 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_cold_and_warm_seating_global_stream ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/rotary_figures.rs (target/debug/deps/rotary_figures-fc3fb7fc71da7ccd)
+
+running 1 test
+rotary source figure buffers: 194 geometries, 1054 buffers (1054 hash-equal), 6969264 attribute values, 6969264 bit-identical (100.000 %), worst rel err 0.000e0
+rotary source trees and animated matrices: 29477 values, 29427 bit-identical (99.830 %), 0 outside rel 1e-9; worst rel err 4.308e-16 at pose/marine/0/7.objects[7].world[5]
+test source_rotary_parts_and_lazy_seated_rig ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running tests/seated_pose.rs (target/debug/deps/seated_pose-cca41b13728640f3)
+
+running 1 test
+seated constructor recorded pre-step state: 7714 values, 7714 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source initial seated pose and weapon IK: 9810 values, 9810 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_initial_seated_pose_on_fresh_recorded_constructor_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/uniformed_driver.rs (target/debug/deps/uniformed_driver-49fd095b852b4de3)
+
+running 1 test
+source wheeled figure dice: 12 values, 12 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source wheeled placeFig matrices: 4624 values, 4624 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_uniformed_factory_and_vehicle_frame ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+

@@ -1,0 +1,150 @@
+{
+  "samples": 4096,
+  "warmups": 256,
+  "states_restored_outside_timed_interval": true,
+  "all10_before_after_outputs_byte_identical": true,
+  "source_frozen_sha256": "c71b2c506daa600258e359e5aa4b541c7bbf837b6b1aaae987880d1df5132c8c",
+  "target_one_third_cost_reached": false,
+  "cases": [
+    {
+      "scenario": "stand/ordinary/1-30s",
+      "before_us": [
+        26.711,
+        30.003108,
+        133.623
+      ],
+      "after_us": [
+        22.49,
+        24.871232,
+        200.859
+      ],
+      "mean_reduction_percent": 17.10448130906972
+    },
+    {
+      "scenario": "stand/medical-tick/1-30s",
+      "before_us": [
+        37.481,
+        41.855639,
+        126.523
+      ],
+      "after_us": [
+        32.7,
+        36.735976,
+        157.823
+      ],
+      "mean_reduction_percent": 12.231716256918201
+    },
+    {
+      "scenario": "walk/ordinary/1-30s",
+      "before_us": [
+        27.031,
+        30.467558,
+        139.373
+      ],
+      "after_us": [
+        22.76,
+        25.311067,
+        83.762
+      ],
+      "mean_reduction_percent": 16.924530019767246
+    },
+    {
+      "scenario": "walk/medical-tick/1-30s",
+      "before_us": [
+        37.661,
+        42.109884,
+        145.013
+      ],
+      "after_us": [
+        33.041,
+        36.865442,
+        116.142
+      ],
+      "mean_reduction_percent": 12.45418296569043
+    },
+    {
+      "scenario": "fire/ordinary/1-30s",
+      "before_us": [
+        47.591,
+        54.201686,
+        268.355
+      ],
+      "after_us": [
+        44.131,
+        51.251358,
+        176.084
+      ],
+      "mean_reduction_percent": 5.443240271160565
+    },
+    {
+      "scenario": "fire/medical-tick/1-30s",
+      "before_us": [
+        58.912,
+        68.780417,
+        209.065
+      ],
+      "after_us": [
+        56.031,
+        64.533125,
+        436.49
+      ],
+      "mean_reduction_percent": 6.175147207961828
+    },
+    {
+      "scenario": "wounded/ordinary/1-30s",
+      "before_us": [
+        26.751,
+        29.891745,
+        120.322
+      ],
+      "after_us": [
+        23.01,
+        25.672064,
+        137.222
+      ],
+      "mean_reduction_percent": 14.116542878309723
+    },
+    {
+      "scenario": "wounded/medical-tick/1-30s",
+      "before_us": [
+        38.091,
+        42.637931,
+        150.053
+      ],
+      "after_us": [
+        34.09,
+        39.105133,
+        121.433
+      ],
+      "mean_reduction_percent": 8.285575582924043
+    },
+    {
+      "scenario": "treatment/ordinary/1-30s",
+      "before_us": [
+        28.221,
+        32.002923,
+        410.739
+      ],
+      "after_us": [
+        24.76,
+        29.353247,
+        158.253
+      ],
+      "mean_reduction_percent": 8.27948122113722
+    },
+    {
+      "scenario": "treatment/medical-tick/1-30s",
+      "before_us": [
+        40.26,
+        45.597668,
+        290.366
+      ],
+      "after_us": [
+        36.791,
+        44.389225,
+        220.004
+      ],
+      "mean_reduction_percent": 2.6502298319291184
+    }
+  ]
+}

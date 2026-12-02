@@ -1,0 +1,16 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.75s
+     Running tests/handfits.rs (native/target/debug/deps/handfits-ba1f6b11d2df869e)
+
+running 3 tests
+FP IK raw transform restoration: 480 values, 480 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source FP arm fixed-length reach/cuff solve: 488 values, 488 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_fp_arms_from_recorded_independent_state ... ok
+fresh fitted view/real weapon frame and arm IK: 660 values, 659 bit-identical (99.848 %), 0 outside rel 1e-9; worst rel err 1.114e-16 at fitted-view/0/true.arms.R.hand.quaternion[3]
+test source_fresh_fitted_view_all_five_weapon_modes ... ok
+FP SDF posed hand typed buffers: 1425042 values, 1425042 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+FP SDF hand wrist/topology: 570264 values, 570264 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_welded_sdf_hand_primitive_weights_and_pose_targets ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+

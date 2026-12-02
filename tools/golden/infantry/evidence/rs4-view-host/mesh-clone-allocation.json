@@ -1,0 +1,5 @@
+{
+  "cloneDraws": 12,
+  "clone": "clone(t){return(new this.constructor).copy(this,t)}",
+  "meshConstructor": "class Bs extends Lr{constructor(t=new Es,e=new es){super(),this.isMesh=!0,this.type=\"Mesh\",this.geometry=t,this.material=e,this.updateMorphTargets()}copy(t,e){return super.copy(t,e),void 0!==t.morphTargetInfluences&&(this.morphTargetInfluences=t.morphTargetInf"
+}

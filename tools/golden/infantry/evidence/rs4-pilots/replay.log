@@ -1,0 +1,56 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.63s
+     Running tests/figgeo.rs (native/target/debug/deps/figgeo-a1616e9e8c9a09e9)
+
+running 1 test
+figure geometry buffers: 13 geometries, 99 buffers (99 hash-equal), 110736 attribute values, 110736 bit-identical (100.000 %), worst rel err 0.000e0
+figure material parameters: 800 values, 744 bit-identical (93.000 %), 0 outside rel 1e-9; worst rel err 1.997e-16 at material/erdl/0.lpSkin[2]
+test figure_builder_pose_merge_and_materials ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/huey_pilots.rs (native/target/debug/deps/huey_pilots-3b13b7ddf5604acf)
+
+running 1 test
+Huey source crew buffers: 4 geometries, 28 buffers (28 hash-equal), 637952 attribute values, 637952 bit-identical (100.000 %), worst rel err 0.000e0
+crew pose arithmetic and seat matrices: 1274 values, 1274 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_huey_pilot_meshes_and_seats ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/humanfig.rs (native/target/debug/deps/humanfig-c8ab260f22f1ef8a)
+
+running 1 test
+human body/outfit surfaces: 267920 values, 267878 bit-identical (99.984 %), 0 outside rel 1e-9; worst rel err 1.321e-15 at body/flight/0.skinAcc[125].chest
+test human_bind_and_all_outfit_surfaces ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/meshkit.rs (native/target/debug/deps/meshkit-1059d4f8b88cf5b7)
+
+running 1 test
+meshkit buffers: 48 geometries, 227 buffers (227 hash-equal), 111360 attribute values, 111360 bit-identical (100.000 %), worst rel err 0.000e0
+meshkit capsule frames: 44 values, 44 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test meshkit_source_geometry_digests ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/sdfmesh.rs (native/target/debug/deps/sdfmesh-f26045e8dba75205)
+
+running 2 tests
+SDF mesh: 19998 values, 19935 bit-identical (99.685 %), 0 outside rel 1e-9; worst rel err 8.934e-15 at mixed/0.05.skinAcc[8].root
+SDF weight arithmetic: 29 values, 29 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test original_surface_and_weight_goldens ... ok
+SDF custom callbacks: 183231 values, 182122 bit-identical (99.395 %), 0 outside rel 1e-9; worst rel err 1.003e-14 at fold/0.025/1.skinAcc[264].chest
+test custom_fields_displacement_paint_clip_band_and_projection ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/sdfsimplify.rs (native/target/debug/deps/sdfsimplify-05d76c3e9cb33897)
+
+running 1 test
+SDF simplification/cuts: 27876 values, 27876 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test original_surface_simplification_and_cuts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

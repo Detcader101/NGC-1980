@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 2,
+  "name": "infantry-integration-parity-rk0",
+  "query": "dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=0",
+  "seed": 1980,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "cec50dff612b4129faa03d1d2c99a7549432a424c646108fa54988b7cdb923ce",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/tmp/infantry-figure-quality-base/tools/snap.mjs",
+    "tools/scenes/infantry-integration.mjs",
+    "--no-benchmark",
+    "--out",
+    "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/classic-baseline"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "url": "http://127.0.0.1:37731/dev/infantry.html?debug&fixed&nosway&res=1&ui=0&seed=1980&rk=0",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": null,
+  "shots": [
+    {
+      "name": "fp-ready",
+      "file": "01-fp-ready.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 124,
+      "litFraction": 0.9989,
+      "colors": 122
+    },
+    {
+      "name": "fp-ads",
+      "file": "02-fp-ads.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117,
+      "litFraction": 0.9958,
+      "colors": 108
+    },
+    {
+      "name": "fp-support-fit",
+      "file": "03-fp-support-fit.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.4,
+      "litFraction": 0.9568,
+      "colors": 80
+    },
+    {
+      "name": "tp-stand",
+      "file": "04-tp-stand.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 115.2,
+      "litFraction": 0.9951,
+      "colors": 79
+    },
+    {
+      "name": "tp-kneel",
+      "file": "05-tp-kneel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.2,
+      "litFraction": 0.9957,
+      "colors": 88
+    },
+    {
+      "name": "tp-prone",
+      "file": "06-tp-prone.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 101,
+      "litFraction": 0.9983,
+      "colors": 77
+    },
+    {
+      "name": "tp-fit-m203-rifle",
+      "file": "07-tp-fit-m203-rifle.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 98.6,
+      "litFraction": 0.9959,
+      "colors": 50
+    },
+    {
+      "name": "tp-fit-m203-launch",
+      "file": "08-tp-fit-m203-launch.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 67.4,
+      "litFraction": 0.9989,
+      "colors": 54
+    },
+    {
+      "name": "tp-fit-m60",
+      "file": "09-tp-fit-m60.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 88.2,
+      "litFraction": 0.9808,
+      "colors": 118
+    },
+    {
+      "name": "tp-fit-law",
+      "file": "10-tp-fit-law.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.2,
+      "litFraction": 0.9981,
+      "colors": 70
+    },
+    {
+      "name": "tp-lod-near",
+      "file": "11-tp-lod-near.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 117.6,
+      "litFraction": 0.9978,
+      "colors": 82
+    },
+    {
+      "name": "tp-lod-mid",
+      "file": "12-tp-lod-mid.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 111,
+      "litFraction": 0.9977,
+      "colors": 73
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => {\n        __I.scope=false; __I.aimTarget(100); __I.advance(.8);\n        window.__finiteRoot = root => {\n          root.updateMatrixWorld(true); let ok=true;\n          root.traverse(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))ok=false;}); return ok;\n        }; return true;\n      })()",
+      "value": true
+    },
+    {
+      "expr": "__I.advance(.6,{ads:true})",
+      "value": {
+        "pos": [
+          0,
+          0,
+          1.2
+        ],
+        "stance": "stand",
+        "speed": 0,
+        "ads": 1,
+        "rounds": 20,
+        "act": null,
+        "malf": null,
+        "bolt": "fwd"
+      }
+    },
+    {
+      "expr": "(__I.advance(.6,{ads:false}),__I.vm.inspect={pos:[-.48,-.28,-.23],look:[.02,-.22,-.27]},__I.render())",
+      "value": true
+    },
+    {
+      "expr": "(() => {window.__figureFinite=()=>{\n        const root=__H.active().root;root.updateMatrixWorld(true);let ok=true;\n        root.traverse(o=>{if(!o.matrixWorld.elements.every(Number.isFinite))ok=false;});return ok;\n      };return true;})()",
+      "value": true
+    },
+    {
+      "expr": "__H.set(\"stand\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "stand",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set(\"kneel\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "kneel",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set(\"prone\",{time:.15,play:false,detail:0,weapon:'M16A1'})",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "prone",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M16A1/M203\",cls:\"rifle\",inspect:{\"pos\":[-0.5,-0.07,-0.23],\"look\":[0,-0.07,-0.3]}})",
+      "value": {
+        "triangles": 4018,
+        "meshes": 31,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1/M203",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M16A1/M203\",cls:\"gl\",inspect:{\"pos\":[0.42,-0.08,0.02],\"look\":[0.01,-0.18,-0.08]}})",
+      "value": {
+        "triangles": 4018,
+        "meshes": 31,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1/M203",
+        "cls": "gl"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M60\",cls:\"mg\",inspect:{\"pos\":[-0.5,-0.02,-0.1],\"look\":[0,-0.1,-0.13]}})",
+      "value": {
+        "triangles": 3858,
+        "meshes": 39,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M60",
+        "cls": "mg"
+      }
+    },
+    {
+      "expr": "__H.set('aim',{time:.15,play:false,detail:0,weapon:\"M72A2\",cls:\"law\",inspect:{\"pos\":[-0.5,-0.02,-0.22],\"look\":[0,-0.06,-0.26]}})",
+      "value": {
+        "triangles": 2874,
+        "meshes": 23,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M72A2",
+        "cls": "law"
+      }
+    },
+    {
+      "expr": "(__H.camera.fov=18,__H.camera.updateProjectionMatrix(),__H.set('aim',{time:.15,play:false,detail:0,distance:10,weapon:'M16A1'}))",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.counts()",
+      "label": "near body geometry",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "(__H.camera.fov=5.67,__H.camera.updateProjectionMatrix(),__H.set('aim',{time:.15,play:false,detail:0,distance:32,weapon:'M16A1'}))",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    },
+    {
+      "expr": "__H.counts()",
+      "label": "mid body geometry",
+      "value": {
+        "triangles": 3722,
+        "meshes": 27,
+        "skinned": 0,
+        "lod": "parts",
+        "view": "aim",
+        "detail": "high",
+        "weapon": "M16A1",
+        "cls": "rifle"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__I.vm.model.group.visible && __finiteRoot(__I.vm.root)",
+      "label": "Fixed first-person rifle and hands are visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__I.S.ads>.99",
+      "label": "Production first-person ADS reaches the sight line",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "stand: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "kneel: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().root.visible && !__H.state.play",
+      "label": "prone: fixed production third-person pose is visible and finite",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m203-rifle: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m203-launch: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "m60: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && __H.active().weaponModel.group.visible",
+      "label": "law: fitted hand/weapon preview remains finite and visible",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && (__H.active().person ? (__H.counts().skinned===1 && __H.counts().lod===\"near\") : __H.counts().skinned===0)",
+      "label": "near: production body selects one intended skin LOD or the classic parts path",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__figureFinite() && (__H.active().person ? (__H.counts().skinned===1 && __H.counts().lod===\"mid\") : __H.counts().skinned===0)",
+      "label": "mid: production body selects one intended skin LOD or the classic parts path",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(tp-lod-mid)",
+      "ok": true,
+      "value": 0.9977
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T11:13:51.568Z",
+  "servedSource": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": null,
+    "state": null
+  },
+  "sourceEnd": {
+    "root": "/tmp/infantry-figure-quality-base",
+    "commit": "4074cc12bf8d987f5511294891b8ddf5832258cf",
+    "branch": "",
+    "gameTree": "b7893029da7f6a15b226d908258b9b15541731c6",
+    "gameSha256": "250b7d0ed4b3a75236cc25f6dbc66fa568ed65b9929e32d2a5dab9f671197639",
+    "dirty": true,
+    "status": "M tools/scenes/infantry-reach.mjs\n M tools/scenes/infantry-transitions.mjs\n?? tools/scenes/figure-quality-world.mjs\n?? tools/scenes/figure-quality-xr.mjs"
+  },
+  "summary": "PASS: 12/12 expects, 0 page errors, 0 console errors",
+  "durationMs": 6291,
+  "runDir": "/home/jayjay/thrust-zarch-infantry-figure-quality/docs/ngc1980/evidence/infantry-figure-quality/classic-baseline"
+}

@@ -1,0 +1,77 @@
+{
+ "note": "The motion step's sources (motion.py), gitignored under native/tools/blueprint/src/soldier/. Fetched by soldier0 (docs/ngc1980/reference/soldier/SOURCES.md: 100STYLE members by HTTP range from the Zenodo zip, the UAL zip from OpenGameArt); copied, not refetched, by soldier2. Check: sha256. soldier4 fetched Neutral_BW / BR / SW / SR by HTTP range (native/tools/soldier/ziprange.py, URL https://zenodo.org/records/8127870/files/100STYLE.zip).",
+ "files": [
+  {
+   "path": "100style/Neutral_FW.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_FW.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "2f28800baa299547c42c257d1c926172542a1e69b46a3d3e6aa0aded0e9b40f6"
+  },
+  {
+   "path": "100style/Neutral_FR.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_FR.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "f46ca526027a3654c8939a0123413f6008906fb32125d5e885eafcaa830831cb"
+  },
+  {
+   "path": "100style/Neutral_SR.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_SR.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "804046d4d29109515fa3f6268f85873bab1dc3d08b87dabbe644eddbf00aec71"
+  },
+  {
+   "path": "100style/Neutral_SW.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_SW.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "07225ded6df11c4eb97a7b42e6121a9e985ae7e8d0f56f9ca971429f9c507ad9"
+  },
+  {
+   "path": "100style/Neutral_BR.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_BR.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "5661951058a5ec50e02a6708a5f9d3ccd09ff768051584cac9611aee8402ea13"
+  },
+  {
+   "path": "100style/Neutral_BW.bvh",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Neutral/Neutral_BW.bvh",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022)",
+   "sha256": "cfa225ff3a29a38d11ecd1b72fa0d917ca6c3dc3b24b3d09a4cb5c28ee9dc5b9"
+  },
+  {
+   "path": "100style/Frame_Cuts.csv",
+   "url": "https://zenodo.org/records/8127870",
+   "member": "100STYLE.zip member 100STYLE/Frame_Cuts.csv",
+   "licence": "CC BY 4.0",
+   "credit": "The 100STYLE Dataset - Ian Mason",
+   "sha256": "e3c1d2beab6486e083622cef6a5402fe9b20edc75a9963ea30675c67ec29ee82"
+  },
+  {
+   "path": "ual/AnimationLibrary_Godot_Standard.glb",
+   "url": "https://opengameart.org/content/universal-animation-library",
+   "member": "ual-standard.zip member Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb",
+   "licence": "CC0 1.0",
+   "credit": "Quaternius, Universal Animation Library (Standard)",
+   "sha256": "1b7bf67866360665426bb99e4c71bd619f19b408453c24e30f0c3071601eee5c"
+  },
+  {
+   "path": "ual/License.txt",
+   "url": "https://opengameart.org/content/universal-animation-library",
+   "member": "ual-standard.zip member Animation Library[Standard]/License.txt",
+   "licence": "CC0 1.0",
+   "credit": "Quaternius",
+   "sha256": "11eac7504a28077e9d8dbac8ddfca2566510efba7eef46e11f21cdd2bc96d4d5"
+  }
+ ]
+}

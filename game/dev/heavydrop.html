@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heavy Drop Rig</title>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#9db9d4;font:12px Consolas,monospace}canvas{display:block}#info{position:fixed;left:8px;top:6px;color:#023;text-shadow:0 0 3px #fff}</style></head><body>
+<div id="info">Heavy-drop rigs: ?type=m151|m35|m113 &amp;cam=yaw,pitch,dist,tx,ty,tz &amp;hold=1 (in the C-130's hold) &amp;g11=1 (a canopy) | drag: orbit, wheel: zoom</div>
+<script type="module">
+// Turntable for the heavy-drop rigging (units/air/airlift/heavydropmodel.js): the Type V platform with its honeycomb,
+// tie-downs and parachute stand under each air-droppable vehicle; optionally inside the C-130's hold or a G-11A canopy.
+import * as THREE from 'three';
+import { rigging } from '../js/units/air/airlift/heavydrop.js';
+import { buildPlatform, buildG11 } from '../js/units/air/airlift/heavydropmodel.js';
+import { buildModel } from '../js/units/wheeled/wheeledcraft.js';
+import { buildM113Mesh } from '../js/units/armor/m113model.js';
+import { buildC130Mesh, C130M } from '../js/units/air/c130model.js';
+const Q = new URLSearchParams(location.search), type = Q.get('type') || 'm35';
+const renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(Math.min(2, devicePixelRatio)); document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x9db9d4);
+scene.add(new THREE.HemisphereLight(0xdfeaff, 0x6a6450, 1.6)); const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(6, 10, 4); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshLambertMaterial({ color: 0x7d8a5c })); ground.rotation.x = -Math.PI / 2; scene.add(ground);
+const camera = new THREE.PerspectiveCamera(40, 1, 0.05, 2000);
+const R = rigging(type), veh = type === 'm113' ? buildM113Mesh().group : buildModel(type).group, P = buildPlatform(R, veh);
+let root = P.group;
+if (Q.get('hold') === '1') { const m = buildC130Mesh(); m.parts?.stowSeats?.(true); m.animate?.({ ramp: 1, gear: 1 }, 0, 0, false); m.group.add(P.group); P.group.position.set(0, C130M.FLOOR_Y - 0.04, C130M.RAMP_HINGE[2] - 1.2 - R.len / 2); m.group.position.y = 2.64; scene.add(m.group); root = m.group; }
+else scene.add(P.group);
+if (Q.get('g11') === '1') { const c = buildG11(); c.group.position.set(0, 0, -30); scene.add(c.group); }
+const cam = (Q.get('cam') || '2.4,0.35,14,0,1,0').split(',').map(Number), o = { yaw: cam[0], pitch: cam[1], dist: cam[2], t: new THREE.Vector3(cam[3] || 0, cam[4] || 0, cam[5] || 0) };
+let drag = null; addEventListener('pointerdown', e => drag = [e.clientX, e.clientY]); addEventListener('pointerup', () => drag = null);
+addEventListener('pointermove', e => { if (!drag) return; o.yaw -= (e.clientX - drag[0]) * 0.005; o.pitch = Math.max(-1.4, Math.min(1.4, o.pitch + (e.clientY - drag[1]) * 0.005)); drag = [e.clientX, e.clientY]; });
+addEventListener('wheel', e => { o.dist *= Math.exp(e.deltaY * 0.001); });
+function size() { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); } addEventListener('resize', size); size();
+(function frame() {
+  camera.position.set(Math.sin(o.yaw) * Math.cos(o.pitch), Math.sin(o.pitch), Math.cos(o.yaw) * Math.cos(o.pitch)).multiplyScalar(o.dist).add(o.t); camera.lookAt(o.t);
+  renderer.render(scene, camera); requestAnimationFrame(frame);
+})();
+window.__H = { P, R, o, scene, camera, THREE };
+</script></body></html>

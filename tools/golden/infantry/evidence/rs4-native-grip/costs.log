@@ -1,0 +1,9 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.75s
+     Running `target/release/examples/native_grip_costs`
+Source first dt0 pose/profile prep us=61.271000 (single startup sample, shared body cache warm from construction)
+pose/Source/high-M16/ads0/no-ground: samples=4096 min_us=15.850000 mean_us=18.497458 worst_us=61.572000
+pose/Source/high-M16/ads1/no-ground: samples=4096 min_us=11.970000 mean_us=17.764249 worst_us=66.431000
+NativeStandingM16 first dt0 pose/profile prep us=30587.270000 (single startup sample, shared body cache warm from construction)
+pose/NativeStandingM16/high-M16/ads0/no-ground: samples=4096 min_us=12.050000 mean_us=12.606707 worst_us=63.911000
+pose/NativeStandingM16/high-M16/ads1/no-ground: samples=4096 min_us=12.380000 mean_us=12.915722 worst_us=51.471000

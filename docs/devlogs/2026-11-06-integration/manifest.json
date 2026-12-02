@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "title": "2026-11-06 integration: bug fixes, the first people pass, and the test campaign",
+  "createdAt": "2026-11-06T17:19:18.436Z",
+  "artifacts": [
+    {
+      "file": "data/armorgame-17d270-result.json",
+      "bytes": 23102,
+      "sha256": "cf7e545c2b9b9741f2a595d827f145835f7497bf67c62eb0f60caf6c3ee6785f"
+    },
+    {
+      "file": "data/wheeledgame-e22914-result.json",
+      "bytes": 44745,
+      "sha256": "8a15abf3f52955832e946cdad52d5fe4a1cddbed375557b644d45ebfacc92439"
+    },
+    {
+      "file": "data/foot-22e4f6-result.json",
+      "bytes": 15544,
+      "sha256": "7fa3fcceda78dd16f762de7bbf22a5bcac60bc5442767b4086250568dee1ae74"
+    },
+    {
+      "file": "data/gate-smoke-dc002e-result.json",
+      "bytes": 4567,
+      "sha256": "a0d251de6c5ff7d35e1395731f905815445c9e52505f54e22c8396f760a59619"
+    },
+    {
+      "file": "data/integration-smoke-c6ac61-result.json",
+      "bytes": 4675,
+      "sha256": "533b3c1221334891ff8644c0a423f4ea56debc5ad8df3853173f35210450ecca"
+    },
+    {
+      "file": "data/experimental-smoke-bf50a7-result.json",
+      "bytes": 4559,
+      "sha256": "1d033d2f74d34c77288e8c6bb0f55b31a1e8aa21b570783c1ad3a12a542afc54"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 6294,
+      "sha256": "be6ab7f1c508753019cc7f80f7a1198ef1aea14b30f33af04bba5b34280ac482"
+    },
+    {
+      "file": "assets/55769312d02e-14-m113-on-the-moving-deck.png",
+      "bytes": 561183,
+      "sha256": "55769312d02ea5d0285c69864c82cd0f89d8d33110adb5cf68e48bfe261297f4"
+    },
+    {
+      "file": "assets/8b965cc5ee4c-07-fording-chase.png",
+      "bytes": 625227,
+      "sha256": "8b965cc5ee4c767a3e74078b720bdae3d645e17533c5427dc09ada0ef569a2fe"
+    },
+    {
+      "file": "assets/8cc17959a76f-02-out-on-deck-third-person.png",
+      "bytes": 536653,
+      "sha256": "8cc17959a76fb60a12c343b14f7f3909b873c591c5dd9824a671c70707dbc0e5"
+    },
+    {
+      "file": "assets/3c7952e54aea-01-landscape.png",
+      "bytes": 618077,
+      "sha256": "3c7952e54aea8744197d3fe2fa2d89dd9223355429b6e7262e81e09abcf6f0e0"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 26853,
+      "sha256": "0e1954edacdc4afc0dca0c46e99e6c1ad778311c4039deed24baa1f23becfc5c"
+    }
+  ]
+}

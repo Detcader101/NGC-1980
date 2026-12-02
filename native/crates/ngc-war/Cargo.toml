@@ -1,0 +1,26 @@
+[package]
+name = "ngc-war"
+description = "NGC-1980 native: the war. Port of game/js/sim/** (SIM MODE: the zone's ground, damage, doctrines, telemetry, the CPU commanders), the tech tree and economy, war.js, the commanders, the ground war, the RUNAWAY units and air defence."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-world.workspace = true
+ngc-air.workspace = true
+libm.workspace = true
+ngc-ground.workspace = true
+ngc-infantry.workspace = true
+# (seventh pass: sim/damagefx.js spawns into the effects' pools)
+ngc-fx.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+# (tests/update.rs: the ships' phase and the decks of a whole W.update on the naval port; ngc-naval builds on this crate)
+ngc-naval.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

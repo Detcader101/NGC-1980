@@ -1,0 +1,58 @@
+{
+  "url": "https://tools.openlab.psu.edu/publicData/ansurMen.csv",
+  "sha256": "bd7b4bc27db15e6131a44f17836228c131c73de9692794afc123aee2d2e9004e",
+  "rows": 1774,
+  "cohort": "1988 US Army men, ANSUR I; not a 1980 USMC population",
+  "columns": {
+    "ACR-RADL_LNTH": {
+      "n": 1774,
+      "mean_raw": 340.80552423900787,
+      "median_raw": 340.0,
+      "q05_raw": 313.0,
+      "q95_raw": 370.0,
+      "min_raw": 271.0,
+      "max_raw": 415.0
+    },
+    "BIACROMIAL_BRTH": {
+      "n": 1774,
+      "mean_raw": 396.96561443066514,
+      "median_raw": 397.0,
+      "q05_raw": 367.65,
+      "q95_raw": 427.0,
+      "min_raw": 330.0,
+      "max_raw": 451.0
+    },
+    "BIDELTOID_BRTH": {
+      "n": 1774,
+      "mean_raw": 491.7564825253664,
+      "median_raw": 491.0,
+      "q05_raw": 450.0,
+      "q95_raw": 534.3499999999999,
+      "min_raw": 410.0,
+      "max_raw": 593.0
+    },
+    "EYE_HT-SITTING": {
+      "n": 1774,
+      "mean_raw": 791.9718151071025,
+      "median_raw": 792.0,
+      "q05_raw": 737.0,
+      "q95_raw": 848.0,
+      "min_raw": 673.0,
+      "max_raw": 903.0
+    },
+    "STATURE": {
+      "n": 1774,
+      "mean_raw": 1755.8077790304396,
+      "median_raw": 1755.5,
+      "q05_raw": 1649.0,
+      "q95_raw": 1868.0,
+      "min_raw": 1497.0,
+      "max_raw": 2042.0
+    }
+  },
+  "units": "mm (survey source and repository faces/SOURCES.md)",
+  "stature_empirical_percent_at_or_below": {
+    "1750": 47.350620067643746,
+    "1780": 64.93799323562571
+  }
+}

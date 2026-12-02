@@ -1,0 +1,29 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.33s
+     Running tests/hitboxes.rs (native/target/debug/deps/hitboxes-92d94cd82ff7fd30)
+
+running 2 tests
+posed hitbox rays and armour: 3107 values, 3107 bit-identical (100.000 %), 0 outside rel 1e-9; worst rel err 0.000e0 at 
+test source_local_shapes_coarse_gate_and_armour ... ok
+PASS all five original infantrybench posed hitbox checks
+test original_infantrybench_hitbox_assertions ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/skeleton.rs (native/target/debug/deps/skeleton-ca662589078233bb)
+
+running 1 test
+recorded skeleton transform/state restoration: 858765 values, 858765 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+source one-step skeleton pose/terrain/contact: 872712 values, 869439 bit-identical (99.625 %), 0 outside rel 1e-9; worst rel err 1.500e0 at terrain/{"step":0.18}/0/4.bones.footR.world[8]
+test source_independent_skeleton_pose_terrain_and_low_contacts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+
+     Running tests/stancepath.rs (native/target/debug/deps/stancepath-19257d6ae8607431)
+
+running 1 test
+stance path routes and constrained floor poles: 1886 values, 1886 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_stance_routes_and_floor_poles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

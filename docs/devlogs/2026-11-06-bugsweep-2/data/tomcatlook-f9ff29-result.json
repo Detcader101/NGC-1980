@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "name": "tomcatlook",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "d322396cebea316da098f51624039ee1cbd3c275a90f399d1fb60fe079488f48",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/snap.mjs",
+    "scenes/tomcatlook.mjs",
+    "--no-benchmark"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "53eeb7e4f3984ae5b24bb80f7eee4c0e43bd8a05",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:45999/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "4 fps  ·  res 60%",
+  "shots": [
+    {
+      "name": "deck-front-left-14m",
+      "file": "01-deck-front-left-14m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 82.8,
+      "litFraction": 0.9952,
+      "colors": 504
+    },
+    {
+      "name": "deck-side-right-26m",
+      "file": "02-deck-side-right-26m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 96.3,
+      "litFraction": 0.9979,
+      "colors": 465
+    },
+    {
+      "name": "deck-rear-right-22m",
+      "file": "03-deck-rear-right-22m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 44,
+      "litFraction": 0.9865,
+      "colors": 384
+    },
+    {
+      "name": "deck-above-30m",
+      "file": "04-deck-above-30m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 55.4,
+      "litFraction": 0.9977,
+      "colors": 415
+    },
+    {
+      "name": "deck-far-80m",
+      "file": "05-deck-far-80m.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 91.1,
+      "litFraction": 0.9987,
+      "colors": 390
+    },
+    {
+      "name": "gear-nose-close",
+      "file": "06-gear-nose-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 53.1,
+      "litFraction": 0.9763,
+      "colors": 412
+    },
+    {
+      "name": "gear-main-close",
+      "file": "07-gear-main-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 55.9,
+      "litFraction": 0.9754,
+      "colors": 373
+    },
+    {
+      "name": "cockpit-pilot",
+      "file": "08-cockpit-pilot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 86.3,
+      "litFraction": 0.9123,
+      "colors": 495
+    },
+    {
+      "name": "cockpit-pilot-panel",
+      "file": "09-cockpit-pilot-panel.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 43.6,
+      "litFraction": 0.8512,
+      "colors": 397
+    },
+    {
+      "name": "cockpit-rio",
+      "file": "10-cockpit-rio.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 75.7,
+      "litFraction": 0.9167,
+      "colors": 437
+    },
+    {
+      "name": "cat-stroke",
+      "file": "11-cat-stroke.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.7,
+      "litFraction": 0.9894,
+      "colors": 488
+    },
+    {
+      "name": "climb-out",
+      "file": "12-climb-out.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 61.2,
+      "litFraction": 0.9998,
+      "colors": 298
+    },
+    {
+      "name": "alt1200-front-left",
+      "file": "13-alt1200-front-left.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 131.2,
+      "litFraction": 0.9998,
+      "colors": 275
+    },
+    {
+      "name": "alt1200-side",
+      "file": "14-alt1200-side.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 150.7,
+      "litFraction": 0.9991,
+      "colors": 243
+    },
+    {
+      "name": "alt1200-below",
+      "file": "15-alt1200-below.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 118.5,
+      "litFraction": 0.9974,
+      "colors": 248
+    },
+    {
+      "name": "alt3000-swept-above",
+      "file": "16-alt3000-swept-above.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 123.8,
+      "litFraction": 1,
+      "colors": 298
+    },
+    {
+      "name": "alt3000-swept-front-left",
+      "file": "17-alt3000-swept-front-left.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 162.2,
+      "litFraction": 1,
+      "colors": 300
+    },
+    {
+      "name": "alt3000-swept-rear",
+      "file": "18-alt3000-swept-rear.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 167.1,
+      "litFraction": 1,
+      "colors": 294
+    },
+    {
+      "name": "cockpit-alt3000",
+      "file": "19-cockpit-alt3000.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 112.7,
+      "litFraction": 0.911,
+      "colors": 355
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(() => { window.T = __G.tomcatC.TP; window.A = T.A; T._chase = T._chase || T.chaseCam; const V = __G.THREE.Vector3;\n    T.chaseCam = (cam) => { const c = window.__cam; if (!c) return T._chase(cam, 0.016); const [yw, pt, d, ty = 0] = c;\n      const o = new V(Math.sin(yw) * Math.cos(pt) * d, Math.sin(pt) * d + ty, Math.cos(yw) * Math.cos(pt) * d).applyQuaternion(A.q).add(A.pos);\n      cam.position.copy(o); cam.up.set(0, 1, 0); cam.lookAt(new V(0, ty, 0).applyQuaternion(A.q).add(A.pos)); };\n    __G.cockpitCam = false; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2.4,0.15,14], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [1.5708,0.08,26], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [0.6,0.25,22], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [0.01,1.35,30], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2,0.3,80], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2.8,-0.05,5,-1.6], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-1.2,-0.05,6,-1.5], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = null, __G.cockpitCam = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.pitch = -0.5, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.head.pitch = 0, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.cockpitCam = false, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2.2, 0.12, 18], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const FD = T.FD; FD.reset(); window.__t0 = __G.war.time; T.autopilot = (A, dt) => { const t = __G.war.time - window.__t0, gam = Math.max(-0.1, Math.min(t < 4 ? 0.16 : 0.22, ((window.__alt || 1200) - A.pos.y) * 0.004)); FD.steer(FD.dirHdg(A.heading(), gam), dt, { gmax: 3, eas: window.__spd || 150, ab: true }); const c = FD.ctl; T.thr = c.throttle[0]; return { pitch: c.pitch, roll: c.roll, yaw: c.yaw, throttle: c.throttle, brakeL: 0, brakeR: 0 }; }; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "({ alive: T.alive, y: Math.round(A.pos.y), eas: Math.round(A.eas * 1.944), aoaDeg: +(A.alpha * 57.3).toFixed(1), engines: A.eng.map(e => ({ run: e.run, stalled: !!e.stalled })) })",
+      "label": "climb-out",
+      "value": {
+        "alive": true,
+        "y": 31,
+        "eas": 167,
+        "aoaDeg": 8.4,
+        "engines": [
+          {
+            "run": true,
+            "stalled": false
+          },
+          {
+            "run": true,
+            "stalled": false
+          }
+        ]
+      }
+    },
+    {
+      "expr": "(window.__cam = [-2.6,0.1,22], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2.3,0.2,24], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [1.5708,0.05,30], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [0.4,-0.9,26], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__alt = 3000, window.__spd = 320, 1)",
+      "value": 1
+    },
+    {
+      "expr": "({alt: A.pos.y, sweep: A.sweep, mach: A.mach, alive: T.alive})",
+      "value": {
+        "alt": 2802.3628842666008,
+        "sweep": 62.70697488580709,
+        "mach": 0.9338371860725887,
+        "alive": true
+      }
+    },
+    {
+      "expr": "(window.__cam = [0.01,1.3,30], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [-2.3,0.2,24], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = [0.3,0.15,28], 1)",
+      "value": 1
+    },
+    {
+      "expr": "(window.__cam = null, __G.cockpitCam = true, 1)",
+      "value": 1
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.G.craft === \"tomcat\" && __G.tomcatC.TP.A.cat",
+      "ok": true,
+      "value": {
+        "state": "hold",
+        "t": 0,
+        "s": 0,
+        "v": 0
+      }
+    },
+    {
+      "expr": "T.alive && A.pos.y > 30",
+      "label": "airborne off the cat",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "T.alive && A.pos.y > 1100",
+      "label": "at 1200 m",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "T.alive && A.pos.y > 2800 && A.sweep > 55",
+      "label": "at 3000 m with the wings swept",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-06T08:52:14.913Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "53eeb7e4f3984ae5b24bb80f7eee4c0e43bd8a05",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2",
+    "commit": "48db1a1927feba7ccb5f6484211c9ea7d8022f4e",
+    "branch": "ngc/bugsweep-2",
+    "gameTree": "b1d3516b9ca9da09b2607b5606b4573c663e41e1",
+    "gameSha256": "53ac5159f36cbdc6912e3403360507da8adde8084252c63ee1fcdc6362d92f53",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 4/4 expects, 0 page errors, 0 console errors",
+  "durationMs": 1818066,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/bugsweep-2/tools/runs/2026-11-06_08-52-14-tomcatlook"
+}

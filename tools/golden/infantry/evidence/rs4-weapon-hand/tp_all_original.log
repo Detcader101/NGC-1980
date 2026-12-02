@@ -1,0 +1,31 @@
+   Compiling ngc-geo v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-geo)
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 7.34s
+     Running tests/third_person_grip.rs (native/target/debug/deps/third_person_grip-8e8aeff39d25ff6b)
+
+running 6 tests
+PASS original M16A1/M203/rifle care entry0.011669644755665738, final0.0005353913139171789
+PASS original M16A1/M203/gl care entry0.01767849703584626, final0.000020847078333967045
+PASS original M72A2/law care entry0.013279030496576466, final0.00014899659976347064
+test original_care_entry_and_final_release_continuity ... ok
+PASS original actual adjacent M60/L/hero: samples1896, inside0, nearest0.0034447862638819736
+PASS original actual adjacent M60/L/near: samples1896, inside0, nearest0.0035305146574928542
+PASS original actual adjacent M60/L/mid: samples1896, inside0, nearest0.004346881048641326
+PASS original real Rifleman GL index and LAW deployment projection
+test original_shared_projection_of_real_rifleman_gl_and_law ... ok
+PASS original fitted contact 15 LOD/side surfaces
+test original_fitted_contact_at_all_lods_and_transformed_root ... ok
+PASS original actual adjacent M72A2/L/hero: samples2274, inside0, nearest0.0036425173696811495
+PASS original actual adjacent M72A2/R/hero: samples2274, inside0, nearest0.0006632422231479643
+PASS original actual adjacent M72A2/L/near: samples2274, inside0, nearest0.0031699191529125205
+PASS original actual adjacent M72A2/R/near: samples2274, inside0, nearest0.0005597265280379473
+PASS original actual adjacent M72A2/L/mid: samples2274, inside0, nearest0.023774533648697565
+PASS original240weapon/posture/action states
+PASS original actual adjacent M72A2/R/mid: samples2274, inside0, nearest0.001891334519975726
+PASS original care/sling/special/unarmed and weapon switching restoration
+test original_weapon_modes_postures_actions_keep_rig_and_anchors ... ok
+test original_actual_bipod_and_law_sling_clear_skinned_hand_triangles ... ok
+test original_care_sling_special_and_unarmed_profiles_restore ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+

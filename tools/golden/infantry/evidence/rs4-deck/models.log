@@ -1,0 +1,23 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+   Compiling ngc-infantry-figurebench v0.1.0 (/tmp/ngc-infantry-figurebench-DBBZCy)
+    Finished `test` profile [optimized + debuginfo] target(s) in 4.71s
+     Running unittests /home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/figurebench/lib.rs (native/target/infantry-figurebench/debug/deps/ngc_infantry_figurebench-2a8deb6822d293ab)
+
+running 4 tests
+actual Albatross::crew: 36 people on the existing group, two instanced source tiers and live tug driver
+test tests::actual_albatross_deck_crew ... ok
+actual HueyCockpit::figure_parts: six sleeves and two gloves populated in place; transforms/material sharing retained
+test tests::actual_huey_cockpit_figure_parts ... ok
+actual classic crew slots: two source pilots populated in place
+test tests::actual_classic_startup_pilots ... ok
+actual HueyParts::crew: two pilots populated; original object count/order/transforms and shared material retained
+test tests::actual_hifi_startup_pilots ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+   Doc-tests ngc_infantry_figurebench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

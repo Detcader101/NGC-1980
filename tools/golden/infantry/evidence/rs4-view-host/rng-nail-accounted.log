@@ -1,0 +1,79 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.73s
+     Running tests/viewhost_rng.rs (native/target/debug/deps/viewhost_rng-9f6229becb21c46d)
+
+running 1 test
+"alloc/0":draws580 want580
+"alloc/1":draws1556 want1556
+"alloc/2":draws2232 want2232
+"alloc/3":draws492 want492
+"alloc/4":draws1684 want1684
+"alloc/5":draws892 want892
+"alloc/6":draws0 want0
+"alloc/7":draws100 want100
+"alloc/8":draws0 want0
+"alloc/9":draws100 want100
+"alloc/10":draws200 want200
+"alloc/11":draws100 want100
+"alloc/12":draws0 want0
+"alloc/13":draws0 want0
+"alloc/14":draws0 want0
+"alloc/15":draws506 want506
+"alloc/16":draws0 want0
+"alloc/17":draws50 want50
+"alloc/18":draws2 want2
+"alloc/19":draws42 want42
+"alloc/20":draws0 want0
+"alloc/21":draws62 want62
+"alloc/22":draws0 want0
+"alloc/23":draws520 want520
+"alloc/24":draws1544 want1544
+"alloc/25":draws2232 want2232
+"alloc/26":draws484 want484
+"alloc/27":draws1684 want1684
+"alloc/28":draws892 want892
+"alloc/29":draws0 want0
+"alloc/30":draws100 want100
+"alloc/31":draws0 want0
+"alloc/32":draws100 want100
+"alloc/33":draws200 want200
+"alloc/34":draws100 want100
+"alloc/35":draws0 want0
+"alloc/36":draws0 want0
+"alloc/37":draws0 want0
+"alloc/38":draws506 want506
+"alloc/39":draws0 want0
+"alloc/40":draws50 want50
+"alloc/41":draws2 want2
+"alloc/42":draws42 want42
+"alloc/43":draws0 want0
+"alloc/44":draws62 want62
+"alloc/45":draws0 want0
+"alloc/46":draws520 want520
+"alloc/47":draws1544 want1544
+"alloc/48":draws2232 want2232
+"alloc/49":draws484 want484
+"alloc/50":draws1684 want1684
+"alloc/51":draws892 want892
+"alloc/52":draws0 want0
+"alloc/53":draws100 want100
+"alloc/54":draws0 want0
+"alloc/55":draws100 want100
+"alloc/56":draws200 want200
+"alloc/57":draws100 want100
+"alloc/58":draws0 want0
+"alloc/59":draws0 want0
+"alloc/60":draws0 want0
+"alloc/61":draws506 want506
+"alloc/62":draws0 want0
+"alloc/63":draws50 want50
+"alloc/64":draws2 want2
+"alloc/65":draws42 want42
+"alloc/66":draws0 want0
+"alloc/67":draws62 want62
+"alloc/68":draws0 want0
+source VM global allocation draw/cursor/cache identities: 1659 values, 1659 bit-identical (100.000 %), 0 outside rel 0e0; worst rel err 0.000e0 at 
+test source_vm_global_allocation_stream_cold_warm_weapon_item_and_brass_caches ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+

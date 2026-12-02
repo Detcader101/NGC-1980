@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "name": "lookbuildings",
+  "query": "?debug&auto&kb&peace&res=0.5&chase",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "2aa89d6f27f9db84015928539fe63e79ded4ee1fed1db939c30f1a3b60768826",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/look-buildings-2/tools/snap.mjs",
+    "scenes/lookbuildings.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-buildings-2",
+    "commit": "66efb67addb3a16b9c8c019c41b109fb95a3d9e8",
+    "branch": "ngc/look-buildings-2",
+    "gameTree": "589525759f445a2360b2c9a539f2ab59079a1f41",
+    "gameSha256": "fd81d9d8c0ec488df512d91b1c07df44a0691ba219597186f5958d895be29f26",
+    "dirty": true,
+    "status": "M game/js/world/airbasemesh.js\n M tools/scenes/lookbuildings.mjs"
+  },
+  "url": "http://127.0.0.1:42987/?debug&auto&kb&peace&res=0.5&chase",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "0 fps  ·  res 50%",
+  "shots": [
+    {
+      "name": "huey-chase-200m-village",
+      "file": "01-huey-chase-200m-village.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 125.9,
+      "litFraction": 0.992,
+      "colors": 296
+    },
+    {
+      "name": "village-facade-foot",
+      "file": "02-village-facade-foot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 75.7,
+      "litFraction": 0.9308,
+      "colors": 462
+    },
+    {
+      "name": "village-street-foot",
+      "file": "03-village-street-foot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.8,
+      "litFraction": 0.982,
+      "colors": 320
+    },
+    {
+      "name": "village-door-close",
+      "file": "04-village-door-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 50.3,
+      "litFraction": 0.9031,
+      "colors": 292
+    },
+    {
+      "name": "home-hq-foot",
+      "file": "05-home-hq-foot.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 104.1,
+      "litFraction": 0.9863,
+      "colors": 384
+    },
+    {
+      "name": "home-hq-door-bags",
+      "file": "06-home-hq-door-bags.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 92.7,
+      "litFraction": 0.9835,
+      "colors": 418
+    },
+    {
+      "name": "westgate-tower",
+      "file": "07-westgate-tower.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 119.3,
+      "litFraction": 0.9859,
+      "colors": 359
+    },
+    {
+      "name": "westgate-hangar",
+      "file": "08-westgate-hangar.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 89.9,
+      "litFraction": 0.9919,
+      "colors": 266
+    },
+    {
+      "name": "westgate-fire-revetments",
+      "file": "09-westgate-fire-revetments.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 121,
+      "litFraction": 0.9894,
+      "colors": 333
+    },
+    {
+      "name": "westgate-revetment-close",
+      "file": "10-westgate-revetment-close.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 103.8,
+      "litFraction": 0.9843,
+      "colors": 325
+    },
+    {
+      "name": "westgate-gate",
+      "file": "11-westgate-gate.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 107.1,
+      "litFraction": 0.9914,
+      "colors": 329
+    },
+    {
+      "name": "house-front-door",
+      "file": "12-house-front-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 39,
+      "litFraction": 0.8562,
+      "colors": 210
+    },
+    {
+      "name": "house-door-open",
+      "file": "13-house-door-open.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 36.9,
+      "litFraction": 0.8406,
+      "colors": 203
+    },
+    {
+      "name": "house-living-room",
+      "file": "14-house-living-room.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 28.8,
+      "litFraction": 0.7295,
+      "colors": 195
+    },
+    {
+      "name": "house-inside-looking-back",
+      "file": "15-house-inside-looking-back.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 33.8,
+      "litFraction": 0.7762,
+      "colors": 317
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(__G.G.bench = true, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const e = __WORLD.zone.find(e => e.I.name === 'HOME ISLAND'); const bld = e.items.filter(i => i.t === 'house' || i.t === 'terrace' || i.t === 'cottage');\n      const cx = bld.reduce((s, b) => s + b.x, 0) / bld.length, cz = bld.reduce((s, b) => s + b.z, 0) / bld.length;\n      const it = bld.filter(b => b.t !== 'cottage').sort((a, b) => Math.hypot(a.x - cx, a.z - cz) - Math.hypot(b.x - cx, b.z - cz))[0];\n      const c = Math.cos(it.yaw), s = Math.sin(it.yaw), v = it.d / 2 + 1.6; window.__V = { x: it.x, z: it.z, y: it.y, yaw: it.yaw, t: it.t, fx: s, fz: c, dx: it.x + s * v, dz: it.z + c * v, cx, cz, n: bld.length }; return __V; })()",
+      "value": {
+        "x": -1346.8834286688937,
+        "z": 1578.7439823555255,
+        "y": 12.860770275696064,
+        "yaw": 2.029292447405654,
+        "t": "terrace",
+        "fx": 0.8967191284020045,
+        "fz": -0.44260005056252455,
+        "dx": -1341.704547947845,
+        "dz": 1576.1878052913894,
+        "cx": -1336.4196701136334,
+        "cz": 1571.400637087556,
+        "n": 23
+      }
+    },
+    {
+      "expr": "(() => { const G = __G, y = Math.max(G.groundY(-1196.4196701136334, 1721.400637087556), 0) + 200; G.H.reset(new G.THREE.Vector3(-1196.4196701136334, y, 1721.400637087556), 0.7509290623979403, false, 1); G.HI.setCollective(0.45);\n      clearInterval(window.__hold); const ty = y; window.__hold = setInterval(() => { const H = G.H; if (!H.pos) return; const err = ty - H.pos.y; G.HI.setCollective(Math.max(0.2, Math.min(0.7, 0.45 + err * 0.02 - H.vel.y * 0.04))); }, 50); return Math.round(y); })()",
+      "value": 218
+    },
+    {
+      "expr": "(__G.renderer.info.autoReset = false, __G.renderer.info.reset(), window.__f0 = __G.renderer.info.render.frame, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const i = __G.renderer.info.render, n = Math.max(1, i.frame - __f0); window.__B = { what: 'Huey 200 m', frames: n, calls: Math.round(i.calls / n), tris: Math.round(i.triangles / n), fps: document.getElementById('dbg').textContent }; __G.renderer.info.autoReset = true; return __B; })()",
+      "value": {
+        "what": "Huey 200 m",
+        "frames": 288,
+        "calls": 31,
+        "tris": 82973,
+        "fps": "0 fps  ·  res 50%"
+      }
+    },
+    {
+      "expr": "(() => { const G = __G, y = G.groundY(__V.cx + 20, __V.cz + 20) + 0.3; G.foot.spawnAt({ x: __V.cx + 20, y, z: __V.cz + 20, yaw: 0 }); return G.crafts.control('foot', 0, 'command'); })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -1335.4275140490308, y: 13.160770275696065, z: 1573.0896049374517, yaw: 2.029292447405654 }); __G.marine.aim(2.029292447405654, 0); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.renderer.info.autoReset = false, __G.renderer.info.reset(), window.__f0 = __G.renderer.info.render.frame, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const i = __G.renderer.info.render, n = Math.max(1, i.frame - __f0); window.__B = { what: 'village street', frames: n, calls: Math.round(i.calls / n), tris: Math.round(i.triangles / n), fps: document.getElementById('dbg').textContent }; __G.renderer.info.autoReset = true; return __B; })()",
+      "value": {
+        "what": "village street",
+        "frames": 255,
+        "calls": 36,
+        "tris": 63409,
+        "fps": "0 fps  ·  res 50%"
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__V.yaw + Math.PI / 2, 0.02), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -1339.3730782139996, y: 13.160770275696065, z: 1575.0370451599267, yaw: 2.029292447405654 }); __G.marine.aim(2.029292447405654, 0.12); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const I = __G.ISLANDS.find(I => I.name === 'HOME ISLAND') || __G.ISLANDS[0], s = I.structs.find(s => s.kind === 'hq'); const ang = Math.atan2(s.z - I.z, s.x - I.x) + 3.3;\n      window.__S = { x: s.x, z: s.z, y: s.mesh ? s.mesh.position.y : __G.terrainH(s.x, s.z), yaw: s.mesh ? s.mesh.rotation.y : 0, ex: s.x + Math.cos(ang) * 28, ez: s.z + Math.sin(ang) * 28 }; return __S; })()",
+      "value": {
+        "x": -1517,
+        "z": 1539,
+        "y": 8.99074678538031,
+        "yaw": 2.0576955586061656,
+        "ex": -1501.9027539093802,
+        "ez": 1515.4187964582113
+      }
+    },
+    {
+      "expr": "__G.terrainH(-1501.9027539093802, 1515.4187964582113) + 0.3",
+      "value": 9.3
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -1501.9027539093802, y: 9.3, z: 1515.4187964582113, yaw: 2.572120759789719 }); __G.marine.aim(2.572120759789719, 0); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.renderer.info.autoReset = false, __G.renderer.info.reset(), window.__f0 = __G.renderer.info.render.frame, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const i = __G.renderer.info.render, n = Math.max(1, i.frame - __f0); window.__B = { what: 'home HQ', frames: n, calls: Math.round(i.calls / n), tris: Math.round(i.triangles / n), fps: document.getElementById('dbg').textContent }; __G.renderer.info.autoReset = true; return __B; })()",
+      "value": {
+        "what": "home HQ",
+        "frames": 374,
+        "calls": 26,
+        "tris": 68203,
+        "fps": "0 fps  ·  res 50%"
+      }
+    },
+    {
+      "expr": "__G.terrainH(-1504.107093926231, 1535.5688233835938) + 0.3",
+      "value": 9.3
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -1504.107093926231, y: 9.3, z: 1535.5688233835938, yaw: 1.6528037723210778 }); __G.marine.aim(1.6528037723210778, 0.05); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const L = __AIRBASE.AIRBASE, p = L.toW(-170, 500), t = L.toW(-170, 538); return { x: p[0], z: p[1], y: L.E, tx: t[0], tz: t[1] }; })()",
+      "value": {
+        "x": -7860,
+        "z": -170.00000000000034,
+        "y": 34,
+        "tx": -7822,
+        "tz": -170.00000000000034
+      }
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -7860, y: 34.3, z: -170.00000000000034, yaw: -1.5707963267948966 }); __G.marine.aim(-1.5707963267948966, 0.18); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(__G.renderer.info.autoReset = false, __G.renderer.info.reset(), window.__f0 = __G.renderer.info.render.frame, 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const i = __G.renderer.info.render, n = Math.max(1, i.frame - __f0); window.__B = { what: 'WESTGATE ramp', frames: n, calls: Math.round(i.calls / n), tris: Math.round(i.triangles / n), fps: document.getElementById('dbg').textContent }; __G.renderer.info.autoReset = true; return __B; })()",
+      "value": {
+        "what": "WESTGATE ramp",
+        "frames": 374,
+        "calls": 4,
+        "tris": 71372,
+        "fps": "0 fps  ·  res 50%"
+      }
+    },
+    {
+      "expr": "(() => { const L = __AIRBASE.AIRBASE, p = L.toW(-700, 470), t = L.toW(-700, 562); return { x: p[0], z: p[1], y: L.E, tx: t[0], tz: t[1] }; })()",
+      "value": {
+        "x": -7890,
+        "z": -700.0000000000003,
+        "y": 34,
+        "tx": -7798,
+        "tz": -700.0000000000003
+      }
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -7890, y: 34.3, z: -700.0000000000003, yaw: -1.5707963267948966 }); __G.marine.aim(-1.5707963267948966, 0.1); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const L = __AIRBASE.AIRBASE, p = L.toW(95, 508), t = L.toW(40, 548); return { x: p[0], z: p[1], y: L.E, tx: t[0], tz: t[1] }; })()",
+      "value": {
+        "x": -7852,
+        "z": 94.99999999999964,
+        "y": 34,
+        "tx": -7812,
+        "tz": 39.999999999999645
+      }
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -7852, y: 34.3, z: 94.99999999999964, yaw: -0.628796286415433 }); __G.marine.aim(-0.628796286415433, 0.05); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const L = __AIRBASE.AIRBASE, p = L.toW(140, 516), t = L.toW(140, 535); return { x: p[0], z: p[1], y: L.E, tx: t[0], tz: t[1] }; })()",
+      "value": {
+        "x": -7844,
+        "z": 139.99999999999966,
+        "y": 34,
+        "tx": -7825,
+        "tz": 139.99999999999966
+      }
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -7844, y: 34.3, z: 139.99999999999966, yaw: -1.5707963267948966 }); __G.marine.aim(-1.5707963267948966, 0.05); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const L = __AIRBASE.AIRBASE, p = L.toW(-150, 690), t = L.toW(-150, 712); return { x: p[0], z: p[1], y: L.E, tx: t[0], tz: t[1] }; })()",
+      "value": {
+        "x": -7670,
+        "z": -150.00000000000034,
+        "y": 34,
+        "tx": -7648,
+        "tz": -150.00000000000034
+      }
+    },
+    {
+      "expr": "(() => { const ok = __G.foot.spawnAt({ x: -7670, y: 34.3, z: -150.00000000000034, yaw: -1.5707963267948966 }); __G.marine.aim(-1.5707963267948966, 0.04); return ok; })()",
+      "value": true
+    },
+    {
+      "expr": "(() => { const p = __V, R = __SOLID.roomsNear(p.cx, p.cz, 700).filter(r => r.it.t === 'house' && r.it.floors === 2).sort((a, b) => Math.hypot(a.it.x - p.cx, a.it.z - p.cz) - Math.hypot(b.it.x - p.cx, b.it.z - p.cz))[0]; if (!R) return null;\n      const it = R.it, d = R.P.doors.find(d => d.out), c = Math.cos(it.yaw), s = Math.sin(it.yaw), v = d.v + 1.6;\n      window.__H = { it, d, key: R.P.key + '#' + d.id, out: () => { const W = __G.foot.W, dx = W.x - it.x, dz = W.z - it.z; return +(s * dx + c * dz).toFixed(2); } };\n      __G.foot.spawnAt({ x: it.x + c * d.u + s * v, y: it.y + 0.3, z: it.z - s * d.u + c * v, yaw: it.yaw }); __G.marine.aim(it.yaw, 0); return { t: it.t, x: it.x, z: it.z, door: d.u }; })()",
+      "value": {
+        "t": "house",
+        "x": -1323.89156331938,
+        "z": 1597.7089226067253,
+        "door": 0.017708040147800936
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__H.it.yaw + 0.9, -0.15), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.aim(__H.it.yaw - 2.4, -0.1), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(clearInterval(window.__hold), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ village: __V.n })",
+      "value": {
+        "village": 23
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "notblank(huey-chase-200m-village)",
+      "ok": true,
+      "value": 0.992
+    },
+    {
+      "expr": "__B.calls < 1500 && __B.tris < 4e6",
+      "label": "frame budget at Huey 200 m",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.exists",
+      "label": "on foot for the ground views",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(village-facade-foot)",
+      "ok": true,
+      "value": 0.9308
+    },
+    {
+      "expr": "__B.calls < 1500 && __B.tris < 4e6",
+      "label": "frame budget at village street",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(home-hq-foot)",
+      "ok": true,
+      "value": 0.9863
+    },
+    {
+      "expr": "__B.calls < 1500 && __B.tris < 4e6",
+      "label": "frame budget at home HQ",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(westgate-tower)",
+      "ok": true,
+      "value": 0.9859
+    },
+    {
+      "expr": "__B.calls < 1500 && __B.tris < 4e6",
+      "label": "frame budget at WESTGATE ramp",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "!!window.__H",
+      "label": "a two-storey house with a front door near the village",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(house-door-open)",
+      "ok": true,
+      "value": 0.8406
+    },
+    {
+      "expr": "__H.out() < __H.d.v - 1",
+      "label": "in the hall through the new facade",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "notblank(house-inside-looking-back)",
+      "ok": true,
+      "value": 0.7762
+    },
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.alive",
+      "label": "still on foot inside",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:30:40.019Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-buildings-2",
+    "commit": "66efb67addb3a16b9c8c019c41b109fb95a3d9e8",
+    "branch": "ngc/look-buildings-2",
+    "gameTree": "589525759f445a2360b2c9a539f2ab59079a1f41",
+    "gameSha256": "fd81d9d8c0ec488df512d91b1c07df44a0691ba219597186f5958d895be29f26",
+    "dirty": true,
+    "status": "M game/js/world/airbasemesh.js\n M tools/scenes/lookbuildings.mjs"
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/look-buildings-2",
+    "commit": "66efb67addb3a16b9c8c019c41b109fb95a3d9e8",
+    "branch": "ngc/look-buildings-2",
+    "gameTree": "589525759f445a2360b2c9a539f2ab59079a1f41",
+    "gameSha256": "fd81d9d8c0ec488df512d91b1c07df44a0691ba219597186f5958d895be29f26",
+    "dirty": true,
+    "status": "M docs/ngc1980/findings/look-buildings-2.md\n M game/js/world/airbasemesh.js\n M tools/scenes/lookbuildings.mjs"
+  },
+  "summary": "PASS: 14/14 expects, 0 page errors, 0 console errors",
+  "durationMs": 810665,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/look-buildings-2/tools/runs/2026-11-02_12-30-40-lookbuildings"
+}

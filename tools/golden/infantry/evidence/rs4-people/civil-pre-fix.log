@@ -1,0 +1,21 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.50s
+     Running tests/vehicle_driver.rs (target/debug/deps/vehicle_driver-5e941b40d515b504)
+
+running 1 test
+
+thread 'source_civilian_vehicle_driver' (575342) panicked at crates/ngc-infantry/tests/vehicle_driver.rs:3:352:
+assertion `left == right` failed
+  left: 1
+ right: 41
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test source_civilian_vehicle_driver ... FAILED
+
+failures:
+
+failures:
+    source_civilian_vehicle_driver
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p ngc-infantry --test vehicle_driver`

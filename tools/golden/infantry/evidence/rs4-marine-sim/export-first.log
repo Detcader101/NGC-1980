@@ -1,0 +1,13 @@
+file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/invbridge-state.mjs:12
+ for(const w of m.B.weapons){retain(w.inst);retain(w.last);}for(const v of m.B.__goldenViews())retain(v.inst);
+                                                                               ^
+
+TypeError: m.B.__goldenViews is not a function or its return value is not iterable
+    at read (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/invbridge-state.mjs:12:80)
+    at Object.read (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/marine-sim-state.mjs:12:35)
+    at trace (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:59:33)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/marinesim.mjs:9:14
+    at exportGolden (file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/_support/common.mjs:77:29)
+    at file:///home/jayjay/thrust-zarch-native-infantry-rs/tools/golden/infantry/marinesim.mjs:4:7
+
+Node.js v22.23.3

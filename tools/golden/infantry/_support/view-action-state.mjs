@@ -1,0 +1,3 @@
+// Exporter-only inspection of existing action state; production statements stay unchanged.
+import {register} from 'node:module';
+register('data:text/javascript,'+encodeURIComponent(`export async function load(url,ctx,next){const out=await next(url,ctx);if(!url.endsWith('/units/infantry/viewmodel.js'))return out;const s=typeof out.source==='string'?out.source:Buffer.from(out.source).toString('utf8'),needle='  return vm;';if(s.split(needle).length!==2)throw Error('viewmodel action closure insertion changed');return {...out,source:s.replace(needle,'  vm.__nativeAction=()=>({actionOffset,handMag,fitHand,get lastAction(){return lastAction;},set lastAction(v){lastAction=v;},get transition(){return transition;},set transition(v){transition=v;}});\\n'+needle)};}`));

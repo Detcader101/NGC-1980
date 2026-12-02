@@ -1,0 +1,30 @@
+{
+  "kind": "diagnostic-only CPU measurements; no runtime behavior change",
+  "qualified_library_base": "97ae177914b56c3819e77a42e75832c4bbd06827",
+  "base_workspace": [
+    615,
+    0,
+    2
+  ],
+  "workspace_rerun_for_example_only": false,
+  "all_target_clippy": true,
+  "windows_gnu_all_targets": true,
+  "workspace_fmt": true,
+  "frozen_fixtures_unchanged": 89,
+  "construction_warmups": 8,
+  "construction_samples": 64,
+  "pose_warmups": 256,
+  "pose_samples": 4096,
+  "scope": "Cold-library individual observations, process-wide immutable caches may be initialized. Includes actual CPU build and first dt0 profile prep separately. Drop, make_pose/input assembly, renderer/importer and actual world terrain excluded; flat-height callback included only where named. Shared PC, no exact attribution/subtraction against another host run.",
+  "host_read_only_ref": "62182a8e85d65cd9665e2831a439abb6f366f3e6",
+  "host_timing_includes": "warground build_ms: build_marine+spawn_model; frame: selection/pool assignment/pose assembly/terrain callbacks/pose/model::sync/lite visibility",
+  "hashes": {
+    "audit.log": "6407f840acd1cc864d55be090ed2ab7f2318ede6905924da73b47658a5ac6367",
+    "build-first.log": "5a891212b741cc781cebaa49ff76686ac9479a1b7e86c582a9b7fd0005ed3dc5",
+    "build.log": "7d3a027f43e4fcff04d9a1ff384b6d9527e10324318baad841a81293e5575bed",
+    "clippy.log": "076a3306e2d163c7b741769aca82f968bb17cd560fbee914bddc9fa85fef8c0f",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native.json": "e076e75955bc0005b23405b72929d6541b2a8e5b9a54c782e6a4e9ef471f3799",
+    "windows.log": "bb5f2066a4f7e237b36dc5a641919412a13aad44c8cc62170eaa22ed7756bf02"
+  }
+}

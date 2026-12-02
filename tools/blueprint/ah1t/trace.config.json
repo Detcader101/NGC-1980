@@ -1,0 +1,13 @@
+{
+ "image": "../../../docs/ngc1980/reference/ah1t/navair-01-h1aab-1-fig1-2-traceable.png",
+ "out": "trace.json",
+ "source": "NAVAIR 01-H1AAB-1 (NATOPS Flight Manual, Navy Model AH-1T Helicopter, 1983 with change 1; US Navy, public domain; archive.org item AH-1T, leaf 14, rendered 2519 x 3306) fig. 1-2 Principal Dimensions; traceable copy by tools/blueprint/ah1t/traceable.mjs (top view halves mirrored clear of the two main rotor blades; the tail rotor disc circle erased). Side scale 99.39 px/m from the labelled 58 ft overall (1757 px) and 49 ft 4 in (1494.5 px), agreeing to 0.01 %; the same scale reads the 7 ft skid track in the front view as 2.13 m (0 %), the 10 ft 8 in stub wing span as 3.24 m (-0.4 %), the 12 ft 2 in skid as 3.59 m in the top view (-3.2 %: the drawing kept, both recorded). Top view along-length scale 98.77 px/m (its nose tip, cross tubes and tail rotor hub against the side view's), front view 99.2 px/m (10 ft 8 in and 7 ft labels)",
+ "frame": "AH-1T model metres (ah1tmodel.rs): x right, y up, z aft (nose -z); z 0 at the main rotor shaft (side px 983.6 = the nose extension line + the labelled 15 ft 7 in; top px 1066.6); ground (side py 2636, front py 1040) at y -1.70; top centre line py 1541, front centre line px 1125. Side and top views nose left (the top view seen from above: the aircraft's right side up)",
+ "threshold": 150, "eraseLen": 500, "dilate": 3,
+ "side": { "x0": 505, "x1": 1880, "rows": [2325, 2603], "s": 99.39, "zAtX0": -4.8154, "groundPx": 2636, "yGround": -1.70,
+   "centre": [[-4.82, -0.33], [-3.0, -0.2], [0.0, 0.1], [3.0, -0.2], [5.2, -0.43], [7.2, -0.3], [8.0, 0.3], [8.9, 0.9]],
+   "exclude": { "top": [[-0.3, 0.3], [6.66, 6.86], [8.22, 9.1]], "bottom": [[-4.76, -4.30], [-3.95, -3.10], [-1.70, -1.42], [0.40, 0.68], [2.26, 2.46], [6.12, 6.32], [7.95, 8.14], [8.70, 8.95]] } },
+ "top": { "x0": 590, "x1": 1950, "rows": [1400, 1690], "s": 98.77, "xRef": 1066.6, "zRef": 0.0, "centrePx": 1541, "probe": [0], "zMax": 8.3,
+   "exclude": [[-1.72, -1.40], [-0.55, 0.65], [4.40, 4.66], [5.35, 6.11]] },
+ "front": { "rows": [745, 980], "cols": [800, 1450], "s": 99.2, "centrePx": 1125, "groundPx": 1040, "yGround": -1.70 }
+}

@@ -1,0 +1,86 @@
+# UH-1H Iroquois (hueyhifi.rs + hueyrefit.rs, as huey.rs builds her): the model's frame has the skids' bottom at
+# y -1.86, the nose at z -3.69, the tail rotor at z +9.95; the ground frame below adds 1.86 to y.
+unit uh1h
+length 17.4
+centre 0 1.9 3.1
+state parked crew=1
+state doors door=0
+state turning nr=1,run=1,n1=1,coll=0.35,light=1,t=0.37
+state coning nr=1,run=1,n1=1,coll=1,cone=0.12,t=0.37
+state flapping nr=1,run=1,n1=1,coll=0.5,tx=0.2,ty=0.15,t=0.37
+state droop nr=0.05
+state broken rotor_hp=0,tail_lost=1
+state gundown aim_az=0.9,aim_el=-0.7,firing=1
+state gunup aim_az=2.4,aim_el=0.4
+state norockets rockets=0,ped=1
+state inside inside=1
+state burnt burnt=1
+state lod0 lod_d=0
+state lod40 lod_d=40
+state lod65 lod_d=65
+state lod120 lod_d=120
+state lod230 lod_d=230
+state lod400 lod_d=400
+state air lift=40
+
+# 1. turnaround at 1.5 lengths, eye height, and from above
+turn front parked eye 0 1.5L -- front, eye height, 26 m
+turn front34 parked eye 45 1.5L -- three-quarter front (her right)
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear (right)
+turn rear parked eye 180 1.5L -- rear
+turn left34 parked eye -60 1.5L -- three-quarter front, left (the tail rotor's side)
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top parked orbit 90 86 1.4L -- top
+
+# 2. close views of what a player looks at
+close nose parked g -2.2 1.7 -6.8 0 1.6 -3 -- nose, windscreen and chin windows from the front left, 4.5 m
+close cockpitside parked g 3.6 1.9 -3.8 0.6 1.7 -2.2 -- the pilot's door and the cockpit from outside
+close skids parked g 2.8 0.5 -4.2 1.2 0.2 -1 -- the skids and cross tubes at the front right
+close cabin parked g 4.2 1.8 0.4 0.4 1.4 0.4 -- the cabin through the open cargo door
+close gun parked g 3.4 1.6 1.6 1.4 1.4 0.8 -- the door gun and the rocket pod
+close engine parked g 2.6 4.6 3.6 0 3.3 2.8 -- the engine cowling, intake and exhaust from above right
+close exhaust parked g 1.4 3.3 7.4 0 3.1 4.2 -- the exhaust from behind
+close tailrotor parked g -3.2 3.4 9.8 -0.3 3.2 9.4 -- the tail rotor and fin (left side)
+close tailboom parked g 3.4 2.6 6.4 0 2.4 6.2 -- the tail boom's markings and the elevator
+close hub parked g 1.8 5.4 -0.8 0 4.4 0 -- the rotor head and the stabiliser bar
+
+# 3. moving parts at both ends, and the states that stress the model
+move doors doors eye 60 0.9L -- cargo doors shut
+move turning turning eye 60 1.5L -- rotor at 100 %, collective 0.35, lights on (a still: no blur over time)
+move turning2 turning orbit 30 25 1.1L -- the turning rotor from above
+move coning coning orbit 90 4 1.3L -- collective full up, coning 0.12 rad (the limit)
+move flapping flapping orbit 90 4 1.3L -- tip-path plane tilted 0.2 / 0.15 rad (the flapping limit)
+move droop droop orbit 90 4 1.3L -- rotor at 5 %: the blades' droop on their stops
+move broken broken eye 60 1.5L -- main rotor broken, tail rotor lost
+move broken2 broken g 1.2 4.4 11.6 0 3.2 9 -- where the tail rotor was
+move gundown gundown g 3.4 1.6 1.6 1.4 1.4 0.8 -- the door gun at -0.7 rad (depressed), forward, firing
+move gunup gunup g 3.4 1.6 1.6 1.4 1.4 0.8 -- the door gun at +0.4 rad, aft
+move norockets norockets eye 75 8 -- rocket pods empty, pedal full right
+move burnt burnt eye 45 1.5L -- burnt (the ground kit's char, applied to her)
+
+# 4. levels of detail at their distances (60 deg vertical, 1080p) and side by side close up
+lod at40 lod40 orbit 45 4 40 -- 40 m, near band, 4 deg above (from the ground the land hides it)
+lod at120 lod120 orbit 45 7 120 -- 120 m, mid band, 7 deg above (from the ground the land hides it)
+lod at400 lod400 orbit 45 9 400 -- 400 m, far band, 9 deg above (from the ground the land hides it)
+lod near lod0 eye 45 14 -- near band at 14 m
+lod blend lod65 eye 45 14 -- the near/mid dissolve (65 m) at 14 m
+lod mid lod120 eye 45 14 -- mid band at 14 m
+lod blend2 lod230 eye 45 14 -- the mid/far dissolve (230 m) at 14 m
+lod far lod400 eye 45 14 -- far band at 14 m
+
+# 5. from the seats (inside=1: the shell hidden, the cockpit grafted in; 75 deg)
+seat pilot inside m 0.55 0.16 -1.95 0.45 0.05 -12 75 0.05 -- the pilot's eye (right seat), ahead
+seat panel inside m 0.55 0.16 -1.95 0.2 -0.45 -2.9 75 0.05 -- the pilot's eye on the panel
+seat left inside m 0.55 0.16 -1.95 -6 -0.4 -1.5 75 0.05 -- the pilot looking left across the cockpit
+seat copilot inside m -0.55 0.16 -1.95 -0.45 0.05 -12 75 0.05 -- the copilot's eye (left seat), ahead
+seat cabin inside m 0 0.1 1.2 0 -0.1 -2 75 0.05 -- from the cabin's rear forward
+seat doorgun inside m 0.7 0.2 1.0 8 -0.8 0.6 75 0.05 -- the door gunner's view out
+
+# 6. beside the reference (the models-audit fit's overlays; near-orthographic renders from 150 m)
+ref fit-side - file docs/ngc1980/evidence/native-models-audit/uh1h-port-side.png -- the blueprint fit, side (models-audit overlay)
+ref fit-top - file docs/ngc1980/evidence/native-models-audit/uh1h-port-top.png -- the blueprint fit, top
+ref fit-front - file docs/ngc1980/evidence/native-models-audit/uh1h-port-front.png -- the blueprint fit, front
+ref side air g 150 41.9 3.1 0 41.9 3.1 8 -- render, side, 150 m at 8 deg (near-orthographic); stood 40 m up (lift) so that the sky is behind it
+ref top parked g 0 150 3.6 0 0 3.1 8 -- render, top
+ref front air g 0 41.9 -150 0 41.9 3.1 8 -- render, front; stood 40 m up (lift) so that the sky is behind it

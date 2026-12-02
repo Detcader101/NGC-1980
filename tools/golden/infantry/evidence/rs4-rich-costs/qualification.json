@@ -1,0 +1,36 @@
+{
+  "baseline_library_head": "0c5cef14879dfceab3d7dd3d15f39bbb706f253d",
+  "default_workspace": [
+    589,
+    0,
+    2
+  ],
+  "new_cost_cases": 10,
+  "independent_restore_values_exact": 8135,
+  "next_values": 8305,
+  "next_exact": 8302,
+  "worst_relative": 1.14e-16,
+  "previous80frozenfixtures_unchanged": true,
+  "new_fixture_generations_identical": 2,
+  "all81_audited": true,
+  "all10_native_before_after_full_states_byte_identical": true,
+  "timing": "4096calls after256warmups; every model/inventory/allocator clone outside timed interval;1/30s step",
+  "one_third_target_reached": false,
+  "logs_sha256": {
+    "audit.log": "bc440d50f2f3172d99f31805b3ce0238e8bbe999a321235f27f0c950d913acb9",
+    "clippy.log": "99e9d111aa8f72723369ccfb9c766a8417ea63da8ec3f17ebd466ac96b4ec5c0",
+    "comparison.json": "861a7bc44debe8bc9d881a0255e8fc955520ca84040359a7034fe04389f48ba5",
+    "costs-after-first.log": "521cac1e905cd203e2dc71bba6e89cfbdec430c3b6faa569127c030ca634da03",
+    "costs-before.log": "b3c2b9128610152e7194e868015dd3005a35e50992530ec4f6af69b5d8466909",
+    "default-workspace.log.gz": "172dd22a71c78f0c773eaa00e2b6cd3aede7321aa243e879ab44a9c8b2597a1a",
+    "export-check.log": "88c9024100932bf9a234e8ee7cb7b967ef99bfce05c926e5b81a90523d1da860",
+    "export.log": "88c9024100932bf9a234e8ee7cb7b967ef99bfce05c926e5b81a90523d1da860",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated-after-first.log": "66e32376d4e43952ed3b65e3744bf285beb968dd95d5407491ac3d27cc62ce94",
+    "isolated-before-final.log": "41547f5214d022e0aa4dc3cc072c642cdb29b633616a394a18a150d2b1e57121",
+    "isolated-before.log": "12074166bee9eb49ebb145f63ebc0fbe2fb866d56eb78421a281b238a414f744",
+    "state-after-first.json": "a476a47c01d01c150aac18fdc52403ff1330907c674e3d7525898b971899f077",
+    "state-before.json": "a476a47c01d01c150aac18fdc52403ff1330907c674e3d7525898b971899f077",
+    "windows.log": "3349cd349f982b0c1d68b93359f1e9fe97b52b508e51779a5ae6d80c266a4ea8"
+  }
+}

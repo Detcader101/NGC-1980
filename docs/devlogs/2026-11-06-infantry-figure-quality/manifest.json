@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "title": "NGC-1980 — infantry and crew figure quality, phase 1",
+  "createdAt": "2026-11-06T12:52:44.600Z",
+  "artifacts": [
+    {
+      "file": "data/beforeFaces-899afb-result.json",
+      "bytes": 5317,
+      "sha256": "de03c861eb317816052c2ce50d5536bde746560c8b1d65f512f94f598e24f454"
+    },
+    {
+      "file": "data/afterFaces-ff228b-result.json",
+      "bytes": 7121,
+      "sha256": "bb435f3fb9ed033aec34e6a9d8682c065e27a5bffe38ce0d355257a6c2e8af1f"
+    },
+    {
+      "file": "data/beforeStereo-c9d5e2-result.json",
+      "bytes": 8816,
+      "sha256": "3f954f24d7088005c6aa2eaff7c401f737b9f8cd7be73682cb41d5e4c29df3db"
+    },
+    {
+      "file": "data/classicBefore-76e62d-result.json",
+      "bytes": 12905,
+      "sha256": "92fda02d5b58a5220bd4dd30c8557e80add2b934b75afdf40ac75b83f3b5562c"
+    },
+    {
+      "file": "data/classicAfter-05a302-result.json",
+      "bytes": 14249,
+      "sha256": "114ac985aa19890e9a7a3d85c825367b161109d72af2dd21da6755d469b01641"
+    },
+    {
+      "file": "data/beforeCrew-bee075-result.json",
+      "bytes": 4483,
+      "sha256": "a06c8f6207e72b81d6ab30338fc381e6b9cfbab7f197ed5a66c42214a03b1887"
+    },
+    {
+      "file": "data/afterCrew-672bbc-result.json",
+      "bytes": 6288,
+      "sha256": "ed9fce1411a4857aea78c209b9a3e660cd37a368d2cf0b45b3a23f396a9ed330"
+    },
+    {
+      "file": "data/xrGameplay-b64c22-result.json",
+      "bytes": 17801,
+      "sha256": "6c695130167dfc2b2fb796385bb3ad53b81061330ab60d481c3d3f677611ec20"
+    },
+    {
+      "file": "data/beforeWorld-ea16bc-result.json",
+      "bytes": 11899,
+      "sha256": "ef8451c347fc13681f157cf4d4e06fd54d4ebf50126e3f1e7ac7724d6d587c4f"
+    },
+    {
+      "file": "data/beforeTreatment-2eebe5-result.json",
+      "bytes": 25710,
+      "sha256": "a506367dd691d4e8621d9b4efb34fd01ff5d82513cd80a4103227ca4924aef9a"
+    },
+    {
+      "file": "data/foot-22e4f6-result.json",
+      "bytes": 17441,
+      "sha256": "ae2e9d033748d928d82f7d991b5d17ac7eae731dd08d56b0d5c605b94a97f54d"
+    },
+    {
+      "file": "data/beforeStudio-9c59a4-result.json",
+      "bytes": 5242,
+      "sha256": "e39f51732204780e510d5d7e03f6d1340e357fb73d69eb25895d8427e4e193bf"
+    },
+    {
+      "file": "data/afterStudio-290382-result.json",
+      "bytes": 7762,
+      "sha256": "0507526421c17068b310e33af88c75360de76972f34773a5144baaa9e72c8e46"
+    },
+    {
+      "file": "data/people-c90226-result.json",
+      "bytes": 13603,
+      "sha256": "63ad094c6c18317287c01342b04d5b0655846c5cf6b1c794b9039167fcf9f8af"
+    },
+    {
+      "file": "data/world-486ea4-result.json",
+      "bytes": 13349,
+      "sha256": "3e971cab922859a9b2cd523731a0e1f6eeb8a48c9eb6cb108c668011900fe672"
+    },
+    {
+      "file": "data/beforeCabin-c7e45b-result.json",
+      "bytes": 6199,
+      "sha256": "c9ccfb1b4414c8bdf4d39ea8a512331957536dd9e7ccc2007391b24613add682"
+    },
+    {
+      "file": "data/integration-eb92cc-result.json",
+      "bytes": 22930,
+      "sha256": "7a006c5bbe1734ce024e9fdd47a8accf9c1f4ef3b12c77bd5853c30f56f07517"
+    },
+    {
+      "file": "data/stereo-b526ae-result.json",
+      "bytes": 10154,
+      "sha256": "899004736eca01b5ac2207811118e876f6646ed46321a7a4c130e99e6c06fa5a"
+    },
+    {
+      "file": "data/transitions-d1d99c-result.json",
+      "bytes": 27303,
+      "sha256": "376f62c0f514bf8dbb317f9e77b36c53ccdf2a4cc98460675135293cf6d93e40"
+    },
+    {
+      "file": "data/failedTransitions-1267d4-result.json",
+      "bytes": 24398,
+      "sha256": "dbd4e251af95f641f9b678098fcd0d589f6ca40d29e268725abab0293db98467"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 15901,
+      "sha256": "9725856c1c3422eb153a63727fb178e30828d7d99e010eaa3e51486eb2ba2fe2"
+    },
+    {
+      "file": "assets/5c52a28b7d34-01-roles_l.png",
+      "bytes": 370098,
+      "sha256": "5c52a28b7d34b5f36727f00773d68b4c840ee1a7c630e45fe71a2f31e42603cd"
+    },
+    {
+      "file": "assets/38828fdc7e3e-01-roles_l.png",
+      "bytes": 345232,
+      "sha256": "38828fdc7e3e6ca1230f22e2fac89ffc4c5475ed2837b55ff21e0d88765a5034"
+    },
+    {
+      "file": "assets/494708d3c4fc-03-helm_face.png",
+      "bytes": 242254,
+      "sha256": "494708d3c4fce9f421820d308c3942ef3b6f2b62157345856f45d5a55c06fb4d"
+    },
+    {
+      "file": "assets/82c5c30629ce-05-helm_face.png",
+      "bytes": 229164,
+      "sha256": "82c5c30629ce7ecbc6bcf9bf494aa7e9b7c710623199441876a24c8f271b1732"
+    },
+    {
+      "file": "assets/24378ab955d0-02-tomcat_crew_close.png",
+      "bytes": 225561,
+      "sha256": "24378ab955d037fbb76b247628457074eb3892954ac5eeb53ef021bc1adbd64a"
+    },
+    {
+      "file": "assets/223fe2723185-02-tomcat_crew_close.png",
+      "bytes": 228135,
+      "sha256": "223fe27231852168df53d7dd6790357b911f2016515158160503015fa5326899"
+    },
+    {
+      "file": "assets/f42c5ca09b7c-14-tomcat-rio.png",
+      "bytes": 429883,
+      "sha256": "f42c5ca09b7cdcf74c422f842b42eb14522c234949f14fa0a49a17d78b1dd809"
+    },
+    {
+      "file": "assets/0a6401396b85-01-hero0_front.png",
+      "bytes": 534238,
+      "sha256": "0a6401396b8524bf3be3a814ee0ee88dc2248adb9a85271b89746940e6ede59e"
+    },
+    {
+      "file": "assets/ec24012d04b1-01-hero0_front.png",
+      "bytes": 517470,
+      "sha256": "ec24012d04b1edb8918ad4a760caf7194fcd4d01980cca68596077c6eeb04018"
+    },
+    {
+      "file": "assets/97ca1d8c698d-07-seated.png",
+      "bytes": 183515,
+      "sha256": "97ca1d8c698dfe83d40063772fcbcf38b9bade73cd0abf7f6270cd41ce716f47"
+    },
+    {
+      "file": "assets/e35c6074dd2e-06-prone.png",
+      "bytes": 132387,
+      "sha256": "e35c6074dd2e1bc270bc112407158a6f6d069e7c4d26ce229b6a7f97497f709b"
+    },
+    {
+      "file": "assets/07897aa7d3e1-01-cabin-production-troops-door.png",
+      "bytes": 476582,
+      "sha256": "07897aa7d3e1bc7d5486dc834113e8b72875a7c781f7477887f13d2cd63d8e94"
+    },
+    {
+      "file": "assets/fd4350707507-13-cabin-production-troops-door.png",
+      "bytes": 478504,
+      "sha256": "fd43507075071639624ca158a44b95dbefeaf4e044019ad1be5bf13ccd598ea4"
+    },
+    {
+      "file": "assets/da8fb15e6e0b-01-out-on-deck-first-person.png",
+      "bytes": 498759,
+      "sha256": "da8fb15e6e0b51d5481596686d92364e4b2095be323c0cd9ec08e067bdae392d"
+    },
+    {
+      "file": "assets/b7e52d2a8fcb-02-out-on-deck-third-person.png",
+      "bytes": 540570,
+      "sha256": "b7e52d2a8fcb3253e051cd3fed28e27c15aa4c89c2a2fd19c4d82b61435160bc"
+    },
+    {
+      "file": "assets/8443a2c18e01-05-squadmate-1m5-main-lighting.png",
+      "bytes": 629149,
+      "sha256": "8443a2c18e01270bdcf17d9d0e6f9afe03d39fd6b9aa3b997252cea80e7ab6f3"
+    },
+    {
+      "file": "assets/1cc61d34187c-05-squadmate-1m5-main-lighting.png",
+      "bytes": 618664,
+      "sha256": "1cc61d34187c8d49b110d8f29b169ad4b4aa06644d4a2477e0c56c764d4409e7"
+    },
+    {
+      "file": "assets/11a335485a5d-04-squad-stature-main-lighting.png",
+      "bytes": 501074,
+      "sha256": "11a335485a5d49a5249fa091419e3343c41de596ac724f88e5a563aa10404d91"
+    },
+    {
+      "file": "assets/df440b69061d-03-deck-crowd-40m.png",
+      "bytes": 582862,
+      "sha256": "df440b69061d6d3d810c5f7058cfd70771ac9580e9386985a77caed53d2044a9"
+    },
+    {
+      "file": "assets/bb2aad61f636-01-deck-live-near.png",
+      "bytes": 392636,
+      "sha256": "bb2aad61f6361b931a0207f10f0355b55e545d252b3aeb23e9740cc4e4c30545"
+    },
+    {
+      "file": "assets/300e41807c33-01-deck-live-near.png",
+      "bytes": 392741,
+      "sha256": "300e41807c3359218e9d2867766dddab6105a2e4b02888aa38c6c3a6f284686e"
+    },
+    {
+      "file": "assets/50d2de441c6e-02-marine-tracked-weapon-left-framebuffer.png",
+      "bytes": 245378,
+      "sha256": "50d2de441c6ee68af9d22fddc5c7cb6061979d32ffdd14e61704b0ecb725658f"
+    },
+    {
+      "file": "assets/d81990953371-03-marine-tracked-weapon-right-framebuffer.png",
+      "bytes": 245601,
+      "sha256": "d81990953371132562d59af0dd8071ef7b77bb07e6ec7659893a39cd0e601c51"
+    },
+    {
+      "file": "assets/f7d810f6a529-05-near-figure-inspection-left-framebuffer.png",
+      "bytes": 248880,
+      "sha256": "f7d810f6a52971fdf4553e89ba3e44d06a250306ffc8e36bbcfbf1cba4a74a9b"
+    },
+    {
+      "file": "assets/8da9db3b2914-05-near-figure-inspection-left-framebuffer.png",
+      "bytes": 251069,
+      "sha256": "8da9db3b2914931ad072caa4f54c7899d783b7ac262b02fab1b05a14b9e2cee1"
+    },
+    {
+      "file": "assets/24dad3f447cf-06-near-figure-inspection-right-framebuffer.png",
+      "bytes": 249030,
+      "sha256": "24dad3f447cf040a5c12327b287eb2d16ba6d0851c622ff38f9623d4619bff1c"
+    },
+    {
+      "file": "assets/dac4b675b760-01-self-aid-connected-wrists.png",
+      "bytes": 366221,
+      "sha256": "dac4b675b760ac49af686295ecd3e018ef16e41fb2a9a2db5e785b1f190d1b25"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 70517,
+      "sha256": "8fb4a7a5a83073b29aa742686bb9a34b9051dfce017b213c77506647629ab98a"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+ "source": "side: Commons 'JeepRightTopDownM151.jpg' (public domain, M151A2 USA 02843073, right side, canvas top and doors fitted), registered on the hub centres (rear px 205,418; front 720,408: 238.6 px/m on the 85 in wheelbase, tilt 1.1 deg). Only near-side panel features are traced (they lie in the plane of the hubs, so the photo's perspective does not scale them): rear quarter beltline, rear arch, sill and rocker, front fender line, hood side top edge; the beltline is under the canvas skirt's buckles (read where the body paint starts), the sill top in the door opening is the door's bottom edge (the door sits on it). Top: Commons 'M151A2 drawing under clean.tif' (US Army TACOM line art, public domain), underside plan, registered on the wheel centres (front 485,655; rear 1447,655: 445.6 px/m). Front: Commons 'JeepFrontM151.jpg' (public domain), registered on the fender lamp housings' outer edges (175,318 and 728,318) at x -+0.79 m (plan half-width) and y 0.87 m (side photo) - mirrored convention (image left = model -x) as the front silhouette is symmetric. Below the fender lips the orthographic silhouette is the tub's sides (half-width 0.775 m from the plan, down to the rocker at 0.34 m), hidden behind the tyres in the photo: those rows are taken from the plan and the side trace, not the photo. Side columns excluded from the fit (two spans in one column, which the trace's one top / one bottom per column cannot hold): z < -1.37 (the bumper below the tyre's gap under the fender) and the slanted door post (z -0.4725 .. -0.412: the sill strip and the cowl either side of the opening's notch).",
+ "frame": "M151 model metres (m151model.js / vehiclefm): x right, y up, nose -z, origin on the ground mid-wheelbase; hub centres at y 0.381 (the model's wheel radius), z -+1.0795",
+ "out": "../../../game/js/units/wheeled/m151trace.json",
+ "module": "M151_TRACE",
+ "side": {
+  "flip": true,
+  "image": "ref/m151a2-side.jpg",
+  "a": [
+   205,
+   418
+  ],
+  "b": [
+   720,
+   408
+  ],
+  "za": 1.0795,
+  "zb": -1.0795,
+  "ya": 0.381,
+  "yb": 0.381,
+  "s": 238.6,
+  "z": [
+   -1.9,
+   1.95
+  ],
+  "y": [
+   -0.05,
+   2
+  ],
+  "top": [
+   [
+    [
+     93,
+     292
+    ],
+    [
+     300,
+     293
+    ]
+   ],
+   [
+    [
+     300,
+     293
+    ],
+    [
+     378,
+     400
+    ]
+   ],
+   [
+    [
+     378,
+     400
+    ],
+    [
+     575,
+     400
+    ]
+   ],
+   [
+    [
+     575,
+     400
+    ],
+    [
+     558,
+     268
+    ]
+   ],
+   [
+    [
+     558,
+     268
+    ],
+    [
+     590,
+     250
+    ],
+    [
+     600,
+     246
+    ],
+    [
+     790,
+     246
+    ],
+    [
+     800,
+     252
+    ],
+    [
+     808,
+     262
+    ],
+    [
+     812,
+     300
+    ],
+    [
+     815,
+     330
+    ]
+   ]
+  ],
+  "bottom": [
+   [
+    [
+     93,
+     292
+    ],
+    [
+     92,
+     355
+    ],
+    [
+     160,
+     355
+    ],
+    [
+     175,
+     315
+    ],
+    [
+     195,
+     299
+    ],
+    [
+     262,
+     299
+    ],
+    [
+     350,
+     398
+    ],
+    [
+     372,
+     422
+    ],
+    [
+     590,
+     422
+    ],
+    [
+     600,
+     412
+    ],
+    [
+     682,
+     300
+    ],
+    [
+     790,
+     302
+    ],
+    [
+     808,
+     316
+    ],
+    [
+     815,
+     330
+    ],
+    [
+     812,
+     345
+    ],
+    [
+     820,
+     345
+    ],
+    [
+     820,
+     380
+    ],
+    [
+     790,
+     380
+    ]
+   ]
+  ],
+  "exclude": {
+   "bottom": [
+    [
+     -1.6,
+     -1.37
+    ],
+    [
+     -0.4725,
+     -0.412
+    ]
+   ]
+  }
+ },
+ "top": {
+  "image": "ref/m151a2-under.png",
+  "a": [
+   485,
+   655
+  ],
+  "b": [
+   1447,
+   655
+  ],
+  "za": -1.0795,
+  "zb": 1.0795,
+  "xa": 0,
+  "xb": 0,
+  "s": 238.6,
+  "z": [
+   -1.9,
+   1.95
+  ],
+  "x": [
+   -1.1,
+   1.1
+  ],
+  "edge": [
+   [
+    [
+     300,
+     410
+    ],
+    [
+     335,
+     410
+    ],
+    [
+     335,
+     300
+    ]
+   ],
+   [
+    [
+     335,
+     300
+    ],
+    [
+     660,
+     300
+    ],
+    [
+     662,
+     330
+    ],
+    [
+     770,
+     311
+    ],
+    [
+     1220,
+     311
+    ],
+    [
+     1285,
+     318
+    ],
+    [
+     1600,
+     330
+    ],
+    [
+     1640,
+     332
+    ],
+    [
+     1640,
+     655
+    ]
+   ]
+  ]
+ },
+ "front": {
+  "image": "ref/m151a2-front.jpg",
+  "a": [
+   175,
+   318
+  ],
+  "b": [
+   728,
+   318
+  ],
+  "xa": -0.79,
+  "xb": 0.79,
+  "ya": 0.87,
+  "yb": 0.87,
+  "s": 238.6,
+  "x": [
+   -1.2,
+   1.2
+  ],
+  "y": [
+   -0.05,
+   2
+  ],
+  "left": [
+   [
+    [
+     236,
+     226
+    ],
+    [
+     235,
+     272
+    ],
+    [
+     172,
+     284
+    ],
+    [
+     170,
+     330
+    ],
+    [
+     180,
+     350
+    ],
+    [
+     180,
+     504
+    ]
+   ]
+  ],
+  "right": [
+   [
+    [
+     665,
+     228
+    ],
+    [
+     667,
+     272
+    ],
+    [
+     728,
+     290
+    ],
+    [
+     728,
+     335
+    ],
+    [
+     722,
+     352
+    ],
+    [
+     722,
+     504
+    ]
+   ]
+  ]
+ }
+}

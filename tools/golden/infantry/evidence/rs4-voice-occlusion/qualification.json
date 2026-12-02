@@ -1,0 +1,41 @@
+{
+  "default_workspace": [
+    594,
+    0,
+    2
+  ],
+  "occlusion": {
+    "cases": 398,
+    "results_exact": 398,
+    "world_call_values_exact": 1133,
+    "original_bench_predicates": 1
+  },
+  "radio": {
+    "cases": 62,
+    "net_clock_duck_values_exact": 290,
+    "f32_entries_bit_exact": 4096,
+    "isolated_duck_updates": 22
+  },
+  "previous82frozenfixtures_unchanged": true,
+  "new_fixture_generations_identical": 2,
+  "all84_audited": true,
+  "samples": 4096,
+  "warmups": 256,
+  "scope": "Engine-free wall tests, net/curve/duration/duck rules only; RadioBed key/unkey/source graph lifecycle and voice scheduler/hooks remain queued.",
+  "logs_sha256": {
+    "audit.log": "524a1ee77fc1f14bbb90a3ce16fe3b6c4197fa4f04068c934a5f1437b92b4ca7",
+    "check.log": "07b9ea2e5512add84d6b1824d4464b5ffead28e5f416cd41e086f82311682318",
+    "clippy.log": "6216cef9f765168f902532a60077d388e038a03680756910530ad91d23ede01e",
+    "costs.log": "7f66ce4bf2d653d9ad81d065ac8f8efc524bce056ab3398107abbfa852777779",
+    "default-workspace.log.gz": "bdcd7c5e951326a2b2f3eff488522fc3a987f510c5ea4eacef9482ad12c584e0",
+    "export-check.log": "5f8465266e98b9486e949dd3a8d57d361e21db7f3b0af2ac7bb33fbb094f33e0",
+    "export-first.log": "5f8465266e98b9486e949dd3a8d57d361e21db7f3b0af2ac7bb33fbb094f33e0",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated.log": "c447b73d2cb5f5b856b95084872a362b7f8e3b52b829ecac04a245c1d0be6b13",
+    "radio-export-check.log": "8a5d7f08862e7724232b6f876ca74db8f9b2bd3924b6c0555f32f2e30935c92b",
+    "radio-export-first.log": "8ba3f80779ff5273e1268261a93b529fb007c7e04fe7436c8a7aad2d691b3948",
+    "radio-export.log": "8a5d7f08862e7724232b6f876ca74db8f9b2bd3924b6c0555f32f2e30935c92b",
+    "radio-isolated.log": "ad86463bf09b45e048d9646514819095492c814b234c3ae0a0050439aeb48cd4",
+    "windows.log": "1c8129183ef1035da07e685ea280cdf644606dc3a4a9fd72b825f9f9223876a1"
+  }
+}

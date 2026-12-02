@@ -1,0 +1,9 @@
+   Compiling ngc-radio v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-radio)
+    Finished `release` profile [optimized + debuginfo] target(s) in 1.61s
+     Running `target/release/examples/voice_costs`
+voice::crosses_box/oriented-door: samples=4096 min_us=0.030000 mean_us=0.036525 worst_us=8.251000
+voice::wall_between/live-near/one-door: samples=4096 min_us=0.040000 mean_us=0.045990 worst_us=0.090000
+radio::line_seconds/8-words: samples=4096 min_us=0.030000 mean_us=0.037095 worst_us=0.080000
+radio::saturation/warm-cached-Arc: samples=4096 min_us=0.020000 mean_us=0.024307 worst_us=0.050000
+radio::saturation/cold-1024-f32-fill: samples=4096 min_us=16.320000 mean_us=17.431436 worst_us=74.021000
+radio::ducking/warm-on-off-automation-pair: samples=4096 min_us=0.020000 mean_us=0.025594 worst_us=0.090000

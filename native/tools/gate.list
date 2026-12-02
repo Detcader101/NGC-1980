@@ -1,0 +1,33 @@
+# The scripted runs a build must pass before it is deployed (native/tools/gate.sh). name|env|game arguments
+# the helicopter, on foot, the vehicles, the jets
+liftoff||--autofly --frames 900
+# (on foot the new controller is the default since 2026-11-23; `--autoaim` and `--autowalk` drive the old Marine, so
+# the old path keeps its two checks and the new one walks and aims by its own script)
+aim|NGC_SOLDIER=old|--autoaim 1 --frames 700
+aim-new|NGC_SOLDIER_SCRIPT=1:aim|--foot --frames 400
+walk|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--autowalk --frames 1200
+walk-old|NGC_SOLDIER=old|--autowalk --frames 1200
+jeep||--drive m151 --autodrive --frames 900
+tomcat||--tomcat --autotomcat --frames 1500
+hornet||--autojet --frames 1500
+deck||--deck --autofly --frames 600
+# the war: from the pad, on foot, from the deck, warped ahead into a fight
+warpad||--war --autofly --frames 900
+warfoot|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--war --autowalk --frames 900
+wardeck||--war --deck --autofly --frames 900
+warfight|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--war --warp 240 --autowalk --frames 900
+# the game modes
+mode-advance|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--mode advance --autowalk --frames 900
+mode-hold|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--mode hold --autowalk --frames 900
+mode-skirmish|NGC_SOLDIER_SCRIPT=2:fwd,5:stop,6:walk,6.1:fwd,8:stop|--mode skirmish --autowalk --frames 900
+# the effects' test scene
+fxbattle||--fxtest battle --frames 600
+# the units on the pad and the water
+show-ah1t||--show ah1t --frames 300
+show-lvtp7||--show lvtp7 --frames 300
+show-pbr||--show pbr --frames 300
+show-ch53d||--show ch53d --frames 300
+show-btr60||--show btr60 --frames 300
+show-sr71||--show sr71 --frames 300
+# the new controller's stances and lean
+soldier-prone|NGC_SOLDIER_SCRIPT=1:prone,2.5:lean_l,2.6:aim|--foot --frames 400

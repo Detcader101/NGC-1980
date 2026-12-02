@@ -1,0 +1,9 @@
+import'./_support/three.mjs';import{exportGolden,pure}from'./_support/common.mjs';import{register}from'node:module';
+register('data:text/javascript,'+encodeURIComponent(`export async function load(u,c,n){const r=await n(u,c);if(u.endsWith('/units/infantry/humanfig.js'))return{...r,source:(typeof r.source==='string'?r.source:Buffer.from(r.source).toString('utf8'))+';export {curve as __goldenCurve,spline as __goldenSpline};'};return r;}`));
+const H=await import('../../../game/js/units/infantry/humanfig.js');
+await exportGolden('infantry/humanhead',()=>{const cases=[];for(let face=0;face<5;face++)for(const low of[false,true])for(const noHair of[false,true]){const o={low,noHair},cell=low?.03:.015;cases.push(pure(`head/${face}/${low}/${noHair}`,'headSdf',[face,o,cell,{}],H.headSdf(face,o).mesh(cell)));}
+ const y=H.bindPose().head.elements[13];const opts={band:1.6,iters:3,clip:[-1,y-.095,-1,1,9,1]};cases.push(pure('fine head fallback/0','headSdf',[0,{},.0026,opts],H.headSdf(0).mesh(.0026,opts)));for(const face of[0,4])for(const lod of['hero','near','crew','mid','crowd','far'])for(const skull of[null,.15])cases.push(pure(`surface/${face}/${lod}/${skull}`,'headSurfaceFor',[face,lod,skull],H.headSurfaceFor(face,lod,skull)));
+ cases.push(pure('headTop forced build/0','headTop',[0,true],H.headTop(0,{build:true})));
+ for(let seed=0;seed<24;seed++)for(const tone of[null,0x5e3f2c,0x6b4630,0x8a5d40,0xc79a77])for(const older of[false,true])cases.push(pure(`faceFor/${seed}/${tone}/${older}`,'faceFor',[seed,tone,older],H.faceFor(seed,tone,older)));
+ for(const knots of[[[0,0],[1,1]],[[-.02,.2],[0,.8],[.03,.4],[.2,1]]])for(const y of[-1,-.02,-.01,0,.015,.1,.19999,.2,.5,1,2])for(const op of['__goldenCurve','__goldenSpline'])cases.push(pure(`${op}/${JSON.stringify(knots)}/${y}`,op,[knots,y],H[op](knots)(y)));
+ return cases;});

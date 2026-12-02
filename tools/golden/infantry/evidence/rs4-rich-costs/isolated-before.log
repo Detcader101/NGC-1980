@@ -1,0 +1,17 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+error[E0432]: unresolved import `super::invbridge`
+ --> crates/ngc-infantry/tests/common/richmarine.rs:2:5
+  |
+2 | use super::invbridge;
+  |     ^^^^^^^---------
+  |            |
+  |            no `invbridge` in the root
+  |
+help: consider importing this module instead
+  |
+2 - use super::invbridge;
+2 + use crate::common::invbridge;
+  |
+
+For more information about this error, try `rustc --explain E0432`.
+error: could not compile `ngc-infantry` (test "rich_costs") due to 1 previous error

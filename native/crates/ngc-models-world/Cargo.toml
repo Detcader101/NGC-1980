@@ -1,0 +1,18 @@
+[package]
+name = "ngc-models-world"
+description = "NGC-1980 native: the built world as data (ngc_geo meshes). Port of game/js/world/models.js, townkit.js, arch.js, gfx.js, chunkgen.js buildGeo (roads, towns, farms as chunk meshes), airbasemesh.js and structures.js."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ngc-core.workspace = true
+ngc-geo.workspace = true
+ngc-world.workspace = true
+ngc-canvas.workspace = true
+
+[dev-dependencies]
+ngc-golden.workspace = true
+
+[lints]
+workspace = true

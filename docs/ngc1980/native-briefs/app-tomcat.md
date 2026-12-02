@@ -1,0 +1,24 @@
+
+## The program: the F-14A off the carrier (`native/app/ngc-app`)
+
+Worktree `/home/jayjay/thrust-zarch/.claude/worktrees/native-apptomcat`, branch `ngc/native-apptomcat` (created from the current `ngc/native`). Findings file: `docs/ngc1980/findings/native-app-tomcat.md` (new, with a `### State` block at its top). Evidence: `docs/ngc1980/evidence/native-app-tomcat/` (at most six PNGs). Keep every script and temporary file of yours under `scratchpad/apptomcat/`: the scratchpad is shared with other agents.
+
+**This is program work, not a port**, on the same terms as the F/A-18 (`docs/ngc1980/native-briefs/app-hornet.md`; `docs/ngc1980/findings/native-app-hornet.md` is the model for how the job is done, proven without a GPU and reported: read it whole, and `src/jet.rs`, `src/jetworld.rs`, `src/jetauto.rs`, which you build beside, not into).
+
+**Why.** F6 puts the player in the F/A-18A on the ALBATROSS's catapult. The game's second jet is ported and golden-tested and nothing flies it: `ngc_air::tomcatplay` / `crafttomcat` (the F-14A: the wing sweep, the TF30s and their stalls, the systems of `tomcatsys`, the weapons), `tomcatdamage`, the model `ngc_models_air::tomcatmodel` / `tomcatupdate`, the cockpits `tomcatcockpit` / `tomcatdraw` (the pilot's and, if the JS has it, the RIO's). `docs/ngc1980/findings/native-air.md`, "Sixth pass: what the program runs each frame for the F-14 and for the air war", is what a program fills and reads.
+
+**What to build, in order:**
+1. **`TomcatCraft` on a world of the program's own** (`src/tomcatworld.rs`), over the same standing carrier (`jetworld::Deck`: use it, add to it only what the F-14 asks and the F/A-18 did not, in one place, and say so). A scratch crate on Linux first: the launch, a circuit, a trap, the failures (a compressor stall, a flat spin if the port has it), printing what happened.
+2. **F7: the Tomcat on the catapult** (`src/drive.rs` holds the hand-over: `Active`, the F-keys; add the jet beside `Active::Jet` in one place; the two jets must not be on the same catapult: read how jet.rs spots the Hornet and what the JS does when both are out).
+3. **Flying her:** the keys and `src/hotas.rs`'s readings; the exterior model with its sweep, gear, flaps, slats, spoilers, hook, nozzles and canopy; the cockpit with its displays drawn (`src/canvas.rs`, as jet.rs draws the Hornet's); V between the chase view and the seat (and the RIO's seat if the JS has it); the game's status and hint lines; `ngc_audio`'s voice for her if there is one (one system added to `sound.rs`).
+4. **Coming back aboard**, parking, Y back to the Huey, the loss of the aircraft.
+5. **For pictures:** `--tomcat`, `--autotomcat` (the launch, then a climbing turn with the wings sweeping), `--autoland` reused or its like; the report's lines as the Hornet's.
+6. The weapons (counted; drawn only if a few lines through `fxdraw::Effects`): last.
+
+**Measure from a moving camera too.** Last night a change that cost 0.3 ms from a standing camera cost 3.7 ms in flight. Your frame times come from `--tomcat --autotomcat` runs and from an alternated pair with and without your aircraft built (`--jet --autojet` on your build against the same on `ngc/native`'s), taken back to back; a single run while other agents build can read 2 to 3 times too high.
+
+**Whose files are whose.** The orchestrator and other agents work in this program at the same time (the war on screen: `war*.rs`; vegetation: `clutter.rs`, `nature.*`, `flora.rs`). Yours: `src/tomcat.rs`, `src/tomcatworld.rs` and any new file beside them. You may edit, as little as the job needs and in one place each: `src/main.rs`, `src/drive.rs`, `src/sound.rs`, `src/jetworld.rs`. Not yours: `jet.rs`, `jetauto.rs`, `huey.rs`, `hueyworld.rs`, `tanks.rs`, `people.rs`, `crew.*`, `model.rs`, `look.rs`, `fxdraw.rs` (call it), `clouds.rs`, `carrier.rs`, every `.wgsl`, and every crate under `native/crates/`. List every line you changed outside your own files in your report.
+
+**Building and looking:** as the F/A-18's brief says, with `NGC_DEST=NGC-1980-native-tomcat` on every picture (`cd native && NGC_DEST=NGC-1980-native-tomcat NGC_IDLE_WAIT=3600 JOBS=6 bash tools/win-run.sh -- --shot 'C:\Users\jayjay\NGC-1980-native-tomcat\shots\<name>.png' --frames 900 --tomcat --autotomcat`). The user is at the PC today: a picture waits until he has touched neither keyboard nor mouse for 90 s (exit 4 after its wait: try again later) and never opens while he is in the game (exit 3). Run pictures in the background and get as far as you can on the Linux scratch test meanwhile. Never set `NGC_FORCE`, never close a running game. Look at every picture before you claim anything from it.
+
+**Report:** what works and in which picture it is seen; the frame time (moving camera, alternated pair); what answers "none" in your world; every line changed in shared files; what you could not verify; the next step.

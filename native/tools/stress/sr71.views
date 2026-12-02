@@ -1,0 +1,56 @@
+# SR-71A (sr71model.rs + the native cockpit sr71pit.rs): model frame: wheels' bottom y -1.96, nose z -21.23, tail
+# z +15.25. The owed cockpit pictures (findings/native-sr71-cockpit.md, "Pictures owed") are its `seat` set, in
+# world metres as that file gives them (the `sr71` unit), and the exact port's pair (`sr71-port`).
+unit sr71-pose
+length 32.7
+centre 0 2.0 -3
+state parked -
+state shut canopy=0
+state gearup gear=0,ground=0,canopy=0,lift=4
+state surf elev=0.35,roll=0.2,rud=0.35,canopy=0
+state spikes spike=1,canopy=0
+state chute chute=1,canopy=0
+state lights lights=1,canopy=0
+state burnt burnt=1
+state owed - sr71
+state port - sr71-port
+
+turn front parked eye 0 1.5L -- front, eye height (canopies open), 49 m
+turn front34 parked eye 45 1.5L -- three-quarter front
+turn side parked eye 90 1.5L -- right side
+turn rear34 parked eye 135 1.5L -- three-quarter rear
+turn rear parked eye 180 1.5L -- rear
+turn above34 parked orbit 35 35 1.5L -- three-quarter from above
+turn top shut orbit 90 86 1.3L -- top, canopies shut
+
+close nose parked g -3.6 3.0 -26 0 2.4 -20 -- the nose and the pitot
+close canopies parked g 4.0 5.0 -18 0 3.4 -14.5 -- the open canopies from above right
+close inlet parked g 6.0 2.6 -10 3.0 2.2 -4.0 -- the right inlet and its spike
+close nacelle parked g 7.6 2.2 12 3.0 2.4 8 -- the right nozzle and the fin
+close maingear parked g 5.0 0.8 -3 2.0 0.9 -1.0 -- the right main gear (three wheels)
+
+move gearup gearup orbit 70 -8 1.0L 0 5.6 -3 -- gear up, stood 4 m up (lift), from below
+move surf surf g 9 4 20 0 2.4 9 -- elevons and rudders deflected
+move spikes spikes g 6.0 2.6 -10 3.0 2.2 -4.0 -- the spikes aft (cruise)
+move chute chute eye 150 1.6L -- the drag chute deployed
+move lights lights eye 45 1.0L -- lights on (day)
+move burnt burnt eye 45 1.5L -- burnt (the ground kit's char, applied to her)
+
+lod at100 parked orbit 45 7 100 -- 100 m, 7 deg above (from the ground the land hides it)
+lod at300 parked orbit 45 9 300 -- 300 m, 9 deg above (from the ground the land hides it)
+lod at900 parked orbit 45 9 900 -- 900 m, 9 deg above (from the ground the land hides it)
+
+seat pilot-whole owed w -1515.253 11.58 1530.0 -1515.873 11.33 1530.0 75 0.05 -- the pilot's seat, the whole cockpit
+seat pilot-panel-close owed w -1515.45 11.47 1530.0 -1515.873 11.33 1530.0 75 0.05 -- the pilot's panel up close
+seat pilot-wing-left owed w -1515.253 11.58 1530.0 -1515.82 11.18 1530.36 75 0.05 -- the pilot's left wing (side panel)
+seat pilot-wing-right owed w -1515.253 11.58 1530.0 -1515.82 11.18 1529.64 75 0.05 -- the pilot's right wing
+seat pilot-console-left owed w -1515.253 11.58 1530.0 -1515.40 11.08 1530.335 75 0.05 -- the pilot's left console
+seat pilot-console-right owed w -1515.253 11.58 1530.0 -1515.40 11.08 1529.665 75 0.05 -- the pilot's right console
+seat pilot-throttles owed w -1515.253 11.58 1530.0 -1515.65 11.08 1530.377 75 0.05 -- the throttles
+seat rso-whole owed w -1513.253 11.62 1530.0 -1513.853 11.29 1530.0 75 0.05 -- the RSO's seat, whole
+seat rso-panel-close owed w -1513.45 11.52 1530.0 -1513.853 11.29 1530.0 75 0.05 -- the RSO's panel up close
+seat rso-console-left owed w -1513.253 11.62 1530.0 -1513.45 11.12 1530.335 75 0.05 -- the RSO's left console
+seat rso-console-right owed w -1513.253 11.62 1530.0 -1513.45 11.12 1529.665 75 0.05 -- the RSO's right console
+seat port-pilot-whole port w -1515.253 11.58 1530.0 -1515.873 11.33 1530.0 75 0.05 -- the exact port's flat cockpit, pilot
+seat port-rso-whole port w -1513.253 11.62 1530.0 -1513.853 11.29 1530.0 75 0.05 -- the exact port's, RSO
+seat outside-canopies owed w -1530.0 16.0 1548.0 -1512.0 11.5 1530.0 -- outside: the open canopies, three-quarter front left

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "title": "Infantry terrain contact: separate heights for standing boots",
+  "createdAt": "2026-11-02T20:57:46.646Z",
+  "artifacts": [
+    {
+      "file": "data/after-f39592-result.json",
+      "bytes": 134254,
+      "sha256": "e4343298ece4a01c2b5f341ac230d451e26a69c7539d2cc5b14e1a57d6327422"
+    },
+    {
+      "file": "data/before-6db7d8-result.json",
+      "bytes": 73706,
+      "sha256": "7caa4ba764da2d68faf19d11d7ff6c5c72817446bee399ebe99d733645a937e2"
+    },
+    {
+      "file": "data/integration-eb92cc-result.json",
+      "bytes": 21748,
+      "sha256": "23c799a70af7aa7e5f263ccccc1561d2f4c1db71d86f3d263e24392544ae4fe6"
+    },
+    {
+      "file": "data/xrgameplay-3d4a6b-result.json",
+      "bytes": 16887,
+      "sha256": "136a566701dfeaca54a5d7188efa4d757e48eddc426c414bb2eeb47ffc4bdb6c"
+    },
+    {
+      "file": "data/foot-22e4f6-result.json",
+      "bytes": 7250,
+      "sha256": "a26a3b98cafc8e412b17956fe01568aae56303dd21a3c4f70e75e92bf007daf6"
+    },
+    {
+      "file": "data/classic-b002a6-result.json",
+      "bytes": 13428,
+      "sha256": "5910edf832051e243c3b253cf2f863251f280f96a4cca1e15c56c98967a9a2a5"
+    },
+    {
+      "file": "data/views-748836-result.json",
+      "bytes": 17882,
+      "sha256": "489cf77fe969cdf640c09d3c66031d7463df9d400be1372feaa1f5f55e8757aa"
+    },
+    {
+      "file": "data/hands-45a229-result.json",
+      "bytes": 10388,
+      "sha256": "a43d119fa04f093bf96634220bf0509c114ad2c498244e3cf4c9cc815ee701a9"
+    },
+    {
+      "file": "data/gait-7b3d74-result.json",
+      "bytes": 11846,
+      "sha256": "8c03b45acd3abc807fd9654e1ce9d469834f9cfae39d817cdbfee3ae66381fe6"
+    },
+    {
+      "file": "data/stanceDiagnostic-d8fbaa-result.json",
+      "bytes": 130229,
+      "sha256": "3271c83aa26ba9c6ea5aa74cce69ebdea63d1cb02f6d3dcd7f7d879d2a404f7c"
+    },
+    {
+      "file": "data/previewDiagnostic-e49061-result.json",
+      "bytes": 127917,
+      "sha256": "9706f59905da753fe3ce4d727faa9203b81edb93c53f2bb15a7f5ba19cc0fb5a"
+    },
+    {
+      "file": "data/notes.json",
+      "bytes": 10331,
+      "sha256": "4b77d6aef4f3d16bdd6797e1acb36022be45cbc6389ac11434fc391d215298bc"
+    },
+    {
+      "file": "assets/87b335bf0e57-01-slope-foot-contact.png",
+      "bytes": 82176,
+      "sha256": "87b335bf0e57bbd7f83504265607b39859a5ee74d7fdf7f29e76c48dbca1653c"
+    },
+    {
+      "file": "assets/397f87888883-01-slope-foot-contact.png",
+      "bytes": 83773,
+      "sha256": "397f878888832c065fee9c77a5655173bd9f146984c13fd037dfb56a3d436512"
+    },
+    {
+      "file": "assets/d9b357d2d5d6-03-step-foot-contact.png",
+      "bytes": 86379,
+      "sha256": "d9b357d2d5d63506e66838bde1198231d7c47452d43db79356fc289348f45fbd"
+    },
+    {
+      "file": "assets/ca61d5a67fd1-03-step-foot-contact.png",
+      "bytes": 91175,
+      "sha256": "ca61d5a67fd1b43dadf79b8273ff10ed143fd0a6f33900eb9e508ba1340e735a"
+    },
+    {
+      "file": "assets/e42adf3503ee-02-slope-sole-closeup.png",
+      "bytes": 83199,
+      "sha256": "e42adf3503ee945a61fefc75890e16bb2639421c4809df34214afa04381e2aaa"
+    },
+    {
+      "file": "assets/aa52adc99df9-01-stand-prone-stand-production-timing.mp4",
+      "bytes": 75752,
+      "sha256": "aa52adc99df99a42d547fb459c237e7f1805ab1352ffce1b24a081d978ed6aaf"
+    },
+    {
+      "file": "assets/c4794c9f134a-01-stand-prone-stand-production-timing-poster.png",
+      "bytes": 38953,
+      "sha256": "c4794c9f134a422d9966ff2641e5aba4760f253b731084bae57469fe5ad83aad"
+    },
+    {
+      "file": "assets/7d33a139d3e4-01-stand-prone-stand-production-timing-contact.png",
+      "bytes": 107948,
+      "sha256": "7d33a139d3e432f5af0ef01357ee5027cdc1c5231db702f7d131a8dc556683dc"
+    },
+    {
+      "file": "assets/4a4ce2595a2b-01-stand-prone-stand-production-timing.mp4",
+      "bytes": 79363,
+      "sha256": "4a4ce2595a2b8ee5047b6bb94ac86c352c12d47e11c1d6081adf0855fa80569a"
+    },
+    {
+      "file": "assets/f3c7ee65d74d-01-stand-prone-stand-production-timing-poster.png",
+      "bytes": 39368,
+      "sha256": "f3c7ee65d74d85da9c47120cb3441fa9701cf300c2c60c5c2794b35631e2914b"
+    },
+    {
+      "file": "assets/fd7293cfb4df-01-stand-prone-stand-production-timing-contact.png",
+      "bytes": 93351,
+      "sha256": "fd7293cfb4df3b64332faefa0372ef150b718320af0c1570c51b3282d98c0092"
+    },
+    {
+      "file": "assets/0baab5013383-07-range-hill-third-person.png",
+      "bytes": 134748,
+      "sha256": "0baab5013383b6db30f2b820768d8f0404bb5ce782809c396c3da4dfba033308"
+    },
+    {
+      "file": "assets/616563f1ed37-01-fp-ready.png",
+      "bytes": 165841,
+      "sha256": "616563f1ed372acd2670bc61a28c46d80765f2ab1cc99f1ac192e618b3534061"
+    },
+    {
+      "file": "assets/52436e657c83-05-tp-kneel.png",
+      "bytes": 150199,
+      "sha256": "52436e657c83b33c9d8d55f2531d3775b7598197bc208c0fa8e0ddfdd2da38ba"
+    },
+    {
+      "file": "assets/6d0f753415b3-06-tp-prone.png",
+      "bytes": 126745,
+      "sha256": "6d0f753415b37281238e1770962be0b3b07688095af068772a3a6038f2ff358c"
+    },
+    {
+      "file": "assets/e8ad4c93b4ec-14-cabin-production-troops-side.png",
+      "bytes": 309622,
+      "sha256": "e8ad4c93b4ec05ecc43c9f45e2e2ae1f9304ade2fbf164056ad9d02b6973cde7"
+    },
+    {
+      "file": "assets/07aba4a3c66e-15-deck-live-near.png",
+      "bytes": 393573,
+      "sha256": "07aba4a3c66ea6dda969959390bffec697cea942b464d745fccaaba546b72762"
+    },
+    {
+      "file": "assets/af22bfd8209b-01-marine-tracked-weapon.png",
+      "bytes": 451353,
+      "sha256": "af22bfd8209bae24e46002f6a391af349d42d4986e2b20c92c776d5315e71668"
+    },
+    {
+      "file": "assets/129254b6c488-02-fp-ads.png",
+      "bytes": 104125,
+      "sha256": "129254b6c4886525afcb81161d21cb30e93a4dba3499eae2f563c917572cd865"
+    },
+    {
+      "file": "devlog.html",
+      "bytes": 44997,
+      "sha256": "68a868a21a28263794ff35bb1a857a00605ddb5c74b64f1a2b9e7c6369ace87b"
+    }
+  ]
+}

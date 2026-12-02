@@ -1,0 +1,19 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 5.24s
+     Running tests/meshkit.rs (native/target/debug/deps/meshkit-1059d4f8b88cf5b7)
+
+running 1 test
+
+thread 'meshkit_source_geometry_digests' (351270) panicked at crates/ngc-infantry/tests/../../ngc-geo/tests/common/mod.rs:227:9:
+kit/true/8/lathe.position: 252 values, 12 bit-identical (4.762 %), 240 outside rel 1e-6 / abs 1e-6; worst rel err 1.000e0 at [0] (got -1.4901161415892261e-9, want 0.10000000149011612)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test meshkit_source_geometry_digests ... FAILED
+
+failures:
+
+failures:
+    meshkit_source_geometry_digests
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p ngc-infantry --test meshkit`

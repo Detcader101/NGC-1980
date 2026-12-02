@@ -1,0 +1,10 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.45s
+     Running tests/fp_arm_bench.rs (native/target/debug/deps/fp_arm_bench-631f58534573eff1)
+
+running 1 test
+PASS original anchored/free-hand 48 reach fixtures and connected fixed-length sleeve checks
+test original_anchored_and_free_hand_reach_assertions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+

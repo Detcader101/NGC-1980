@@ -1,0 +1,2444 @@
+{
+  "schema": 1,
+  "source": {
+    "commit": "1ed57d44a7661d4bf164536ee3844b5a3b552ab6",
+    "gameDirty": false
+  },
+  "fingerprint": "63061713d96dc670fed0c65ec8d3186284744e4f52cfa1e0a5e5d6e66b8839e9",
+  "snapshot": {
+    "geometry": {
+      "rest/deck/crowd": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 46048,
+            "sha256": "1f51b5d9c56cedaed3a6cb4462876e6bd9c660d6d5c76fb05e661b88f1b5cdba"
+          },
+          "aLimb": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 46048,
+            "sha256": "4ada969d967633e43815f8fad257d83d5654e8736f5134097775e0bffcb43b9b"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 11512,
+            "sha256": "dc1b7900c095ab2bbf1ca6c02fad5a304b0d19e1e54ece7d70826c941bd0d9ac"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 23024,
+            "sha256": "51309b6e660a44e9c8493ab1db02fca69f35c1ff3eb03440bfe9adc108ff12fa"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 34536,
+            "sha256": "eedb66353ab9e1d4b61a47889aaeb5b2157f791463eab34c22b96cb6d12a500d"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 34536,
+            "sha256": "d4666fc90405ac74be9d83c39435cb8b54e143817bfb1d1808e650ee23c6f574"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 2878,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 34536,
+            "sha256": "e85d8e6b85a0ccf6318cc88f6443c5cff0571d91856e491c24bb100080bbfcdd"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 10242,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 20484,
+          "sha256": "b57dd0069c90c7163ebc9d34b2e6c229f824154fb5bb0ad41163dfa7530ea178"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crowd",
+          "role": "deck",
+          "tris": 3414
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            0.00015072524547576904,
+            0.8872552695684135,
+            -0.01578456163406372
+          ],
+          "radius": 0.9008199105818177
+        }
+      },
+      "rest/deck/far": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 32032,
+            "sha256": "6ec4f99a717c4f68ecf15db2c52901ca038ba2e73a127004722291639be9ab2f"
+          },
+          "aLimb": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 32032,
+            "sha256": "2c870f2518bbb8c1fdbed9794837dca4d44623eeb8dd9c3841adb74fda2a8913"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 8008,
+            "sha256": "9f128c9d5b9f680f1ad60be0484ac36f0e2c18536cd1811ef99b44eb0adcfa9d"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 16016,
+            "sha256": "cfe99887763cef33b41ee207db7dc9dd25b44323b9912ba2af18b8a46e1d62ce"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 24024,
+            "sha256": "0235b7a61cbdb1baff2f9587ca5489b8d473af379241a5455068e2c47e9b8448"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 24024,
+            "sha256": "80fed11082aa6b62ddf1421dcf0d2266cdb383165cd034f149c64bb69e29dea4"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 2002,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 24024,
+            "sha256": "856c5bcc8811b20bb32c082b5863df9f95fe99166b8e939870e7c6dab457f479"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 5610,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 11220,
+          "sha256": "7e8d4af7651ada461ed06d0d7d908c99589abc76adaf238a7ff9f7b98cae2020"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "far",
+          "role": "deck",
+          "tris": 1870
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.0018233805894851685,
+            0.8871985119767487,
+            -0.0007493868470191956
+          ],
+          "radius": 0.8985623440468177
+        }
+      },
+      "rest/civil/crowd": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 20064,
+            "sha256": "8a9ad8a9046e8f5b17c8c033ed3a380e108a6427d810dd7f547d4782d5cc1ccc"
+          },
+          "aLimb": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 20064,
+            "sha256": "bcdbb4011f997af3f65d2be170e276ec875a329294c35f11ace8d13f6e5c6b90"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 5016,
+            "sha256": "68c2c426a7e0a829dd03ecfec2d3814068b93959b9cb8a30c39d893b30e92cf7"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 10032,
+            "sha256": "b729d671feac36e3029445b2306d73db9806c92cb58b7a35122f11b427bee8f9"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 15048,
+            "sha256": "02949e8b3b586ee4e02eac3bfea90249a5478669af4e99af9fa4fa3173bfd04e"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 15048,
+            "sha256": "1d8584da08c3ddf5ce6191b472fbdb3b2d115eae2e3b90e4d6b09471ab711b74"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 1254,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 15048,
+            "sha256": "f4e22f904db7c2b729e496384a03721fef0e1a44cb03c599779a64ff42f14de9"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 7488,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 14976,
+          "sha256": "8cc227335a34287c23d8bd0ad64be05b5e4b81fe414f3ab3ff34f7a4d27bf3fd"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crowd",
+          "role": "civil",
+          "tris": 2496
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.00010758638381958008,
+            0.8947812831029296,
+            -0.017385080456733704
+          ],
+          "radius": 0.9084332473428413
+        }
+      },
+      "rest/civil/far": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 10048,
+            "sha256": "ff992ff8fc9356d4bc3fe076bf95e7d7e8a1e9113a67d84d58a52bd5acb0918b"
+          },
+          "aLimb": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 10048,
+            "sha256": "2881e87271fa9b1ed8a4fab3726849442a33beb8f7e12fb6d084d54a56c8af0e"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 2512,
+            "sha256": "4853c441aff2c48b9ed5800f9fad5fb50a6c17c75c8735c32f8b2a77bc74240e"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 5024,
+            "sha256": "b018b6d69900af06d2862f61206d02a2aa02b154f96c3d5ebb56e32631dd1ad0"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 7536,
+            "sha256": "810e578febc4cc09b4ba55ee58e074b84796e8abbcb20a49cb0d5122d6900c15"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 7536,
+            "sha256": "f903353ad20bf02973e094aa7cf8361c041fea6b6a84aea803cbb0b2b8f0dbf1"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 628,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 7536,
+            "sha256": "6a0e6e10877f32aa3832a46067fefdfc3232b427334a2e7d698f6b890e9dbce8"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 3684,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 7368,
+          "sha256": "3c1185608ca63e566c982170236f1ec72b8cf8657a08c5ac3e575dd2779a7f94"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "far",
+          "role": "civil",
+          "tris": 1228
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            0.004111453890800476,
+            0.8958329374436289,
+            0.006605498492717743
+          ],
+          "radius": 0.9084488621628164
+        }
+      },
+      "crew/sailor/stand": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 175888,
+            "sha256": "359c409f236e87c0ce1070303220ad96966d7d437a3fd8e3950fb7b47970efee"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 43972,
+            "sha256": "4672adabd5843a6540efdff5a7cb9f4eda092a430aa1e0d90d18b866715a8703"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 87944,
+            "sha256": "7751680209537951f4b38f0248c72734e1bffbe5a438da1fe9e3c5f05c45e177"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 131916,
+            "sha256": "605d637aa10d51d74e7bb4a7af741844f31e2c696d80aec2c10feadccb908cd1"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 131916,
+            "sha256": "0ee1b1cf10c556d0624304b4e688808d9afe77e7218cd72b02f4e400f4465f28"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 10993,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 131916,
+            "sha256": "3f4abc7e48b9ca62863a6c39cc25d69ea732a3fdb19a6d377bf4f5550a7c5f29"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 46980,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 93960,
+          "sha256": "78534935ca5e65bb10785793bb403b224f52b8e869cac36c0f26cfa9521ccfce"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "sailor",
+          "tris": 15660
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.00005778670310974121,
+            0.8828424345701933,
+            0.20376405864953995
+          ],
+          "radius": 0.9487753705322272
+        }
+      },
+      "crew/officer/stand": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 147168,
+            "sha256": "fd4cf9942f4ebd2f3ccdb76727c8d713731aab0b44a52ab5b990f1f1cfe0539c"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 36792,
+            "sha256": "58abd4d8e92e216da0841f20b934f4905c87710e6e25ae273b96f9e71a92e3d5"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 73584,
+            "sha256": "e860f1f261960359c728f3f9586e32d5fe2b2e362f7cb5d70021ba1c53b58002"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110376,
+            "sha256": "4db79c2277a152e8facefbf6d8e0429e76fd0431658076ba6434760d5a36c1fc"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110376,
+            "sha256": "3a483aede6f109e6bf40865c3cd17f25e8cf0695ae6a1b0f59d642f195ed0f26"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 9198,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110376,
+            "sha256": "cbd24347b98e04fcd565a5939b20db008630ec8bd0730e7c704ee147030e54fd"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 35583,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 71166,
+          "sha256": "18fcaad6585f2eae74ade342eff47574d4e6e872ea7242a213b340dde7b7d634"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "officer",
+          "tris": 11861
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.0003955066204071045,
+            0.8927555810660124,
+            0.08876093477010727
+          ],
+          "radius": 0.9359282322243779
+        }
+      },
+      "crew/pilot/stand": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 121200,
+            "sha256": "3deddb1fe6272907c268d7f504bdc85ab61ba4169753622af5f651187dd6e6d6"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 30300,
+            "sha256": "3c3055cc06e677565576a8d8769632ddf9d503fc4f85981d3e585f145d878ea6"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 60600,
+            "sha256": "a04ecab50b50cc42c85fadfe9e0b1fd75414dd280342b4456ae21ba7124a651c"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 90900,
+            "sha256": "e7b1df147121856acb5a6b82a6ef773c30705aa0ec6529a51e39b8fbaf8268dc"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 90900,
+            "sha256": "c99995812b200eae604211bc0376e5f8993d2495b44aa000e877f0c23a087302"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 7575,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 90900,
+            "sha256": "9ebf86ddf8b03915f5c9dc8423faba229b4292ee1a5074ee65b742c38886a434"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 26184,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 52368,
+          "sha256": "f5a8fa5f6c8e3d6383497be984e108c0c62143b738c0f2e37a3cb99a86e2aa9c"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "pilot",
+          "tris": 8728
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            0.0003540217876434326,
+            0.8973795167476055,
+            0.031718336045742035
+          ],
+          "radius": 0.9098947940309474
+        }
+      },
+      "crew/jetPilot/seated": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 247296,
+            "sha256": "dcb516b4c17257e847e8338d062f68bcb02f4f8320a3ddb442011f363c76c45d"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 61824,
+            "sha256": "c8e136ba4c949aad6c706a5f3dca6afeb6b0cd6ae99d130879e5f49d4f883b25"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 123648,
+            "sha256": "84050e1e1739107a866c7db021677b44eadcbbcab7a986115784db66d36555d2"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 185472,
+            "sha256": "be1b1193abaa68d153d6f57e22fb142f1e1f72707c1674707decdd3c8f13f2af"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 185472,
+            "sha256": "4b51dda85ba8d880c2231df88c914081af864ca8906a2fb0e2fedd5443d0268b"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 15456,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 185472,
+            "sha256": "00fb5b1d6950535eb28592e6ac054f64399668567e9df07041c0097377bf7365"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 41640,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 83280,
+          "sha256": "0312b5eef2668bbcbef8abc82e6927f7f1f69c979e483423e885653f22a6f431"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "jetPilot",
+          "tris": 13880
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.022698625922203064,
+            0.26875926554203033,
+            0.21565455198287964
+          ],
+          "radius": 0.8077659605441966
+        }
+      },
+      "crew/heloPilot/seated": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 159456,
+            "sha256": "bb34be2d6d9424b8bad7efcfca4bb8f7ff0a3857cba0702c108e79e57c926620"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 39864,
+            "sha256": "28e9a1cabc61cd9ce1572d9c865e8d03206a3d6997cef6145785927232b6502a"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 79728,
+            "sha256": "9ad630abe709135f2ae9e2c380782069f0be8ea73393e094e0e3f04e78d9f4bb"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 119592,
+            "sha256": "400d97f06d423dc23bd8d6e63a22f1c8b88bfaad13033f7362954074f6090f99"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 119592,
+            "sha256": "38550aa08af175e1b56138bdd94a0a1b1e8af5b779f1ff0473a53f085d2582ad"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 9966,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 119592,
+            "sha256": "0e3e0ca3b6b03edbe36694db5da2cde4ecca163ee85d297f4eef831faabbf2b3"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 32244,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 64488,
+          "sha256": "f6571196af4fc2225c1a59f4c13d2c7983d20a0f8a3a7b9f34a7e90de003c793"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "heloPilot",
+          "tris": 10748
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.022698625922203064,
+            0.2699732035398483,
+            0.21764744073152542
+          ],
+          "radius": 0.8077583269965894
+        }
+      },
+      "crew/deck/stand": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 130304,
+            "sha256": "a2070ba0da7e1e395d4f6b408aa879e590286d3712a1341b49e7579ff2635129"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 32576,
+            "sha256": "065ec7329dc205d019bdd75d35e885c9a99d2f02b64d99af4b58db2229529403"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 65152,
+            "sha256": "93b21c2547b256e79ad4c665b53ff5d7a855bf047b67b04225506db166a09994"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 97728,
+            "sha256": "be702261620d435e18bbe0c3374da64c36e5567f015034a4d17e3671582c6b88"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 97728,
+            "sha256": "eb8fbe3719a910486b0a43eca7aa5b7585c07a099c8a535e2afacbecbf6ae6b1"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 8144,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 97728,
+            "sha256": "335e149d5135ccff884b5642e4612b86e961b665827beac9a45499454940f359"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 29994,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 59988,
+          "sha256": "12ecb281d700f16ec87087d7051c52d72b4034be8819d42117486e183d0f7eed"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "deck",
+          "tris": 9998
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.008208096027374268,
+            0.8887767642736435,
+            0.29349588602781296
+          ],
+          "radius": 0.961754753301496
+        }
+      },
+      "crew/marine/seated": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 285600,
+            "sha256": "937752eeb0590f0d73d1b665f06ebdc2c99608f6a41210d8d279da84a2153343"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 71400,
+            "sha256": "b5601f066729f74877631e6a1dec7dc8e61f2abd4d681f5d6dea4c0793057473"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 142800,
+            "sha256": "6eeae1fab13d9dbbbd25b80e4107dfa42b1f017b0dd2ce53447557951477307a"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 214200,
+            "sha256": "7ed34b5e4d1e622a1573a5f3a29e3206e05c8af6f68ec430a93c9235374d808f"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 214200,
+            "sha256": "a6c53a5e1e0852386528984a56e58c3dfe2da936eedbda1bb6850e69368dd72a"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 17850,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 214200,
+            "sha256": "f7c7fcc2c8082a2aad0cf663d1f73b75b13267dec57725ca01f68f6541a2cebe"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 40296,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 80592,
+          "sha256": "ecc21e301c9e7e3930c4ecda0fd96dc91b9858a1e275f3f8af61eae3c53c11c4"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "tris": 13432
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            0.0000912696123123169,
+            0.29402054846286774,
+            0.2075265347957611
+          ],
+          "radius": 0.8295363356457076
+        }
+      },
+      "crew/tanker/seated": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 147904,
+            "sha256": "22bc67f1306fd6a0eceacd6642858a0fd0d0c963981c00a98b334db3246ada3f"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 36976,
+            "sha256": "99d6882507b3166d54bdd809d337e9861e0bcfdb3484aae62171576f42a47d8e"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 73952,
+            "sha256": "36344ea01820f416d3ffdc14216a82e5cffd786a52178cd510c560a652515c0e"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110928,
+            "sha256": "ed888f4cf8b9bc4841ad351a9e06c3044d2b2a994c4deea2a21bed4615866494"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110928,
+            "sha256": "bf5fe604bcd3d857627219330433b27310666b363475629e8ad342c8ff2eb62e"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 9244,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 110928,
+            "sha256": "b474d992513f501f13f44a3fc2198a2b73e7a273be380b46881b07756777b6e7"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 29136,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 58272,
+          "sha256": "727e66ecadb85642723b5d5b106ce3aab56416b8280320fcafc994395a45a9eb"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "crew",
+          "role": "tanker",
+          "tris": 9712
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.02298252284526825,
+            0.2655806988477707,
+            0.2176988124847412
+          ],
+          "radius": 0.8034692298006912
+        }
+      },
+      "default/deck": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 162320,
+            "sha256": "040b8ff51437ac261bfb72f1f95986ad05dea7c8f3cf68e9a8ed8f8ec2952079"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 40580,
+            "sha256": "433b365e0a4b4a5a81eec1b425dc5af02e8adea019278d28e1993b2045e0fa73"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 81160,
+            "sha256": "c8e22e1816db378641472cf7f66f1c110ada98249649bff2a7f3738c4465b9cf"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 121740,
+            "sha256": "a8edbf18925a99d23be7a72743cc0a45c681a34daf17a542c8205cc0df1c90c5"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 121740,
+            "sha256": "8c9169bbd9fd92c656ef46939524ec98fa94c081951cc760ba79101ee400f543"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 121740,
+            "sha256": "eb92410803ac9922bef77a7f18c0f10257ca9a15ada9172fca61f1b5b6435b1e"
+          },
+          "skinIndex": {
+            "type": "Uint16Array",
+            "count": 10145,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 81160,
+            "sha256": "0dde0c9662217bae2d28dc2686016f2611dbef08ffbc52fcf71ba88ffe04ad44"
+          },
+          "skinWeight": {
+            "type": "Float32Array",
+            "count": 10145,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 162320,
+            "sha256": "5c2baf0ee76bdfe12e59237eb79cc3a8ca31637ead562b5584d7c63ffff6e6dc"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 40365,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 80730,
+          "sha256": "263437e524b0c7e96364585a1e05eea16593c254dbadd62f887fe024df061153"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "near",
+          "role": "deck",
+          "tris": 13455
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.000005155801773071289,
+            0.8853788347914815,
+            -0.011415250599384308
+          ],
+          "radius": 0.9090108046665867
+        }
+      },
+      "default/civil": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 165488,
+            "sha256": "0a26985d952313b37b878ad8625a6aa33fdd9167a9b4770eb641bc8d47974800"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 41372,
+            "sha256": "b768a3740323ad0e4ce8f00c2d49ade5930ffc843c8fe7f746308cef63076674"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 82744,
+            "sha256": "168d4d3521d6d8c9e3e920236b6e8bf6cf91cf1db8b731ab88b094bf74ad7d0f"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 124116,
+            "sha256": "aa2bad99a926136278592f766ad97d1decbb90accee3ca711ac9d918fe68ed25"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 124116,
+            "sha256": "faa4d7577684d0fac919a5d8ba093e7b248b0e93bcde68fb79b88d94cbf07ea8"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 124116,
+            "sha256": "f212c36098022b382cadfe6c16aa18c95f998e83f6a25b6e128f6554fb1e39e2"
+          },
+          "skinIndex": {
+            "type": "Uint16Array",
+            "count": 10343,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 82744,
+            "sha256": "08f9c229ffe6fa2d823ba043921e00b385e9738f48dae397b0e6242d248ec474"
+          },
+          "skinWeight": {
+            "type": "Float32Array",
+            "count": 10343,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 165488,
+            "sha256": "a0aa348d3cb914f6bb878b8a845703a23ecd384e7e7637ec9f4784988fae7baa"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 42636,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 85272,
+          "sha256": "9ba80b5e175dcec426b5e93f05acd3916413a5830f75b6fb282b3498c30ab39b"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "near",
+          "role": "civil",
+          "tris": 14212
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.000005155801773071289,
+            0.8971608385909349,
+            -0.018854618072509766
+          ],
+          "radius": 0.9129395361844791
+        }
+      },
+      "default/sailor": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 193664,
+            "sha256": "a08d73dcb2612f31b6e217821237e67ddf5d7d0e660f2af1ec84f46817f81161"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 48416,
+            "sha256": "6954d60e8d1089ced81db1cf07519757c8578acd95e0ef566b550e1c78ac2ddd"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 96832,
+            "sha256": "8379fbd8425dbffd36010592191e35e2928664741f9af3d8319bb78766584c97"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 145248,
+            "sha256": "8b306bf0f281d17669dfb542f046f3df0e6e1295b80e7e541d9cdc09fe7ee00a"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 145248,
+            "sha256": "79dd87694cb5637819c91a394d650314feeedf175c7ebdbd5a96f4ee57a54f78"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 145248,
+            "sha256": "9c3cedf7fc8527bcb05a5a222c5b5a3e865c476c9708f78871293176f9cbee09"
+          },
+          "skinIndex": {
+            "type": "Uint16Array",
+            "count": 12104,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 96832,
+            "sha256": "26169e587ff1f9307ba8e1ca732b05c0f555b9ff22f6566782117e6b3109afce"
+          },
+          "skinWeight": {
+            "type": "Float32Array",
+            "count": 12104,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 193664,
+            "sha256": "3bdd96fab2fe9ae89b2895d131e53dd03f3d59dbdb4444fb43a1a4c35a9d02cf"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 53598,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 107196,
+          "sha256": "beb4acc9a2ce07f29df4dff3fa8fb94976f29ba13cbdb36b9f1b0c8d90306014"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "near",
+          "role": "sailor",
+          "tris": 17866
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.000005155801773071289,
+            0.8903646573890001,
+            -0.018854618072509766
+          ],
+          "radius": 0.9062132932638414
+        }
+      },
+      "default/heloPilot": {
+        "attributes": {
+          "aFig": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 184608,
+            "sha256": "9078982c24146c663e721fb37928c7516f301bf3be99a83cffc2ff8a990148a6"
+          },
+          "aPaint": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 1,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 46152,
+            "sha256": "e5b156806ea2c6f9ede44dd21c873ea59d7b4f1d67f0a51ee4cef09446e735e2"
+          },
+          "aRM": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 2,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 92304,
+            "sha256": "519078f717eaa56008dadc2cc7e0918f1be74a59ac36addb2420e65e9d8da2d6"
+          },
+          "color": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 138456,
+            "sha256": "af2376333f9b21951e92824f14ecdf64190834878f13d40fa5b5d6f74ceaab65"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 138456,
+            "sha256": "e291b31a4f8695286fbdb40a9bab2d150038e567b663cfdb61e0c550969400e1"
+          },
+          "position": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 3,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 138456,
+            "sha256": "5bdcb128f428e7895cbcc143ab88b9011f095866775463fd4c0e99147c495366"
+          },
+          "skinIndex": {
+            "type": "Uint16Array",
+            "count": 11538,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 92304,
+            "sha256": "1af8dd221f70584c66ff596fa3a440b9724fbcb960f00f55aaa86af78e7a8d20"
+          },
+          "skinWeight": {
+            "type": "Float32Array",
+            "count": 11538,
+            "itemSize": 4,
+            "normalized": false,
+            "usage": 35044,
+            "stride": null,
+            "offset": null,
+            "meshPerAttribute": null,
+            "bytes": 184608,
+            "sha256": "2fa426558b2fd3cde3dd16c4d2d9c409fb2563a2c8e4c8e75e6a247ed73dd2b3"
+          }
+        },
+        "index": {
+          "type": "Uint16Array",
+          "count": 41631,
+          "itemSize": 1,
+          "normalized": false,
+          "usage": 35044,
+          "stride": null,
+          "offset": null,
+          "meshPerAttribute": null,
+          "bytes": 83262,
+          "sha256": "83ea451af7bc785b3dfceaad3716cc14a0de68c7023c3f5c55126ba731b51c7f"
+        },
+        "morphAttributes": {},
+        "morphTargetsRelative": false,
+        "groups": [],
+        "drawRange": {
+          "count": "Infinity",
+          "start": 0
+        },
+        "userData": {
+          "lod": "near",
+          "role": "heloPilot",
+          "tris": 13877
+        },
+        "boundingBox": null,
+        "boundingSphere": {
+          "center": [
+            -0.000005155801773071289,
+            0.897887883707881,
+            -0.03125607967376709
+          ],
+          "radius": 0.9325126678990671
+        }
+      }
+    },
+    "materials": {
+      "default": {
+        "properties": {
+          "blendColor": 0,
+          "color": 16777215,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metalness": 0,
+          "name": "RKfig/person",
+          "roughness": 0.9,
+          "type": "MeshStandardMaterial",
+          "userData": {
+            "lp": {
+              "lpCam": {
+                "value": [
+                  {
+                    "b": 0.08437621153575764,
+                    "g": 0.24228112245478564,
+                    "isColor": true,
+                    "r": 0.19461783043107173
+                  },
+                  {
+                    "b": 0.033104766565152086,
+                    "g": 0.09530746662221588,
+                    "isColor": true,
+                    "r": 0.06847816983662762
+                  },
+                  {
+                    "b": 0.030713443727452196,
+                    "g": 0.07036009568874305,
+                    "isColor": true,
+                    "r": 0.10702310296918527
+                  },
+                  {
+                    "b": 0.00972121731707524,
+                    "g": 0.015208514418949472,
+                    "isColor": true,
+                    "r": 0.013702083043526807
+                  }
+                ]
+              },
+              "lpMit": {
+                "value": [
+                  {
+                    "b": 0.054480276435339814,
+                    "g": 0.19806931954941637,
+                    "isColor": true,
+                    "r": 0.158960835050774
+                  },
+                  {
+                    "b": 0.04231141061442144,
+                    "g": 0.12477181755144427,
+                    "isColor": true,
+                    "r": 0.09084171117479915
+                  },
+                  {
+                    "b": 0.02217388478862708,
+                    "g": 0.06480326668529614,
+                    "isColor": true,
+                    "r": 0.04518620437910499
+                  },
+                  {
+                    "b": 0.012983032338510335,
+                    "g": 0.030713443727452196,
+                    "isColor": true,
+                    "r": 0.024157632443547246
+                  }
+                ]
+              },
+              "lpPlain": {
+                "value": 0
+              },
+              "lpSeed": {
+                "value": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              },
+              "lpSkin": {
+                "value": {
+                  "b": 1,
+                  "g": 1,
+                  "isColor": true,
+                  "r": 1
+                }
+              }
+            }
+          },
+          "vertexColors": true
+        },
+        "programKey": "lp-person-v2",
+        "vertex": "c10cf509395e311925e09a7e59866f2ac06dda0bc7605a5d2d99073f9f271688",
+        "fragment": "00ec7f7010ca381ba89ba48b8fa7a3d5e0722a4cad605829896f1ae57999f694",
+        "uniforms": {
+          "lpCam": {
+            "value": [
+              {
+                "b": 0.08437621153575764,
+                "g": 0.24228112245478564,
+                "isColor": true,
+                "r": 0.19461783043107173
+              },
+              {
+                "b": 0.033104766565152086,
+                "g": 0.09530746662221588,
+                "isColor": true,
+                "r": 0.06847816983662762
+              },
+              {
+                "b": 0.030713443727452196,
+                "g": 0.07036009568874305,
+                "isColor": true,
+                "r": 0.10702310296918527
+              },
+              {
+                "b": 0.00972121731707524,
+                "g": 0.015208514418949472,
+                "isColor": true,
+                "r": 0.013702083043526807
+              }
+            ]
+          },
+          "lpMit": {
+            "value": [
+              {
+                "b": 0.054480276435339814,
+                "g": 0.19806931954941637,
+                "isColor": true,
+                "r": 0.158960835050774
+              },
+              {
+                "b": 0.04231141061442144,
+                "g": 0.12477181755144427,
+                "isColor": true,
+                "r": 0.09084171117479915
+              },
+              {
+                "b": 0.02217388478862708,
+                "g": 0.06480326668529614,
+                "isColor": true,
+                "r": 0.04518620437910499
+              },
+              {
+                "b": 0.012983032338510335,
+                "g": 0.030713443727452196,
+                "isColor": true,
+                "r": 0.024157632443547246
+              }
+            ]
+          },
+          "lpPlain": {
+            "value": 0
+          },
+          "lpSeed": {
+            "value": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          "lpSkin": {
+            "value": {
+              "b": 1,
+              "g": 1,
+              "isColor": true,
+              "r": 1
+            }
+          }
+        }
+      },
+      "plain": {
+        "properties": {
+          "blendColor": 0,
+          "color": 16777215,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metalness": 0,
+          "name": "RKfig/person",
+          "roughness": 0.9,
+          "type": "MeshStandardMaterial",
+          "userData": {
+            "lp": {
+              "lpCam": {
+                "value": [
+                  {
+                    "b": 0.04373502925049377,
+                    "g": 0.09758734713304495,
+                    "isColor": true,
+                    "r": 0.09084171117479915
+                  },
+                  {
+                    "b": 0.04231141061442144,
+                    "g": 0.0865004620280852,
+                    "isColor": true,
+                    "r": 0.08021982030622662
+                  },
+                  {
+                    "b": 0.0343398068028541,
+                    "g": 0.07227185067438519,
+                    "isColor": true,
+                    "r": 0.06847816983662762
+                  },
+                  {
+                    "b": 0.051269458367115384,
+                    "g": 0.11193242782769693,
+                    "isColor": true,
+                    "r": 0.10461648408208657
+                  }
+                ]
+              },
+              "lpMit": {
+                "value": [
+                  {
+                    "b": 0.054480276435339814,
+                    "g": 0.19806931954941637,
+                    "isColor": true,
+                    "r": 0.158960835050774
+                  },
+                  {
+                    "b": 0.04231141061442144,
+                    "g": 0.12477181755144427,
+                    "isColor": true,
+                    "r": 0.09084171117479915
+                  },
+                  {
+                    "b": 0.02217388478862708,
+                    "g": 0.06480326668529614,
+                    "isColor": true,
+                    "r": 0.04518620437910499
+                  },
+                  {
+                    "b": 0.012983032338510335,
+                    "g": 0.030713443727452196,
+                    "isColor": true,
+                    "r": 0.024157632443547246
+                  }
+                ]
+              },
+              "lpPlain": {
+                "value": 1
+              },
+              "lpSeed": {
+                "value": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              },
+              "lpSkin": {
+                "value": {
+                  "b": 1,
+                  "g": 1,
+                  "isColor": true,
+                  "r": 1
+                }
+              }
+            }
+          },
+          "vertexColors": true
+        },
+        "programKey": "lp-person-v2",
+        "vertex": "c10cf509395e311925e09a7e59866f2ac06dda0bc7605a5d2d99073f9f271688",
+        "fragment": "00ec7f7010ca381ba89ba48b8fa7a3d5e0722a4cad605829896f1ae57999f694",
+        "uniforms": {
+          "lpCam": {
+            "value": [
+              {
+                "b": 0.04373502925049377,
+                "g": 0.09758734713304495,
+                "isColor": true,
+                "r": 0.09084171117479915
+              },
+              {
+                "b": 0.04231141061442144,
+                "g": 0.0865004620280852,
+                "isColor": true,
+                "r": 0.08021982030622662
+              },
+              {
+                "b": 0.0343398068028541,
+                "g": 0.07227185067438519,
+                "isColor": true,
+                "r": 0.06847816983662762
+              },
+              {
+                "b": 0.051269458367115384,
+                "g": 0.11193242782769693,
+                "isColor": true,
+                "r": 0.10461648408208657
+              }
+            ]
+          },
+          "lpMit": {
+            "value": [
+              {
+                "b": 0.054480276435339814,
+                "g": 0.19806931954941637,
+                "isColor": true,
+                "r": 0.158960835050774
+              },
+              {
+                "b": 0.04231141061442144,
+                "g": 0.12477181755144427,
+                "isColor": true,
+                "r": 0.09084171117479915
+              },
+              {
+                "b": 0.02217388478862708,
+                "g": 0.06480326668529614,
+                "isColor": true,
+                "r": 0.04518620437910499
+              },
+              {
+                "b": 0.012983032338510335,
+                "g": 0.030713443727452196,
+                "isColor": true,
+                "r": 0.024157632443547246
+              }
+            ]
+          },
+          "lpPlain": {
+            "value": 1
+          },
+          "lpSeed": {
+            "value": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          "lpSkin": {
+            "value": {
+              "b": 1,
+              "g": 1,
+              "isColor": true,
+              "r": 1
+            }
+          }
+        }
+      },
+      "crew": {
+        "properties": {
+          "blendColor": 0,
+          "color": 16777215,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metalness": 0,
+          "name": "RKfig/person",
+          "roughness": 0.9,
+          "type": "MeshStandardMaterial",
+          "userData": {
+            "lp": {
+              "lpCam": {
+                "value": [
+                  {
+                    "b": 0.04373502925049377,
+                    "g": 0.09758734713304495,
+                    "isColor": true,
+                    "r": 0.09084171117479915
+                  },
+                  {
+                    "b": 0.04231141061442144,
+                    "g": 0.0865004620280852,
+                    "isColor": true,
+                    "r": 0.08021982030622662
+                  },
+                  {
+                    "b": 0.0343398068028541,
+                    "g": 0.07227185067438519,
+                    "isColor": true,
+                    "r": 0.06847816983662762
+                  },
+                  {
+                    "b": 0.051269458367115384,
+                    "g": 0.11193242782769693,
+                    "isColor": true,
+                    "r": 0.10461648408208657
+                  }
+                ]
+              },
+              "lpMit": {
+                "value": [
+                  {
+                    "b": 0.054480276435339814,
+                    "g": 0.19806931954941637,
+                    "isColor": true,
+                    "r": 0.158960835050774
+                  },
+                  {
+                    "b": 0.04231141061442144,
+                    "g": 0.12477181755144427,
+                    "isColor": true,
+                    "r": 0.09084171117479915
+                  },
+                  {
+                    "b": 0.02217388478862708,
+                    "g": 0.06480326668529614,
+                    "isColor": true,
+                    "r": 0.04518620437910499
+                  },
+                  {
+                    "b": 0.012983032338510335,
+                    "g": 0.030713443727452196,
+                    "isColor": true,
+                    "r": 0.024157632443547246
+                  }
+                ]
+              },
+              "lpPlain": {
+                "value": 1
+              },
+              "lpSeed": {
+                "value": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              },
+              "lpSkin": {
+                "value": {
+                  "b": 1,
+                  "g": 1,
+                  "isColor": true,
+                  "r": 1
+                }
+              }
+            }
+          },
+          "vertexColors": true
+        },
+        "programKey": "lp-person-v2",
+        "vertex": "c10cf509395e311925e09a7e59866f2ac06dda0bc7605a5d2d99073f9f271688",
+        "fragment": "00ec7f7010ca381ba89ba48b8fa7a3d5e0722a4cad605829896f1ae57999f694",
+        "uniforms": {
+          "lpCam": {
+            "value": [
+              {
+                "b": 0.04373502925049377,
+                "g": 0.09758734713304495,
+                "isColor": true,
+                "r": 0.09084171117479915
+              },
+              {
+                "b": 0.04231141061442144,
+                "g": 0.0865004620280852,
+                "isColor": true,
+                "r": 0.08021982030622662
+              },
+              {
+                "b": 0.0343398068028541,
+                "g": 0.07227185067438519,
+                "isColor": true,
+                "r": 0.06847816983662762
+              },
+              {
+                "b": 0.051269458367115384,
+                "g": 0.11193242782769693,
+                "isColor": true,
+                "r": 0.10461648408208657
+              }
+            ]
+          },
+          "lpMit": {
+            "value": [
+              {
+                "b": 0.054480276435339814,
+                "g": 0.19806931954941637,
+                "isColor": true,
+                "r": 0.158960835050774
+              },
+              {
+                "b": 0.04231141061442144,
+                "g": 0.12477181755144427,
+                "isColor": true,
+                "r": 0.09084171117479915
+              },
+              {
+                "b": 0.02217388478862708,
+                "g": 0.06480326668529614,
+                "isColor": true,
+                "r": 0.04518620437910499
+              },
+              {
+                "b": 0.012983032338510335,
+                "g": 0.030713443727452196,
+                "isColor": true,
+                "r": 0.024157632443547246
+              }
+            ]
+          },
+          "lpPlain": {
+            "value": 1
+          },
+          "lpSeed": {
+            "value": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          "lpSkin": {
+            "value": {
+              "b": 1,
+              "g": 1,
+              "isColor": true,
+              "r": 1
+            }
+          }
+        }
+      }
+    },
+    "limbShaders": {
+      "pose": "d344265feff60ea09e8471769f279af3394cb935f401f8cc824df42effaf3ade",
+      "walk": "f12f691a12a2903d8705e700a54323169581373e0cea8b316219ee93ba01e54a"
+    },
+    "roles": [
+      "civil",
+      "deck",
+      "heloPilot",
+      "jetPilot",
+      "marine",
+      "officer",
+      "pilot",
+      "sailor",
+      "tanker"
+    ]
+  },
+  "baseline": null
+}

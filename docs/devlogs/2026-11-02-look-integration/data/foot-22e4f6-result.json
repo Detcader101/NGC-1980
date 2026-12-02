@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 2,
+  "name": "foot",
+  "query": "?debug&auto",
+  "seed": null,
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "sceneSha256": "020d3b5861817fdca160c70d546096d59afd2544e3dba22ab0af807cc28b9f65",
+  "command": [
+    "/home/jayjay/.local/opt/node-v22.23.3-linux-x64/bin/node",
+    "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/snap.mjs",
+    "scenes/foot.mjs"
+  ],
+  "rendererMode": "swiftshader",
+  "host": {
+    "platform": "linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logicalCpus": 32,
+    "memoryGiB": 15.2,
+    "node": "v22.23.3"
+  },
+  "source": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "url": "http://127.0.0.1:42081/?debug&auto",
+  "ok": true,
+  "browser": "/home/jayjay/.cache/chs/chrome.sh",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "fps": "3 fps  ·  res 45%",
+  "shots": [
+    {
+      "name": "out-on-deck-first-person",
+      "file": "01-out-on-deck-first-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 81.1,
+      "litFraction": 0.9195,
+      "colors": 429
+    },
+    {
+      "name": "out-on-deck-third-person",
+      "file": "02-out-on-deck-third-person.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 77.3,
+      "litFraction": 0.9453,
+      "colors": 478
+    },
+    {
+      "name": "walking-the-deck-under-way",
+      "file": "03-walking-the-deck-under-way.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 75.1,
+      "litFraction": 0.9612,
+      "colors": 432
+    },
+    {
+      "name": "on-the-island-roof",
+      "file": "04-on-the-island-roof.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 78.2,
+      "litFraction": 0.9879,
+      "colors": 481
+    },
+    {
+      "name": "swimming-beside-the-hull",
+      "file": "05-swimming-beside-the-hull.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 88,
+      "litFraction": 0.998,
+      "colors": 300
+    },
+    {
+      "name": "stern-ladder",
+      "file": "06-stern-ladder.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 57.4,
+      "litFraction": 0.9736,
+      "colors": 342
+    },
+    {
+      "name": "on-the-home-pad",
+      "file": "07-on-the-home-pad.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 96.9,
+      "litFraction": 0.9861,
+      "colors": 385
+    },
+    {
+      "name": "at-the-huey-door",
+      "file": "08-at-the-huey-door.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 64.2,
+      "litFraction": 0.918,
+      "colors": 417
+    },
+    {
+      "name": "took-off-again",
+      "file": "09-took-off-again.png",
+      "w": 1280,
+      "h": 720,
+      "meanLuma": 87.1,
+      "litFraction": 0.9953,
+      "colors": 433
+    }
+  ],
+  "clips": [],
+  "benchmarks": [],
+  "evals": [
+    {
+      "expr": "(window.__F = {\n    W: () => __G.foot.W,\n    loc: () => { const c = __G.war.carrier, W = __G.foot.W; const s = __G.GR.toShip(c, W.x, W.y, W.z); return { x: +s.x.toFixed(2), z: +s.z.toFixed(2), y: +s.y.toFixed(2) }; },\n    state: () => { const W = __G.foot.W, c = __G.war.carrier; return { craft: __G.G.craft, x: +W.x.toFixed(1), y: +W.y.toFixed(2), z: +W.z.toFixed(1), plat: W.plat ? W.plat.type : null, swim: W.swim, ladder: !!W.ladder, stance: W.stance, surface: W.surface, onGround: W.onGround, ship: [+c.p.x.toFixed(1), +c.p.z.toFixed(1), +c.yaw.toFixed(3)], alive: __G.foot.alive }; },\n    place: (lx, lz, yawRel) => { const c = __G.war.carrier, w = __G.GR.toWorld(c, lx, lz); return __G.foot.spawnAt({ x: w.x, y: c.p.y + 8, z: w.z, yaw: c.yaw + yawRel }); },\n  }, 1)",
+      "value": 1
+    },
+    {
+      "expr": "__F.state()",
+      "value": {
+        "craft": "foot",
+        "x": -1170.1,
+        "y": 8,
+        "z": 2216.9,
+        "plat": "carrier",
+        "swim": false,
+        "ladder": false,
+        "stance": "stand",
+        "surface": "deck",
+        "onGround": true,
+        "ship": [
+          -1140,
+          2220,
+          -1.571
+        ],
+        "alive": true
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__G.marine.S.yaw + 2.2, -0.05), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; __G.war.orderCarrier(c.p.x - Math.sin(c.yaw + 0.8) * 600, c.p.z - Math.cos(c.yaw + 0.8) * 600); window.__l0 = __F.loc(); window.__s0 = [c.p.x, c.p.z, c.yaw]; return __l0; })()",
+      "value": {
+        "x": -3.1,
+        "z": 30.11,
+        "y": 8
+      }
+    },
+    {
+      "expr": "({ before: __l0, after: __F.loc(), state: __F.state() })",
+      "value": {
+        "before": {
+          "x": -3.1,
+          "z": 30.11,
+          "y": 8
+        },
+        "after": {
+          "x": -3.09,
+          "z": 30.11,
+          "y": 7.99
+        },
+        "state": {
+          "craft": "foot",
+          "x": -1157.2,
+          "y": 8.17,
+          "z": 2225.2,
+          "plat": "carrier",
+          "swim": false,
+          "ladder": false,
+          "stance": "stand",
+          "surface": "deck",
+          "onGround": true,
+          "ship": [
+            -1127.9,
+            2217.7,
+            -1.229
+          ],
+          "alive": true
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw, 0), __G.marine.view = 'first', window.__l1 = __F.loc(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ from: __l1, to: __F.loc(), state: __F.state() })",
+      "value": {
+        "from": {
+          "x": -3.09,
+          "z": 30.11,
+          "y": 7.99
+        },
+        "to": {
+          "x": -3.09,
+          "z": 21.87,
+          "y": 8
+        },
+        "state": {
+          "craft": "foot",
+          "x": -1138.1,
+          "y": 8.1,
+          "z": 2219.2,
+          "plat": "carrier",
+          "swim": false,
+          "ladder": false,
+          "stance": "stand",
+          "surface": "deck",
+          "onGround": true,
+          "ship": [
+            -1116.9,
+            2213.1,
+            -1.159
+          ],
+          "alive": true
+        }
+      }
+    },
+    {
+      "expr": "(() => { const L = __G.war.carrier.parts.ladders[0]; __F.place(L.lx - 2.4, L.lz, -Math.PI / 2); return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__F.state()",
+      "value": {
+        "craft": "foot",
+        "x": -1101.6,
+        "y": 7.89,
+        "z": 2214.5,
+        "plat": "carrier",
+        "swim": false,
+        "ladder": true,
+        "stance": "stand",
+        "surface": "deck",
+        "onGround": false,
+        "ship": [
+          -1106.1,
+          2208.4,
+          -1.159
+        ],
+        "alive": true
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + Math.PI, 0), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw - Math.PI / 2, 0), 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ loc: __F.loc(), state: __F.state() })",
+      "value": {
+        "loc": {
+          "x": 8.66,
+          "z": 0.55,
+          "y": 21.33
+        },
+        "state": {
+          "craft": "foot",
+          "x": -1033,
+          "y": 21.34,
+          "z": 2185.7,
+          "plat": "carrier",
+          "swim": false,
+          "ladder": false,
+          "stance": "stand",
+          "surface": "deck",
+          "onGround": true,
+          "ship": [
+            -1035.9,
+            2177.7,
+            -1.159
+          ],
+          "alive": true
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.aim(__G.war.carrier.yaw + Math.PI * 0.75, -0.35), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__F.place(-11, 30, Math.PI / 2), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__F.state()",
+      "value": {
+        "craft": "foot",
+        "x": -1043.3,
+        "y": 0.11,
+        "z": 2162.2,
+        "plat": null,
+        "swim": true,
+        "ladder": false,
+        "stance": "stand",
+        "surface": "water",
+        "onGround": false,
+        "ship": [
+          -1007.5,
+          2165.3,
+          -1.159
+        ],
+        "alive": true
+      }
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier; c.path = []; c.goal = null; c.speed = 0; c.v.set(0, 0, 0); const w = __G.GR.toWorld(c, -7, 62); const W = __G.foot.W; W.x = w.x; W.z = w.z; W.y = -1.3; __G.marine.aim(c.yaw, 0); W.vx = W.vz = 0; W.plat = null; W.loc = null; return 1; })()",
+      "value": 1
+    },
+    {
+      "expr": "__F.state()",
+      "value": {
+        "craft": "foot",
+        "x": -1052.1,
+        "y": -1.3,
+        "z": 2177.1,
+        "plat": "carrier",
+        "swim": false,
+        "ladder": true,
+        "stance": "stand",
+        "surface": "water",
+        "onGround": false,
+        "ship": [
+          -993.2,
+          2159,
+          -1.159
+        ],
+        "alive": true
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'third', 1)",
+      "value": 1
+    },
+    {
+      "expr": "({ loc: __F.loc(), state: __F.state() })",
+      "value": {
+        "loc": {
+          "x": -7,
+          "z": 58.99,
+          "y": 8
+        },
+        "state": {
+          "craft": "foot",
+          "x": -1050.1,
+          "y": 8.06,
+          "z": 2176.2,
+          "plat": "carrier",
+          "swim": false,
+          "ladder": false,
+          "stance": "stand",
+          "surface": "deck",
+          "onGround": true,
+          "ship": [
+            -993.2,
+            2159,
+            -1.159
+          ],
+          "alive": true
+        }
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const p = __G.PAD; return __G.foot.spawnAt({ x: p.x + 16, y: p.h, z: p.z, yaw: Math.PI / 2 }); })()",
+      "value": true
+    },
+    {
+      "expr": "__F.state()",
+      "value": {
+        "craft": "foot",
+        "x": -1496.3,
+        "y": 9,
+        "z": 1530,
+        "plat": null,
+        "swim": false,
+        "ladder": false,
+        "stance": "stand",
+        "surface": "road",
+        "onGround": true,
+        "ship": [
+          -993.2,
+          2159,
+          -1.159
+        ],
+        "alive": true
+      }
+    },
+    {
+      "expr": "(__G.marine.view = 'third', __G.marine.aim(__G.marine.S.yaw + Math.PI, 0), 1)",
+      "value": 1
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'prone' })",
+      "value": true
+    },
+    {
+      "expr": "({ kind: __G.PL.kind, hitR: __G.PL.hitR, detect: __G.PL.detect, sight: __G.PL.sight, capTime: __G.PL.capTime, landed: __G.PL.landed, alive: __G.PL.alive })",
+      "value": {
+        "kind": "foot",
+        "hitR": 0.35,
+        "detect": 0.18,
+        "sight": 110,
+        "capTime": 12,
+        "landed": true,
+        "alive": true
+      }
+    },
+    {
+      "expr": "__G.marine.input({ stance: 'stand' })",
+      "value": true
+    },
+    {
+      "expr": "(() => { const W = __G.foot.W, M = __G.marine.M; M.restore(); M.log.length = 0; __G.hurtPlayer(0.2, 'HIT', { x: W.x, y: W.y + 1.3, z: W.z }, { x: 50, y: 0, z: 0 }, 'b'); __G.hurtPlayer(0.2, 'HIT', { x: W.x + 0.1, y: W.y + 0.45, z: W.z }, { x: 50, y: 0, z: 0 }, 'b'); return { hits: M.log.filter(e => e.type === 'hit').map(e => e.region + '/' + e.zone + ' ' + e.hp + (e.penetrated ? '' : ' (armour)')), alive: __G.foot.alive, blood: M.vitals().bloodMl }; })()",
+      "value": {
+        "hits": [
+          "thorax/chest 43.7",
+          "legR/thigh 48.2"
+        ],
+        "alive": true,
+        "blood": 5250
+      }
+    },
+    {
+      "expr": "(__G.marine.M.restore(), 1)",
+      "value": 1
+    },
+    {
+      "expr": "(__G.marine.view = 'first', 1)",
+      "value": 1
+    },
+    {
+      "expr": "(() => { const c = __G.war.carrier, d = __G.crafts.toWorld(__G.heliC, [2.6, -1.84, -1.9]); return __G.foot.spawnAt({ x: d.x, y: c.p.y + 8, z: d.z, yaw: d.yaw + Math.PI / 2 }); })()",
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent",
+      "value": "Y: GET IN THE UH-1H HUEY  (PILOT)"
+    },
+    {
+      "expr": "({ agl: __G.H.agl, alive: __G.Z.alive, craft: __G.G.craft })",
+      "value": {
+        "agl": 4.537684876940636,
+        "alive": true,
+        "craft": "heli"
+      }
+    }
+  ],
+  "expects": [
+    {
+      "expr": "__G.G.craft === 'foot' && __G.foot.exists && __G.foot.W.plat === __G.war.carrier",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__G.foot.W.x - __G.H.pos.x, __G.foot.W.z - __G.H.pos.z) < 5",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.hypot(__F.loc().x - __l0.x, __F.loc().z - __l0.z) < 0.15 && Math.abs(__F.loc().y - 8) < 0.1 && __G.foot.W.onGround",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__F.loc().x - __l1.x) < 1 && __G.foot.W.plat === __G.war.carrier",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__F.loc().y - 21.33) < 0.2 && __G.foot.W.onGround",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "Math.abs(__G.foot.W.y - __G.war.deckY(__G.foot.W.x, __G.foot.W.z)) < 0.1 && __G.foot.W.plat === __G.war.carrier",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.foot.W.onGround && Math.abs(__G.foot.W.y - __G.PAD.h) < 0.3 && __G.foot.W.surface === 'road'",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.PL.kind === 'foot' && __G.PL.hitR < 0.4 && __G.PL.detect < 0.25 && __G.PL.landed && __G.PL.capTime === 12",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "(() => { const hs = __G.marine.M.log.filter(e => e.type === 'hit'); return hs.length === 2 && hs[0].region === 'thorax' && hs[1].region.startsWith('leg') && __G.foot.alive; })()",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "document.getElementById('hint').textContent.startsWith('Y: GET IN THE UH-1H')",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.G.craft === 'heli' && !__G.foot.exists",
+      "ok": true,
+      "value": true
+    },
+    {
+      "expr": "__G.Z.alive && __G.H.agl > 4",
+      "ok": true,
+      "value": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "startedAt": "2026-11-02T12:37:56.316Z",
+  "servedSource": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "sourceQualification": "Owned server serves the fingerprinted local game tree.",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "final": {
+    "mode": "zarch",
+    "state": "play"
+  },
+  "sourceEnd": {
+    "root": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library",
+    "commit": "69d3b3111609eb2dcabf70e28b23a2af1fdfef35",
+    "branch": "ngc/shader-library",
+    "gameTree": "3bb29139f0c1e6184b1e775379814bf864c7f9bf",
+    "gameSha256": "f48d5911b7aa1b79b35892e2b29a22da1f552163494e36cbcba219b004517166",
+    "dirty": false,
+    "status": ""
+  },
+  "summary": "PASS: 12/12 expects, 0 page errors, 0 console errors",
+  "durationMs": 800776,
+  "runDir": "/home/jayjay/thrust-zarch/.claude/worktrees/shader-library/tools/runs/2026-11-02_12-37-56-foot"
+}

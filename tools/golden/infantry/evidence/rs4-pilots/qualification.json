@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "implementation_commit": "e6a21fc8cd2b86276c1926dd449aa3e807e0b313",
+  "source_dependencies_commit": "61779daa",
+  "branch": "ngc/native-infantry-rs4",
+  "branch_base": "edbe1816b7ff65253cbc34889cef4b06214fcd2f",
+  "parent_qualified": "f346b43375f98383a4d971f92eb904f1c9d7002b",
+  "source_sha256": {
+    "docs/ngc1980/findings/native-infantry.md": "abdc94d4cae833cdaef0e32f93e7abbae0d9c3a640d2155828918beebe706d35",
+    "native/Cargo.lock": "8c5a8f3743edb739f18e3bfafba166b7d9af6d905db8817486322c23ef872987",
+    "native/crates/ngc-infantry/Cargo.toml": "f5bafc590dbb0b1538f41fdd0eca6ce33900ac5f9d1b2f1e607214e21a9dd66d",
+    "native/crates/ngc-infantry/src/crewfig.rs": "24a916aba49b783d2ff3f48d611ed6cf3b92d2f1504196564ebfb7065282f7b0",
+    "native/crates/ngc-infantry/src/figgeo.rs": "e151ac7229cfb6d90a1feadbe41717f3a7f52c1d53666d6396fff429e50c1bdd",
+    "native/crates/ngc-infantry/src/handkit.rs": "b75f43726dd461056e1eeb5aa4f175784248c44b5edec31f886034e43f85a686",
+    "native/crates/ngc-infantry/src/headbank.data.json": "f97fce797c310ef306f6e0b0bc98f27c8bff5cc36e215114a36d1bf2015ccf5f",
+    "native/crates/ngc-infantry/src/humanfig.data.json": "02b20f38ff98130f92ffc226664e649c849f7991905d6813b2b98f993d6f21f9",
+    "native/crates/ngc-infantry/src/humanfig.rs": "5d38ac68f08e76b8f290dbd526b4c32dc0127a3c56dda02de7aed644dc62a7f2",
+    "native/crates/ngc-infantry/src/lib.rs": "6175f7d87680f7f5f0ac85474f8bb13cb2ee7d5f14cde85aaaf7ea5cc0d59660",
+    "native/crates/ngc-infantry/src/meshkit.rs": "ebae67d960092875c547ea3a8dfd49fa831f2a96f5ebe4295356f5dbbf625fdd",
+    "native/crates/ngc-infantry/src/sdfmesh.rs": "dfea3f2c88f5b9a821c23d9a007e7d18fabc0ebf1426859e1419a2356fb24c70",
+    "native/crates/ngc-infantry/src/sdfsimplify.rs": "7a7cecd185dc6536ed87bace04a7023228ae4d39c4211dd60476027c86c31c61",
+    "native/crates/ngc-infantry/tests/common/figure_fixture.rs": "ba5dd562b3fdd861440f7b804a5ecccb6e804b3665cdb7ebc2e0dec5a62a035a",
+    "native/crates/ngc-infantry/tests/figgeo.rs": "46bbc67d55a3bca1d3090f235c2f77e4575f0fbed07c7e9d5b1f02c7be2ff41a",
+    "native/crates/ngc-infantry/tests/huey_pilots.rs": "c0a10d4067b08cff6308f5c39eee73369366aa2b9da86ee4046e0ab58cb0d523",
+    "native/crates/ngc-infantry/tests/humanfig.rs": "4893d0dcfcd59bdc3bb0e037285b835fc69d15e5fd64be37842dc7c78b59eef0",
+    "native/crates/ngc-infantry/tests/meshkit.rs": "91002e9267762a9c5239ad95af1d9d97c31e2cb20b7b21af4406018f4420e825",
+    "native/crates/ngc-infantry/tests/sdfmesh.rs": "60ed1338770052c85cdeeb78f6f1d973098bada9c60a9104a2fd90d25ad2433b",
+    "native/crates/ngc-infantry/tests/sdfsimplify.rs": "4fe5f8a2d6bc5a818f206adf2efd48014f617124746522f484f764bd938abca0",
+    "native/golden/infantry/figgeo.reference.json": "a0b81c2d604422d63b7ca5257cf1e25e5b26eb5d85a3111216dad22fddcd7f1c",
+    "native/golden/infantry/huey-pilots.reference.json.gz": "f87d18d5b365bb963ea21b2eab7598092c72009b1bc69c94c6f05798d66bcd57",
+    "native/golden/infantry/humanfig-leaves.reference.json.gz": "51e6c42504eeace79dc28baad5dd10348e0bad18d99bfb142f8e32bd801a8543",
+    "native/golden/infantry/meshkit.reference.json.gz": "194199965cd9fff3377a6424bf9592470714d350bf8e68872befa3da89e7a375",
+    "native/golden/infantry/sdfmesh-more.reference.json.gz": "ccbc1ad94c1bbc97a8d56319eedafb786d2585a14ee90a54e3c379bf0b6bc5f5",
+    "tools/golden/infantry/_support/figurebench/lib.rs": "3abbdf0feba872dc9b56d66dfa5649cd1d1130e286b3609c6d45e930008a2c50",
+    "tools/golden/infantry/_support/figurebench/run.mjs": "338b56f22d232628818b44b35d992094df417e7b95cc2d73022cb996cef4554e",
+    "tools/golden/infantry/_support/human-data.mjs": "a03ce87014f1bfef34aef7738e40b46245a89fab61b7c6d8e7b44284cb64fbcc",
+    "tools/golden/infantry/_support/run.mjs": "49090e2dd02ec37bdde426c82f54b095b0b9fc91eec02639770a5346946b9a3e",
+    "tools/golden/infantry/_support/surface-more.mjs": "c310df0d5f4fee8eea8934c86c02b1878c07210d4105ba04977f7ea853a5998c",
+    "tools/golden/infantry/figgeo.mjs": "ce7232e2c971d98ad7eed3e4db3021ec74a1475baf2c3c7cc9096771a233daad",
+    "tools/golden/infantry/golden-manifest.json": "30d3e60a5175a193565a7ff5a1df791162e4d2cc399451dd821f72e46a580ad8",
+    "tools/golden/infantry/huey-pilots.mjs": "9497fa193facfc021d7829a3f9f68db2cc1bf3faefa206c8688505f1157aa7e2",
+    "tools/golden/infantry/humanfig-leaves.mjs": "9ded8a7c3e467d7fa7961547b179e94c641c8bd0575613cbde7d4dac023343ca",
+    "tools/golden/infantry/meshkit.mjs": "009f7ea92f5c4fc9b065cbe79d4c516247912e5c2ae5a216e6b4c9e5556f4010",
+    "tools/golden/infantry/sdfmesh-more.mjs": "5baf4080a3d93775ab04057c2d31a654e96223411f1a5966850f78af83488d4b"
+  },
+  "scope": "Early source heloPilot/seated/controls/crew path: actual two Huey cockpit pilot seats, plus same-path gunner/chief seeds; not the full humanfig/crewfig/rotary figures module.",
+  "huey": {
+    "mesh_cases": 4,
+    "buffers": 28,
+    "hash_equal_buffers": 28,
+    "attribute_values": 637952,
+    "bit_identical_values": 637952,
+    "pose_and_seat_checks": 1274,
+    "exact_pose_and_seat_checks": 1274,
+    "actual_model_integration": {
+      "passed": 2,
+      "failed": 0,
+      "ignored": 0,
+      "models": [
+        "hi-fi HueyParts::crew pilots",
+        "classic crew pilots"
+      ],
+      "assertions": "populate existing slots; retain graph object count/order, parent/local transforms; one shared material; indexed aFig/aRM without skinWeight"
+    }
+  },
+  "dependencies": {
+    "sdfmesh": {
+      "base_values": 19998,
+      "base_exact": 19935,
+      "base_worst_relative_error": 8.934e-15,
+      "weight_arithmetic_values": 29,
+      "weight_arithmetic_exact": 29,
+      "callback_cases": 30,
+      "callback_values": 183231,
+      "callback_exact": 182122,
+      "callback_worst_relative_error": 1.003e-14,
+      "tolerance": "DEFAULT; weight arithmetic EXACT"
+    },
+    "sdfsimplify": {
+      "values": 27876,
+      "exact": 27876,
+      "tolerance": "EXACT"
+    },
+    "meshkit": {
+      "cases": 48,
+      "buffers": 227,
+      "hash_equal_buffers": 227,
+      "attribute_values": 111360,
+      "exact_attribute_values": 111360,
+      "capsule_frame_values": 44,
+      "exact_capsule_frame_values": 44
+    },
+    "figgeo": {
+      "geometry_cases": 13,
+      "buffers": 99,
+      "hash_equal_buffers": 99,
+      "attribute_values": 110736,
+      "exact_attribute_values": 110736,
+      "material_checks": 800,
+      "exact_material_checks": 744,
+      "material_worst_relative_error": 1.997e-16
+    },
+    "human_body": {
+      "cases": 15,
+      "values": 267920,
+      "exact": 267878,
+      "worst_relative_error": 1.321e-15,
+      "tolerance": "DEFAULT"
+    },
+    "headbank": {
+      "source": "game/js/units/infantry/headbank.js",
+      "bytes": 974710,
+      "current_source_head_key": "1hciv791ahhrv1",
+      "bank_key": "1hciv791ahhrv1",
+      "runtime_data": "authored declarations and shipped source asset only; no generated mesh or golden answers"
+    }
+  },
+  "workspace": {
+    "passed": 487,
+    "failed": 0,
+    "ignored": 2,
+    "command": "cargo test -j 6 --manifest-path native/Cargo.toml",
+    "doctests": "same clean full command"
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_all_targets_warnings_denied": true,
+    "windows_gnu_infantry_radio_check": true,
+    "cargo_jobs_max": 6
+  },
+  "goldens": {
+    "files": 38,
+    "cases": 3618,
+    "steps": 15313,
+    "bytes": 24259129,
+    "determinism": "2/2 byte-identical",
+    "saved_byte_checks": 38,
+    "audit": "passes",
+    "prior_33": "unchanged"
+  },
+  "resolved_failure": {
+    "mailbox": "CDX-015/016",
+    "record": "kit/true/8/lathe.position",
+    "cause": "New JS exporter supplied Vector2 instances to Kit.lathe, which expects numeric pairs; Rust read x/y. Corrected both new fixtures to numeric pairs, all 227 buffers hash equal.",
+    "source_js_edit": false,
+    "tolerance_change": false
+  },
+  "production_edits": {
+    "dependency": "ngc-infantry -> existing ngc-geo workspace alias, one lockfile edge",
+    "workspace_manifest": false,
+    "core": false,
+    "war": false,
+    "models_air": false,
+    "app": false
+  },
+  "remaining": [
+    "HueyCockpit::figure_parts sleeves/gloves",
+    "other humanfig/head/role/LOD paths and full crewfig/rotary figures",
+    "carrier deck crew",
+    "vehicle drivers",
+    "remaining task B",
+    "canvas"
+  ],
+  "tolerance_exceptions": []
+}

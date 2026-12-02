@@ -1,0 +1,80 @@
+# NGC-1980 native: the Rust port of the JS / three.js game in ../game (the reference build and test oracle).
+# Layout and rules: ../docs/ngc1980/NATIVE.md. The workspace root, ngc-core and ngc-golden belong to the orchestrator;
+# ask in the mailbox before editing them.
+[workspace]
+resolver = "3"
+# crates/* = the engine-free simulation and geometry crates (what `cargo test` covers by default).
+# app/* = programs that link an engine; build them by name for Windows:
+#   cargo build -p ngc-app --release --target x86_64-pc-windows-gnu
+members = ["crates/*", "app/*"]
+default-members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+ngc-core = { path = "crates/ngc-core" }
+ngc-golden = { path = "crates/ngc-golden" }
+ngc-world = { path = "crates/ngc-world" }
+ngc-air = { path = "crates/ngc-air" }
+ngc-geo = { path = "crates/ngc-geo" }
+ngc-ground = { path = "crates/ngc-ground" }
+ngc-models-air = { path = "crates/ngc-models-air" }
+ngc-models-world = { path = "crates/ngc-models-world" }
+ngc-naval = { path = "crates/ngc-naval" }
+ngc-canvas = { path = "crates/ngc-canvas" }
+ngc-models-naval = { path = "crates/ngc-models-naval" }
+ngc-raster = { path = "crates/ngc-raster" }
+ngc-models-ground = { path = "crates/ngc-models-ground" }
+ngc-audio = { path = "crates/ngc-audio" }
+ngc-fx = { path = "crates/ngc-fx" }
+ngc-war = { path = "crates/ngc-war" }
+ngc-sim = { path = "crates/ngc-sim" }
+# (game modes as rulesets beside the war: a native feature, not a port)
+ngc-modes = { path = "crates/ngc-modes" }
+# (the arena: a match played from text, docs/ngc1980/ARENA.md: a native feature, not a port)
+ngc-arena = { path = "crates/ngc-arena" }
+# (the arena's ladder and tournaments: records, ratings, pairings, standings; no simulation inside)
+ngc-ladder = { path = "crates/ngc-ladder" }
+# (the soldier from the ground up, docs/ngc1980/SOLDIER.md: the on-foot controller and the body's rules; reads ngc-infantry for data)
+ngc-soldier = { path = "crates/ngc-soldier" }
+# (ngc-radio: voice hooks.js's ordered rule table; 1.13.1 was already in the lockfile through the engine)
+regex = "1"
+ngc-infantry = { path = "crates/ngc-infantry" }
+ngc-radio = { path = "crates/ngc-radio" }
+libm = "0.2"
+# float_roundtrip: without it serde_json parses about one number in ten to the neighbouring double.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+flate2 = "1"
+sha2 = "0.10"
+
+# The simulations and the terrain bake are far too slow unoptimised, and the golden tests run them whole.
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+debug = "line-tables-only"
+
+# Lints a faithful port must not obey: each of these would change the shape of a JS expression, and some change bits.
+# (manual_clamp: clamp() treats NaN differently from the JS ternaries. approx_constant: a JS literal such as 3.14159
+# stays as written. excessive_precision: literals are copied digit for digit.)
+[workspace.lints.clippy]
+manual_clamp = "allow"
+manual_rotate = "allow"
+manual_range_contains = "allow"
+approx_constant = "allow"
+excessive_precision = "allow"
+too_many_arguments = "allow"
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+collapsible_else_if = "allow"
+collapsible_if = "allow"
+neg_multiply = "allow"
+identity_op = "allow"
+erasing_op = "allow"
+suboptimal_flops = "allow"
+imprecise_flops = "allow"
+# a JS guard such as !(m.frags > 0) is true for NaN and undefined; rewriting it as <= 0 would not be (infantry, CDX-20261113-006)
+neg_cmp_op_on_partial_ord = "allow"

@@ -1,0 +1,13 @@
+   Compiling ngc-infantry v0.1.0 (/home/jayjay/thrust-zarch-native-infantry-rs/native/crates/ngc-infantry)
+    Finished `test` profile [optimized + debuginfo] target(s) in 7.29s
+     Running tests/viewaction_bench.rs (native/target/debug/deps/viewaction_bench-b74cab7b00655429)
+
+running 3 tests
+test native_cancellation_and_identical_restart_capture_the_presented_orientation_at_zero_time ... ok
+retained native profile: 6 real slot/GL changes retain current hand orientation and settle; cached model reuse included
+test retained_native_profile_captures_slot_and_launcher_changes_including_cached_models ... ok
+native transitions 200 independent target comparisons;worst quaternion dot deficit 0.00000000000000056;320 interior hand rotations;mechanics unchanged
+test native_transition_rotates_toward_the_actual_channel_target_without_changing_mechanics ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.98s
+

@@ -1,0 +1,40 @@
+PASS prism xy: outward normals and positive volume after axis mapping
+PASS prism zy: outward normals and positive volume after axis mapping
+PASS prism xz: outward normals and positive volume after axis mapping
+PASS prism xy: exterior rays hit both caps and preserve the concave opening
+PASS prism zy: exterior rays hit both caps and preserve the concave opening
+PASS prism xz: exterior rays hit both caps and preserve the concave opening
+PASS rounded box preserves dimensions, volume orientation and finite normals
+PASS rounded box zero and oversized radii preserve the requested envelope
+PASS M16A1: RenderKit low-detail polygon/mesh budgets and physical surfaces
+  {"triangles":7672,"meshes":11,"physical":10}
+PASS M16A1: close-up geometry stays inside bounded triangle and rigid-part draw budgets
+PASS M16A1: high/low variants share every grip, muzzle and sight contract
+PASS M16A1: animated mechanical states remain finite, and reset returns each part home
+PASS M16A1/M203: RenderKit low-detail polygon/mesh budgets and physical surfaces
+  {"triangles":10660,"meshes":16,"physical":14}
+PASS M16A1/M203: close-up geometry stays inside bounded triangle and rigid-part draw budgets
+PASS M16A1/M203: high/low variants share every grip, muzzle and sight contract
+PASS M16A1/M203: animated mechanical states remain finite, and reset returns each part home
+PASS M60: RenderKit low-detail polygon/mesh budgets and physical surfaces
+  {"triangles":17404,"meshes":24,"physical":22}
+PASS M60: close-up geometry stays inside bounded triangle and rigid-part draw budgets
+PASS M60: high/low variants share every grip, muzzle and sight contract
+PASS M60: animated mechanical states remain finite, and reset returns each part home
+PASS M72A2: RenderKit low-detail polygon/mesh budgets and physical surfaces
+  {"triangles":5624,"meshes":9,"physical":8}
+PASS M72A2: close-up geometry stays inside bounded triangle and rigid-part draw budgets
+PASS M72A2: high/low variants share every grip, muzzle and sight contract
+PASS M72A2: animated mechanical states remain finite, and reset returns each part home
+PASS M1911A1: RenderKit low-detail polygon/mesh budgets and physical surfaces
+  {"triangles":5492,"meshes":6,"physical":6}
+PASS M1911A1: close-up geometry stays inside bounded triangle and rigid-part draw budgets
+PASS M1911A1: high/low variants share every grip, muzzle and sight contract
+PASS M1911A1: animated mechanical states remain finite, and reset returns each part home
+PASS M16A1: seated and held magazines share geometry while retaining their item origin
+PASS M1911A1: seated and held magazines share geometry while retaining their item origin
+PASS shared physical materials retain RenderKit figure surface hooks
+PASS material substitution preserves sight transparency and independent heat glow
+  20 exact rk=0 geometry/material contracts passed
+PASS rk=0 retains shader-library weapon and loose-item output
+33 passed, 0 failed

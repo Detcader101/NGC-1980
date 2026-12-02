@@ -1,0 +1,38 @@
+{
+  "default_workspace": [
+    588,
+    0,
+    2
+  ],
+  "pose_source_cases": 54,
+  "source_values_exact": 1668,
+  "new_fixture_generations_byte_identical": 2,
+  "previous79frozen_fixtures_unchanged": true,
+  "all80_audited": true,
+  "golden_totals": {
+    "files": 80,
+    "cases": 8146,
+    "steps": 19604,
+    "bytes": 136115084
+  },
+  "release": {
+    "samples": 4096,
+    "warmups": 256,
+    "min_us": 1.74,
+    "mean_us": 1.816628,
+    "worst_us": 26.861
+  },
+  "Clone_Send_static_channel_test": true,
+  "logs_sha256": {
+    "audit.log": "6b24f608d70aeda2acc7487729ca3ecb4de61cb52638148da299b242870b14d7",
+    "clippy.log": "195be46b2c77c0339fb72f8417018972e0ca7f3f6c43624cce03a57a3784849e",
+    "costs.log": "0d08899a4079e4a051788f44a6eca0994bbf2646d697fc758c312e431b0d1c8e",
+    "default-workspace.log.gz": "6f9c7130f6488edef8aeceed591ef91bcefb6b64e81644da2447df20fc18cae0",
+    "export-check.log": "7222b436f795cc09bb20c6e9d63f7af78cad20ca335b5347def9ff9f56cbc066",
+    "export.log": "7222b436f795cc09bb20c6e9d63f7af78cad20ca335b5347def9ff9f56cbc066",
+    "first-export.json": "95b180ea960984e78f36815c11ae0ab28e7eede4080e89ae5de8c0b7c77343ff",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "isolated.log": "a6fd519b1b6e1ec049142d0d916d98e5a88ef9e27795ccfa5dbe6a04df5750b8",
+    "windows.log": "7152ca23fddefe7da479620a531a6215b3e912b4f0f440294c3c6bd45e80a47e"
+  }
+}
